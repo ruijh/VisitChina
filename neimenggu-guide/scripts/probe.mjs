@@ -1,0 +1,13 @@
+import {chromium} from 'playwright';
+import {pathToFileURL,fileURLToPath} from 'node:url';
+import path from 'node:path';import fs from 'node:fs';
+const R=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--no-sandbox','--enable-unsafe-swiftshader','--disable-dev-shm-usage']});
+const page=await browser.newPage({viewport:{width:1440,height:960},deviceScaleFactor:1});
+const errors=[],requests=[];page.on('pageerror',e=>errors.push(e.stack));page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});page.on('request',r=>{if(/^https?:/.test(r.url()))requests.push(r.url())});
+fs.mkdirSync(path.join(R,'verify/failed-history'),{recursive:true});
+await page.goto(pathToFileURL(path.join(R,'dist/neimenggu-3d-travel-map.html')).href,{waitUntil:'load',timeout:120000});
+let ready=true;await page.waitForFunction(()=>window.__neimenggu?.ready,undefined,{timeout:60000}).catch(e=>{errors.push(e.message);ready=false});
+const state=ready?await page.evaluate(()=>({gpu:window.__neimenggu.gpu(),state:window.__neimenggu.state(),stats:window.__neimenggu.stats(),labels:window.__neimenggu.labels(),stationCount:document.querySelectorAll('.item').length,photo:window.__neimenggu.photo()})):null;
+await page.screenshot({path:path.join(R,'verify/failed-history/probe-'+String(ready)+'.png')});
+const out={ready,errors,requests,state};fs.writeFileSync(path.join(R,'verify/failed-history/probe-'+String(ready)+'.json'),JSON.stringify(out,null,2));console.log(JSON.stringify(out,null,2));await browser.close();

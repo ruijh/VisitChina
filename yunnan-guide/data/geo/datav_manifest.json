@@ -1,0 +1,202 @@
+{
+ "source": "https://geo.datav.aliyun.com/areas_v3/bound/",
+ "province": "云南省",
+ "adcode": "530000",
+ "items": [
+  {
+   "file": "raw/530000.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/530000.json",
+   "bytes": 40368,
+   "sha256": "8e61641a2fceab329dfc81c282a0b51b90c045bc43a2f08b64f9d5ac4ffd51ac",
+   "fetchedAt": "2026-12-24T10:54:11+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "raw/530000_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+   "bytes": 122596,
+   "sha256": "c11c7adf7581fc53e965bf0fd2b3217213f118c59ebddf4cab929c51ee00aa6e",
+   "fetchedAt": "2026-12-24T10:54:11+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/530100_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/530100_full.json",
+   "bytes": 84589,
+   "sha256": "690b3c71ce619225e2672ba388d4c1d618235d14bcb96cf3705b830a544977a8",
+   "fetchedAt": "2026-12-24T10:54:11+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "530100",
+   "name": "昆明市"
+  },
+  {
+   "file": "cities_raw/530300_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/530300_full.json",
+   "bytes": 81988,
+   "sha256": "bd37926aa632521f63b733fdf572e5988633444b7fc493cf4dd27dfc7bbfe470",
+   "fetchedAt": "2026-12-24T10:54:11+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "530300",
+   "name": "曲靖市"
+  },
+  {
+   "file": "cities_raw/530400_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/530400_full.json",
+   "bytes": 96045,
+   "sha256": "63dd61afbc25244b395f43b8295aa12f6917c828fb579cbd2dc698092452fd2f",
+   "fetchedAt": "2026-12-24T10:54:11+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "530400",
+   "name": "玉溪市"
+  },
+  {
+   "file": "cities_raw/530500_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/530500_full.json",
+   "bytes": 60892,
+   "sha256": "82e5b9ff3c8f252338706813e6d3eeaee6c59ccea2328028b0d4b46d7238ba72",
+   "fetchedAt": "2026-12-24T10:54:12+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "530500",
+   "name": "保山市"
+  },
+  {
+   "file": "cities_raw/530600_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/530600_full.json",
+   "bytes": 80095,
+   "sha256": "b25e33cec38572f76eb08858ff54218b51442a9323032c705489d866f079ffca",
+   "fetchedAt": "2026-12-24T10:54:12+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "530600",
+   "name": "昭通市"
+  },
+  {
+   "file": "cities_raw/530700_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/530700_full.json",
+   "bytes": 55132,
+   "sha256": "ab090e9493e6bcdeaef9638be2d9a7e25e85d89871045fc2e6343c7e6c602de6",
+   "fetchedAt": "2026-12-24T10:54:12+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "530700",
+   "name": "丽江市"
+  },
+  {
+   "file": "cities_raw/530800_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/530800_full.json",
+   "bytes": 80978,
+   "sha256": "655eefdde2ad351d0aefe2cfd6772a827bfe2291286a983f4cdb695c6b482bd7",
+   "fetchedAt": "2026-12-24T10:54:12+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "530800",
+   "name": "普洱市"
+  },
+  {
+   "file": "cities_raw/530900_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/530900_full.json",
+   "bytes": 50937,
+   "sha256": "8459d48b2d1f2825556148967a32e40e976f408193657fa57ceee11ddb410a84",
+   "fetchedAt": "2026-12-24T10:54:12+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "530900",
+   "name": "临沧市"
+  },
+  {
+   "file": "cities_raw/532300_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/532300_full.json",
+   "bytes": 94123,
+   "sha256": "b783af17abc8b31c89bcd76d12a14884960e2bab5ee6b731841723bea7cb7055",
+   "fetchedAt": "2026-12-24T10:54:12+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "532300",
+   "name": "楚雄彝族自治州"
+  },
+  {
+   "file": "cities_raw/532500_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/532500_full.json",
+   "bytes": 98065,
+   "sha256": "60a3e178a6255083da1d4d9670809f1a393642bab77ccca94fa12d49ed06ab0c",
+   "fetchedAt": "2026-12-24T10:54:13+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "532500",
+   "name": "红河哈尼族彝族自治州"
+  },
+  {
+   "file": "cities_raw/532600_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/532600_full.json",
+   "bytes": 62985,
+   "sha256": "a97284c52d10086759d32429fa07b2b6010deccf817e9ecb8e22a2a5d50b643d",
+   "fetchedAt": "2026-12-24T10:54:13+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "532600",
+   "name": "文山壮族苗族自治州"
+  },
+  {
+   "file": "cities_raw/532800_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/532800_full.json",
+   "bytes": 52085,
+   "sha256": "5f5b511c3dc9c56aa3d1095b473a6f5fffeaae9574187aa0a1c50492dc2a6efe",
+   "fetchedAt": "2026-12-24T10:54:13+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "532800",
+   "name": "西双版纳傣族自治州"
+  },
+  {
+   "file": "cities_raw/532900_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/532900_full.json",
+   "bytes": 90039,
+   "sha256": "a8302dd2eaed8ec54f33b86231627573be67bf5bee638afd59ad44261178eb53",
+   "fetchedAt": "2026-12-24T10:54:13+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "532900",
+   "name": "大理白族自治州"
+  },
+  {
+   "file": "cities_raw/533100_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/533100_full.json",
+   "bytes": 51649,
+   "sha256": "bfac3841ac81b795b931cd698d644e3fae518983fabdcad629cc0f0936866ea3",
+   "fetchedAt": "2026-12-24T10:54:13+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "533100",
+   "name": "德宏傣族景颇族自治州"
+  },
+  {
+   "file": "cities_raw/533300_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/533300_full.json",
+   "bytes": 33032,
+   "sha256": "ee5fc615a098e5640a054e9ca276f566a2d918fe430c6c64316a90d314079877",
+   "fetchedAt": "2026-12-24T10:54:13+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "533300",
+   "name": "怒江傈僳族自治州"
+  },
+  {
+   "file": "cities_raw/533400_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/533400_full.json",
+   "bytes": 38531,
+   "sha256": "0b943284911d888419b09e70ac82a1eee5a950e8d3933925e1bd397cb9c228f4",
+   "fetchedAt": "2026-12-24T10:54:13+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched",
+   "adcode": "533400",
+   "name": "迪庆藏族自治州"
+  }
+ ],
+ "fetchedAt": "2026-12-24T10:54:13+0800"
+}

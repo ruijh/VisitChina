@@ -1,0 +1,743 @@
+{
+ "method": "Terrarium elevation_m=R*256+G+B/256-32768 on every 256x256 RGB tile; mosaic masked to Guizhou WGS-84 polygon via shapely.contains_xy at pixel centres",
+ "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png",
+ "provider": "Mapzen Terrain Tiles (AWS elevation-tiles-prod)",
+ "zoom": 9,
+ "tileCount": 72,
+ "tilesExpected": 72,
+ "tileGrid": {
+  "x0": 403,
+  "x1": 411,
+  "y0": 212,
+  "y1": 219,
+  "count": 72
+ },
+ "mosaicPixels": 4718592,
+ "provinceMaskPixels": 2375140,
+ "rawElevationRangeProvinceM": [
+  -2844.0,
+  2869.0
+ ],
+ "elevationRangeExcludingSourceVoidsM": [
+  158.0,
+  2869.0
+ ],
+ "provinceMeanExcludingVoidsM": 1109.0,
+ "sourceVoidAnomalyCount": 1,
+ "sourceVoidAnomalies": [
+  {
+   "lon": 105.75027,
+   "lat": 26.37588,
+   "elevationM": -2844.0,
+   "tile": [
+    9,
+    406,
+    217
+   ],
+   "neighborhoodM": [
+    1197.0,
+    2013.0,
+    1180.0,
+    977.0,
+    -2844.0,
+    1509.0,
+    1103.0,
+    1140.0,
+    1147.0
+   ],
+   "neighborMedianM": 1163.5,
+   "isolatedSinglePixelVoid": true
+  }
+ ],
+ "cleaningNote": "Raw tiles untouched; 1 isolated single-pixel Terrarium void at 105.75027E 26.37588N (-2844 m, neighbours 977-2013 m) documented. Terrain builder must replace this one pixel with neighbour median before rendering; audit range excludes documented voids.",
+ "badTiles": [],
+ "citySamples": {
+  "贵阳": {
+   "lonlat": [
+    106.6302,
+    26.6477
+   ],
+   "demElevationM": 1281.0,
+   "approxReferenceM": 1100,
+   "differenceM": 181.0
+  },
+  "遵义": {
+   "lonlat": [
+    106.9373,
+    27.7066
+   ],
+   "demElevationM": 871.0,
+   "approxReferenceM": 850,
+   "differenceM": 21.0
+  },
+  "六盘水": {
+   "lonlat": [
+    104.8302,
+    26.5928
+   ],
+   "demElevationM": 1798.0,
+   "approxReferenceM": 1800,
+   "differenceM": -2.0
+  },
+  "安顺": {
+   "lonlat": [
+    105.9476,
+    26.2531
+   ],
+   "demElevationM": 1372.0,
+   "approxReferenceM": 1300,
+   "differenceM": 72.0
+  },
+  "毕节": {
+   "lonlat": [
+    105.2917,
+    27.3017
+   ],
+   "demElevationM": 1500.0,
+   "approxReferenceM": 1500,
+   "differenceM": 0.0
+  },
+  "铜仁": {
+   "lonlat": [
+    109.1917,
+    27.7183
+   ],
+   "demElevationM": 293.0,
+   "approxReferenceM": 450,
+   "differenceM": -157.0
+  },
+  "凯里": {
+   "lonlat": [
+    107.9812,
+    26.5669
+   ],
+   "demElevationM": 732.0,
+   "approxReferenceM": 650,
+   "differenceM": 82.0
+  },
+  "都匀": {
+   "lonlat": [
+    107.518,
+    26.2594
+   ],
+   "demElevationM": 822.0,
+   "approxReferenceM": 750,
+   "differenceM": 72.0
+  },
+  "兴义": {
+   "lonlat": [
+    104.8955,
+    25.092
+   ],
+   "demElevationM": 1252.0,
+   "approxReferenceM": 1250,
+   "differenceM": 2.0
+  },
+  "威宁草海": {
+   "lonlat": [
+    104.25,
+    26.85
+   ],
+   "demElevationM": 2169.0,
+   "approxReferenceM": 2170,
+   "differenceM": -1.0
+  },
+  "赤水": {
+   "lonlat": [
+    105.7,
+    28.59
+   ],
+   "demElevationM": 268.0,
+   "approxReferenceM": 230,
+   "differenceM": 38.0
+  }
+ },
+ "tileStats": [
+  {
+   "z": 9,
+   "x": 403,
+   "y": 212,
+   "minM": -951.0,
+   "maxM": 3048.0,
+   "meanM": 728.5
+  },
+  {
+   "z": 9,
+   "x": 403,
+   "y": 213,
+   "minM": 269.0,
+   "maxM": 2996.0,
+   "meanM": 1235.2
+  },
+  {
+   "z": 9,
+   "x": 403,
+   "y": 214,
+   "minM": 342.0,
+   "maxM": 3756.0,
+   "meanM": 1640.3
+  },
+  {
+   "z": 9,
+   "x": 403,
+   "y": 215,
+   "minM": 810.0,
+   "maxM": 3197.0,
+   "meanM": 2113.0
+  },
+  {
+   "z": 9,
+   "x": 403,
+   "y": 216,
+   "minM": 1086.0,
+   "maxM": 2854.0,
+   "meanM": 2139.4
+  },
+  {
+   "z": 9,
+   "x": 403,
+   "y": 217,
+   "minM": 1600.0,
+   "maxM": 3225.0,
+   "meanM": 2179.9
+  },
+  {
+   "z": 9,
+   "x": 403,
+   "y": 218,
+   "minM": 1586.0,
+   "maxM": 2554.0,
+   "meanM": 2060.2
+  },
+  {
+   "z": 9,
+   "x": 403,
+   "y": 219,
+   "minM": 1536.0,
+   "maxM": 2661.0,
+   "meanM": 1952.3
+  },
+  {
+   "z": 9,
+   "x": 404,
+   "y": 212,
+   "minM": 246.0,
+   "maxM": 1160.0,
+   "meanM": 382.3
+  },
+  {
+   "z": 9,
+   "x": 404,
+   "y": 213,
+   "minM": -10.0,
+   "maxM": 1941.0,
+   "meanM": 628.1
+  },
+  {
+   "z": 9,
+   "x": 404,
+   "y": 214,
+   "minM": 353.0,
+   "maxM": 2223.0,
+   "meanM": 1053.9
+  },
+  {
+   "z": 9,
+   "x": 404,
+   "y": 215,
+   "minM": 761.0,
+   "maxM": 2667.0,
+   "meanM": 1893.8
+  },
+  {
+   "z": 9,
+   "x": 404,
+   "y": 216,
+   "minM": 1105.0,
+   "maxM": 2869.0,
+   "meanM": 2129.7
+  },
+  {
+   "z": 9,
+   "x": 404,
+   "y": 217,
+   "minM": 854.0,
+   "maxM": 2846.0,
+   "meanM": 1990.1
+  },
+  {
+   "z": 9,
+   "x": 404,
+   "y": 218,
+   "minM": 1208.0,
+   "maxM": 2709.0,
+   "meanM": 1918.2
+  },
+  {
+   "z": 9,
+   "x": 404,
+   "y": 219,
+   "minM": 741.0,
+   "maxM": 2395.0,
+   "meanM": 1525.7
+  },
+  {
+   "z": 9,
+   "x": 405,
+   "y": 212,
+   "minM": -245.0,
+   "maxM": 653.0,
+   "meanM": 333.2
+  },
+  {
+   "z": 9,
+   "x": 405,
+   "y": 213,
+   "minM": 191.0,
+   "maxM": 1365.0,
+   "meanM": 396.9
+  },
+  {
+   "z": 9,
+   "x": 405,
+   "y": 214,
+   "minM": 308.0,
+   "maxM": 1983.0,
+   "meanM": 1031.2
+  },
+  {
+   "z": 9,
+   "x": 405,
+   "y": 215,
+   "minM": 830.0,
+   "maxM": 2307.0,
+   "meanM": 1645.0
+  },
+  {
+   "z": 9,
+   "x": 405,
+   "y": 216,
+   "minM": 1113.0,
+   "maxM": 2676.0,
+   "meanM": 1781.7
+  },
+  {
+   "z": 9,
+   "x": 405,
+   "y": 217,
+   "minM": 566.0,
+   "maxM": 2542.0,
+   "meanM": 1450.4
+  },
+  {
+   "z": 9,
+   "x": 405,
+   "y": 218,
+   "minM": 557.0,
+   "maxM": 2103.0,
+   "meanM": 1459.7
+  },
+  {
+   "z": 9,
+   "x": 405,
+   "y": 219,
+   "minM": 402.0,
+   "maxM": 2118.0,
+   "meanM": 1174.9
+  },
+  {
+   "z": 9,
+   "x": 406,
+   "y": 212,
+   "minM": -59.0,
+   "maxM": 989.0,
+   "meanM": 350.0
+  },
+  {
+   "z": 9,
+   "x": 406,
+   "y": 213,
+   "minM": 95.0,
+   "maxM": 1670.0,
+   "meanM": 589.2
+  },
+  {
+   "z": 9,
+   "x": 406,
+   "y": 214,
+   "minM": 279.0,
+   "maxM": 1801.0,
+   "meanM": 1037.9
+  },
+  {
+   "z": 9,
+   "x": 406,
+   "y": 215,
+   "minM": 538.0,
+   "maxM": 2088.0,
+   "meanM": 1416.9
+  },
+  {
+   "z": 9,
+   "x": 406,
+   "y": 216,
+   "minM": 730.0,
+   "maxM": 2229.0,
+   "meanM": 1445.6
+  },
+  {
+   "z": 9,
+   "x": 406,
+   "y": 217,
+   "minM": -2844.0,
+   "maxM": 2489.0,
+   "meanM": 1294.2
+  },
+  {
+   "z": 9,
+   "x": 406,
+   "y": 218,
+   "minM": 330.0,
+   "maxM": 1898.0,
+   "meanM": 984.1
+  },
+  {
+   "z": 9,
+   "x": 406,
+   "y": 219,
+   "minM": 288.0,
+   "maxM": 1742.0,
+   "meanM": 872.9
+  },
+  {
+   "z": 9,
+   "x": 407,
+   "y": 212,
+   "minM": 113.0,
+   "maxM": 1333.0,
+   "meanM": 407.2
+  },
+  {
+   "z": 9,
+   "x": 407,
+   "y": 213,
+   "minM": 223.0,
+   "maxM": 1782.0,
+   "meanM": 934.2
+  },
+  {
+   "z": 9,
+   "x": 407,
+   "y": 214,
+   "minM": 339.0,
+   "maxM": 1831.0,
+   "meanM": 1029.5
+  },
+  {
+   "z": 9,
+   "x": 407,
+   "y": 215,
+   "minM": 356.0,
+   "maxM": 1725.0,
+   "meanM": 1052.2
+  },
+  {
+   "z": 9,
+   "x": 407,
+   "y": 216,
+   "minM": 742.0,
+   "maxM": 1724.0,
+   "meanM": 1267.7
+  },
+  {
+   "z": 9,
+   "x": 407,
+   "y": 217,
+   "minM": 861.0,
+   "maxM": 1676.0,
+   "meanM": 1219.7
+  },
+  {
+   "z": 9,
+   "x": 407,
+   "y": 218,
+   "minM": 256.0,
+   "maxM": 1620.0,
+   "meanM": 915.2
+  },
+  {
+   "z": 9,
+   "x": 407,
+   "y": 219,
+   "minM": 262.0,
+   "maxM": 1942.0,
+   "meanM": 869.8
+  },
+  {
+   "z": 9,
+   "x": 408,
+   "y": 212,
+   "minM": 137.0,
+   "maxM": 2230.0,
+   "meanM": 886.4
+  },
+  {
+   "z": 9,
+   "x": 408,
+   "y": 213,
+   "minM": 312.0,
+   "maxM": 2189.0,
+   "meanM": 1040.2
+  },
+  {
+   "z": 9,
+   "x": 408,
+   "y": 214,
+   "minM": 601.0,
+   "maxM": 1724.0,
+   "meanM": 1039.3
+  },
+  {
+   "z": 9,
+   "x": 408,
+   "y": 215,
+   "minM": 440.0,
+   "maxM": 1478.0,
+   "meanM": 953.0
+  },
+  {
+   "z": 9,
+   "x": 408,
+   "y": 216,
+   "minM": 622.0,
+   "maxM": 1765.0,
+   "meanM": 1190.4
+  },
+  {
+   "z": 9,
+   "x": 408,
+   "y": 217,
+   "minM": 594.0,
+   "maxM": 1911.0,
+   "meanM": 1114.6
+  },
+  {
+   "z": 9,
+   "x": 408,
+   "y": 218,
+   "minM": 229.0,
+   "maxM": 1465.0,
+   "meanM": 878.3
+  },
+  {
+   "z": 9,
+   "x": 408,
+   "y": 219,
+   "minM": 177.0,
+   "maxM": 1317.0,
+   "meanM": 699.6
+  },
+  {
+   "z": 9,
+   "x": 409,
+   "y": 212,
+   "minM": 154.0,
+   "maxM": 2005.0,
+   "meanM": 924.2
+  },
+  {
+   "z": 9,
+   "x": 409,
+   "y": 213,
+   "minM": 297.0,
+   "maxM": 1741.0,
+   "meanM": 948.8
+  },
+  {
+   "z": 9,
+   "x": 409,
+   "y": 214,
+   "minM": 319.0,
+   "maxM": 1495.0,
+   "meanM": 802.2
+  },
+  {
+   "z": 9,
+   "x": 409,
+   "y": 215,
+   "minM": 377.0,
+   "maxM": 1838.0,
+   "meanM": 881.9
+  },
+  {
+   "z": 9,
+   "x": 409,
+   "y": 216,
+   "minM": 511.0,
+   "maxM": 2056.0,
+   "meanM": 884.1
+  },
+  {
+   "z": 9,
+   "x": 409,
+   "y": 217,
+   "minM": 280.0,
+   "maxM": 2139.0,
+   "meanM": 889.3
+  },
+  {
+   "z": 9,
+   "x": 409,
+   "y": 218,
+   "minM": 235.0,
+   "maxM": 1475.0,
+   "meanM": 775.0
+  },
+  {
+   "z": 9,
+   "x": 409,
+   "y": 219,
+   "minM": 104.0,
+   "maxM": 1109.0,
+   "meanM": 506.4
+  },
+  {
+   "z": 9,
+   "x": 410,
+   "y": 212,
+   "minM": 231.0,
+   "maxM": 1926.0,
+   "meanM": 880.5
+  },
+  {
+   "z": 9,
+   "x": 410,
+   "y": 213,
+   "minM": 245.0,
+   "maxM": 1656.0,
+   "meanM": 741.8
+  },
+  {
+   "z": 9,
+   "x": 410,
+   "y": 214,
+   "minM": 293.0,
+   "maxM": 2525.0,
+   "meanM": 866.6
+  },
+  {
+   "z": 9,
+   "x": 410,
+   "y": 215,
+   "minM": 317.0,
+   "maxM": 1528.0,
+   "meanM": 720.4
+  },
+  {
+   "z": 9,
+   "x": 410,
+   "y": 216,
+   "minM": 341.0,
+   "maxM": 1799.0,
+   "meanM": 820.3
+  },
+  {
+   "z": 9,
+   "x": 410,
+   "y": 217,
+   "minM": 186.0,
+   "maxM": 1686.0,
+   "meanM": 719.3
+  },
+  {
+   "z": 9,
+   "x": 410,
+   "y": 218,
+   "minM": 162.0,
+   "maxM": 1894.0,
+   "meanM": 768.8
+  },
+  {
+   "z": 9,
+   "x": 410,
+   "y": 219,
+   "minM": 104.0,
+   "maxM": 1442.0,
+   "meanM": 426.6
+  },
+  {
+   "z": 9,
+   "x": 411,
+   "y": 212,
+   "minM": 247.0,
+   "maxM": 1612.0,
+   "meanM": 673.5
+  },
+  {
+   "z": 9,
+   "x": 411,
+   "y": 213,
+   "minM": 34.0,
+   "maxM": 1360.0,
+   "meanM": 547.1
+  },
+  {
+   "z": 9,
+   "x": 411,
+   "y": 214,
+   "minM": 172.0,
+   "maxM": 1205.0,
+   "meanM": 547.3
+  },
+  {
+   "z": 9,
+   "x": 411,
+   "y": 215,
+   "minM": 190.0,
+   "maxM": 1374.0,
+   "meanM": 527.0
+  },
+  {
+   "z": 9,
+   "x": 411,
+   "y": 216,
+   "minM": 187.0,
+   "maxM": 1081.0,
+   "meanM": 529.8
+  },
+  {
+   "z": 9,
+   "x": 411,
+   "y": 217,
+   "minM": 141.0,
+   "maxM": 1302.0,
+   "meanM": 581.7
+  },
+  {
+   "z": 9,
+   "x": 411,
+   "y": 218,
+   "minM": 96.0,
+   "maxM": 2048.0,
+   "meanM": 417.2
+  },
+  {
+   "z": 9,
+   "x": 411,
+   "y": 219,
+   "minM": -342.0,
+   "maxM": 1249.0,
+   "meanM": 269.1
+  }
+ ],
+ "generatedAt": "2026-12-24T10:01:25+0800",
+ "checks": {
+  "allTilesDecodable256": true,
+  "tileCountMatchesManifest": true,
+  "plausibleCleanedRangeWithinProvince": true,
+  "sourceVoidsFewAndIsolated": true,
+  "provinceMaskSubstantial": true,
+  "citySamplesPlausibleWithin700m": true
+ },
+ "pass": true
+}

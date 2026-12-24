@@ -1,0 +1,263 @@
+{
+  "tiers": {
+    "S": {
+      "color": "#ffca57",
+      "name": "世界遗产·名景",
+      "desc": "世界遗产或顶级地标"
+    },
+    "A": {
+      "color": "#66d1c5",
+      "name": "山水佳境",
+      "desc": "国家5A/4A与名山古城"
+    },
+    "B": {
+      "color": "#8dbcf0",
+      "name": "人文风物",
+      "desc": "古城与特色景观"
+    }
+  },
+  "order": [
+    "wuyi",
+    "taimushan",
+    "baishuiyang",
+    "pingtan",
+    "sanfang_qixiang",
+    "meizhoudao",
+    "qingyuanshan",
+    "kaiyuan_temple",
+    "luoyangqiao",
+    "chongwu",
+    "dajinhu",
+    "guanzhaishan",
+    "gutian",
+    "changting",
+    "yongding_tulou",
+    "nanjing_tianluokeng",
+    "yunshuiyao",
+    "peitian",
+    "gulangyu",
+    "dongshandao"
+  ],
+  "attractions": [
+    {
+      "id": "wuyi",
+      "name": "武夷山风景名胜区",
+      "tier": "S",
+      "city": "南平市 武夷山市",
+      "lng": 117.9484,
+      "lat": 27.6556,
+      "coordSource": "OSM Nominatim：天游峰（query=天游峰）",
+      "coordNotes": "代表点取天游峰（WGS84，Nominatim 结果 27.6556,117.9484）。武夷山为山岳/大范围景区，该点不是景区入口、票口或米级导航点。",
+      "objectKind": "山岳/大范围景区（代表点取天游峰）"
+    },
+    {
+      "id": "yongding_tulou",
+      "name": "永定土楼·洪坑土楼群",
+      "tier": "S",
+      "city": "龙岩市 永定区",
+      "lng": 116.9740233,
+      "lat": 24.6636627,
+      "coordSource": "OSM Nominatim：振成楼（query=振成楼 永定 洪坑）",
+      "coordNotes": "代表点取洪坑村振成楼（WGS84，Nominatim 结果 24.6637,116.9740），为建筑群代表点而非游客中心入口。",
+      "objectKind": "聚落/建筑群（代表点取振成楼）"
+    },
+    {
+      "id": "nanjing_tianluokeng",
+      "name": "南靖田螺坑土楼群",
+      "tier": "S",
+      "city": "漳州市 南靖县",
+      "lng": 117.0560227,
+      "lat": 24.5870229,
+      "coordSource": "OSM Nominatim：田螺坑土楼群（query=田螺坑土楼群）",
+      "coordNotes": "代表点取田螺坑土楼群（WGS84，Nominatim 结果 24.5870,117.0560）；观景台与景交车换乘点不在此坐标，非米级导航。",
+      "objectKind": "聚落/建筑群（代表点取田螺坑土楼群观景范围）"
+    },
+    {
+      "id": "gulangyu",
+      "name": "鼓浪屿",
+      "tier": "S",
+      "city": "厦门市 思明区",
+      "lng": 118.0618914,
+      "lat": 24.4472464,
+      "coordSource": "OSM Nominatim：鼓浪屿 island（query=鼓浪屿）",
+      "coordNotes": "代表点取 OSM 鼓浪屿岛屿几何中心点（WGS84，24.4472,118.0619），不是轮渡码头或日光岩入口。",
+      "objectKind": "岛屿/历史国际社区（代表点取鼓浪屿岛中部）"
+    },
+    {
+      "id": "sanfang_qixiang",
+      "name": "三坊七巷历史文化街区",
+      "tier": "S",
+      "city": "福州市 鼓楼区",
+      "lng": 119.2919836,
+      "lat": 26.0850946,
+      "coordSource": "OSM Nominatim：三坊七巷（query=三坊七巷 福州）",
+      "coordNotes": "代表点取三坊七巷街区（WGS84，26.0851,119.2920），非南后街某一入口。",
+      "objectKind": "历史街区/建筑群（代表点取南后街中段）"
+    },
+    {
+      "id": "qingyuanshan",
+      "name": "泉州清源山",
+      "tier": "A",
+      "city": "泉州市 丰泽区",
+      "lng": 118.6035399,
+      "lat": 24.9572138,
+      "coordSource": "OSM Nominatim：清源山 peak（query=清源山 泉州）",
+      "coordNotes": "代表点取 OSM 清源山主峰点（24.9572,118.6035，丰泽区），为山岳代表点，不是老君岩山门/停车场。",
+      "objectKind": "山岳/风景名胜区（代表点取清源山主峰）"
+    },
+    {
+      "id": "meizhoudao",
+      "name": "湄洲岛妈祖文化旅游区",
+      "tier": "A",
+      "city": "莆田市 秀屿区",
+      "lng": 119.1425456,
+      "lat": 25.0919776,
+      "coordSource": "OSM Nominatim：妈祖祖庙（query=湄洲妈祖祖庙）",
+      "coordNotes": "代表点取湄洲妈祖祖庙（WGS84，25.0920,119.1425），为景区核心建筑代表点，非文甲码头。",
+      "objectKind": "岛屿/景区（代表点取妈祖祖庙）"
+    },
+    {
+      "id": "taimushan",
+      "name": "太姥山风景名胜区",
+      "tier": "A",
+      "city": "宁德市 福鼎市",
+      "lng": 120.1828197,
+      "lat": 27.1245804,
+      "coordSource": "OSM Nominatim：太姥山 peak（query=太姥山）",
+      "coordNotes": "代表点取 OSM 太姥山山峰点（WGS84，27.1246,120.1828），为山岳代表点，非景区入口/游客中心。",
+      "objectKind": "山岳/大范围景区（代表点取太姥山主景区）"
+    },
+    {
+      "id": "baishuiyang",
+      "name": "白水洋·鸳鸯溪景区",
+      "tier": "A",
+      "city": "宁德市 屏南县",
+      "lng": 119.077519,
+      "lat": 27.0949209,
+      "coordSource": "OSM Nominatim：白水洋景区 attraction（query=白水洋 屏南）",
+      "coordNotes": "代表点取 OSM 白水洋景区点（WGS84，27.0949,119.0775），为水上广场范围代表点，非检票口。",
+      "objectKind": "峡谷/河流景区（代表点取白水洋水上广场范围）"
+    },
+    {
+      "id": "dajinhu",
+      "name": "泰宁大金湖",
+      "tier": "A",
+      "city": "三明市 泰宁县",
+      "lng": 117.0722,
+      "lat": 26.8723,
+      "coordSource": "OSM Nominatim：甘露岩寺（query=甘露岩寺 泰宁）",
+      "coordNotes": "大金湖为湖泊/大范围景区，代表点取湖畔核心景点甘露岩寺附近（OSM 26.8723,117.0722），非码头、入口或湖面中心。",
+      "objectKind": "湖泊/大范围景区（代表点取甘露岩寺附近水域，非入口/码头）"
+    },
+    {
+      "id": "guanzhaishan",
+      "name": "连城冠豸山",
+      "tier": "A",
+      "city": "龙岩市 连城县",
+      "lng": 116.788,
+      "lat": 25.7066,
+      "coordSource": "OSM Nominatim：冠豸山风景区 attraction（query=冠豸山风景区 连城）",
+      "coordNotes": "代表点取 OSM 冠豸山风景区点（25.7066,116.7880），为山岳景区范围代表点，非售票口。",
+      "objectKind": "山岳/风景名胜区（代表点取冠豸山风景区）"
+    },
+    {
+      "id": "gutian",
+      "name": "古田会议会址",
+      "tier": "A",
+      "city": "龙岩市 上杭县",
+      "lng": 116.8214866,
+      "lat": 25.2196117,
+      "coordSource": "OSM Nominatim：古田会议会址 museum（query=古田会议会址 上杭）",
+      "coordNotes": "代表点取古田会议会址建筑（WGS84，25.2196,116.8215）。",
+      "objectKind": "纪念地/革命遗址（代表点取会址建筑）"
+    },
+    {
+      "id": "yunshuiyao",
+      "name": "南靖云水谣古镇",
+      "tier": "A",
+      "city": "漳州市 南靖县",
+      "lng": 117.0897445,
+      "lat": 24.6680552,
+      "coordSource": "OSM Nominatim：云水谣古镇 attraction（query=云水谣 南靖）",
+      "coordNotes": "代表点取云水谣古镇（WGS84，24.6681,117.0897），古街范围代表点，非景区入口。",
+      "objectKind": "古村/历史聚落（代表点取云水谣古街）"
+    },
+    {
+      "id": "chongwu",
+      "name": "崇武古城",
+      "tier": "A",
+      "city": "泉州市 惠安县",
+      "lng": 118.9304148,
+      "lat": 24.8791164,
+      "coordSource": "OSM Nominatim：崇武古城 attraction（query=崇武古城 惠安）",
+      "coordNotes": "代表点取 OSM 崇武古城（WGS84，24.8791,118.9304），古城范围较大，非城门精确位置。",
+      "objectKind": "古城/遗址（代表点取崇武古城墙）"
+    },
+    {
+      "id": "dongshandao",
+      "name": "东山岛",
+      "tier": "A",
+      "city": "漳州市 东山县",
+      "lng": 117.414179,
+      "lat": 23.6755589,
+      "coordSource": "OSM Nominatim：东山岛 island（query=Dongshan Island Fujian）",
+      "coordNotes": "代表点取 OSM 东山岛岛屿几何中心点（WGS84，23.6756,117.4142），不是风动石景区入口或码头；岛上有多个景点分散。",
+      "objectKind": "岛屿/大范围景区（代表点取东山岛岛中部）"
+    },
+    {
+      "id": "pingtan",
+      "name": "平潭岛（海坛岛）",
+      "tier": "S",
+      "city": "福州市 平潭综合实验区",
+      "lng": 119.7606447,
+      "lat": 25.5324825,
+      "coordSource": "OSM Nominatim：海坛岛 island（query=Pingtan Island）",
+      "coordNotes": "代表点取 OSM 海坛岛（平潭岛）岛屿几何中心点（WGS84，25.5325,119.7606），不是龙王头、码头或任何景点入口；景区环岛分散。",
+      "objectKind": "岛屿/大范围景区（代表点取海坛岛岛中部）"
+    },
+    {
+      "id": "kaiyuan_temple",
+      "name": "泉州开元寺",
+      "tier": "A",
+      "city": "泉州市 鲤城区",
+      "lng": 118.5810737,
+      "lat": 24.9173271,
+      "coordSource": "OSM Nominatim：开元寺 place_of_worship（query=开元寺 泉州）",
+      "coordNotes": "代表点取泉州开元寺（WGS84，24.9173,118.5811），为寺院建筑代表点。",
+      "objectKind": "宗教建筑/寺院（代表点取大雄宝殿）"
+    },
+    {
+      "id": "luoyangqiao",
+      "name": "泉州洛阳桥",
+      "tier": "A",
+      "city": "泉州市 洛江区/台商投资区",
+      "lng": 118.6767712,
+      "lat": 24.9554008,
+      "coordSource": "OSM Nominatim：洛阳桥（query=洛阳桥 泉州）",
+      "coordNotes": "代表点取 OSM Nominatim “洛阳桥”检索点（WGS84，24.9554,118.6768）；桥体跨江约834米，该点不宣称是桥中点或入口。",
+      "objectKind": "古桥/遗址（代表点取洛阳桥桥体中部）"
+    },
+    {
+      "id": "changting",
+      "name": "长汀古城（汀州古城）",
+      "tier": "B",
+      "city": "龙岩市 长汀县",
+      "lng": 116.3527113,
+      "lat": 25.8339795,
+      "coordSource": "OSM Nominatim：店头街（query=店头街 长汀）",
+      "coordNotes": "代表点取长汀古城店头街（WGS84，25.8340,116.3527），为历史街区代表点，非古城墙某一城门。",
+      "objectKind": "古城/历史街区（代表点取店头街）"
+    },
+    {
+      "id": "peitian",
+      "name": "培田古村（培田客家古民居）",
+      "tier": "B",
+      "city": "龙岩市 连城县",
+      "lng": 116.634648,
+      "lat": 25.6390104,
+      "coordSource": "OSM Nominatim：培田 village（限定福建范围 query=培田村）",
+      "coordNotes": "代表点取 OSM 培田村（WGS84，25.6390,116.6346，连城县宣和镇），为古村范围代表点，非景区大门精确位置。",
+      "objectKind": "古村/历史聚落（代表点取培田村）"
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+ "generatedAt": "2026-12-24T01:40:13+0800",
+ "method": "DataV GeoAtlas GCJ-02 raw bytes untouched; standard iterative GCJ-02->WGS-84 (6 iterations); shapely shape/transform/mapping; holes and MultiPolygon preserved; derived island extents clipped to Hainan Island bbox (108.30-111.40E, 17.90-20.40N)",
+ "sources": {
+  "province_outline": {
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/460000.json",
+   "rawFile": "raw/460000.json",
+   "rawSha256": "32f9c261fcb0ba006d0fd4eda89ab70564ddecbb0a290bbcb16424bda6009e77",
+   "rawBytes": 16148,
+   "coordSysRaw": "GCJ-02"
+  },
+  "province_full": {
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+   "rawFile": "raw/460000_full.json",
+   "rawSha256": "ae44b392cf32ff7f7df5466ca16fa7f1b70b9fb9c36f00f54d6f142d011c65e4",
+   "rawBytes": 34123,
+   "coordSysRaw": "GCJ-02"
+  }
+ },
+ "rawOutline": {
+  "gcjType": "MultiPolygon",
+  "gcjBounds": [
+   108.5911,
+   3.8288,
+   117.8359,
+   20.1635
+  ],
+  "gcjAreaKm2Approx": 41838.2
+ },
+ "province": {
+  "type": "Polygon",
+  "polygons": 1,
+  "rings": 1,
+  "holes": 0,
+  "vertices": 104,
+  "valid": true,
+  "area_km2": 37105.7,
+  "errors": [],
+  "warnings": [],
+  "bounds_wgs84": [
+   108.58753,
+   18.14533,
+   111.06645,
+   20.16586
+  ],
+  "name": "海南省",
+  "adcode": "460000",
+  "note": "Hainan Island extent; Sansha far-sea groups excluded from island map extent (raw kept)"
+ },
+ "prefectures": [
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 38,
+   "valid": true,
+   "area_km2": 2473.4,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    110.10209,
+    19.52882,
+    110.70029,
+    20.11551
+   ],
+   "name": "海口市",
+   "adcode": 460100,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 39,
+   "valid": true,
+   "area_km2": 2478.0,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    108.92871,
+    18.14533,
+    109.80584,
+    18.625
+   ],
+   "name": "三亚市",
+   "adcode": 460200,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 56,
+   "valid": true,
+   "area_km2": 3543.6,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    108.92496,
+    19.18076,
+    109.76518,
+    19.91981
+   ],
+   "name": "儋州市",
+   "adcode": 460400,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 30,
+   "valid": true,
+   "area_km2": 1134.6,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    109.32218,
+    18.62929,
+    109.72634,
+    19.03388
+   ],
+   "name": "五指山市",
+   "adcode": 469001,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 31,
+   "valid": true,
+   "area_km2": 1791.5,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    110.11084,
+    18.97802,
+    110.72563,
+    19.47025
+   ],
+   "name": "琼海市",
+   "adcode": 469002,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 43,
+   "valid": true,
+   "area_km2": 2883.2,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    110.46547,
+    19.35231,
+    111.06645,
+    20.16586
+   ],
+   "name": "文昌市",
+   "adcode": 469005,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 26,
+   "valid": true,
+   "area_km2": 2362.5,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    110.01074,
+    18.5805,
+    110.60646,
+    19.1047
+   ],
+   "name": "万宁市",
+   "adcode": 469006,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 30,
+   "valid": true,
+   "area_km2": 2563.9,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    108.58753,
+    18.71872,
+    109.12108,
+    19.35117
+   ],
+   "name": "东方市",
+   "adcode": 469007,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 38,
+   "valid": true,
+   "area_km2": 1203.2,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    110.12694,
+    19.21754,
+    110.54206,
+    19.72242
+   ],
+   "name": "定安县",
+   "adcode": 469021,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 31,
+   "valid": true,
+   "area_km2": 1214.6,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    109.81861,
+    19.13473,
+    110.23878,
+    19.59101
+   ],
+   "name": "屯昌县",
+   "adcode": 469022,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 41,
+   "valid": true,
+   "area_km2": 2161.2,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    109.724,
+    19.38174,
+    110.25821,
+    20.02881
+   ],
+   "name": "澄迈县",
+   "adcode": 469023,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 24,
+   "valid": true,
+   "area_km2": 1386.7,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    109.49445,
+    19.57942,
+    109.89305,
+    20.01957
+   ],
+   "name": "临高县",
+   "adcode": 469024,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 38,
+   "valid": true,
+   "area_km2": 2099.2,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    109.0396,
+    18.93775,
+    109.68362,
+    19.48946
+   ],
+   "name": "白沙黎族自治县",
+   "adcode": 469025,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 34,
+   "valid": true,
+   "area_km2": 1686.7,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    108.64118,
+    18.88,
+    109.29409,
+    19.52629
+   ],
+   "name": "昌江黎族自治县",
+   "adcode": 469026,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 40,
+   "valid": true,
+   "area_km2": 2997.8,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    108.63752,
+    18.33716,
+    109.40372,
+    18.96261
+   ],
+   "name": "乐东黎族自治县",
+   "adcode": 469027,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 28,
+   "valid": true,
+   "area_km2": 1281.9,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    109.75198,
+    18.34929,
+    110.20973,
+    18.81115
+   ],
+   "name": "陵水黎族自治县",
+   "adcode": 469028,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 32,
+   "valid": true,
+   "area_km2": 1167.2,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    109.40085,
+    18.39329,
+    109.84257,
+    18.83545
+   ],
+   "name": "保亭黎族苗族自治县",
+   "adcode": 469029,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 44,
+   "valid": true,
+   "area_km2": 2678.8,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    109.51993,
+    18.73043,
+    110.15424,
+    19.41428
+   ],
+   "name": "琼中黎族苗族自治县",
+   "adcode": 469030,
+   "repaired": false
+  }
+ ],
+ "excludedSansha": {
+  "name": "三沙市",
+  "adcode": 460300,
+  "bounds_wgs84": [
+   109.4602,
+   3.8409,
+   117.8318,
+   19.5306
+  ],
+  "area_km2": 4646.7,
+  "reason": "Sansha far-sea groups lie outside Hainan Island bbox; excluded from island extent, raw bytes preserved"
+ },
+ "checks": {
+  "allRingsAtLeast4Points": true,
+  "allTopologyValid": true,
+  "noDegenerateRings": true,
+  "holesPreservedCount": 0,
+  "multiPolygonPreserved": true,
+  "prefectureMultiPolygonCount": 18,
+  "areaReasonable": true,
+  "unionCoversProvince": true,
+  "noErrors": true
+ },
+ "prefecturesUnion": {
+  "type": "Polygon",
+  "polygons": 1,
+  "rings": 1,
+  "holes": 0,
+  "vertices": 104,
+  "valid": true,
+  "area_km2": 37105.7,
+  "errors": [],
+  "warnings": [],
+  "bounds_wgs84": [
+   108.58753,
+   18.14533,
+   111.06645,
+   20.16586
+  ]
+ },
+ "areaChecks": {
+  "provinceIslandAreaKm2": 37105.7,
+  "sumOfPrefectureAreasKm2": 37108.0,
+  "prefecturesUnionAreaKm2": 37105.7,
+  "unionIntersectProvinceKm2": 37105.7,
+  "symmetricDifferenceKm2": 0.0,
+  "sumVsProvincePct": 0.006,
+  "unionVsProvincePct": 0.0,
+  "officialHainanIslandLandAreaRefKm2": 33900,
+  "provinceWithinReasonableRange": true,
+  "prefectureCount": 18,
+  "prefectureCountExpected": 18,
+  "sanshaExcluded": true
+ },
+ "passed": true
+}

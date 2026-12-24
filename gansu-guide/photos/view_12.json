@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "tiantishan",
+    "name": "天梯山石窟",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\tiantishan\\Tiantishan_Grotto_Budda.jpg",
+    "source_title": "File:Tiantishan Grotto Budda.jpg",
+    "source_desc": "​天梯山石窟,甘肃武威",
+    "page": "https://commons.wikimedia.org/wiki/File:Tiantishan_Grotto_Budda.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\tiantishan\\\\Tiantishan_Grotto_Budda.jpg\",\n  \"filename\": \"Tiantishan_Grotto_Budda.jpg\",\n  \"bytes\": 719830,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/f46a62c4-1e20-43f1-bd81-9ab391ffe56d.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:59036) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于对照片内容的客观观察，详细描述与地点核验评估如下：\\n\\n### 一、图像可见内容描述\\n\\n1. **主体造像**：\\n   * **主尊大佛**：画面中心为一尊依山开凿、体量巨大的坐式佛像，面容端庄方正，神情平静，饰螺发与肉髻，着双领下垂式袈裟，衣褶线条清晰整肃。佛像右手向上平举施无畏印（掌心向前），左手抚膝。\\n   * **胁侍造像**：大佛两侧分列数尊胁侍雕像。画面左侧（观众视线左侧）近景为一尊怒目圆睁、表情威猛的天王/力士护法像，身着甲胄，其身侧有面容秀丽的菩萨及弟子头像；画面右侧同样可见戴盔甲的护法造像及数尊菩萨/弟子造像。\\n\\n2. **崖体与建筑结构**：\\n   * 整体造像位于一个高大的拱形露天天然岩石龛窟（崖体由红褐色砂砾岩构成）之中。\\n   * 龛窟顶部的崖体边缘搭建有现代木质防护屋檐/遮雨披檐结构。\\n   * 拱壁及后侧崖壁残留有斑驳的古代彩绘壁画痕迹，依稀可见连贯的花卉、尊像或化佛等装饰纹样。\\n   * 背景上方露出晴朗的蓝天与稀疏的白云。\\n\\n3. **文字**：\\n   * 画面内**无任何可辨识的现代标识牌、匾额或铭文文字**。\\n\\n---\\n\\n### 二、与“天梯山石窟”地点的相符性评估\\n\\n1. **图像本身提供的支持证据**：\\n   * **造像布局与特征**：画面展现的“一佛、二弟子、二菩萨、二天王”的大型露天摩崖造像布局，以及大佛的面相、施无畏印的手势和衣褶雕刻风格，与天梯山石窟第13窟（大佛窟）的主尊及胁侍造像完全吻合。\\n   * **地貌与壁画风貌**：风化红砂砾岩崖壁、窟顶遗存的彩绘壁画遗迹以及洞窟上方修建的木结构护檐，均符合河西走廊天梯山石窟大佛受保护现状的现场景观。\\n\\n2. **必须依赖文件页语境/元数据的信息**：\\n   * 照片中未拍到“天梯山石窟”景区铭牌、石碑或具体地名文字，确认其具体归属为**“天梯山石窟”**以及精确行政区划**“甘肃省武威市”**，需依托源文件标题及页面描述所提供的上下文。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:13680) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

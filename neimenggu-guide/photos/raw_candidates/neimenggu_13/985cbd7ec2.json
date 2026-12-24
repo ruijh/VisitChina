@@ -1,0 +1,34 @@
+{
+  "id": "neimenggu_13",
+  "file": "photos/raw_candidates/neimenggu_13/985cbd7ec2.jpg",
+  "title": "File:20230608 Inner Mongolia Museum and Wulanqiate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20230608_Inner_Mongolia_Museum_and_Wulanqiate.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/20230608_Inner_Mongolia_Museum_and_Wulanqiate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/20230608_Inner_Mongolia_Museum_and_Wulanqiate.jpg/1920px-20230608_Inner_Mongolia_Museum_and_Wulanqiate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "Yumeto",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "cameraCoordsWgs84": [
+    {
+      "lat": 40.836414,
+      "lon": 111.73204,
+      "primary": "",
+      "type": "camera",
+      "dim": "1000",
+      "globe": "earth"
+    }
+  ],
+  "notes": "Inner Mongolia Museum and Inner Mongolia Wulanqiate (Ulanqat)",
+  "copyrighted": "True",
+  "sha256": "770b1bc76056683869389f101fc3a96adf1439a9c4d7666214bf060449fbda63",
+  "bytes": 481053,
+  "decodedSize": [
+    1920,
+    1440
+  ],
+  "format": "JPEG",
+  "contentType": "image/jpeg",
+  "sourceMetadata": "research/raw/exact-photo-neimenggu_13.json",
+  "checked": false,
+  "visualStatus": "awaiting_visual_review"
+}

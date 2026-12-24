@@ -1,0 +1,9 @@
+{
+ "image_info": [
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/35e666ba-6fd2-43d1-86a5-1ac9ed8a9607.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是一张2x2联系表，包含洪崖洞（重庆渝中区）候选照片，编号1左上、2右上、3左下、4右下。请逐张真实观察并回答：每张实际画面是什么（主体、环境、白天/夜晚）；是否是重庆洪崖洞的真实现场照片（而非地图/模型/其他地点/无关画面）；是否有水印或文字；四张中哪张最适合作为洪崖洞站点照片及原因。请用简洁编号列表输出，不要臆测。"
+  }
+ ]
+}

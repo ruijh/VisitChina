@@ -1,0 +1,9 @@
+{
+  "queries": [
+    {
+      "query": "Three Gorges Dam Yichang Wikimedia Commons",
+      "prompt": "Real documentary photo of the exact named place in Hubei China. Prefer Wikimedia Commons files with author and explicit Creative Commons or public domain license. Exclude AI, renders, maps and other cities.",
+      "task_name": "three_gorges"
+    }
+  ]
+}

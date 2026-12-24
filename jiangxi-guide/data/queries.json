@@ -1,0 +1,179 @@
+{
+ "items": [
+  {
+   "id": "lushan",
+   "qs": [
+    "Lushan Jiangxi",
+    "Lushan National Park"
+   ],
+   "names": [
+    "庐山"
+   ],
+   "lat": 29.5725,
+   "lng": 115.97333
+  },
+  {
+   "id": "jinggangshan",
+   "qs": [
+    "Jinggangshan",
+    "井冈山 江西"
+   ],
+   "names": [
+    "井冈山"
+   ],
+   "lat": 26.60361,
+   "lng": 114.19583
+  },
+  {
+   "id": "jingdezhen",
+   "qs": [
+    "Jingdezhen China Ceramic Museum",
+    "景德镇中国陶瓷博物馆"
+   ],
+   "names": [
+    "景德镇中国陶瓷博物馆",
+    "中国陶瓷博物馆"
+   ],
+   "lat": 29.2958469,
+   "lng": 117.1705945
+  },
+  {
+   "id": "wuyuan",
+   "qs": [
+    "Wuyuan Huangling",
+    "篁岭 婺源"
+   ],
+   "names": [
+    "篁岭",
+    "篁岭景区"
+   ],
+   "lat": 29.3201205,
+   "lng": 118.1170726
+  },
+  {
+   "id": "sanqingshan",
+   "qs": [
+    "Sanqingshan",
+    "三清山"
+   ],
+   "names": [
+    "三清山"
+   ],
+   "lat": 28.91583,
+   "lng": 118.06444
+  },
+  {
+   "id": "longhushan",
+   "qs": [
+    "Longhu Mountain Jiangxi",
+    "龙虎山 江西"
+   ],
+   "names": [
+    "龙虎山"
+   ],
+   "lat": 28.0678817,
+   "lng": 116.9912267
+  },
+  {
+   "id": "tengwang_pavilion",
+   "qs": [
+    "Tengwang Pavilion",
+    "滕王阁 南昌"
+   ],
+   "names": [
+    "滕王阁"
+   ],
+   "lat": 28.68404,
+   "lng": 115.87565
+  },
+  {
+   "id": "haihunhou",
+   "qs": [
+    "Haihunhou Museum",
+    "南昌汉代海昏侯国遗址博物馆"
+   ],
+   "names": [
+    "南昌汉代海昏侯国遗址博物馆",
+    "海昏侯国遗址博物馆"
+   ],
+   "lat": 29.0336689,
+   "lng": 115.9348982
+  },
+  {
+   "id": "jinggandaoling",
+   "qs": [
+    "Jingdezhen Imperial Kiln Museum",
+    "御窑博物馆 景德镇"
+   ],
+   "names": [
+    "景德镇御窑博物馆",
+    "御窑博物馆"
+   ],
+   "lat": 29.2992333,
+   "lng": 117.2018446
+  },
+  {
+   "id": "qingyuan",
+   "qs": [
+    "Qingyuan Mountain Jiangxi",
+    "青原山 吉安"
+   ],
+   "names": [
+    "青原山",
+    "净居寺"
+   ],
+   "lat": 27.063644,
+   "lng": 115.05947
+  },
+  {
+   "id": "taoyuan",
+   "qs": [
+    "Jiangwan Wuyuan",
+    "婺源 江湾"
+   ],
+   "names": [
+    "江湾",
+    "江湾镇"
+   ],
+   "lat": 29.37292,
+   "lng": 118.04985
+  },
+  {
+   "id": "yao",
+   "qs": [
+    "Yaoli Jiangxi",
+    "瑶里 景德镇"
+   ],
+   "names": [
+    "瑶里"
+   ],
+   "lat": 29.5323,
+   "lng": 117.5679
+  },
+  {
+   "id": "jiangxia",
+   "qs": [
+    "Wugongshan",
+    "武功山 江西"
+   ],
+   "names": [
+    "武功山",
+    "金顶"
+   ],
+   "lat": 27.45528,
+   "lng": 114.17333
+  },
+  {
+   "id": "tianliang",
+   "qs": [
+    "Jiangxi Provincial Museum",
+    "江西省博物馆"
+   ],
+   "names": [
+    "江西省博物馆"
+   ],
+   "lat": 28.70926,
+   "lng": 115.87698
+  }
+ ]
+}

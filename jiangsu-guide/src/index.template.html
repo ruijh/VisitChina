@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="description" content="江苏 3D 旅行导览地图：20 个真实景点、真实地形起伏、真实水系与湖泊、实景照片与游玩提示，支持平移缩放旋转与自动导览。">
+<title>江苏 · 3D 旅行导览地图</title>
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<div id="app">
+  <canvas id="gl" tabindex="0" aria-label="江苏 3D 景点地图"></canvas>
+  <div id="labels"></div>
+
+  <div id="brand">
+    <h1><em>江苏</em>3D 旅行导览</h1>
+    <p>真实地形水系 · 拖拽平移 · 滚轮缩放 · 右键旋转 · 点击图钉看详情</p>
+    <div id="legend"></div>
+    <div id="license-banner" role="note"></div>
+  </div>
+
+  <div id="tools">
+    <button id="btn-zoom-in" title="放大" aria-label="放大">
+      <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+    </button>
+    <button id="btn-zoom-out" title="缩小" aria-label="缩小">
+      <svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
+    </button>
+    <button id="btn-reset" title="回到全省总览" aria-label="回到全省总览">
+      <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.6-5.9M4 4v4h4"/></svg>
+    </button>
+  </div>
+
+  <div id="layers" role="group" aria-label="地图图层">
+    <button data-layer="borders" class="on" aria-pressed="true" title="显示/隐藏地市分界线">市界</button>
+    <button data-layer="places" class="on" aria-pressed="true" title="显示/隐藏山峰、湖泊、河流、公园名称">山水名</button>
+    <button data-layer="cities" class="on" aria-pressed="true" title="显示/隐藏城市名称">城市</button>
+  </div>
+
+  <div id="tourbar" role="group" aria-label="自动导览">
+    <button id="t-prev" title="上一站" aria-label="上一站">‹</button>
+    <button id="t-play" class="primary">▶ 开始导览</button>
+    <button id="t-next" title="下一站" aria-label="下一站">›</button>
+    <div class="prog"><i id="t-prog"></i></div>
+    <span class="st" id="t-st">共 20 站</span>
+  </div>
+
+  <div id="credits"></div>
+
+  <aside id="panel" aria-label="景点详情">
+    <header>
+      <div class="tabs">
+        <button data-tab="detail" class="on">景点详情</button>
+        <button data-tab="list">全部站点</button>
+      </div>
+      <button class="icon-btn" id="btn-close" title="收起侧栏" aria-label="收起侧栏">
+        <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+    </header>
+    <div class="body">
+      <div class="view on" id="view-detail"></div>
+      <div class="view" id="view-list"></div>
+    </div>
+  </aside>
+
+  <button id="reopen" title="展开侧栏" aria-label="展开侧栏">
+    <svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>
+  </button>
+
+  <div id="toast" role="status"></div>
+</div>
+
+<script>
+window.__JIANGSU_DATA__ = /*__DATA__*/;
+</script>
+<script>
+/*__APP__*/
+</script>
+</body>
+</html>

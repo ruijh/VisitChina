@@ -1,0 +1,399 @@
+{
+  "source": "OpenFreeMap / OpenStreetMap contributors",
+  "zoom": 10,
+  "bbox": [
+    116.7,
+    38.55,
+    118.15,
+    40.35
+  ],
+  "tileRange": {
+    "x0": 843,
+    "x1": 848,
+    "y0": 386,
+    "y1": 392
+  },
+  "requiredCount": 42,
+  "decodedCount": 0,
+  "complete": false,
+  "tiles": [
+    {
+      "z": 10,
+      "x": 843,
+      "y": 386,
+      "url": "https://tiles.openfreemap.org/planet/10/843/386.pbf",
+      "file": "data/ofm/original/10/843/386.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/843/386.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 844,
+      "y": 386,
+      "url": "https://tiles.openfreemap.org/planet/10/844/386.pbf",
+      "file": "data/ofm/original/10/844/386.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/844/386.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 845,
+      "y": 386,
+      "url": "https://tiles.openfreemap.org/planet/10/845/386.pbf",
+      "file": "data/ofm/original/10/845/386.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/845/386.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 846,
+      "y": 386,
+      "url": "https://tiles.openfreemap.org/planet/10/846/386.pbf",
+      "file": "data/ofm/original/10/846/386.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/846/386.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 847,
+      "y": 386,
+      "url": "https://tiles.openfreemap.org/planet/10/847/386.pbf",
+      "file": "data/ofm/original/10/847/386.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/847/386.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 848,
+      "y": 386,
+      "url": "https://tiles.openfreemap.org/planet/10/848/386.pbf",
+      "file": "data/ofm/original/10/848/386.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/848/386.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 843,
+      "y": 387,
+      "url": "https://tiles.openfreemap.org/planet/10/843/387.pbf",
+      "file": "data/ofm/original/10/843/387.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/843/387.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 844,
+      "y": 387,
+      "url": "https://tiles.openfreemap.org/planet/10/844/387.pbf",
+      "file": "data/ofm/original/10/844/387.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/844/387.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 845,
+      "y": 387,
+      "url": "https://tiles.openfreemap.org/planet/10/845/387.pbf",
+      "file": "data/ofm/original/10/845/387.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/845/387.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 846,
+      "y": 387,
+      "url": "https://tiles.openfreemap.org/planet/10/846/387.pbf",
+      "file": "data/ofm/original/10/846/387.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/846/387.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 847,
+      "y": 387,
+      "url": "https://tiles.openfreemap.org/planet/10/847/387.pbf",
+      "file": "data/ofm/original/10/847/387.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/847/387.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 848,
+      "y": 387,
+      "url": "https://tiles.openfreemap.org/planet/10/848/387.pbf",
+      "file": "data/ofm/original/10/848/387.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/848/387.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 843,
+      "y": 388,
+      "url": "https://tiles.openfreemap.org/planet/10/843/388.pbf",
+      "file": "data/ofm/original/10/843/388.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/843/388.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 844,
+      "y": 388,
+      "url": "https://tiles.openfreemap.org/planet/10/844/388.pbf",
+      "file": "data/ofm/original/10/844/388.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/844/388.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 845,
+      "y": 388,
+      "url": "https://tiles.openfreemap.org/planet/10/845/388.pbf",
+      "file": "data/ofm/original/10/845/388.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/845/388.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 846,
+      "y": 388,
+      "url": "https://tiles.openfreemap.org/planet/10/846/388.pbf",
+      "file": "data/ofm/original/10/846/388.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/846/388.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 847,
+      "y": 388,
+      "url": "https://tiles.openfreemap.org/planet/10/847/388.pbf",
+      "file": "data/ofm/original/10/847/388.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/847/388.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 848,
+      "y": 388,
+      "url": "https://tiles.openfreemap.org/planet/10/848/388.pbf",
+      "file": "data/ofm/original/10/848/388.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/848/388.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 843,
+      "y": 389,
+      "url": "https://tiles.openfreemap.org/planet/10/843/389.pbf",
+      "file": "data/ofm/original/10/843/389.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/843/389.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 844,
+      "y": 389,
+      "url": "https://tiles.openfreemap.org/planet/10/844/389.pbf",
+      "file": "data/ofm/original/10/844/389.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/844/389.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 845,
+      "y": 389,
+      "url": "https://tiles.openfreemap.org/planet/10/845/389.pbf",
+      "file": "data/ofm/original/10/845/389.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/845/389.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 846,
+      "y": 389,
+      "url": "https://tiles.openfreemap.org/planet/10/846/389.pbf",
+      "file": "data/ofm/original/10/846/389.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/846/389.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 847,
+      "y": 389,
+      "url": "https://tiles.openfreemap.org/planet/10/847/389.pbf",
+      "file": "data/ofm/original/10/847/389.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/847/389.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 848,
+      "y": 389,
+      "url": "https://tiles.openfreemap.org/planet/10/848/389.pbf",
+      "file": "data/ofm/original/10/848/389.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/848/389.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 843,
+      "y": 390,
+      "url": "https://tiles.openfreemap.org/planet/10/843/390.pbf",
+      "file": "data/ofm/original/10/843/390.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/843/390.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 844,
+      "y": 390,
+      "url": "https://tiles.openfreemap.org/planet/10/844/390.pbf",
+      "file": "data/ofm/original/10/844/390.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/844/390.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 845,
+      "y": 390,
+      "url": "https://tiles.openfreemap.org/planet/10/845/390.pbf",
+      "file": "data/ofm/original/10/845/390.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/845/390.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 846,
+      "y": 390,
+      "url": "https://tiles.openfreemap.org/planet/10/846/390.pbf",
+      "file": "data/ofm/original/10/846/390.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/846/390.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 847,
+      "y": 390,
+      "url": "https://tiles.openfreemap.org/planet/10/847/390.pbf",
+      "file": "data/ofm/original/10/847/390.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/847/390.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 848,
+      "y": 390,
+      "url": "https://tiles.openfreemap.org/planet/10/848/390.pbf",
+      "file": "data/ofm/original/10/848/390.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/848/390.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 843,
+      "y": 391,
+      "url": "https://tiles.openfreemap.org/planet/10/843/391.pbf",
+      "file": "data/ofm/original/10/843/391.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/843/391.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 844,
+      "y": 391,
+      "url": "https://tiles.openfreemap.org/planet/10/844/391.pbf",
+      "file": "data/ofm/original/10/844/391.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/844/391.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 845,
+      "y": 391,
+      "url": "https://tiles.openfreemap.org/planet/10/845/391.pbf",
+      "file": "data/ofm/original/10/845/391.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/845/391.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 846,
+      "y": 391,
+      "url": "https://tiles.openfreemap.org/planet/10/846/391.pbf",
+      "file": "data/ofm/original/10/846/391.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/846/391.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 847,
+      "y": 391,
+      "url": "https://tiles.openfreemap.org/planet/10/847/391.pbf",
+      "file": "data/ofm/original/10/847/391.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/847/391.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 848,
+      "y": 391,
+      "url": "https://tiles.openfreemap.org/planet/10/848/391.pbf",
+      "file": "data/ofm/original/10/848/391.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/848/391.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 843,
+      "y": 392,
+      "url": "https://tiles.openfreemap.org/planet/10/843/392.pbf",
+      "file": "data/ofm/original/10/843/392.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/843/392.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 844,
+      "y": 392,
+      "url": "https://tiles.openfreemap.org/planet/10/844/392.pbf",
+      "file": "data/ofm/original/10/844/392.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/844/392.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 845,
+      "y": 392,
+      "url": "https://tiles.openfreemap.org/planet/10/845/392.pbf",
+      "file": "data/ofm/original/10/845/392.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/845/392.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 846,
+      "y": 392,
+      "url": "https://tiles.openfreemap.org/planet/10/846/392.pbf",
+      "file": "data/ofm/original/10/846/392.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/846/392.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 847,
+      "y": 392,
+      "url": "https://tiles.openfreemap.org/planet/10/847/392.pbf",
+      "file": "data/ofm/original/10/847/392.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/847/392.pbf: ValueError('empty body')\")"
+    },
+    {
+      "z": 10,
+      "x": 848,
+      "y": 392,
+      "url": "https://tiles.openfreemap.org/planet/10/848/392.pbf",
+      "file": "data/ofm/original/10/848/392.pbf",
+      "valid": false,
+      "error": "RuntimeError(\"https://tiles.openfreemap.org/planet/10/848/392.pbf: ValueError('empty body')\")"
+    }
+  ]
+}

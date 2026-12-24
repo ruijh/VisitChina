@@ -1,0 +1,16 @@
+{
+  "province": "山西省",
+  "provinceId": "shanxi",
+  "adcode": 140000,
+  "bbox": [
+    110.1,
+    34.4,
+    114.6,
+    40.7
+  ],
+  "centerLat": 37.5,
+  "scale": 16,
+  "elevMax": 3061,
+  "ofmZoom": 10,
+  "terrainZoom": 9
+}

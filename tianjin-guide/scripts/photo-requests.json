@@ -1,0 +1,12 @@
+{
+  "base": "https://commons.wikimedia.org/w/api.php",
+  "params": {
+    "action": "query",
+    "format": "json",
+    "formatversion": "2",
+    "prop": "imageinfo",
+    "iiprop": "url|extmetadata|size",
+    "iiurlwidth": "960",
+    "titles": "File:Jiefang Bridge, Tianjin 20080818.jpg|File:天津博物馆冬1.jpg|File:Zhou Deng Memorial Hall Entrance 2019.jpg|File:Tianjin Water Park 2.jpg|File:Tianjin radio and tv tower night1.jpg|File:盘山登山道 - Route to Mount Panshan - 2015.10 - panoramio.jpg|File:Taku Fort 2006.jpg|File:National Maritime Museum of China 20211002.jpg"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "guangxi-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "audit": "node scripts/audit_data.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "@mapbox/vector-tile": "^2.0.4",
+    "esbuild": "^0.28.2",
+    "pbf": "^5.2.1",
+    "puppeteer-core": "^24.10.0",
+    "sharp": "^0.34.2",
+    "three": "^0.178.0"
+  }
+}

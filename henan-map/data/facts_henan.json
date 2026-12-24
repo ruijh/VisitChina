@@ -1,0 +1,965 @@
+[
+ {
+  "id": "shaolin",
+  "name": "少林寺",
+  "city": "郑州市",
+  "county": "登封市",
+  "coordSource": "Wikidata Q232771 P625：34.5071, 112.9357（https://www.wikidata.org/wiki/Q232771）",
+  "level": "世界文化遗产（天地之中历史建筑群，2010）/ 国家5A级旅游景区",
+  "summary": "禅宗祖庭与少林功夫的发源地，北魏太和十九年（495 年）创建，塔林是中国现存规模最大的古塔群。",
+  "highlights": [
+   "常住院与天王殿",
+   "塔林（唐至清代 240 余座古塔）",
+   "初祖庵、达摩洞",
+   "武术表演（演武厅）"
+  ],
+  "tips": [
+   "门票含武术表演，场次看当日公告",
+   "索道上达摩洞、三皇寨值得一走，体力消耗大",
+   "与嵩阳书院、中岳庙同在登封，可一天串游"
+  ],
+  "practical": {
+   "ticket": "约 80 元（旺季，以官方公告为准）",
+   "hours": "约 7:00—18:00",
+   "bestSeason": "3—5 月、9—11 月",
+   "transport": "郑州站／登封站转公交约 30 分钟",
+   "duration": "半天"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/少林寺"
+  ],
+  "lat": 34.5071,
+  "lng": 112.9357
+ },
+ {
+  "id": "longmen",
+  "name": "龙门石窟",
+  "city": "洛阳市",
+  "county": "洛龙区",
+  "coordSource": "Wikidata Q273834 P625：34.5556, 112.4697（https://www.wikidata.org/wiki/Q273834）",
+  "level": "世界文化遗产（2000）/ 全国重点文物保护单位 / 国家5A级旅游景区",
+  "summary": "伊河两岸的崖壁上凿有窟龛 2300 余个、造像十万余尊，奉先寺的卢舍那大佛高 17.14 米。",
+  "highlights": [
+   "奉先寺卢舍那大佛",
+   "宾阳三洞",
+   "万佛洞",
+   "药方洞"
+  ],
+  "tips": [
+   "从西山石窟进、东山出，单程约 3 小时；夜游灯光另需预约",
+   "西山是精华，体力有限可只走西山",
+   "穿防滑鞋，台阶多"
+  ],
+  "practical": {
+   "ticket": "约 90 元（含西山、东山、香山寺、白园，以官方公告为准）",
+   "hours": "约 8:00—18:00（夜游时段另定）",
+   "bestSeason": "3—5 月、9—11 月",
+   "transport": "洛阳龙门站（高铁）转公交约 20 分钟",
+   "duration": "3 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/龙门石窟"
+  ],
+  "lat": 34.5556,
+  "lng": 112.4697
+ },
+ {
+  "id": "yuntai",
+  "name": "云台山",
+  "city": "焦作市",
+  "county": "修武县",
+  "coordSource": "Wikidata Q8061385 P625：35.4326, 113.356（https://www.wikidata.org/wiki/Q8061385）",
+  "level": "世界地质公园 / 国家5A级旅游景区",
+  "summary": "太行山南麓的红岩峡谷群，红石峡、茱萸峰、猕猴谷各有看点，潭瀑相连。",
+  "highlights": [
+   "红石峡（丹霞峡谷）",
+   "潭瀑峡（小寨沟）",
+   "茱萸峰（王维诗处）",
+   "猕猴谷"
+  ],
+  "tips": [
+   "景区内靠摆渡车串联，各景点排队在旺季很长，赶早入园",
+   "红石峡单行道，走完约 1.5 小时",
+   "暴雨后部分峡谷关闭，出行前查公告"
+  ],
+  "practical": {
+   "ticket": "约 120 元＋观光车 60 元（以官方公告为准）",
+   "hours": "约 6:30—18:30",
+   "bestSeason": "4—6 月、9—10 月；10 月下旬红叶",
+   "transport": "焦作站转大巴约 1 小时",
+   "duration": "1—2 天"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/云台山 (河南)"
+  ],
+  "lat": 35.4326,
+  "lng": 113.356
+ },
+ {
+  "id": "qingmingshanghe",
+  "name": "清明上河园",
+  "city": "开封市",
+  "county": "龙亭区",
+  "coordSource": "Wikidata Q15909131 P625：34.8099, 114.3342（https://www.wikidata.org/wiki/Q15909131）",
+  "level": "国家5A级旅游景区",
+  "summary": "按张择端《清明上河图》复原的宋代风情园，演出和民俗表演从早到晚。",
+  "highlights": [
+   "实景演出《大宋·东京梦华》（夜场）",
+   "虹桥与汴河",
+   "民俗表演与宋装体验",
+   "包公迎宾"
+  ],
+  "tips": [
+   "园区大、演出多，拿好当日节目单",
+   "夜场实景演出最值，需单独买票并提前订",
+   "与龙亭、开封府相邻，可一天连游"
+  ],
+  "practical": {
+   "ticket": "约 120 元；夜场演出另收费（以官方公告为准）",
+   "hours": "约 9:00—22:00",
+   "bestSeason": "四季皆宜；秋季菊展",
+   "transport": "开封北站转公交约 40 分钟",
+   "duration": "半天—1 天"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/清明上河园"
+  ],
+  "lat": 34.8099,
+  "lng": 114.3342
+ },
+ {
+  "id": "kaifeng_fu",
+  "name": "开封府",
+  "city": "开封市",
+  "county": "鼓楼区",
+  "coordSource": "Wikidata Q11065738 P625：34.7899, 114.3472（https://www.wikidata.org/wiki/Q11065738）",
+  "level": "国家4A级旅游景区（重建）",
+  "summary": "北宋开封府的衙署建筑群重建于包公湖畔，也是包公祠旧址一带的「包青天」故事发生地。",
+  "highlights": [
+   "正厅与仪门",
+   "包公祠（相邻）",
+   "府衙表演",
+   "包公湖"
+  ],
+  "tips": [
+   "表演场次看公告，包公断案类表演最热闹",
+   "包公祠与开封府分开售票",
+   "夜游包公湖一带氛围好"
+  ],
+  "practical": {
+   "ticket": "约 65 元（以官方公告为准）",
+   "hours": "约 7:30—18:30",
+   "bestSeason": "四季皆宜",
+   "transport": "开封站转公交约 15 分钟",
+   "duration": "2 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/开封府"
+  ],
+  "lat": 34.7899,
+  "lng": 114.3472
+ },
+ {
+  "id": "baima",
+  "name": "白马寺",
+  "city": "洛阳市",
+  "county": "洛龙区",
+  "coordSource": "Wikidata Q1264618 P625：34.7239, 112.5997（https://www.wikidata.org/wiki/Q1264618）",
+  "level": "全国重点文物保护单位 / 中国第一座官办佛教寺院",
+  "summary": "东汉永平十一年（68 年）创建，佛教传入中国后建造的第一座官办寺院，被称为「释源」「祖庭」。",
+  "highlights": [
+   "山门与齐云塔",
+   "早期的佛殿与缅甸、泰国、印度风格殿堂",
+   "齐云塔院"
+  ],
+  "tips": [
+   "寺内汇集多国风格殿堂，风格对比很特别",
+   "与龙门石窟不在同一方向，注意安排时间",
+   "齐云塔是金代建筑，别错过"
+  ],
+  "practical": {
+   "ticket": "约 35 元（以官方公告为准）",
+   "hours": "约 7:30—17:30",
+   "bestSeason": "四季皆宜",
+   "transport": "洛阳站转公交约 40 分钟",
+   "duration": "2 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/白马寺"
+  ],
+  "lat": 34.7239,
+  "lng": 112.5997
+ },
+ {
+  "id": "henan_museum",
+  "name": "河南博物院",
+  "city": "郑州市",
+  "county": "金水区",
+  "coordSource": "Wikidata Q857752 P625：34.7889, 113.6661（https://www.wikidata.org/wiki/Q857752）",
+  "level": "国家一级博物馆",
+  "summary": "中原文明的核心馆藏：莲鹤方壶、贾湖骨笛、云纹铜禁，从石器时代一路讲到宋代。",
+  "highlights": [
+   "莲鹤方壶",
+   "贾湖骨笛",
+   "云纹铜禁",
+   "华夏古乐演出"
+  ],
+  "tips": [
+   "免费需预约，周一闭馆",
+   "古乐演出有固定场次，进馆先看时间",
+   "陈展按年代分厅，预留 3 小时"
+  ],
+  "practical": {
+   "ticket": "免费（需预约），以官方公告为准",
+   "hours": "约 9:00—17:00（周一闭馆）",
+   "bestSeason": "四季皆宜",
+   "transport": "地铁 1 号线农业路站",
+   "duration": "3 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/河南博物院"
+  ],
+  "lat": 34.7889,
+  "lng": 113.6661
+ },
+ {
+  "id": "songyang_shuyuan",
+  "name": "嵩阳书院",
+  "city": "郑州市",
+  "county": "登封市",
+  "coordSource": "OSM 要素「嵩阳书院」（WGS-84）",
+  "level": "世界文化遗产（天地之中历史建筑群）/ 全国重点文物保护单位",
+  "summary": "宋代四大书院之一，程颢、程颐曾在此讲学，院内两株「汉封将军柏」树龄两千年以上。",
+  "highlights": [
+   "将军柏",
+   "大唐碑（嵩阳观纪圣德感应之颂）",
+   "讲堂与藏书楼"
+  ],
+  "tips": [
+   "与少林寺、中岳庙同在登封，打车串联很方便",
+   "书院不大，1 小时可游",
+   "树下听讲解员说历史很有意思"
+  ],
+  "practical": {
+   "ticket": "约 30 元（以官方公告为准）",
+   "hours": "约 8:00—18:00",
+   "bestSeason": "四季皆宜",
+   "transport": "登封市区打车约 10 分钟",
+   "duration": "1 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/嵩阳书院"
+  ]
+ },
+ {
+  "id": "zhongyue_miao",
+  "name": "中岳庙",
+  "city": "郑州市",
+  "county": "登封市",
+  "coordSource": "Wikidata Q1329558 P625：34.4592, 113.0678（https://www.wikidata.org/wiki/Q1329558）",
+  "level": "世界文化遗产（天地之中历史建筑群）/ 全国重点文物保护单位",
+  "summary": "道教五岳中规模最大的中岳庙，汉代始建，现存清代重修的建筑群沿中轴线七进院落。",
+  "highlights": [
+   "中岳大殿",
+   "天中阁",
+   "汉三阙之一太室阙"
+  ],
+  "tips": [
+   "古柏参天，游客比少林寺少很多",
+   "与嵩阳书院、少林寺一天串联",
+   "庙内道教活动日较热闹"
+  ],
+  "practical": {
+   "ticket": "约 30 元（以官方公告为准）",
+   "hours": "约 8:00—18:00",
+   "bestSeason": "四季皆宜",
+   "transport": "登封市区打车约 10 分钟",
+   "duration": "1 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/中岳庙"
+  ],
+  "lat": 34.4592,
+  "lng": 113.0678
+ },
+ {
+  "id": "guanlin",
+  "name": "关林",
+  "city": "洛阳市",
+  "county": "洛龙区",
+  "coordSource": "Wikidata Q1552783 P625：34.6086, 112.4772（https://www.wikidata.org/wiki/Q1552783）",
+  "level": "全国重点文物保护单位 / 国家4A级旅游景区",
+  "summary": "传说中关羽首级埋葬之地，是全国唯一「冢、庙、林」三祀合一的古建筑群。",
+  "highlights": [
+   "关冢",
+   "舞楼与山门",
+   "大殿关羽像",
+   "千年古柏"
+  ],
+  "tips": [
+   "关羽崇拜的源头之一，香火很盛",
+   "与龙门石窟同方向，可顺路",
+   "春季的洛阳牡丹花会期间人多"
+  ],
+  "practical": {
+   "ticket": "约 40 元（以官方公告为准）",
+   "hours": "约 8:00—18:00",
+   "bestSeason": "四季皆宜",
+   "transport": "洛阳龙门站转公交约 15 分钟",
+   "duration": "1 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/关林"
+  ],
+  "lat": 34.6086,
+  "lng": 112.4772
+ },
+ {
+  "id": "laojunshan",
+  "name": "老君山",
+  "city": "洛阳市",
+  "county": "栾川县",
+  "coordSource": "Wikidata Q17003951 P625：33.7205, 111.6437（https://www.wikidata.org/wiki/Q17003951）",
+  "level": "国家5A级旅游景区 / 世界地质公园",
+  "summary": "伏牛山主脉的云海名山，金顶道观群立在悬崖之上，冬天雾凇雪景是网红场面。",
+  "highlights": [
+   "金顶道观群",
+   "十里画屏（栈道）",
+   "追梦谷水系",
+   "云海日出"
+  ],
+  "tips": [
+   "索道上下省时，全程步行强度很大",
+   "山顶住宿可看日出，但条件简陋，需提前订",
+   "冬季雪后最美，也最冷，装备要足"
+  ],
+  "practical": {
+   "ticket": "约 100 元＋索道另计（以官方公告为准）",
+   "hours": "约 7:00—17:00",
+   "bestSeason": "10 月红叶、12—2 月雪景",
+   "transport": "栾川县自驾约 20 分钟；洛阳站转大巴",
+   "duration": "1 天"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/老君山"
+  ],
+  "lat": 33.7205,
+  "lng": 111.6437
+ },
+ {
+  "id": "baiyunshan",
+  "name": "白云山",
+  "city": "洛阳市",
+  "county": "嵩县",
+  "coordSource": "OSM 要素「白云山」（WGS-84）",
+  "level": "国家5A级旅游景区 / 国家级自然保护区",
+  "summary": "伏牛山深处的避暑胜地，白云峰、九龙瀑布与原始森林在云雾中时隐时现。",
+  "highlights": [
+   "玉皇顶",
+   "九龙瀑布",
+   "白云湖",
+   "原始森林步道"
+  ],
+  "tips": [
+   "海拔高，夏季非常凉爽",
+   "山路多弯，自驾慢行",
+   "云雾天气多，带雨具"
+  ],
+  "practical": {
+   "ticket": "约 90 元（以官方公告为准）",
+   "hours": "约 6:30—18:00",
+   "bestSeason": "6—9 月避暑",
+   "transport": "嵩县自驾约 1 小时",
+   "duration": "1 天"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/白云山 (河南)"
+  ]
+ },
+ {
+  "id": "yaoshan",
+  "name": "尧山",
+  "city": "平顶山市",
+  "county": "鲁山县",
+  "coordSource": "Wikidata Q6924692 P625：33.7204, 112.2446（https://www.wikidata.org/wiki/Q6924692）",
+  "level": "国家5A级旅游景区 / 国家级自然保护区",
+  "summary": "伏牛山东段的花岗岩峰林，奇石飞瀑、温泉相伴，山下有中原大佛。",
+  "highlights": [
+   "玉皇顶",
+   "九曲瀑布",
+   "尧山温泉",
+   "中原大佛（山下）"
+  ],
+  "tips": [
+   "索道可省一半体力",
+   "山下温泉酒店适合住一晚",
+   "与中原大佛可一天连游"
+  ],
+  "practical": {
+   "ticket": "约 80 元＋索道另计（以官方公告为准）",
+   "hours": "约 7:00—18:00",
+   "bestSeason": "4—10 月；10 月红叶",
+   "transport": "平顶山西站转大巴约 1.5 小时",
+   "duration": "1 天"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/尧山 (河南)"
+  ],
+  "lat": 33.7204,
+  "lng": 112.2446
+ },
+ {
+  "id": "yin_xu",
+  "name": "殷墟",
+  "city": "安阳市",
+  "county": "殷都区",
+  "coordSource": "Wikidata Q464904 P625：36.1225, 114.3186（https://www.wikidata.org/wiki/Q464904）",
+  "level": "世界文化遗产（2006）/ 全国重点文物保护单位 / 国家5A级旅游景区",
+  "summary": "商代晚期都城遗址，甲骨文与司母戊鼎的出土地，中国考古学的摇篮。",
+  "highlights": [
+   "宫殿宗庙区与甲骨窖穴",
+   "妇好墓",
+   "王陵遗址（武官村）",
+   "殷墟博物馆新馆"
+  ],
+  "tips": [
+   "宫殿区与王陵区相距较远，坐摆渡车",
+   "新博物馆展品丰富，预留 3 小时",
+   "聘讲解员能听懂甲骨文的故事"
+  ],
+  "practical": {
+   "ticket": "约 70 元＋博物馆另计（以官方公告为准）",
+   "hours": "约 8:00—18:00",
+   "bestSeason": "四季皆宜",
+   "transport": "安阳站转公交约 20 分钟",
+   "duration": "3—4 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/殷墟"
+  ],
+  "lat": 36.1225,
+  "lng": 114.3186
+ },
+ {
+  "id": "hongqi_qu",
+  "name": "红旗渠",
+  "city": "安阳市",
+  "county": "林州市",
+  "coordSource": "Wikidata Q825310 P625：36.3524, 113.7595（https://www.wikidata.org/wiki/Q825310）",
+  "level": "国家5A级旅游景区 / 全国重点文物保护单位（部分段）/ 全国爱国主义教育示范基地",
+  "summary": "20 世纪 60 年代林县人民在太行绝壁上凿出的「人工天河」，总干渠悬于山腰 70.6 公里。",
+  "highlights": [
+   "分水苑",
+   "青年洞（悬崖上的渠段）",
+   "红旗渠纪念馆"
+  ],
+  "tips": [
+   "青年洞是精华，步行栈道约 1 小时",
+   "纪念馆讲修建史，先看馆再走渠更有体会",
+   "太行天路一带风景也好"
+  ],
+  "practical": {
+   "ticket": "约 100 元＋纪念馆（以官方公告为准）",
+   "hours": "约 8:00—18:00",
+   "bestSeason": "4—10 月",
+   "transport": "林州站转公交约 40 分钟",
+   "duration": "半天"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/红旗渠"
+  ],
+  "lat": 36.3524,
+  "lng": 113.7595
+ },
+ {
+  "id": "guoliang",
+  "name": "郭亮村 · 万仙山",
+  "city": "新乡市",
+  "county": "辉县市",
+  "coordSource": "OSM 要素「郭亮村」（WGS-84）",
+  "level": "国家4A级旅游景区 / 国家级攀岩公园",
+  "summary": "太行绝壁上的挂壁公路与石屋村，13 位村民用 5 年凿出 1250 米的绝壁长廊。",
+  "highlights": [
+   "绝壁长廊（挂壁公路）",
+   "郭亮石屋村",
+   "南坪、罗姐寨",
+   "天梯（古栈道）"
+  ],
+  "tips": [
+   "自驾不能开进挂壁公路，需景区摆渡车",
+   "村民经营的农家院可住一晚看日出",
+   "写生和摄影的学生很多，旺季住宿提前订"
+  ],
+  "practical": {
+   "ticket": "约 125 元（含摆渡车，以官方公告为准）",
+   "hours": "约 7:00—18:00",
+   "bestSeason": "4—10 月；10 月红叶",
+   "transport": "新乡站转大巴约 2 小时",
+   "duration": "1 天"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/郭亮村"
+  ]
+ },
+ {
+  "id": "daxiangguo",
+  "name": "大相国寺",
+  "city": "开封市",
+  "county": "鼓楼区",
+  "coordSource": "Wikidata Q1178995 P625：34.7928, 114.3489（https://www.wikidata.org/wiki/Q1178995）",
+  "level": "全国重点文物保护单位（部分）/ 全国重点寺院",
+  "summary": "北齐始建的皇家寺院，北宋时是京城最大的寺院，鲁智深倒拔垂杨柳的故事就发生在此。",
+  "highlights": [
+   "八角琉璃殿（千手千眼观音）",
+   "大雄宝殿",
+   "钟鼓楼"
+  ],
+  "tips": [
+   "千手千眼观音由银杏木雕成，是镇寺之宝",
+   "在开封老城中心，步行可到开封府、龙亭",
+   "门票便宜，1 小时可游"
+  ],
+  "practical": {
+   "ticket": "约 45 元（以官方公告为准）",
+   "hours": "约 8:00—17:30",
+   "bestSeason": "四季皆宜",
+   "transport": "开封站打车约 15 分钟",
+   "duration": "1 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/大相国寺"
+  ],
+  "lat": 34.7928,
+  "lng": 114.3489
+ },
+ {
+  "id": "longting",
+  "name": "龙亭公园",
+  "city": "开封市",
+  "county": "龙亭区",
+  "coordSource": "OSM 要素「龙亭」（WGS-84）",
+  "level": "国家4A级旅游景区",
+  "summary": "宋代皇宫遗址上的清代万寿宫建筑群，两湖相夹，秋天是开封菊展的主会场。",
+  "highlights": [
+   "龙亭大殿",
+   "潘杨二湖",
+   "菊展（秋季）"
+  ],
+  "tips": [
+   "与清明上河园、开封府相邻",
+   "菊展期间（10 月）最美，也最挤",
+   "登大殿看两湖全景"
+  ],
+  "practical": {
+   "ticket": "约 45 元（以官方公告为准）",
+   "hours": "约 7:00—19:00",
+   "bestSeason": "10 月菊展",
+   "transport": "开封站打车约 15 分钟",
+   "duration": "1.5 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/龙亭"
+  ]
+ },
+ {
+  "id": "hangu_pass",
+  "name": "函谷关",
+  "city": "三门峡市",
+  "county": "灵宝市",
+  "coordSource": "Wikidata Q848793 P625：34.63, 110.92（https://www.wikidata.org/wiki/Q848793）",
+  "level": "全国重点文物保护单位（函谷关遗址）/ 国家4A级旅游景区",
+  "summary": "「一夫当关，万夫莫开」的秦关，老子在此著《道德经》，也是秦灭六国的战略关隘。",
+  "highlights": [
+   "太初宫（老子著经处）",
+   "关楼",
+   "古函谷道"
+  ],
+  "tips": [
+   "老子文化是主线，道教活动日热闹",
+   "与灵宝的函谷关古镇新景区相邻，分清门票",
+   "自驾最方便"
+  ],
+  "practical": {
+   "ticket": "约 75 元（以官方公告为准）",
+   "hours": "约 8:00—18:00",
+   "bestSeason": "四季皆宜",
+   "transport": "灵宝站转公交约 30 分钟",
+   "duration": "2 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/函谷关"
+  ],
+  "lat": 34.63,
+  "lng": 110.92
+ },
+ {
+  "id": "jigongshan",
+  "name": "鸡公山",
+  "city": "信阳市",
+  "county": "浉河区",
+  "coordSource": "Wikidata Q834052 P625：31.8228, 114.1142（https://www.wikidata.org/wiki/Q834052）",
+  "level": "国家级自然保护区 / 全国重点文物保护单位（近代别墅群）",
+  "summary": "中国近代四大避暑胜地之一，民国时期各国别墅群藏在云雾松林里。",
+  "highlights": [
+   "报晓峰",
+   "万国建筑别墅群",
+   "避暑山庄一带"
+  ],
+  "tips": [
+   "海拔较低，夏季避暑正合适",
+   "老别墅集中在山上，步行游览",
+   "与南湾湖可一天连游"
+  ],
+  "practical": {
+   "ticket": "约 70 元（以官方公告为准）",
+   "hours": "约 8:00—18:00",
+   "bestSeason": "6—9 月避暑",
+   "transport": "信阳站转公交约 40 分钟",
+   "duration": "半天"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/鸡公山"
+  ],
+  "lat": 31.8228,
+  "lng": 114.1142
+ },
+ {
+  "id": "yingtianmen",
+  "name": "隋唐洛阳城 · 应天门",
+  "city": "洛阳市",
+  "county": "老城区",
+  "coordSource": "OSM 要素「应天门」（WGS-84）",
+  "level": "全国重点文物保护单位（隋唐洛阳城遗址）/ 国家考古遗址公园",
+  "summary": "隋唐洛阳城宫城的正南门，武则天时期称「应天门」，夜间灯光秀是洛阳网红场景。",
+  "highlights": [
+   "应天门遗址博物馆",
+   "夜景灯光秀",
+   "明堂天堂（相邻）"
+  ],
+  "tips": [
+   "白天看遗址、晚上看灯光，留到天黑最值",
+   "与明堂天堂、洛阳博物馆可同日",
+   "灯光秀场次看公告"
+  ],
+  "practical": {
+   "ticket": "约 60 元（以官方公告为准）",
+   "hours": "约 9:00—21:30",
+   "bestSeason": "四季皆宜",
+   "transport": "地铁 1 号线丽景门站",
+   "duration": "1.5 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/应天门"
+  ]
+ },
+ {
+  "id": "mingtang",
+  "name": "明堂天堂",
+  "city": "洛阳市",
+  "county": "老城区",
+  "coordSource": "OSM 要素「明堂」（WGS-84）",
+  "level": "全国重点文物保护单位（隋唐洛阳城遗址）",
+  "summary": "武则天时期的礼制建筑遗址，明堂是万象神宫、天堂是礼佛之所，现状为保护展示馆。",
+  "highlights": [
+   "明堂遗址展示",
+   "天堂"
+  ],
+  "tips": [
+   "与应天门夜间串游最合适",
+   "室内为主，雨天也能看",
+   "讲解展板信息量很大"
+  ],
+  "practical": {
+   "ticket": "约 120 元（明堂天堂联票，以官方公告为准）",
+   "hours": "约 9:00—21:00",
+   "bestSeason": "四季皆宜",
+   "transport": "地铁 1 号线丽景门站",
+   "duration": "1.5 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/明堂 (洛阳)"
+  ]
+ },
+ {
+  "id": "luoyang_museum",
+  "name": "洛阳博物馆",
+  "city": "洛阳市",
+  "county": "洛龙区",
+  "coordSource": "Wikidata Q3431632 P625：34.6443, 112.4456（https://www.wikidata.org/wiki/Q3431632）",
+  "level": "国家一级博物馆",
+  "summary": "河洛文明的常设展从史前讲到隋唐，唐三彩、石佛像、青铜器馆藏一流。",
+  "highlights": [
+   "唐三彩展",
+   "石刻馆",
+   "珍品馆"
+  ],
+  "tips": [
+   "免费需预约，周一闭馆",
+   "与龙门石窟同方向，可上午博物馆下午石窟",
+   "文创不错"
+  ],
+  "practical": {
+   "ticket": "免费（需预约），以官方公告为准",
+   "hours": "约 9:00—17:00（周一闭馆）",
+   "bestSeason": "四季皆宜",
+   "transport": "地铁 2 号线龙门站转公交",
+   "duration": "2 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/洛阳博物馆"
+  ],
+  "lat": 34.6443,
+  "lng": 112.4456
+ },
+ {
+  "id": "nanyang_wuhou",
+  "name": "南阳武侯祠",
+  "city": "南阳市",
+  "county": "卧龙区",
+  "coordSource": "Wikidata Q11123828 P625：32.9802, 112.5016（https://www.wikidata.org/wiki/Q11123828）",
+  "level": "全国重点文物保护单位（南阳武侯祠）/ 国家4A级旅游景区",
+  "summary": "诸葛亮「躬耕于南阳」的纪念地，卧龙岗上的祠园与碑刻沿千年延续。",
+  "highlights": [
+   "大拜殿",
+   "碑廊（岳飞书《出师表》）",
+   "卧龙岗"
+  ],
+  "tips": [
+   "与襄阳古隆中的「诸葛亮躬耕地」之争是趣闻",
+   "祠内碑刻值得慢看",
+   "旁边就是医圣祠，可连游"
+  ],
+  "practical": {
+   "ticket": "约 50 元（以官方公告为准）",
+   "hours": "约 8:00—18:00",
+   "bestSeason": "四季皆宜",
+   "transport": "南阳站转公交约 20 分钟",
+   "duration": "1.5 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/南阳武侯祠"
+  ],
+  "lat": 32.9802,
+  "lng": 112.5016
+ },
+ {
+  "id": "yi_sheng",
+  "name": "医圣祠",
+  "city": "南阳市",
+  "county": "宛城区",
+  "coordSource": "Wikidata Q10904282 P625：33.0006, 112.5471（https://www.wikidata.org/wiki/Q10904282）",
+  "level": "全国重点文物保护单位",
+  "summary": "医圣张仲景的纪念祠，汉代医家《伤寒杂病论》的诞生地。",
+  "highlights": [
+   "张仲景墓",
+   "仲景殿",
+   "汉阙"
+  ],
+  "tips": [
+   "中医爱好者会看得很细",
+   "与武侯祠相邻",
+   "南阳的府衙小吃街不远"
+  ],
+  "practical": {
+   "ticket": "约 30 元（以官方公告为准）",
+   "hours": "约 8:00—17:30",
+   "bestSeason": "四季皆宜",
+   "transport": "南阳站转公交约 15 分钟",
+   "duration": "1 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/医圣祠"
+  ],
+  "lat": 33.0006,
+  "lng": 112.5471
+ },
+ {
+  "id": "neixiang_yamen",
+  "name": "内乡县衙",
+  "city": "南阳市",
+  "county": "内乡县",
+  "coordSource": "Wikidata Q10894711 P625：33.05, 111.8437（https://www.wikidata.org/wiki/Q10894711）",
+  "level": "全国重点文物保护单位",
+  "summary": "中国保存最完整的清代县级官署之一，有「天下第一衙」之说。",
+  "highlights": [
+   "大堂与二堂",
+   "六房",
+   "县衙监狱",
+   "楹联与官箴"
+  ],
+  "tips": [
+   "「得一官不荣，失一官不辱」的楹联很有名",
+   "讲解员能讲透官署制度",
+   "与南阳府衙形成对照"
+  ],
+  "practical": {
+   "ticket": "约 65 元（以官方公告为准）",
+   "hours": "约 8:00—18:00",
+   "bestSeason": "四季皆宜",
+   "transport": "南阳／内乡站转公交",
+   "duration": "2 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/内乡县衙"
+  ],
+  "lat": 33.05,
+  "lng": 111.8437
+ },
+ {
+  "id": "huazhou",
+  "name": "花洲书院",
+  "city": "南阳市",
+  "county": "邓州市",
+  "coordSource": "Wikidata Q15914293 P625：32.6746, 112.093（https://www.wikidata.org/wiki/Q15914293）",
+  "level": "全国重点文物保护单位（部分）/ 国家4A级旅游景区",
+  "summary": "范仲淹任邓州知州时写下《岳阳楼记》的地方，书院千年文脉不断。",
+  "highlights": [
+   "春风阁",
+   "范文正公祠",
+   "书院园林"
+  ],
+  "tips": [
+   "「先天下之忧而忧」的出处很值得一看",
+   "院内有园林水景",
+   "邓州火车站转公交"
+  ],
+  "practical": {
+   "ticket": "约 50 元（以官方公告为准）",
+   "hours": "约 8:00—17:30",
+   "bestSeason": "四季皆宜",
+   "transport": "邓州站转公交约 20 分钟",
+   "duration": "1.5 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/花洲书院"
+  ],
+  "lat": 32.6746,
+  "lng": 112.093
+ },
+ {
+  "id": "xixia_dinosaurs",
+  "name": "西峡恐龙遗迹园",
+  "city": "南阳市",
+  "county": "西峡县",
+  "coordSource": "Wikidata Q16868529 P625：33.2331, 111.6806（https://www.wikidata.org/wiki/Q16868529）",
+  "level": "国家4A级旅游景区",
+  "summary": "伏牛山中的恐龙蛋化石群遗址，距今约 1 亿年，是世界罕见的蛋化石集中地。",
+  "highlights": [
+   "恐龙蛋化石展馆",
+   "遗址保护厅",
+   "恐龙主题园区"
+  ],
+  "tips": [
+   "适合亲子游",
+   "室内为主，雨天可游",
+   "与老界岭、宝天曼可一日串联"
+  ],
+  "practical": {
+   "ticket": "约 70 元（以官方公告为准）",
+   "hours": "约 8:00—17:30",
+   "bestSeason": "四季皆宜",
+   "transport": "西峡站转公交约 30 分钟",
+   "duration": "2 小时"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/西峡恐龙遗迹园"
+  ],
+  "lat": 33.2331,
+  "lng": 111.6806
+ },
+ {
+  "id": "shenhou",
+  "name": "神垕古镇",
+  "city": "许昌市",
+  "county": "禹州市",
+  "coordSource": "Wikidata Q13822153 P625：34.1198, 113.223（https://www.wikidata.org/wiki/Q13822153）",
+  "level": "中国历史文化名镇",
+  "summary": "钧瓷故乡，「进入神垕山，七里长街观」的老街与窑炉、钧瓷作坊至今在用。",
+  "highlights": [
+   "七里长街",
+   "伯灵翁庙",
+   "钧瓷作坊与窑炉"
+  ],
+  "tips": [
+   "可以亲手体验钧瓷拉坯",
+   "钧瓷「入窑一色，出窑万彩」，作坊里看开窑最有趣",
+   "禹州站转公交约 40 分钟"
+  ],
+  "practical": {
+   "ticket": "古镇免费；部分作坊体验另收费",
+   "hours": "全天",
+   "bestSeason": "四季皆宜",
+   "transport": "禹州站转公交约 40 分钟",
+   "duration": "半天"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/神垕镇"
+  ],
+  "lat": 34.1198,
+  "lng": 113.223
+ },
+ {
+  "id": "shangqiu_cheng",
+  "name": "商丘古城",
+  "city": "商丘市",
+  "county": "睢阳区",
+  "coordSource": "Wikidata Q140629224 P625：34.3878, 115.6128（https://www.wikidata.org/wiki/Q140629224）",
+  "level": "全国重点文物保护单位（归德府城墙）/ 国家历史文化名城",
+  "summary": "归德府古城保存完好，城墙、城湖、城郭「三位一体」，是少见的完整古城格局。",
+  "highlights": [
+   "归德府城墙",
+   "应天书院",
+   "城湖环游",
+   "侯方域故居"
+  ],
+  "tips": [
+   "四门登城墙，环城湖可骑行",
+   "应天书院是宋代四大书院之一",
+   "商丘站转公交约 30 分钟"
+  ],
+  "practical": {
+   "ticket": "城墙等各点单独收费（以官方公告为准）",
+   "hours": "约 8:00—18:00",
+   "bestSeason": "四季皆宜",
+   "transport": "商丘站转公交约 30 分钟",
+   "duration": "半天"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/商丘古城"
+  ],
+  "lat": 34.3878,
+  "lng": 115.6128
+ },
+ {
+  "id": "mangdangshan",
+  "name": "芒砀山",
+  "city": "商丘市",
+  "county": "永城市",
+  "coordSource": "Wikidata Q15910068 P625：34.1925, 116.4967（https://www.wikidata.org/wiki/Q15910068）",
+  "level": "国家5A级旅游景区 / 全国重点文物保护单位（汉梁王墓群）",
+  "summary": "豫东平原上的孤山，汉梁孝王王后墓、金缕玉衣出土地，也是刘邦斩蛇起义传说的发生地。",
+  "highlights": [
+   "梁孝王王后墓（地下宫殿）",
+   "汉画像石",
+   "陈胜墓",
+   "夫子山"
+  ],
+  "tips": [
+   "墓群需买联票，地下墓室凉爽",
+   "汉文化是主线，讲解值得听",
+   "永城北站转公交"
+  ],
+  "practical": {
+   "ticket": "约 100 元（联票，以官方公告为准）",
+   "hours": "约 8:00—17:30",
+   "bestSeason": "四季皆宜",
+   "transport": "永城北站转公交约 40 分钟",
+   "duration": "半天"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/芒砀山"
+  ],
+  "lat": 34.1925,
+  "lng": 116.4967
+ }
+]

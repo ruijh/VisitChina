@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "yadan",
+    "name": "敦煌雅丹",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\yadan\\Dunhuang_Yardang_National_Geopark_2.jpg",
+    "source_title": "File:Dunhuang Yardang National Geopark 2.JPG",
+    "source_desc": "Desert landscape and rock formations in Dunhuang Yardang National Geopark — near Ganshu, in Xinjiang, western China.",
+    "page": "https://commons.wikimedia.org/wiki/File:Dunhuang_Yardang_National_Geopark_2.JPG"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\yadan\\\\Dunhuang_Yardang_National_Geopark_2.jpg\",\n  \"filename\": \"Dunhuang_Yardang_National_Geopark_2.jpg\",\n  \"bytes\": 617344,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/b10b6c72-8d63-497a-bfc7-9de213188af2.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:31640) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"### 1. 图像可见内容描述\\n\\n* **自然地形与景观**：\\n  * 画面展现了极其辽阔、干旱的戈壁荒漠景观，地表覆盖着深浅不一的砂砾与风化碎石。\\n  * 视野中散布着大量风蚀雅丹地貌（土丘与岩石残丘），岩层呈现出清晰的水平沉积层理，受风力侵蚀形成顶部平整或呈雕塑状的断续土台与孤丘。\\n  * 天空通透但伴有轻微低空沙尘雾霾，没有可见植被。\\n* **人造设施与建筑**：\\n  * 一条双向单车道的沥青公路从左下角前景向远方中景直线延伸，路面标有黄色中心分道虚线。\\n  * 公路中段右侧紧邻一座孤丘处，建有一处小型平房/岗亭设施，外墙为白色，屋顶呈蓝色，顶部装有小型卫星天线或通信设备。\\n  * 右侧前景为略高于路面的土石护坡与简易泥石便道。\\n* **文字信息**：\\n  * 画面中无任何清晰可辨的文字或标牌标识。\\n\\n---\\n\\n### 2. 地点相符证据评估与边界说明\\n\\n* **画面自身可佐证的证据**：\\n  * **地貌形态**：大面积典型且发育成熟的风蚀泥岩/砂岩雅丹残丘分布于平坦戈壁之上，符合我国西北干旱区（如敦煌至罗布泊一带）典型的雅丹地貌特征。\\n  * **园区建设痕迹**：贯穿于荒漠腹地的现代化柏油公路及中途设立的简易值守/管护建筑，与我国国家地质公园/成熟景区内开辟的游览车车道与管理站点特征一致。\\n* **必须依赖文件页语境（外部元数据）的信息**：\\n  * **具体归属地点**：仅凭画面中的风蚀地貌与公路，无法将其绝对排他地定位为“敦煌雅丹国家地质公园”，因为柴达木盆地、准噶尔盆地（乌尔禾）、哈密及罗布泊周边亦存在形态相近的雅丹地貌。将其准确确认为“敦煌雅丹（Dunhuang Yardang National Geopark）”，必须依赖文件源标题与页面元数据。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:48760) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

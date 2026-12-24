@@ -1,0 +1,369 @@
+{
+ "tour_order": [
+  "bund",
+  "waibaidu_bridge",
+  "s1933",
+  "m50",
+  "jingan_temple",
+  "natural_history_museum",
+  "shanghai_museum",
+  "nanjing_road",
+  "yu_garden",
+  "xintiandi",
+  "tianzifang",
+  "wukang_mansion",
+  "xujiahui_cathedral",
+  "qibao",
+  "zhujiajiao",
+  "sheshan",
+  "disneyland",
+  "wild_animal_park",
+  "china_art_museum",
+  "science_museum",
+  "oriental_pearl",
+  "ocean_aquarium",
+  "swfc",
+  "shanghai_tower"
+ ],
+ "attractions": [
+  {
+   "id": "bund",
+   "tier": 1,
+   "wgs": [
+    31.24033,
+    121.48604
+   ],
+   "coord_source": "OSM 节点「外滩」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": 1,
+    "pol": 1,
+    "dist": 7.5
+   }
+  },
+  {
+   "id": "waibaidu_bridge",
+   "tier": 3,
+   "wgs": [
+    31.24531,
+    121.48574
+   ],
+   "coord_source": "OSM 要素「外白渡桥」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": 0.9,
+    "pol": 0.98,
+    "dist": 6.5
+   }
+  },
+  {
+   "id": "s1933",
+   "tier": 3,
+   "gcj": [
+    31.267,
+    121.488
+   ],
+   "coord_source": "GCJ-02（高德系坐标，OSM 未检索到同名要素）",
+   "view": {
+    "az": 0.5,
+    "pol": 0.9,
+    "dist": 8
+   }
+  },
+  {
+   "id": "m50",
+   "tier": 3,
+   "wgs": [
+    31.24988,
+    121.44474
+   ],
+   "coord_source": "OSM 要素「M50」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": 0.6,
+    "pol": 0.9,
+    "dist": 8
+   }
+  },
+  {
+   "id": "jingan_temple",
+   "tier": 1,
+   "wgs": [
+    31.22529,
+    121.44223
+   ],
+   "coord_source": "OSM 节点「静安寺」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": 0.5,
+    "pol": 0.92,
+    "dist": 8
+   }
+  },
+  {
+   "id": "natural_history_museum",
+   "tier": 2,
+   "wgs": [
+    31.23688,
+    121.45801
+   ],
+   "coord_source": "OSM 要素「上海自然博物馆」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": 0.35,
+    "pol": 0.9,
+    "dist": 7
+   }
+  },
+  {
+   "id": "shanghai_museum",
+   "tier": 2,
+   "wgs": [
+    31.23019,
+    121.47103
+   ],
+   "coord_source": "OSM 要素「上海博物馆」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": 0.5,
+    "pol": 0.9,
+    "dist": 7
+   }
+  },
+  {
+   "id": "nanjing_road",
+   "tier": 1,
+   "wgs": [
+    31.23809,
+    121.47518
+   ],
+   "coord_source": "OSM 要素「南京路步行街」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": 0.2,
+    "pol": 0.95,
+    "dist": 7.5
+   }
+  },
+  {
+   "id": "yu_garden",
+   "tier": 1,
+   "wgs": [
+    31.22892,
+    121.48775
+   ],
+   "coord_source": "OSM 要素「豫园」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": 0.5,
+    "pol": 0.9,
+    "dist": 7
+   }
+  },
+  {
+   "id": "xintiandi",
+   "tier": 2,
+   "wgs": [
+    31.22194,
+    121.4705
+   ],
+   "coord_source": "OSM 要素「新天地」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": 0.6,
+    "pol": 0.9,
+    "dist": 7
+   }
+  },
+  {
+   "id": "tianzifang",
+   "tier": 2,
+   "wgs": [
+    31.21023,
+    121.4641
+   ],
+   "coord_source": "OSM 要素「田子坊」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": 0.3,
+    "pol": 0.9,
+    "dist": 7
+   }
+  },
+  {
+   "id": "wukang_mansion",
+   "tier": 2,
+   "wgs": [
+    31.20627,
+    121.4337
+   ],
+   "coord_source": "OSM 要素「武康大楼」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": 0.7,
+    "pol": 0.92,
+    "dist": 7
+   }
+  },
+  {
+   "id": "xujiahui_cathedral",
+   "tier": 2,
+   "gcj": [
+    31.1933,
+    121.4375
+   ],
+   "coord_source": "GCJ-02（高德系坐标，OSM 未检索到同名要素）",
+   "view": {
+    "az": 0.4,
+    "pol": 0.92,
+    "dist": 7.5
+   }
+  },
+  {
+   "id": "qibao",
+   "tier": 3,
+   "wgs": [
+    31.15659,
+    121.35292
+   ],
+   "coord_source": "OSM 节点「七宝寺」（老街旁，WGS-84）转 GCJ-02",
+   "view": {
+    "az": 0.45,
+    "pol": 0.9,
+    "dist": 10
+   }
+  },
+  {
+   "id": "zhujiajiao",
+   "tier": 3,
+   "wgs": [
+    31.11129,
+    121.0519
+   ],
+   "coord_source": "OSM 节点「朱家角古镇游客中心」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": 0.5,
+    "pol": 0.95,
+    "dist": 11
+   }
+  },
+  {
+   "id": "sheshan",
+   "tier": 3,
+   "gcj": [
+    31.096,
+    121.197
+   ],
+   "coord_source": "GCJ-02（高德系坐标，OSM 未检索到同名要素）",
+   "view": {
+    "az": 0.4,
+    "pol": 1,
+    "dist": 11
+   }
+  },
+  {
+   "id": "disneyland",
+   "tier": 1,
+   "wgs": [
+    31.14626,
+    121.65617
+   ],
+   "coord_source": "OSM 要素「上海迪士尼乐园」中心（WGS-84）转 GCJ-02",
+   "view": {
+    "az": 0.45,
+    "pol": 0.95,
+    "dist": 11
+   }
+  },
+  {
+   "id": "wild_animal_park",
+   "tier": 3,
+   "wgs": [
+    31.05751,
+    121.71811
+   ],
+   "coord_source": "OSM 要素「上海野生动物园」中心（WGS-84）转 GCJ-02",
+   "view": {
+    "az": 0.4,
+    "pol": 0.95,
+    "dist": 12
+   }
+  },
+  {
+   "id": "china_art_museum",
+   "tier": 2,
+   "wgs": [
+    31.18648,
+    121.48993
+   ],
+   "coord_source": "OSM 要素「中华艺术宫」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": 0.55,
+    "pol": 0.92,
+    "dist": 9
+   }
+  },
+  {
+   "id": "science_museum",
+   "tier": 2,
+   "gcj": [
+    31.2158,
+    121.5425
+   ],
+   "coord_source": "GCJ-02（高德系坐标，OSM 未检索到同名要素）",
+   "view": {
+    "az": 0.35,
+    "pol": 0.92,
+    "dist": 9
+   }
+  },
+  {
+   "id": "oriental_pearl",
+   "tier": 1,
+   "wgs": [
+    31.24077,
+    121.49512
+   ],
+   "coord_source": "OSM 节点「东方明珠」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": -0.9,
+    "pol": 1.02,
+    "dist": 7
+   },
+   "landmark": "pearl"
+  },
+  {
+   "id": "ocean_aquarium",
+   "tier": 2,
+   "wgs": [
+    31.24265,
+    121.49728
+   ],
+   "coord_source": "OSM 要素「上海海洋水族馆」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": -0.7,
+    "pol": 0.95,
+    "dist": 6
+   }
+  },
+  {
+   "id": "swfc",
+   "tier": 2,
+   "wgs": [
+    31.23658,
+    121.50304
+   ],
+   "coord_source": "OSM 要素「上海环球金融中心」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": -1.15,
+    "pol": 1,
+    "dist": 6.5
+   },
+   "landmark": "swfc"
+  },
+  {
+   "id": "shanghai_tower",
+   "tier": 1,
+   "wgs": [
+    31.23562,
+    121.50127
+   ],
+   "coord_source": "OSM 要素「上海中心大厦」（WGS-84）转 GCJ-02",
+   "view": {
+    "az": -0.95,
+    "pol": 1.05,
+    "dist": 6.5
+   },
+   "landmark": "tower"
+  }
+ ]
+}

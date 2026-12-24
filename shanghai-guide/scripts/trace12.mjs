@@ -1,0 +1,6 @@
+import { chromium } from 'playwright';import path from 'node:path';
+const b=await chromium.launch({channel:'chrome',headless:true,args:['--ignore-gpu-blocklist']});const p=await b.newPage({viewport:{width:1424,height:900},deviceScaleFactor:1});
+await p.goto('file:///E:/3D地图/shanghai-guide/dist/shanghai-3d-guide.html?i=12',{waitUntil:'domcontentloaded',timeout:90000});await p.waitForFunction(()=>window.__guide&&document.querySelector('#loading.done'),null,{timeout:90000});
+await p.evaluate(()=>{const g=window.__guide;window.ev=[];const ctrl=g.map.controls;ctrl.addEventListener('start',()=>ev.push('start'));const orig=g.flyRaw;g.flyRaw=(...args)=>{ev.push(['fly',args[1]]);orig(...args)};const update=ctrl.update.bind(ctrl);ctrl.update=(dt)=>{update(dt);window.ev.push({op:'update',enabled:ctrl.enabled,tg:ctrl.target.toArray(),az:ctrl.getAzimuthalAngle(),dt});if(ev.length>150)ev.splice(0,100)};});
+await p.evaluate(()=>window.__guide.goto(12));await p.waitForTimeout(7000);
+const out=await p.evaluate(()=>({cam:window.__guide.info().camera,enabled:window.__guide.map.controls.enabled,tour:window.__guide.tour,events:window.ev}));console.log(JSON.stringify(out,null,1));await b.close();

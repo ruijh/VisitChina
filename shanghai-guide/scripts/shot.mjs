@@ -1,0 +1,20 @@
+// 冒烟测试：无头 Chrome 打开成品，截图并报告控制台错误
+import { chromium } from 'playwright';
+import path from 'node:path';
+process.chdir(path.resolve(import.meta.dirname, '..'));
+const file = path.resolve(process.argv[2] || 'dist/shanghai-3d-guide.html');
+const out = process.argv[3] || 'shots/smoke.png';
+const query = process.argv[4] || '';
+const browser = await chromium.launch({ channel: 'chrome', headless: true, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
+const errors = [];
+page.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') errors.push(m.type() + ': ' + m.text()); });
+page.on('pageerror', (e) => errors.push('pageerror: ' + e.message));
+await page.goto('file:///' + file.replace(/\\/g, '/') + query, { timeout: 90000, waitUntil: 'domcontentloaded' });
+await page.waitForFunction(() => window.__guide && document.querySelector('#loading.done'), null, { timeout: 60000 });
+await page.waitForTimeout(1500);
+const info = await page.evaluate(() => { const i = window.__guide.info(); delete i.pins; return i; });
+await page.screenshot({ path: out });
+console.log(JSON.stringify(info));
+console.log('errors:', errors.length ? errors.join('\n') : 'none');
+await browser.close();

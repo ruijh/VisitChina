@@ -1,0 +1,200 @@
+{
+  "attractions": [
+    {
+      "id": "neimenggu_01",
+      "name": "呼伦贝尔大草原莫尔格勒河",
+      "city": "呼伦贝尔市陈巴尔虎旗",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_02",
+      "name": "满洲里国门景区",
+      "city": "呼伦贝尔市满洲里市",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_03",
+      "name": "额尔古纳湿地",
+      "city": "呼伦贝尔市额尔古纳市",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_04",
+      "name": "阿尔山国家森林公园",
+      "city": "兴安盟阿尔山市",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_05",
+      "name": "成吉思汗陵",
+      "city": "鄂尔多斯市伊金霍洛旗",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_06",
+      "name": "响沙湾",
+      "city": "鄂尔多斯市达拉特旗",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_07",
+      "name": "希拉穆仁草原",
+      "city": "包头市达尔罕茂明安联合旗",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_08",
+      "name": "克什克腾石阵",
+      "city": "赤峰市克什克腾旗",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_09",
+      "name": "乌兰哈达火山群",
+      "city": "乌兰察布市察哈尔右翼后旗",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_10",
+      "name": "额济纳胡杨林",
+      "city": "阿拉善盟额济纳旗",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_11",
+      "name": "巴丹吉林沙漠",
+      "city": "阿拉善盟阿拉善右旗",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_12",
+      "name": "大召寺",
+      "city": "呼和浩特市玉泉区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_13",
+      "name": "内蒙古博物院",
+      "city": "呼和浩特市新城区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_14",
+      "name": "昭君博物院",
+      "city": "呼和浩特市玉泉区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_15",
+      "name": "五当召",
+      "city": "包头市石拐区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_16",
+      "name": "美岱召",
+      "city": "包头市土默特右旗",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_17",
+      "name": "红山国家公园",
+      "city": "赤峰市红山区",
+      "tier": "B",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_18",
+      "name": "锡林郭勒草原",
+      "city": "锡林郭勒盟锡林浩特市",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_19",
+      "name": "滦河国家森林公园",
+      "city": "锡林郭勒盟多伦县",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "neimenggu_20",
+      "name": "居延海",
+      "city": "阿拉善盟额济纳旗",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "order": [
+    "neimenggu_01",
+    "neimenggu_02",
+    "neimenggu_03",
+    "neimenggu_04",
+    "neimenggu_05",
+    "neimenggu_06",
+    "neimenggu_07",
+    "neimenggu_08",
+    "neimenggu_09",
+    "neimenggu_10",
+    "neimenggu_11",
+    "neimenggu_12",
+    "neimenggu_13",
+    "neimenggu_14",
+    "neimenggu_15",
+    "neimenggu_16",
+    "neimenggu_17",
+    "neimenggu_18",
+    "neimenggu_19",
+    "neimenggu_20"
+  ],
+  "tiers": {
+    "S": {
+      "name": "必游地标",
+      "color": "#ffc24b"
+    },
+    "A": {
+      "name": "深度推荐",
+      "color": "#35e0c2"
+    },
+    "B": {
+      "name": "城市漫游",
+      "color": "#b28dff"
+    }
+  }
+}

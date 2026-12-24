@@ -1,0 +1,200 @@
+{
+  "attractions": [
+    {
+      "id": "shanxi_01",
+      "name": "平遥古城日昇昌",
+      "city": "晋中市平遥县",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_02",
+      "name": "云冈石窟第20窟",
+      "city": "大同市云冈区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_03",
+      "name": "五台山显通寺",
+      "city": "忻州市五台县",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_04",
+      "name": "应县木塔",
+      "city": "朔州市应县",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_05",
+      "name": "悬空寺",
+      "city": "大同市浑源县",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_06",
+      "name": "晋祠圣母殿",
+      "city": "太原市晋源区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_07",
+      "name": "乔家大院",
+      "city": "晋中市祁县",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_08",
+      "name": "王家大院",
+      "city": "晋中市灵石县",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_09",
+      "name": "雁门关",
+      "city": "忻州市代县",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_10",
+      "name": "壶口瀑布",
+      "city": "临汾市吉县",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_11",
+      "name": "洪洞大槐树",
+      "city": "临汾市洪洞县",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_12",
+      "name": "解州关帝庙",
+      "city": "运城市盐湖区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_13",
+      "name": "永乐宫",
+      "city": "运城市芮城县",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_14",
+      "name": "普救寺",
+      "city": "运城市永济市",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_15",
+      "name": "皇城相府",
+      "city": "晋城市阳城县",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_16",
+      "name": "太行山大峡谷八泉峡",
+      "city": "长治市壶关县",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_17",
+      "name": "绵山风景区",
+      "city": "晋中市介休市",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_18",
+      "name": "恒山",
+      "city": "大同市浑源县",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_19",
+      "name": "佛光寺",
+      "city": "忻州市五台县",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shanxi_20",
+      "name": "南禅寺",
+      "city": "忻州市五台县",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "order": [
+    "shanxi_01",
+    "shanxi_02",
+    "shanxi_03",
+    "shanxi_04",
+    "shanxi_05",
+    "shanxi_06",
+    "shanxi_07",
+    "shanxi_08",
+    "shanxi_09",
+    "shanxi_10",
+    "shanxi_11",
+    "shanxi_12",
+    "shanxi_13",
+    "shanxi_14",
+    "shanxi_15",
+    "shanxi_16",
+    "shanxi_17",
+    "shanxi_18",
+    "shanxi_19",
+    "shanxi_20"
+  ],
+  "tiers": {
+    "S": {
+      "name": "必游地标",
+      "color": "#ffc24b"
+    },
+    "A": {
+      "name": "深度推荐",
+      "color": "#35e0c2"
+    },
+    "B": {
+      "name": "城市漫游",
+      "color": "#b28dff"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "mogao",
+    "name": "莫高窟",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\mogao\\Dunhuang_Mogao_Ku_2013_12_31_12-30-18.jpg",
+    "source_title": "File:Dunhuang Mogao Ku 2013.12.31 12-30-18.jpg",
+    "source_desc": "Dunhuang Mogao Grottoes",
+    "page": "https://commons.wikimedia.org/wiki/File:Dunhuang_Mogao_Ku_2013.12.31_12-30-18.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\mogao\\\\Dunhuang_Mogao_Ku_2013_12_31_12-30-18.jpg\",\n  \"filename\": \"Dunhuang_Mogao_Ku_2013_12_31_12-30-18.jpg\",\n  \"bytes\": 793389,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/a337f018-3068-4b83-82a2-afbff8c78338.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:46712) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于图像本身的可见内容及文件背景信息，整理分析如下：\\n\\n### 一、图像可见内容描述\\n\\n1. **核心主体与建筑：**\\n   * **依崖而建的重檐阁楼：** 画面正中为一座依附于陡峭岩壁的高大红色木构建筑。该阁楼多层叠立，具有典型的中国传统歇山式或飞檐攒尖顶特征，每层均设有红柱、栏杆及出檐灰瓦。\\n   * **底层与广场设施：** 建筑底层为带有红柱和出檐门厅的入口；前方平整开阔的石板地砖广场上置有香炉/鼎类金属祭器（铺有红色衬垫）、立式金属地灯以及外围金属防护围栏。\\n   * **周边附属设施：** 主楼两侧有依山凿建或沿崖架设的步道栈桥、水泥阶梯护栏，以及右侧连接的木构飞檐建筑。\\n\\n2. **地形地貌与环境：**\\n   * **崖体与石窟开孔：** 背景为干旱、荒凉的浅褐色砂砾岩/沉积岩悬崖峭壁，崖体表面布有多处直接开凿的方形或半拱形石窟洞口。\\n   * **自然植被与天空：** 画面左侧有一株落叶休眠（无叶）的高大落叶乔木；上空为通透无云的深蓝色天空，日照充足，在建筑与崖体上投下清晰的硬边阴影。\\n\\n3. **文字标识：**\\n   * 画面中无清晰可辨识的牌匾大字或说明铭牌（左下方栈道及围栏边缘虽隐约可见小型标牌，但分辨率不足以释读文字）。\\n\\n---\\n\\n### 二、与“莫高窟 (mogao)”地点的相符性评估\\n\\n1. **直接可见的视觉证据：**\\n   * **标志性地标外形：** 该多层红色飞檐栈阁紧贴悬崖岩体的外观，与莫高窟标志性建筑“九层楼”（依崖保护内部造像的外部檐楼）完全吻合。\\n   * **地貌环境特征：** 干燥荒漠砾岩崖壁上密集开凿洞窟的形态，与河西走廊鸣沙山东麓宕泉河谷莫高窟外貌特征一致。\\n\\n2. **必须依赖文件页语境/外部背景的信息：**\\n   * **名称确认：** 图像中未能直接辨识出“莫高窟”、“敦煌”或“Cave 96”等铭文文字，确定其为“莫高窟”需依赖源文件名（`File:Dunhuang Mogao Ku...`）及相关知识背景。\\n   * **建筑内部信息：** 该阁楼所庇护的第96窟“北大佛”（弥勒巨型坐佛）在建筑外部完全不可见，属于外部背景知识。\\n   * **拍摄时间：** 2013年12月31日的信息仅来源于文件名中的时间戳。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:44696) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

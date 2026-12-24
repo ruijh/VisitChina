@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>河南 · 3D 旅行地图｜20 站实景 · 真实地形 · 单文件离线</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<div id="app">
+  <canvas id="scene" aria-label="河南省三维地形旅行地图"></canvas>
+  <div id="labels" aria-hidden="true"></div>
+  <div id="tooltip" role="status"></div>
+
+  <header id="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">豫</div>
+      <div class="brand-text">
+        <h1>河南 · 3D 旅行地图</h1>
+        <p>20 站实景 · 真实高程地形 · 单文件离线</p>
+      </div>
+    </div>
+    <nav class="controls" aria-label="地图控制">
+      <button id="btnTour" class="btn primary" type="button" title="开始 / 暂停自动导览"><span class="ico">▶</span><span class="btn-label">自动导览</span></button>
+      <button id="btnNext" class="btn" type="button" title="前往下一站"><span class="ico">⏭</span><span class="btn-label">下一站</span></button>
+      <button id="btnLayers" class="btn" type="button" title="图层显示"><span class="ico">◈</span><span class="btn-label">图层</span></button>
+      <button id="btnSidebar" class="btn" type="button" title="展开 / 收起站点列表"><span class="ico">☰</span><span class="btn-label">站点</span></button>
+    </nav>
+    <div id="layerPop" hidden>
+      <h4>图层显示</h4>
+      <label><input type="checkbox" data-layer="cityBounds" checked> 城市边界</label>
+      <label><input type="checkbox" data-layer="water" checked> 水系与湖泊</label>
+      <label><input type="checkbox" data-layer="peaks" checked> 山峰标注</label>
+      <label><input type="checkbox" data-layer="parks" checked> 公园与保护区</label>
+      <label><input type="checkbox" data-layer="places" checked> 城市与城镇</label>
+    </div>
+  </header>
+
+  <div id="tourbar" aria-live="polite"><span class="dot"></span><span id="tourText">自动导览</span></div>
+
+  <aside id="sidebar" aria-label="行程站点列表">
+    <div class="side-head">
+      <div><strong>行程站点</strong><span id="sideSub">20 站 · 按主题编排 · 点击查看</span></div>
+      <button id="btnCollapse" class="icon-btn" type="button" title="收起侧栏" aria-label="收起侧栏">«</button>
+    </div>
+    <ol id="stationList"></ol>
+    <div class="side-foot">照片来自 Wikimedia Commons，版权归原作者（详见各站详情与许可警示）。地理数据：DataV 行政边界 · Mapzen Terrarium 高程 · OpenFreeMap OSM 矢量。</div>
+  </aside>
+
+  <section id="detail" class="empty" aria-live="polite" aria-label="站点详情"></section>
+
+  <div id="legend">
+    <div class="legend-title">高程分层设色 <span>（米 · 真实 DEM）</span></div>
+    <div class="ramp"></div>
+    <div class="ramp-scale"><span>0</span><span>400</span><span>800</span><span>1200</span><span>1600</span><span>2000+</span></div>
+    <div class="legend-note">垂直夸张 ×16 · 山体阴影由高程梯度实时计算</div>
+  </div>
+
+  <div id="hint">左键拖动平移 · 右键拖动旋转 · 滚轮缩放 · 点击针柱或列表查看站点</div>
+  <div id="toast" role="status"></div>
+  <div id="loading"><div class="ring"></div><p>正在加载离线三维地图…</p><small>真实地形 · 水系 · 20 站实景，一次性内联于本文件</small></div>
+</div>
+<script>/*__DATA__*/</script>
+<script>/*__JS__*/</script>
+</body>
+</html>

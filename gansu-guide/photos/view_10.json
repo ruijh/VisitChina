@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "wuwei_leitai",
+    "name": "武威雷台遗址",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\wuwei_leitai\\Wuwei_Leitai_2013_12_30_14-55-41.jpg",
+    "source_title": "File:Wuwei Leitai 2013.12.30 14-55-41.jpg",
+    "source_desc": "武威雷台",
+    "page": "https://commons.wikimedia.org/wiki/File:Wuwei_Leitai_2013.12.30_14-55-41.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\wuwei_leitai\\\\Wuwei_Leitai_2013_12_30_14-55-41.jpg\",\n  \"filename\": \"Wuwei_Leitai_2013_12_30_14-55-41.jpg\",\n  \"bytes\": 851738,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/f555ce0f-59de-4822-bcdb-1e75142bdbbf.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:14604) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于对提供图像的直接观察，此实景照片的具体内容与地点证据评估如下：\\n\\n### 1. 可见主体与建筑、环境描述\\n* **建筑主体**：\\n  * **正殿（殿宇）**：中央为一座典型的中国传统单檐歇山顶建筑，面阔三间，红色木柱与横梁，灰色瓦顶，檐角起翘。门前设台阶，殿门为木质格扇门，门侧隐约可见悬挂的条幅或楹联（字迹不可辨）。\\n  * **配房/附属建筑**：右侧及后方连缀有灰瓦顶、砖木结构的偏殿或配房，外墙涂刷红褐漆，具有典型的明清北方/西北庙宇建筑风格。\\n* **庭院与陈设**：\\n  * **金属香炉/宝塔香炉**：庭院中轴线偏左立有一座多层铸造香炉（上有塔刹形排气罩，下为鼎状炉身），炉身绑缚少量红色绸带。\\n  * **供案/小香炉**：正殿廊下摆放有供桌及配套祭祀设施。\\n* **植物与地形**：\\n  * **庭院地面**：平整的砖石或硬质铺地地面，地势平坦开阔。\\n  * **树木植被**：场内有多株高大的冬季落叶乔木，枝干光秃无叶。左侧古树根部围有防护网，枝桠上密集悬挂/系满了祈福用的红色布条或绸带；右侧一株老树枝干经过修剪，附有支撑木架。\\n* **人物与气候**：\\n  * 正殿台阶及廊下可见数名游客或工作人员（着冬装）。\\n  * 天空湛蓝澄澈，无云，光照充足，阴影投射清晰，呈现干旱寒冷季节（冬季）特征。\\n\\n### 2. 文字信息\\n* 正殿上方与柱间虽有匾额与对联痕迹，但因拍摄距离和分辨率所限，**所有汉字均模糊不清，无法直接识读**。\\n\\n### 3. 与地点（武威雷台遗址）相符的证据评估\\n* **画面内部可印证特征**：\\n  * 建筑格局为典型的道观/庙宇院落（雷台汉墓上方建有始建于明清时期的雷祖观道教建筑群）。\\n  * 殿前古树、祈福红丝带、大型香炉等体现了香火旺盛的宗教/文保遗迹环境。\\n  * 干冷无叶的植被与晴朗无云的气候，符合中国西北河西走廊（甘肃武威）冬季的环境风貌。\\n* **严格依赖外部语境（元数据）的部分**：\\n  * **具体归属判断**：画面中没有出现“雷台”、“雷祖观”、“武威”等可识读的地名标牌或文字石碑。仅凭画面本身，只能确定这是一处位于中国北方或西北地区的传统庙宇庭院；将其精确指认为“武威雷台遗址（雷祖观建筑群）”，**完全依赖于源文件标题（`Wuwei Leitai...`）与页面描述**。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:55924) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

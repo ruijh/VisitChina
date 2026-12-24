@@ -1,0 +1,203 @@
+{
+  "attractions": [
+    {
+      "id": "qingcheng",
+      "name": "青城山前山建福宫",
+      "tier": "A",
+      "city": "成都市都江堰市",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "dujiangyan",
+      "name": "都江堰鱼嘴",
+      "tier": "S",
+      "city": "成都市都江堰市",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "emei",
+      "name": "峨眉山金顶",
+      "tier": "S",
+      "city": "乐山市峨眉山市",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "leshan",
+      "name": "乐山大佛",
+      "tier": "S",
+      "city": "乐山市市中区",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "jiuzhai",
+      "name": "九寨沟诺日朗代表点",
+      "tier": "S",
+      "city": "阿坝州九寨沟县",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "huanglong",
+      "name": "黄龙五彩池",
+      "tier": "S",
+      "city": "阿坝州松潘县",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "sanxingdui",
+      "name": "广汉三星堆博物馆",
+      "tier": "S",
+      "city": "德阳市广汉市",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "panda",
+      "name": "成都大熊猫繁育研究基地",
+      "tier": "A",
+      "city": "成都市成华区",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "wuhou",
+      "name": "成都武侯祠博物馆",
+      "tier": "A",
+      "city": "成都市武侯区",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "kuanzhai",
+      "name": "成都宽窄巷子",
+      "tier": "B",
+      "city": "成都市青羊区",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "dcaotang",
+      "name": "成都杜甫草堂博物馆",
+      "tier": "B",
+      "city": "成都市青羊区",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "chengdu_museum",
+      "name": "成都博物馆新馆",
+      "tier": "B",
+      "city": "成都市青羊区",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "yading",
+      "name": "稻城亚丁洛绒牛场",
+      "tier": "S",
+      "city": "甘孜州稻城县",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "siguniang",
+      "name": "四姑娘山双桥沟",
+      "tier": "S",
+      "city": "阿坝州小金县",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "gongga",
+      "name": "海螺沟景区游览代表点",
+      "tier": "A",
+      "city": "甘孜州泸定县",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "lugu",
+      "name": "泸沽湖四川侧草海走婚桥",
+      "tier": "A",
+      "city": "凉山州盐源县",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "dagu",
+      "name": "达古冰山游览区",
+      "tier": "B",
+      "city": "阿坝州黑水县",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "rergai",
+      "name": "若尔盖黄河九曲第一湾",
+      "tier": "A",
+      "city": "阿坝州若尔盖县",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "miyi",
+      "name": "兔儿山（理塘—稻城公路景观）",
+      "tier": "B",
+      "city": "甘孜州理塘县",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "eer",
+      "name": "毕棚沟理县游览区",
+      "tier": "A",
+      "city": "阿坝州理县",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "order": [
+    "qingcheng",
+    "dujiangyan",
+    "emei",
+    "leshan",
+    "jiuzhai",
+    "huanglong",
+    "sanxingdui",
+    "panda",
+    "wuhou",
+    "kuanzhai",
+    "dcaotang",
+    "chengdu_museum",
+    "yading",
+    "siguniang",
+    "gongga",
+    "lugu",
+    "dagu",
+    "rergai",
+    "miyi",
+    "eer"
+  ],
+  "tiers": {
+    "S": {
+      "label": "世界级景观",
+      "desc": "四川名片",
+      "color": "#ffc84e"
+    },
+    "A": {
+      "label": "山水与人文",
+      "desc": "重点推荐",
+      "color": "#51c8ff"
+    },
+    "B": {
+      "label": "深度探访",
+      "desc": "在地文化",
+      "color": "#ff80be"
+    }
+  }
+}

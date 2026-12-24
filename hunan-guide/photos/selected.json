@@ -1,0 +1,341 @@
+{
+  "hunan_museum": {
+    "id": "hunan_museum",
+    "file": "hunan_museum.jpg",
+    "fileExists": true,
+    "page": "https://commons.wikimedia.org/wiki/File:New building of Hunan Museum 20230403a.jpg",
+    "artist": "Huangdan2060",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "checked": true,
+    "review": {
+      "method": "已读Commons imageinfo与原始媒体页面 + mcode-tools describe_images实景审核",
+      "passed": true,
+      "observed": "新馆立面与入馆口实拍，已核读Commons页面与图像。“湖湘文化”展讯佐证，未见错地名。"
+    },
+    "authorization": "开放许可证来自Commons页面（非估酌）",
+    "sourceKind": "Commons"
+  },
+  "yuelu": {
+    "id": "yuelu",
+    "file": "yuelu.jpg",
+    "fileExists": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Changsha%20Yuelu%20Shuyuan%202014.03.04%2008-09-37%20(adjusted).jpg",
+    "artist": "Zhangzhugang",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": true,
+    "review": {
+      "method": "mcode-tools connector__matrix__describe_images + Commons imageinfo metadata",
+      "passed": true,
+      "observed": "书院入口“岳麓书院”“惟楚有材/於斯为盛”实拍，无错误城市名。"
+    },
+    "authorization": "Commons record license verified; attribution/SA requirements per licenseUrl",
+    "sourceKind": "Wikimedia Commons"
+  },
+  "jinggang": {
+    "id": "jinggang",
+    "file": "jinggang.jpg",
+    "fileExists": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Orange Isle 2021122625.jpg",
+    "artist": "Huangdan2060",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "checked": true,
+    "review": {
+      "method": "已读Commons imageinfo与原始媒体页面 + mcode-tools describe_images实景审核",
+      "passed": true,
+      "observed": "橘洲观景桥雪景实拍，已审核图像与来源GPS均落在橘洲。"
+    },
+    "authorization": "开放许可证来自Commons页面（非估酌）",
+    "sourceKind": "Commons"
+  },
+  "shaoshan": {
+    "id": "shaoshan",
+    "file": "shaoshan.jpg",
+    "fileExists": true,
+    "page": "https://commons.wikimedia.org/wiki/File:The_former_residence_of_Mao_Zedong_5.jpg",
+    "artist": "huangdan2060",
+    "license": "Public domain",
+    "checked": true,
+    "review": {
+      "method": "已读Commons imageinfo与原始媒体页面 + mcode-tools describe_images实景审核",
+      "passed": true,
+      "observed": "夯土民居与菜畦故居实拍，分类明确为Former Residence of Mao Zedong (Shaoshan)。未见错城市名。"
+    },
+    "authorization": "开放许可证来自Commons页面（非估酌）",
+    "sourceKind": "Commons"
+  },
+  "hengshan": {
+    "id": "hengshan",
+    "file": "hengshan.jpg",
+    "fileExists": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Zhurong%20Hall%2C%20Mount%20Heng%20(Hunan)%2C%20picture2.jpg",
+    "artist": "Huangdan2060",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checked": true,
+    "review": {
+      "method": "mcode-tools connector__matrix__describe_images + Commons imageinfo metadata",
+      "passed": true,
+      "observed": "祝融殿、高山建筑与游客现场摄影；未见错城名。来源页文字证实祝融峰，不将机位坐标当峰点。"
+    },
+    "authorization": "Commons record license verified; attribution/SA requirements per licenseUrl",
+    "sourceKind": "Wikimedia Commons"
+  },
+  "cailun": {
+    "id": "cailun",
+    "file": "cailun.jpg",
+    "fileExists": true,
+    "page": "https://hunan.voc.com.cn/news/202403/22346047.html",
+    "artist": "傅聪、李健／湖南日报·新湖南客户端",
+    "license": "授权未确认",
+    "checked": true,
+    "review": {
+      "method": "mcode-tools search_images发现 + 已读取原网页核对来源/作者/授权 + mcode-tools describe_images实景审核",
+      "passed": true,
+      "observed": "画面为蔡伦纪念园中门，可辨“蔡伦纪念园”门额与八一路门牌；来源网页文字及图像均已经核验。"
+    },
+    "authorization": "授权未确认，不是CC授权；最终公开复用前必须获得权利人许可或换开放实景",
+    "sourceKind": "webSource"
+  },
+  "yanling": {
+    "id": "yanling",
+    "file": "yanling.jpg",
+    "fileExists": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Mausoleum%20of%20Emperor%20Yan%2C%20Hunan%20(20250123134405).jpg",
+    "artist": "N509FZ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": true,
+    "review": {
+      "method": "mcode-tools connector__matrix__describe_images + Commons imageinfo metadata",
+      "passed": true,
+      "observed": "“炎帝陵”碑与传统殿宇实拍，无错误城市字样。"
+    },
+    "authorization": "Commons record license verified; attribution/SA requirements per licenseUrl",
+    "sourceKind": "Wikimedia Commons"
+  },
+  "wugai": {
+    "id": "wugai",
+    "file": "wugai.jpg",
+    "fileExists": true,
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%A3%9E%E5%A4%A9%E5%B1%B1_-_Feitian_Mountain_-_2014.12_-_panoramio.jpg",
+    "artist": "rheins",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "checked": true,
+    "review": {
+      "method": "已读Commons imageinfo与原始媒体页面 + mcode-tools describe_images实景审核",
+      "passed": true,
+      "observed": "丹霞赤壁、顶部草原与河谷游道实拍，Suxian District飞天山来源与实景一致。"
+    },
+    "authorization": "开放许可证来自Commons页面（非估酌）",
+    "sourceKind": "Commons"
+  },
+  "mangshan": {
+    "id": "mangshan",
+    "file": "mangshan.jpg",
+    "fileExists": true,
+    "page": "https://m.voc.com.cn/xhn/news/202310/18814459.html",
+    "artist": "郭立亮／湖南日报全媒体记者",
+    "license": "授权未确认",
+    "checked": true,
+    "review": {
+      "method": "mcode-tools search_images发现 + 已读取原网页核对来源/作者/授权 + mcode-tools describe_images实景审核",
+      "passed": true,
+      "observed": "金鞭神柱与绝壁悬空栈道实景，与原文“宜章莽山五指峰景区”相符；取代仅拍铜鼓的旧候选。"
+    },
+    "authorization": "授权未确认，不是CC授权；最终公开复用前必须获得权利人许可或换开放实景",
+    "sourceKind": "webSource"
+  },
+  "langshan": {
+    "id": "langshan",
+    "file": "langshan.jpg",
+    "fileExists": true,
+    "page": "http://p.weather.com.cn/2019/03/3161942.shtml",
+    "artist": "申兴刚／中国天气网",
+    "license": "授权未确认（原文版权声明禁止未经许可使用）",
+    "checked": true,
+    "review": {
+      "method": "mcode-tools search_images发现 + 已读取原网页核对来源/作者/授权 + mcode-tools describe_images实景审核",
+      "passed": true,
+      "observed": "八角寨丹霞峰林、“群鲸闹海”与云台栈道实景，已审核原文和第二张图；没有误用第一张普通河湾。"
+    },
+    "authorization": "授权未确认，不是CC授权；最终公开复用前必须获得权利人许可或换开放实景",
+    "sourceKind": "webSource"
+  },
+  "zhouxiang": {
+    "id": "zhouxiang",
+    "file": "zhouxiang.jpg",
+    "fileExists": true,
+    "page": "https://moment.rednet.cn/content/646840/55/13991692.html",
+    "artist": "廖宇晨／红网时刻新闻通讯员",
+    "license": "授权未确认",
+    "checked": true,
+    "review": {
+      "method": "mcode-tools search_images发现 + 已读取原网页核对来源/作者/授权 + mcode-tools describe_images实景审核",
+      "passed": true,
+      "observed": "航拍濂溪书院建筑群实景；原始图像链接标题“11道县濂溪故里-濂溪书院_副本.jpg”与正文书院叙述相符，未臆测为外地周敦颐雕塑。"
+    },
+    "authorization": "授权未确认，不是CC授权；最终公开复用前必须获得权利人许可或换开放实景",
+    "sourceKind": "webSource"
+  },
+  "qianyang": {
+    "id": "qianyang",
+    "file": "qianyang.jpg",
+    "fileExists": true,
+    "page": "https://commons.wikimedia.org/wiki/File:The-gate-of-qianyang-ancient-town.jpg",
+    "artist": "Allervous",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": true,
+    "review": {
+      "method": "已读Commons imageinfo与原始媒体页面 + mcode-tools describe_images实景审核",
+      "passed": true,
+      "observed": "红砂岩城门与石板街实景，Commons分类Ancient Building Complex in Qiancheng Town，未见错名。"
+    },
+    "authorization": "开放许可证来自Commons页面（非估酌）",
+    "sourceKind": "Commons"
+  },
+  "biancheng": {
+    "id": "biancheng",
+    "file": "biancheng.jpg",
+    "fileExists": true,
+    "page": "https://local.cctv.com/2026/06/12/PHOAShifwF8kBjbPZx1amkQP260612.shtml",
+    "artist": "央视网（图集页面没有单独署摄影者）",
+    "license": "授权未确认",
+    "checked": true,
+    "review": {
+      "method": "mcode-tools search_images发现 + 已读取原网页核对来源/作者/授权 + mcode-tools describe_images实景审核",
+      "passed": true,
+      "observed": "2026-06-12“茶峒古镇·一脚踏三省”图集首图，湖南近景古河岸渡设施与现代展馆；已淘汰重庆洪安语录塔错图。"
+    },
+    "authorization": "授权未确认，不是CC授权；最终公开复用前必须获得权利人许可或换开放实景",
+    "sourceKind": "webSource"
+  },
+  "fenghuang": {
+    "id": "fenghuang",
+    "file": "fenghuang.jpg",
+    "fileExists": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Hunan%20Fenghuang%20County%20ancient%20town.jpg",
+    "artist": "云中君",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "checked": true,
+    "review": {
+      "method": "mcode-tools connector__matrix__describe_images + Commons imageinfo metadata",
+      "passed": true,
+      "observed": "沱江两岸吊脚楼石塔倒影真实场景；未见错城名，来源明确标凤凰县古镇。"
+    },
+    "authorization": "Commons record license verified; attribution/SA requirements per licenseUrl",
+    "sourceKind": "Wikimedia Commons"
+  },
+  "zhangjiajie": {
+    "id": "zhangjiajie",
+    "file": "zhangjiajie.jpg",
+    "fileExists": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Natural%20great%20wall%2002.jpg",
+    "artist": "Codas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": true,
+    "review": {
+      "method": "mcode-tools connector__matrix__describe_images + Commons imageinfo metadata",
+      "passed": true,
+      "observed": "石英砂岩峰林自然长城实景；未见错城名，来源分类Yuanjiajie并有WGS84机位。"
+    },
+    "authorization": "Commons record license verified; attribution/SA requirements per licenseUrl",
+    "sourceKind": "Wikimedia Commons"
+  },
+  "tianmen": {
+    "id": "tianmen",
+    "file": "tianmen.jpg",
+    "fileExists": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Tianmen_Cave_-_panoramio.jpg",
+    "artist": "Raki_Man",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "checked": true,
+    "review": {
+      "method": "已读Commons imageinfo与原始媒体页面 + mcode-tools describe_images实景审核",
+      "passed": true,
+      "observed": "天门山天然穿山溶洞与绝壁实拍；960×1280官方缩略图，原图同文件来源。"
+    },
+    "authorization": "开放许可证来自Commons页面（非估酌）",
+    "sourceKind": "Commons"
+  },
+  "taohuayuan": {
+    "id": "taohuayuan",
+    "file": "taohuayuan.jpg",
+    "fileExists": true,
+    "page": "https://hn.rednet.cn/content/2021/09/14/10139104.html",
+    "artist": "红网时刻记者 张军、黄刚（单张未单列摄影者）",
+    "license": "授权未确认",
+    "checked": true,
+    "review": {
+      "method": "mcode-tools search_images发现 + 已读取原网页核对来源/作者/授权 + mcode-tools describe_images实景审核",
+      "passed": true,
+      "observed": "常德桃花源航拍“桃花源”牌坊、桃林和游客集散停车场；600×400，甄别重庆酉阳异名景。"
+    },
+    "authorization": "授权未确认，不是CC授权；最终公开复用前必须获得权利人许可或换开放实景",
+    "sourceKind": "webSource"
+  },
+  "dongting": {
+    "id": "dongting",
+    "file": "dongting.jpg",
+    "fileExists": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Frontal%20view%20of%20Yueyang%20Tower%2C%20Hunan%2C%20China1.jpg",
+    "artist": "Huangdan2060",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checked": true,
+    "review": {
+      "method": "mcode-tools connector__matrix__describe_images + Commons imageinfo metadata",
+      "passed": true,
+      "observed": "岳阳楼盔顶黄色琉璃瓦三层楼阁及“岳阳楼”牌匾实拍。"
+    },
+    "authorization": "Commons record license verified; attribution/SA requirements per licenseUrl",
+    "sourceKind": "Wikimedia Commons"
+  },
+  "yueyang_museum": {
+    "id": "yueyang_museum",
+    "file": "yueyang_museum.jpg",
+    "fileExists": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Yueyang_Museum,_12_May_2018.jpg",
+    "artist": "Huangdan2060",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checked": true,
+    "review": {
+      "method": "已读Commons imageinfo与原始媒体页面 + mcode-tools describe_images实景审核",
+      "passed": true,
+      "observed": "“岳阳博物馆”馆招与门前石阶实拍，画面、Commons相机机位与OSM建筑片区一致。"
+    },
+    "authorization": "开放许可证来自Commons页面（非估酌）",
+    "sourceKind": "Commons"
+  },
+  "liuyang": {
+    "id": "liuyang",
+    "file": "liuyang.jpg",
+    "fileExists": true,
+    "checked": true,
+    "review": {
+      "method": "已读取七星岭原页面指定图片与链接；Pillow真实JPEG解码；mcode-tools describe_images 实际看图",
+      "passed": true,
+      "observed": "1500×999峰顶地面摄影，花岗岩山体与高山草甸、壮阔云海；无栈道/峰顶测绘标识。来源页明确为“七星岭（湖南省浏阳市大围山国家森林公园主峰）”，拍摄画面与该自然风貌一致，不能把视觉相似性当独立GPS证明。",
+      "evidenceFile": "photos/liuyang-candidate-vision.json"
+    },
+    "sourceKind": "原始页面明确指认七星岭主峰；页面未给摄影者或开放许可",
+    "candidate": {
+      "page": "http://www.dwstravel.com/mob/nbase.php?mtype=1",
+      "media": "http://www.dwstravel.com/images/1.jpg",
+      "license": "授权未确认",
+      "artist": "大围山景区官网，未见单张署名"
+    },
+    "title": "七星岭花岗岩山脊与高山云海",
+    "page": "https://baike.baidu.com/item/%E4%B8%83%E6%98%9F%E5%B2%AD/8701507",
+    "artist": "百度百科图片页未单独署名；原图含中国驴友论坛bbs.8264.com水印，未确证摄影者",
+    "license": "授权情况未确认；含原页面/转载水印，不视作CC；公开或对外复用前须获权利人许可"
+  }
+}

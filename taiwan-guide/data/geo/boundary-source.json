@@ -1,0 +1,20 @@
+{
+  "source": "DataV 高德行政区划边界",
+  "url": "https://geo.datav.aliyun.com/areas_v3/bound/710000.json",
+  "httpStatus": 200,
+  "rawBytes": 4217,
+  "sha256": "c2cbf59169d81bc95ca3569aecaa95b906016e9cf99e03f1d60b0fa6cca91483",
+  "cached": true,
+  "countyLevel": {
+    "url": "https://geo.datav.aliyun.com/areas_v3/bound/710000_full.json",
+    "httpStatus": 200,
+    "rawBytes": 403,
+    "sha256": "84d8ad39dec8838d652dca8d5c1f92f48f39ddefc6a5bedd55ac3d51ecc77cc8",
+    "rawResponseFile": "taiwan-full-response.bytes",
+    "rawBodyIsOSSNoSuchKeyXML": true,
+    "available": false,
+    "note": "HEAD 404；GET HTTP 200但body为OSS NoSuchKey XML，不是县市GeoJSON。无对应县市FeatureCollection可做并集，县市数据与并集核验不适用；未构造县市边界。",
+    "unionCheck": "not-applicable: no corresponding county-level FeatureCollection supplied"
+  },
+  "receivedAt": "2026-12-24T06:18:25.419319+00:00"
+}

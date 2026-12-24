@@ -1,0 +1,206 @@
+{
+ "source": "https://geo.datav.aliyun.com/areas_v3/bound/",
+ "items": [
+  {
+   "file": "raw/340000.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/340000.json",
+   "bytes": 43500,
+   "sha256": "7941208e85d608c0dc6a437bd7e8958b02c624490f6a86f7db196209883198eb",
+   "fetchedAt": "2026-12-23T15:19:02+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "raw/340000_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+   "bytes": 127323,
+   "sha256": "7ca3290e0458f34086df4d61fa9804e2c624d55dfe5f8f6a841844b5dcd43207",
+   "fetchedAt": "2026-12-23T15:19:02+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/340100_full.json",
+   "adcode": 340100,
+   "name": "合肥市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/340100_full.json",
+   "bytes": 65729,
+   "sha256": "fde3f8762510ada0ee00366d9bb162543db1c1f8951aa44c01e27c97e4117b72",
+   "fetchedAt": "2026-12-23T15:19:03+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/340200_full.json",
+   "adcode": 340200,
+   "name": "芜湖市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/340200_full.json",
+   "bytes": 45358,
+   "sha256": "e9b76a3e6ba85b07d2ff0d04a8475a35e567bdafc2e7d632de86853416a537dc",
+   "fetchedAt": "2026-12-23T15:19:03+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/340300_full.json",
+   "adcode": 340300,
+   "name": "蚌埠市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/340300_full.json",
+   "bytes": 51106,
+   "sha256": "48c150191e626069afb6c58a1a360ebf63ef2ecfca877442784be1530f7bde27",
+   "fetchedAt": "2026-12-23T15:19:03+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/340400_full.json",
+   "adcode": 340400,
+   "name": "淮南市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/340400_full.json",
+   "bytes": 33529,
+   "sha256": "77717987f7578b96e0df52f649fed5d18ac5879e367a8ce3cb7d625736b8bccf",
+   "fetchedAt": "2026-12-23T15:19:03+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/340500_full.json",
+   "adcode": 340500,
+   "name": "马鞍山市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/340500_full.json",
+   "bytes": 48517,
+   "sha256": "3bdff6561c3b52aa1b2d37321deeee01993b17f83a099d221892a99220c42b5f",
+   "fetchedAt": "2026-12-23T15:19:03+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/340600_full.json",
+   "adcode": 340600,
+   "name": "淮北市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/340600_full.json",
+   "bytes": 23955,
+   "sha256": "1096c580a27ac973119f8c59ad64ad3f9e2a766349e50588f52c1979814c751f",
+   "fetchedAt": "2026-12-23T15:19:03+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/340700_full.json",
+   "adcode": 340700,
+   "name": "铜陵市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/340700_full.json",
+   "bytes": 42099,
+   "sha256": "47864627e4a4fa9970f5ac21a2f34b89cb7355586089d2e89927972c8639d839",
+   "fetchedAt": "2026-12-23T15:19:03+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/340800_full.json",
+   "adcode": 340800,
+   "name": "安庆市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/340800_full.json",
+   "bytes": 63445,
+   "sha256": "14ce449f3b757d6824cbadd08ca2628179c29faf47cd4fa1b02a92f08c1c8368",
+   "fetchedAt": "2026-12-23T15:19:03+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/341000_full.json",
+   "adcode": 341000,
+   "name": "黄山市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/341000_full.json",
+   "bytes": 62058,
+   "sha256": "675efd65e70d2709f1922f9b90bf847258a0e9fa8d272f83ed5b5f85fe0b7efc",
+   "fetchedAt": "2026-12-23T15:19:04+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/341100_full.json",
+   "adcode": 341100,
+   "name": "滁州市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/341100_full.json",
+   "bytes": 72555,
+   "sha256": "863377ccda2a0e880b3ba0921bc6ddd46f2b1bd5b4b9fc016e4f17a094dd2d13",
+   "fetchedAt": "2026-12-23T15:19:04+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/341200_full.json",
+   "adcode": 341200,
+   "name": "阜阳市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/341200_full.json",
+   "bytes": 70955,
+   "sha256": "7ede922f279fe8ff95a955b03beb31338135d3f0eada2e8949fd000c07ad966f",
+   "fetchedAt": "2026-12-23T15:19:04+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/341300_full.json",
+   "adcode": 341300,
+   "name": "宿州市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/341300_full.json",
+   "bytes": 45088,
+   "sha256": "f2f531a2cbc03f703a73bf36db182013cc4f0ab7daaac69a16eede1b7841eaec",
+   "fetchedAt": "2026-12-23T15:19:04+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/341500_full.json",
+   "adcode": 341500,
+   "name": "六安市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/341500_full.json",
+   "bytes": 73677,
+   "sha256": "a483a0f3103600986b4d2c2e066c00c6a1e5f46b81387d007cb3a97f53840259",
+   "fetchedAt": "2026-12-23T15:19:04+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/341600_full.json",
+   "adcode": 341600,
+   "name": "亳州市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/341600_full.json",
+   "bytes": 38420,
+   "sha256": "ec9a8ef1277dc6ed0d915e797730b677e14526810ca9105aeea2dd2c17917466",
+   "fetchedAt": "2026-12-23T15:19:04+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/341700_full.json",
+   "adcode": 341700,
+   "name": "池州市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/341700_full.json",
+   "bytes": 40667,
+   "sha256": "4020c3d6d3f107fef00a9f955caac1388ba00fdcd13ca6eb1970c7685e7016a6",
+   "fetchedAt": "2026-12-23T15:19:04+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "cities_raw/341800_full.json",
+   "adcode": 341800,
+   "name": "宣城市",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/341800_full.json",
+   "bytes": 62344,
+   "sha256": "3e8452d1990cadbf72863a416b1a66d95e51325c05bf697f198bfdc78c309ca4",
+   "fetchedAt": "2026-12-23T15:19:04+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  }
+ ],
+ "bbox": {
+  "lng0": 114.8,
+  "lng1": 119.75,
+  "lat0": 29.3,
+  "lat1": 34.75
+ },
+ "fetchedAt": "2026-12-23T15:19:04+0800"
+}

@@ -1,0 +1,387 @@
+{
+  "retrieved_date": "2026-12-22",
+  "items": [
+    {
+      "id": "qingcheng",
+      "file": "photos/final/qingcheng.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%9F%8E%E5%B1%B1%E5%BB%BA%E7%A6%8F%E5%AE%AB_04.jpg",
+      "artist": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "title": "File:青城山建福宫 04.jpg",
+      "desc": "​青城山建福宫",
+      "note": "图片工具确认牌楼建筑、香炉和清晰建福宫匾额，户外实拍。 建福宫牌楼及“建福宫”匾额清晰。 实际下载JPEG并解码通过：1280x961。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/%E9%9D%92%E5%9F%8E%E5%B1%B1%E5%BB%BA%E7%A6%8F%E5%AE%AB_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/qingcheng/04.jpg",
+      "sha256": "5006b3f6695f9f263a87908278d8b8e8435f7819c31477d225f7101e41ce8bbe",
+      "decoded_size": [
+        1280,
+        961
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "dujiangyan",
+      "file": "photos/final/dujiangyan.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dujiangyan_Irrigation_System_(50620353857).jpg",
+      "artist": "Hugh Llewelyn from Keynsham, UK",
+      "license": "CC BY-SA 2.0",
+      "title": "File:Dujiangyan Irrigation System (50620353857).jpg",
+      "desc": "Dujiangyan Irrigation System, Sichuan, China 25 April 2009. Amazingly, the system was originally constructed in 265 BC by Li Bing, Governor of the Shu for the State of Qin. It was built on the River Minjiang, the longest tributary of the Yangtse, which was very prone to flooding at this point. Unfortunately, a very severe earthquake in 1933 destroyed much of the system but it was reconstructed to the same layout. Another earthquake in 2008 damaged it but it was repaired. Pictured is a view from the upstream end of an artificial island/dyke (the Yuzui or Fish Mouth Dyke) which divides the river into the inner (deep and narrow) and outer (wide and shallow) channels, the former being for irrigation purposes.",
+      "note": "图片工具确认真实分水坝鱼嘴迎水尖角与分流激浪；已排除以安澜索桥替代鱼嘴的候选。 鱼嘴前端尖角护坡与分水流态实景，非索桥代替。 实际下载JPEG并解码通过：1280x852。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Dujiangyan_Irrigation_System_%2850620353857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/dujiangyan/03.jpg",
+      "sha256": "56dc2600972d897402f0d4cafaba2c748a44914b67d41ffac040a7fc86ccab45",
+      "decoded_size": [
+        1280,
+        852
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "emei",
+      "file": "photos/final/emei.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Golden_Summit,_Mount_Emei_-_panoramio.jpg",
+      "artist": "Colin W",
+      "license": "CC BY-SA 3.0",
+      "title": "File:The Golden Summit, Mount Emei - panoramio.jpg",
+      "desc": "The Golden Summit, Mount Emei",
+      "note": "图片工具确认华藏寺金殿全貌与金顶匾额，户外实拍。 金顶金殿全貌，金顶匾额可见。 实际下载JPEG并解码通过：1280x720。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/The_Golden_Summit%2C_Mount_Emei_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/emei/03.jpg",
+      "sha256": "acd0775c62dac994f3c3aba59608b899840ef872bc57432a758acb7794eeb837",
+      "decoded_size": [
+        1280,
+        720
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "leshan",
+      "file": "photos/final/leshan.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Leshan_Giant_Buddha_(1).jpg",
+      "artist": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "title": "File:Leshan Giant Buddha (1).jpg",
+      "desc": "Leshan Giant Buddha",
+      "note": "图片工具确认大佛全身坐像和周围红砂岩摩崖，户外实拍。 乐山大佛完整摩崖坐像。 实际下载JPEG并解码通过：1280x853。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Leshan_Giant_Buddha_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/leshan/02.jpg",
+      "sha256": "935772dd75afda9b4d7f5cb35276e6cbb60ead3e1de35fc29eaab1ebbeeb7ac0",
+      "decoded_size": [
+        1280,
+        853
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "jiuzhai",
+      "file": "photos/final/jiuzhai.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nuorilang_Falls_view.jpg",
+      "artist": "Travel Coffee Book",
+      "license": "CC0",
+      "title": "File:Nuorilang Falls view.jpg",
+      "desc": "Nuorilang Falls.",
+      "note": "图片工具确认近距离钙华瀑布水幕及林木实景，与诺日朗源页说明对应。 诺日朗瀑布正面水幕与森林实景。 实际下载JPEG并解码通过：1280x964。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Nuorilang_Falls_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/jiuzhai/04.jpg",
+      "sha256": "90165c36781fc0bd7c4e9627d6f66116d7cc90c89981b33e125fc00ffa312fba",
+      "decoded_size": [
+        1280,
+        964
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "huanglong",
+      "file": "photos/final/huanglong.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Huanglong_travertine_pools_with_temple.jpg",
+      "artist": "Toni Wöhrl",
+      "license": "CC BY-SA 4.0",
+      "title": "File:Huanglong travertine pools with temple.jpg",
+      "desc": "This is an image of the Biosphere Reserve or a Geopark :",
+      "note": "图片工具确认黄龙古寺及前景上部彩池群同框；未选黄龙中下部瀑布、步道或九寨沟同名景。 黄龙古寺与黄龙沟上部五彩池群同框。 实际下载JPEG并解码通过：1280x853。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Huanglong_travertine_pools_with_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/huanglong/02.jpg",
+      "sha256": "ab986f1d4df70c1612ad0aa015ae3b2d8187ca15c9a96d486e8c1cec37929d5d",
+      "decoded_size": [
+        1280,
+        853
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "sanxingdui",
+      "file": "photos/final/sanxingdui.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:SanXingDui_Museum.jpg",
+      "artist": "Jason Zou",
+      "license": "Public domain",
+      "title": "File:SanXingDui Museum.jpg",
+      "desc": "SanXingDui Museum",
+      "note": "图片工具确认馆名石碑及博物馆陈列馆外景，非遗址考古坑。 馆名石碑与螺旋陈列馆建筑同框。 实际下载JPEG并解码通过：1280x962。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/SanXingDui_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/sanxingdui/01.jpg",
+      "sha256": "30360a3b9a72bf602a6c5edc8713aa3b259835195b751a0e550cd24532781596",
+      "decoded_size": [
+        1280,
+        962
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "panda",
+      "file": "photos/final/panda.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengdu_Research_Base_of_Giant_Panda_Breeding,_201907,_01.jpg",
+      "artist": "Jimmyshjj",
+      "license": "CC BY-SA 4.0",
+      "title": "File:Chengdu Research Base of Giant Panda Breeding, 201907, 01.jpg",
+      "desc": "​成都大熊猫繁育研究基地大门，摄于2019-07-04",
+      "note": "图片工具确认基地门头完整中文名称及游客入口，非其他熊猫场馆。 成都大熊猫繁育研究基地正名入口实景。 实际下载JPEG并解码通过：1280x960。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Chengdu_Research_Base_of_Giant_Panda_Breeding%2C_201907%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/panda/04.jpg",
+      "sha256": "f8bd8ab7e2906d0c161aa8cf1c0210a8622189db4e8f23efca775fb0ce9bafd8",
+      "decoded_size": [
+        1280,
+        960
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "wuhou",
+      "file": "photos/final/wuhou.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Corridor_-_Wuhou_Shrine_-_Chengdu,_China_-_DSC05483.jpg",
+      "artist": "Daderot",
+      "license": "CC0",
+      "title": "File:Corridor - Wuhou Shrine - Chengdu, China - DSC05483.jpg",
+      "desc": "Corridor in the Wuhou Shrine (Temple of Marquis Wu, 成都武侯祠博物馆) - Chengdu, Sichuan, China.",
+      "note": "图片工具确认标志红墙竹影夹道；同批候选中武侯祠地铁站已剔除。 武侯祠红墙夹道与竹影实景；非锦里入口。 实际下载JPEG并解码通过：1280x853。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Corridor_-_Wuhou_Shrine_-_Chengdu%2C_China_-_DSC05483.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/wuhou/08.jpg",
+      "sha256": "dd48a8a277283d067f651eabc9260e21d14acde9c3ea934109e5aa82963221f1",
+      "decoded_size": [
+        1280,
+        853
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "kuanzhai",
+      "file": "photos/final/kuanzhai.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Street_scene_-_Kuanzhai_Alleys_-_Chengdu,_China_-_DSC05311.jpg",
+      "artist": "Daderot",
+      "license": "CC0",
+      "title": "File:Street scene - Kuanzhai Alleys - Chengdu, China - DSC05311.jpg",
+      "desc": "Kuanzhai Alleys - Chengdu, Sichuan, China.",
+      "note": "图片工具确认石板街巷及川西院落，剔除同批“大悦城”商业雨伞装置。 宽窄巷子石板路和两侧院落实景。 实际下载JPEG并解码通过：1280x853。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Street_scene_-_Kuanzhai_Alleys_-_Chengdu%2C_China_-_DSC05311.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/kuanzhai/06.jpg",
+      "sha256": "bd6ec67c9c62a702990472ed28d16b507f517fe3ce286a83ab40495b3a9ed5e8",
+      "decoded_size": [
+        1280,
+        853
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "dcaotang",
+      "file": "photos/final/dcaotang.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Du_Fu_Thatched_Cottage_-_Chengdu_20161121.jpg",
+      "artist": "Tyg728",
+      "license": "CC BY-SA 4.0",
+      "title": "File:Du Fu Thatched Cottage - Chengdu 20161121.jpg",
+      "desc": "​成都杜甫草堂博物馆",
+      "note": "图片工具确认“草堂旧址陈列”等木刻、古朴屋舍与月洞门；已剔除误标三国赋候选。 草堂旧址陈列、木构屋舍与月洞门实景。 实际下载JPEG并解码通过：1280x800。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Du_Fu_Thatched_Cottage_-_Chengdu_20161121.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/dcaotang/03.jpg",
+      "sha256": "79726e753ac42b030a37f0eab37da48fb093542005e42ea4cd91da84f77ae6cb",
+      "decoded_size": [
+        1280,
+        800
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "chengdu_museum",
+      "file": "photos/final/chengdu_museum.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E5%8D%9A%E7%89%A9%E9%A6%86%E6%AD%A3%E9%97%A8.jpg",
+      "artist": "来斤小仓鼠吧",
+      "license": "CC BY-SA 4.0",
+      "title": "File:成都博物馆正门.jpg",
+      "desc": "Chengdu Museum entrance",
+      "note": "图片工具确认新馆正门、成都博物馆中英馆名和折面金属立面；首轮科技馆、当代美术馆及金沙文物错图均弃用。 成都博物馆新馆正门、铭牌及几何幕墙实景。 实际下载JPEG并解码通过：1280x960。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/%E6%88%90%E9%83%BD%E5%8D%9A%E7%89%A9%E9%A6%86%E6%AD%A3%E9%97%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/chengdu_museum/01.jpg",
+      "sha256": "08ec07d6f82b0f8f10ee6450254a664f383875d819c27cf4c257b986889ac9c6",
+      "decoded_size": [
+        1280,
+        960
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "yading",
+      "file": "photos/final/yading.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B4%9B%E7%BB%92%E7%89%9B%E5%9C%BA_2016_%E5%88%98%E7%A5%96%E8%B5%9B_-_panoramio.jpg",
+      "artist": "liuzusai刘祖赛",
+      "license": "CC BY 3.0",
+      "title": "File:洛绒牛场 2016 刘祖赛 - panoramio.jpg",
+      "desc": "洛绒牛场 2016 刘祖赛",
+      "note": "图片工具确认岩峰云雾、溪谷草甸和森林实拍，源页明确洛绒牛场；非亚丁机场或景区大门。 洛绒牛场的高山草甸、森林、溪流及雪峰实景。 实际下载JPEG并解码通过：1280x850。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%E6%B4%9B%E7%BB%92%E7%89%9B%E5%9C%BA_2016_%E5%88%98%E7%A5%96%E8%B5%9B_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/yading/01.jpg",
+      "sha256": "2c0b092a591d37d7027150053d3dda479290b23a779795fc1c2352cad807f7b7",
+      "decoded_size": [
+        1280,
+        850
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "siguniang",
+      "file": "photos/final/siguniang.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%A7%91%E5%A8%98%E5%B1%B1%E5%8F%8C%E6%A1%A5%E6%B2%9F.jpg",
+      "artist": "Polyphys",
+      "license": "CC BY-SA 4.0",
+      "title": "File:四姑娘山双桥沟.jpg",
+      "desc": "Shuangqiao Valley in Mount Siguniang",
+      "note": "图片工具确认双桥沟高山针叶林、溪流及雪峰真实风光；为沟内片区图，不声称主峰。 双桥沟红杉林片区的高山河谷、雪溪和雪峰实景。 实际下载JPEG并解码通过：1280x960。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/%E5%9B%9B%E5%A7%91%E5%A8%98%E5%B1%B1%E5%8F%8C%E6%A1%A5%E6%B2%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/siguniang/01.jpg",
+      "sha256": "f91c547db72b82b3eabb2c267b68c5bf6eac768a32a780e80bbc32c76dbd55b5",
+      "decoded_size": [
+        1280,
+        960
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "gongga",
+      "file": "photos/final/gongga.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hailuogou_Glacier_Forest_Park,_Ganzi_Tibetan_Autonomous_Prefecture,_Sichuan,_China.jpg",
+      "artist": "Chatsven",
+      "license": "CC BY-SA 4.0",
+      "title": "File:Hailuogou Glacier Forest Park, Ganzi Tibetan Autonomous Prefecture, Sichuan, China.jpg",
+      "desc": "​‎⁨中国⁩四川⁨甘孜藏族自治州⁩⁨海螺沟冰川森林公园⁩",
+      "note": "图片工具确认从景区冰川观景体系远观雪山和冰瀑，绝不作为贡嘎山顶点登顶画面。 海螺沟冰川观景视角远观贡嘎雪峰；绝非贡嘎主峰登顶视角。 实际下载JPEG并解码通过：1280x960。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Hailuogou_Glacier_Forest_Park%2C_Ganzi_Tibetan_Autonomous_Prefecture%2C_Sichuan%2C_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/gongga/02.jpg",
+      "sha256": "eeaa69ef1cf64f072dc4c56484f3f522c6d59d5a0b7b467334ea0d243d6f9993",
+      "decoded_size": [
+        1280,
+        960
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "lugu",
+      "file": "photos/final/lugu.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B3%B8%E6%B2%BD%E6%B9%96%E8%B5%B0%E5%A9%9A%E6%A1%A5_02.jpg",
+      "artist": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "title": "File:泸沽湖走婚桥 02.jpg",
+      "desc": "​四川省凉山州盐源县泸沽湖走婚桥",
+      "note": "图片工具确认草海湿地与走婚桥长桥；已剔除同批全部喇嘛寺建筑错图；源页明确四川盐源。 四川盐源草海湿地与横跨长桥实景，非云南湖岸或喇嘛寺。 实际下载JPEG并解码通过：1280x853。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/%E6%B3%B8%E6%B2%BD%E6%B9%96%E8%B5%B0%E5%A9%9A%E6%A1%A5_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/lugu/01.jpg",
+      "sha256": "a912133b81f911ec5b2ad3022c9aabfb40d772415f651fc3826aa89ef474ec4d",
+      "decoded_size": [
+        1280,
+        853
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "dagu",
+      "file": "photos/final/dagu.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Heishui,_Aba,_Sichuan,_China_-_panoramio.jpg",
+      "artist": "Anders Johnson",
+      "license": "CC BY 3.0",
+      "title": "File:Heishui, Aba, Sichuan, China - panoramio.jpg",
+      "desc": "Heishui, Aba, Sichuan, China",
+      "note": "图片工具确认雪山和冰川高山地貌，源页为黑水县达古冰川区域；非人物纪念照。 达古冰川高山区的雪山与冰川地貌实景。 实际下载JPEG并解码通过：1280x853。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Heishui%2C_Aba%2C_Sichuan%2C_China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/dagu/07.jpg",
+      "sha256": "d02fb8fa445bd32c1f1e1488286e44924518aff0cab6ed179d6e9180e9c29d06",
+      "decoded_size": [
+        1280,
+        853
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "rergai",
+      "file": "photos/final/rergai.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%9B%B2%E9%BB%84%E6%B2%B3%E7%AC%AC%E4%B8%80%E6%B9%BE1.JPG",
+      "artist": "Zhangmoon618",
+      "license": "Public domain",
+      "title": "File:九曲黄河第一湾1.JPG",
+      "desc": "​九曲黄河第一湾，四川省诺尔盖县唐克镇索克藏寺",
+      "note": "图片工具确认草原黄河曲流、霞光实拍；非上山扶梯，也不声称黄河发源地。 黄河九曲第一湾草原曲流和开阔天空实景。 实际下载JPEG并解码通过：1280x960。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/%E4%B9%9D%E6%9B%B2%E9%BB%84%E6%B2%B3%E7%AC%AC%E4%B8%80%E6%B9%BE1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/rergai/01.jpg",
+      "sha256": "a5a38186d94ccb4a60121caf588edc325b395a03e71cb0620012171bfbcb9a0e",
+      "decoded_size": [
+        1280,
+        960
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "miyi",
+      "file": "photos/final/miyi.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%85%94%E8%80%B3%E5%B1%B1_-_Rabbit_Ears_Mountain_-_2012.10_-_panoramio.jpg",
+      "artist": "rheins",
+      "license": "CC BY 3.0",
+      "title": "File:兔耳山 - Rabbit Ears Mountain - 2012.10 - panoramio.jpg",
+      "desc": "兔耳山 - Rabbit Ears Mountain - 2012.10",
+      "note": "图片工具确认高原山脊上实际可见的兔耳双峰与风化岩柱，源页含G227沿线GPS；非山体登顶。 G227沿线远眺兔儿山兔耳双峰实景；非登山登顶。 实际下载JPEG并解码通过：1280x960。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/%E5%85%94%E8%80%B3%E5%B1%B1_-_Rabbit_Ears_Mountain_-_2012.10_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/miyi/01.jpg",
+      "sha256": "e11bc77688c4fec8de408b211e83bf5be9205e2d4eea3dafea0deb69d68a919d",
+      "decoded_size": [
+        1280,
+        960
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    },
+    {
+      "id": "eer",
+      "file": "photos/final/eer.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%AF%95%E6%A3%9A%E6%B2%9F.jpg",
+      "artist": "geoff leng",
+      "license": "CC BY-SA 2.0",
+      "title": "File:毕棚沟.jpg",
+      "desc": "Bipenggou located inside the jurisdiction of Putou Township in the Aba Tibetan and Qiang Autonomous Prefecture of Sichuan Province, and geographically situated at the core zone of the Miyaluo Nature Conservatory in a national-level human and nature biosphere. Bipenggou is one of China's premier red leaf-viewing scenic destinations.",
+      "note": "图片工具确认毕棚沟雪山、彩林、海子倒影实拍，源页明确理县毕棚沟。 毕棚沟开放游线的高山湖泊、彩林与雪峰实景。 实际下载JPEG并解码通过：1280x960。",
+      "checked": true,
+      "source_original_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/%E6%AF%95%E6%A3%9A%E6%B2%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded_candidate": "candidates/eer/01.jpg",
+      "sha256": "de13d92f9a88611117eed9664c25956291e5448dc2778d2fd1bed7b1d5fbf899",
+      "decoded_size": [
+        1280,
+        960
+      ],
+      "image_verification": "联系表逐站上传 matrix describe_images 内容分析，与Commons源页描述及地点要求交叉核验。"
+    }
+  ],
+  "method": "Wikimedia Commons实际文件下载。联系表图像工具逐站分析与源页交叉核验；checked只表示已进行内容核验，不额外担保授权。",
+  "license_note": "许可字段取自Commons源页API元数据；字段为空时必须视为“授权情况未确认”。"
+}

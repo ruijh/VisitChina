@@ -1,0 +1,45 @@
+import puppeteer from "puppeteer-core";
+import fs from "node:fs/promises";
+import path from "node:path";
+import {fileURLToPath,pathToFileURL} from "node:url";
+import sharp from "sharp";
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
+const key="__"+path.basename(root).replace("-guide","")+"Map";
+const url=pathToFileURL(path.join(root,"dist",path.basename(root).replace("-guide","")+"-3d-travel-map.html")).href;
+const report={date:new Date().toISOString(),checks:{},issues:[],errors:[]};
+const fail=s=>{report.issues.push(s);console.error(s);};
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const wait=(p,fn,arg=null,timeout=90000)=>p.waitForFunction(fn,{timeout,polling:200},arg);
+const save=async()=>{await fs.writeFile(path.join(root,"verify","tail-next.json"),JSON.stringify(report,null,2));await fs.rename(path.join(root,"verify","tail-next.json"),path.join(root,"verify","verification-tail.json"));};
+const browser=await puppeteer.launch({executablePath:"C:/Program Files/Google/Chrome/Application/chrome.exe",headless:true,timeout:90000,args:["--no-sandbox","--use-angle=swiftshader","--enable-unsafe-swiftshader","--enable-webgl","--ignore-gpu-blocklist"]});
+try{
+ const p=await browser.newPage();await p.setViewport({width:1080,height:760});
+ await p.emulateMediaFeatures([{name:"prefers-reduced-motion",value:"reduce"}]);
+ p.on("pageerror",e=>report.errors.push(e.message));p.on("console",m=>{if(m.type()==="error")report.errors.push(m.text());});
+ await p.setRequestInterception(true);p.on("request",r=>{if(/^https?:/.test(r.url())){report.issues.push("网络请求："+r.url());r.abort();}else r.continue();});
+ await p.goto(url,{waitUntil:"domcontentloaded",timeout:120000});
+ await wait(p,k=>window[k]!==undefined && window[k].ready===true,key);
+ await p.click("#panel [data-tab=list]");await p.click("#view-list .item[data-id=hunan_museum]");
+ await wait(p,k=>window[k].pin("hunan_museum")?.glow>.995,key);
+ report.initial=await p.evaluate(k=>{const a=window[k].pin("hunan_museum"),b=window[k].pin("jinggang"),c=window[k].pin("yuelu");return{state:window[k].state(),a,b,c,allStops:window[k].stops}},key);
+ await p.evaluate(k=>{window[k].setAnim(false);window[k].setCamera({target:{x:0,y:0.6,z:2},dist:120,theta:-0.3,phi:0.9});},key);
+ await wait(p,k=>window[k].state().settled,key);await sleep(1000);
+ const a=await sharp(await p.screenshot()).raw().toBuffer({resolveWithObject:true});
+ await sleep(800);
+ const b=await sharp(await p.screenshot()).raw().toBuffer({resolveWithObject:true});
+ let changed=0,bounds=[Infinity,Infinity,-Infinity,-Infinity];
+ for(let i=0;i<a.data.length;i+=a.info.channels){if(Math.abs(a.data[i]-b.data[i])+Math.abs(a.data[i+1]-b.data[i+1])+Math.abs(a.data[i+2]-b.data[i+2])>30){changed++;let x=(i/a.info.channels)%a.info.width,y=Math.floor(i/a.info.channels/a.info.width);bounds=[Math.min(x,bounds[0]),Math.min(y,bounds[1]),Math.max(x,bounds[2]),Math.max(y,bounds[3])];}}
+ report.checks.stillPixels=changed;report.checks.bounds=bounds;if(changed)fail("冻结像素仍变化"+changed);
+ await p.click("#btn-close");await wait(p,k=>!window[k].state().panelOpen,key);await sleep(800);
+ await p.mouse.move(800,659);
+ const screens=await p.evaluate(k=>Object.fromEntries(window[k].stops.map(s=>[s.id,window[k].pin(s.id)])),key);
+ report.beforeClick=screens;
+ const id=path.basename(root).startsWith("hunan")?"hunan_museum":"west_lake";
+ const s=screens[id];await p.mouse.click((s.screen.x+s.baseScreen.x)/2,(s.screen.y+s.baseScreen.y)/2);
+ await sleep(800);
+ report.afterClick=await p.evaluate(k=>window[k].state(),key);
+ if(report.afterClick.activeId !== id)fail("点击可见针柱误选"+id+" -> "+report.afterClick.activeId);
+ report.pass=report.issues.length===0;
+}catch(e){report.errors.push(e.stack||e.message);report.pass=false;}finally{await save();await browser.close();}
+console.log(JSON.stringify(report));
+process.exitCode=report.pass?0:1;

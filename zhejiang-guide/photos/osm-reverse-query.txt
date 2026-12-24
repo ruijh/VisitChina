@@ -1,0 +1,1 @@
+[out:json][timeout:50];(nwr(around:2000,29.8897,119.5652)[~"^(name|name:en)$"~"瑶琳|Yaolin",i];nwr(around:2500,29.5466,118.8025)[~"^(name|name:en)$"~"梅峰|Meifeng",i];nwr(around:4000,28.1053,119.5528)[~"^(name|name:en)$"~"梯田|云环|Terrace",i];);out center tags 50;

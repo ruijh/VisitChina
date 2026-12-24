@@ -1,0 +1,9 @@
+{
+  "queries": [
+    {
+      "query": "恩施大峡谷 一炷香 绝壁栈道 Commons Wikimedia",
+      "prompt": "恩施大峡谷一炷香、绝壁栈道或七星寨代表实景，优先Wikimedia清晰横图，可核验文件页与开放许可；排除国外山峰或大峡谷其他地区。",
+      "task_name": "enshi_clear"
+    }
+  ]
+}

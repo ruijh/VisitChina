@@ -1,0 +1,26 @@
+{
+  "when": "2026-12-21T19:01:05.573Z",
+  "zoom": 10,
+  "bbox": {
+    "lng0": 117.8,
+    "lng1": 124,
+    "lat0": 26.8,
+    "lat1": 31.8
+  },
+  "x0": 846,
+  "x1": 865,
+  "y0": 415,
+  "y1": 433,
+  "tileCount": 380,
+  "totalBytes": 16075111,
+  "url": "https://tiles.openfreemap.org/planet/20261214_190122_pt/{z}/{x}/{y}.pbf",
+  "attribution": "<a href=\"https://openfreemap.org\" target=\"_blank\">OpenFreeMap</a> <a href=\"https://www.openmaptiles.org/\" target=\"_blank\">&copy; OpenMapTiles</a> Data from <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\">OpenStreetMap</a>",
+  "featureCounts": {
+    "water": 7777,
+    "waterway": 1827,
+    "water_name": 896,
+    "place": 62673,
+    "mountain_peak": 6699,
+    "park": 732
+  }
+}

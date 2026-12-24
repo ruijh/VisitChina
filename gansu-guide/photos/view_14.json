@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "bingling",
+    "name": "炳灵寺石窟",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\bingling\\Bingling_Temple_02.jpg",
+    "source_title": "File:Bingling Temple 02.jpg",
+    "source_desc": "Statue of the Buddha Maitreya at Bingling Temple, Gansu, China",
+    "page": "https://commons.wikimedia.org/wiki/File:Bingling_Temple_02.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\bingling\\\\Bingling_Temple_02.jpg\",\n  \"filename\": \"Bingling_Temple_02.jpg\",\n  \"bytes\": 1136098,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/1b563169-4ba4-4eaf-9e48-18cf73dcae48.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:41240) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"### 实景照片内容描述\\n\\n1. **可见主体**：\\n   * 画面中心为主体巨大的依山雕凿石胎泥塑/石刻摩崖坐佛（造像呈善跏趺坐姿，双足下垂，双手置于双膝或腹前，身着通肩或垂领袈裟，面容端庄饱满，顶现肉髻与螺发）。\\n   * 佛像雕凿于内凹的高大崖壁龛面内，岩体呈层状沉积砂岩/砾岩风貌，表面带有风化痕迹及纵横裂隙。\\n   * 大佛右下方（画面右下侧）附有一处较小的独立洞窟/造像龛，内可见一尊较小的结跏趺坐佛像，龛前装有防护围栏。\\n\\n2. **建筑与地形特征**：\\n   * **岩壁结构**：佛像四周红褐色/浅黄色垂直崖壁上分布着大量人工凿出的方形、矩形梁孔（历史上用于搭建遮蔽木结构阁楼或工程脚手架留下的榫孔）。\\n   * **栈道系统**：画面左侧与上方依悬崖搭建有多层木质/金属结构的悬空栈道、防护围栏与登临楼梯，上部崖檐下方亦装有横向通行的廊道。\\n   * **基底与植被**：大佛双足下方筑有砖石或土石砌筑的台基护坡，底部有少量低矮灌木与杂草生长。\\n\\n3. **文字标识**：\\n   * 画面内无清晰可辨识的文字题刻、铭文或景点标牌。\\n\\n---\\n\\n### 与地点（炳灵寺石窟）相符的证据评估\\n\\n1. **图像直接支持的证据（吻合特征）**：\\n   * **造像体量与风格**：崖壁上开凿的高逾二十余米的善跏趺坐佛（通常对应炳灵寺石窟第171窟唐代弥勒大佛），其形制、衣纹特征及高浮雕手法与甘肃永靖炳灵寺大佛完全一致。\\n   * **地貌环境**：呈典型红砂岩/丹霞式峡谷崖壁特征，且崖壁上保留密集的历史木构梁孔，与炳灵寺下寺大佛周边崖面特征相符。\\n   * **附属遗迹**：大佛足部右侧地面的附属小型洞窟龛位布局与炳灵寺现存遗迹格局吻合。\\n\\n2. **需依赖文件页语境/外部元数据的信息**：\\n   * 照片本身不包含“炳灵寺”、“甘肃省”或“第171窟弥勒佛”等文字标识；确认其确切地名归属、省份地理位置、洞窟编号以及明确的造像尊名（弥勒佛），需结合文件标题（`File:Bingling Temple 02.jpg`）及页面元数据记载。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:53328) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

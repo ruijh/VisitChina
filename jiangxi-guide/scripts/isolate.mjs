@@ -1,0 +1,2 @@
+import fs from 'node:fs';process.chdir('E:/3D地图/jiangxi-guide');
+for(const file of ['scripts/build.mjs','scripts/verify.mjs']){let s=fs.readFileSync(file,'utf8').replaceAll("'anhui-map'","'jiangxi-guide'").replaceAll('anhui-3d-travel-map','jiangxi-3d-travel-map').replaceAll('__anhuiMap','__jiangxiMap').replaceAll('__ANHUI_DATA__','__JIANGXI_DATA__').replaceAll('站点数量应为 31','站点数量应为 20');fs.writeFileSync(file,s)}

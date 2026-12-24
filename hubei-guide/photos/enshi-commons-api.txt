@@ -1,0 +1,1 @@
+https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&titles=File%3A%E6%81%A9%E6%96%BD%E5%A4%A7%E5%B3%A1%E8%B0%B73_-_panoramio.jpg&iiprop=url%7Cextmetadata&redirects=1

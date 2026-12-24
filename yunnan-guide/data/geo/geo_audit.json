@@ -1,0 +1,316 @@
+{
+ "generatedAt": "2026-12-24T10:58:11+0800",
+ "pass": true,
+ "checks": {
+  "boundary": {
+   "rawBytesAndShaPreserved": true,
+   "provinceValid": true,
+   "provinceAreaKm2": 381763.6,
+   "prefectureCount": 16,
+   "prefecturesAllValid": true,
+   "areaChecks": {
+    "provinceAreaKm2": 381763.6,
+    "sumOfPrefectureAreasKm2": 382122.2,
+    "prefecturesUnionAreaKm2": 381763.6,
+    "sumVsProvincePct": 0.0939,
+    "unionVsProvincePct": 0.0,
+    "unionProvinceSymmetricDiffKm2": 0.0,
+    "officialReferenceAreaKm2": 394100,
+    "provinceWithinReasonableRange": true,
+    "prefectureCount": 16,
+    "prefectureCountExpected": 16,
+    "allValid": true
+   },
+   "unionSymmetricDiffKm2": 0.0,
+   "ok": true
+  },
+  "dem": {
+   "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png",
+   "encoding": "R*256 + G + B/256 - 32768",
+   "tileCount": 196,
+   "expectedCount": 196,
+   "errors": 0,
+   "badTiles": [],
+   "badTileCount": 0,
+   "allSizes256": true,
+   "shaMismatch": 0,
+   "elevationMinM": -2844.0,
+   "elevationMaxM": 6621.0,
+   "meanM": 1642.34,
+   "coveredProvinceBounds": true,
+   "provinceBounds": [
+    97.52839,
+    21.14435,
+    106.18892,
+    29.22613
+   ],
+   "demCoverageBounds": [
+    97.03125,
+    20.63278,
+    106.875,
+    29.53523
+   ],
+   "pointElevations": {
+    "shangriLa": {
+     "lon": 99.7,
+     "lat": 27.82,
+     "z": 9,
+     "x": 397,
+     "y": 214,
+     "px": 203,
+     "py": 199,
+     "elevationM": 3294.0
+    },
+    "lijiang": {
+     "lon": 100.234,
+     "lat": 26.872,
+     "z": 9,
+     "x": 398,
+     "y": 216,
+     "px": 142,
+     "py": 76,
+     "elevationM": 2400.0
+    },
+    "dali": {
+     "lon": 100.16,
+     "lat": 25.69,
+     "z": 9,
+     "x": 398,
+     "y": 218,
+     "px": 115,
+     "py": 44,
+     "elevationM": 2041.0
+    },
+    "kunming": {
+     "lon": 102.71693,
+     "lat": 25.03996,
+     "z": 9,
+     "x": 402,
+     "y": 219,
+     "px": 22,
+     "py": 50,
+     "elevationM": 1894.0
+    },
+    "jinghong": {
+     "lon": 100.797,
+     "lat": 22.01,
+     "z": 9,
+     "x": 399,
+     "y": 223,
+     "px": 91,
+     "py": 229,
+     "elevationM": 556.0
+    }
+   },
+   "pointElevationRangesOk": true,
+   "ok": true
+  },
+  "osm": {
+   "release": "20261220_080001_pt",
+   "template": "https://tiles.openfreemap.org/planet/20261220_080001_pt/{z}/{x}/{y}.pbf",
+   "zoom": 10,
+   "tileCount": 702,
+   "layers": {
+    "place": {
+     "featureCount": 6897,
+     "bytes": 1306673,
+     "geomTypes": {
+      "Point": 6897
+     },
+     "namedFeatures": 6897,
+     "invalidFeatures": 0,
+     "vertices": 6897,
+     "maxDistanceOutsideProvinceDeg": 0.0,
+     "verticesOutsideTolerance": 0,
+     "toleranceDeg": 0.0002,
+     "ok": true
+    },
+    "water": {
+     "featureCount": 2264,
+     "bytes": 2276547,
+     "geomTypes": {
+      "MultiPolygon": 133,
+      "Polygon": 2131
+     },
+     "namedFeatures": 0,
+     "invalidFeatures": 0,
+     "vertices": 98168,
+     "maxDistanceOutsideProvinceDeg": 7.1e-06,
+     "verticesOutsideTolerance": 0,
+     "toleranceDeg": 0.0002,
+     "ok": true
+    },
+    "waterway": {
+     "featureCount": 1060,
+     "bytes": 1312528,
+     "geomTypes": {
+      "MultiLineString": 239,
+      "LineString": 821
+     },
+     "namedFeatures": 1060,
+     "invalidFeatures": 0,
+     "vertices": 55196,
+     "maxDistanceOutsideProvinceDeg": 6.6e-06,
+     "verticesOutsideTolerance": 0,
+     "toleranceDeg": 0.0002,
+     "ok": true
+    },
+    "water_name": {
+     "featureCount": 13,
+     "bytes": 38469,
+     "geomTypes": {
+      "LineString": 1,
+      "MultiLineString": 12
+     },
+     "namedFeatures": 13,
+     "invalidFeatures": 0,
+     "vertices": 1738,
+     "maxDistanceOutsideProvinceDeg": 5.3e-06,
+     "verticesOutsideTolerance": 0,
+     "toleranceDeg": 0.0002,
+     "ok": true
+    },
+    "mountain_peak": {
+     "featureCount": 1406,
+     "bytes": 213149,
+     "geomTypes": {
+      "Point": 1406
+     },
+     "namedFeatures": 1406,
+     "invalidFeatures": 0,
+     "vertices": 1406,
+     "maxDistanceOutsideProvinceDeg": 0.0,
+     "verticesOutsideTolerance": 0,
+     "toleranceDeg": 0.0002,
+     "ok": true
+    },
+    "park": {
+     "featureCount": 99,
+     "bytes": 121820,
+     "geomTypes": {
+      "Polygon": 76,
+      "MultiPolygon": 23
+     },
+     "namedFeatures": 99,
+     "invalidFeatures": 0,
+     "vertices": 5147,
+     "maxDistanceOutsideProvinceDeg": 6.2e-06,
+     "verticesOutsideTolerance": 0,
+     "toleranceDeg": 0.0002,
+     "ok": true
+    }
+   },
+   "rawTilePresence": {
+    "boundary": 667,
+    "landcover": 626,
+    "landuse": 691,
+    "mountain_peak": 532,
+    "place": 702,
+    "water": 662,
+    "waterway": 681,
+    "transportation": 679,
+    "transportation_name": 611,
+    "water_name": 369,
+    "aerodrome_label": 109,
+    "aeroway": 70,
+    "park": 313
+   },
+   "coordinateValidation": [
+    {
+     "expectedName": "昆明市",
+     "referenceWgs84": [
+      102.71693,
+      25.03996
+     ],
+     "matchedName": "昆明市",
+     "matchedWgs84": [
+      102.71693,
+      25.03996
+     ],
+     "deltaDeg": 0.0,
+     "approxKm": 0.0,
+     "exactNameMatch": true
+    },
+    {
+     "expectedName": "大理市",
+     "referenceWgs84": [
+      100.23,
+      25.6
+     ],
+     "matchedName": "大理市",
+     "matchedWgs84": [
+      100.2469,
+      25.59695
+     ],
+     "deltaDeg": 0.0199,
+     "approxKm": 1.8,
+     "exactNameMatch": true
+    },
+    {
+     "expectedName": "丽江市",
+     "referenceWgs84": [
+      100.23,
+      26.87
+     ],
+     "matchedName": "丽江市",
+     "matchedWgs84": [
+      100.22501,
+      26.85961
+     ],
+     "deltaDeg": 0.0154,
+     "approxKm": 1.38,
+     "exactNameMatch": true
+    },
+    {
+     "expectedName": "景洪市",
+     "referenceWgs84": [
+      100.79,
+      22.01
+     ],
+     "matchedName": "景洪市 ᦵᦋᧂ ᦣᦳᧂᧈ ᦉᦹᧈ",
+     "matchedWgs84": [
+      100.79836,
+      22.01476
+     ],
+     "deltaDeg": 0.0131,
+     "approxKm": 1.18,
+     "exactNameMatch": true
+    },
+    {
+     "expectedName": "香格里拉市",
+     "referenceWgs84": [
+      99.7,
+      27.82
+     ],
+     "matchedName": "香格里拉市 སེམས་ཀྱི་ཉི་ཟླ།",
+     "matchedWgs84": [
+      99.70402,
+      27.83634
+     ],
+     "deltaDeg": 0.0204,
+     "approxKm": 1.83,
+     "exactNameMatch": true
+    },
+    {
+     "expectedName": "腾冲市",
+     "referenceWgs84": [
+      98.49,
+      25.02
+     ],
+     "matchedName": "腾冲市",
+     "matchedWgs84": [
+      98.49372,
+      25.02837
+     ],
+     "deltaDeg": 0.0121,
+     "approxKm": 1.09,
+     "exactNameMatch": true
+    }
+   ],
+   "knownCitiesOk": true,
+   "allLayersOk": true,
+   "ok": true
+  }
+ },
+ "issues": []
+}

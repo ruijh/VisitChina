@@ -1,0 +1,1067 @@
+[
+  {
+    "z": 9,
+    "x": 419,
+    "y": 191,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/419/191.png",
+    "file": "data/dem/9/419/191.png",
+    "bytes": 62701,
+    "sha256": "e6f2924fd17dc11d1c25b06cc7a2cc8a48f145205bda673b5839d2e5e5b0826e",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      1362,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 419,
+    "y": 192,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/419/192.png",
+    "file": "data/dem/9/419/192.png",
+    "bytes": 74028,
+    "sha256": "9e5678f7d7e453b18f10227d3844ac6b703dda2f23c1a34f67a6fa9cba772095",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      543,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 419,
+    "y": 193,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/419/193.png",
+    "file": "data/dem/9/419/193.png",
+    "bytes": 77847,
+    "sha256": "d7f3dd1cc1e43974db7a1a57f777073b9025aa30200b55a6f246be9f6d8164fc",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      537,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 419,
+    "y": 194,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/419/194.png",
+    "file": "data/dem/9/419/194.png",
+    "bytes": 88988,
+    "sha256": "dd58dc8ef564d1f06986f155c87acda07d4815bab53765e704f2df0bbd0a72a8",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      149,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 419,
+    "y": 195,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/419/195.png",
+    "file": "data/dem/9/419/195.png",
+    "bytes": 83682,
+    "sha256": "51594b30ba5b107810b233c9ec41d22d97eb303d8bd6e91ddcc293d72abf3e50",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      35,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 420,
+    "y": 191,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/420/191.png",
+    "file": "data/dem/9/420/191.png",
+    "bytes": 81022,
+    "sha256": "a45768217f3c4296f36c024a23b94b0c832bbb2d4d95de7f9e8d0ee57b072791",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      1109,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 420,
+    "y": 192,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/420/192.png",
+    "file": "data/dem/9/420/192.png",
+    "bytes": 84885,
+    "sha256": "efb084134e7f9fce885a94fd443434dcb6243b21281b85b657052c5d08010ce2",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      498,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 420,
+    "y": 193,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/420/193.png",
+    "file": "data/dem/9/420/193.png",
+    "bytes": 81381,
+    "sha256": "051f952d8a92dba7f89fb25c50e43dcfc67f7e5c404aeca836d252cf45643bfb",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      503,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 420,
+    "y": 194,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/420/194.png",
+    "file": "data/dem/9/420/194.png",
+    "bytes": 81926,
+    "sha256": "a2bed8b790348375e1cb9ff67ae39254c45e5f66102e17a223ae6ecc5c1c2872",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      30,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 420,
+    "y": 195,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/420/195.png",
+    "file": "data/dem/9/420/195.png",
+    "bytes": 41793,
+    "sha256": "5ddc32338a1cb6d9a4e1d4e0a2a3c690238bce3424b54e0053282c3a8e6fbf7e",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      11,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 421,
+    "y": 191,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/421/191.png",
+    "file": "data/dem/9/421/191.png",
+    "bytes": 88801,
+    "sha256": "771ab393f8bb47e151ae9248caa4960ade2a7e1e4be8f60eb2a1841575b35bcb",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      714,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 421,
+    "y": 192,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/421/192.png",
+    "file": "data/dem/9/421/192.png",
+    "bytes": 87959,
+    "sha256": "d6fdcc6c4fafd9d5ba002cf2cbcdcd5a4ba64cbd1c59b4111164e20430d78564",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      99,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 421,
+    "y": 193,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/421/193.png",
+    "file": "data/dem/9/421/193.png",
+    "bytes": 63175,
+    "sha256": "10a5952e73a998707babfc8acd1a9af222712b3c2ffd7c1924216cc7f80dff4e",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      29,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 421,
+    "y": 194,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/421/194.png",
+    "file": "data/dem/9/421/194.png",
+    "bytes": 39284,
+    "sha256": "f9e3f18bbb2fd20d82dbadf34da2b351338e6d2238ad2f73a37e7e9a35757e72",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      15,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 421,
+    "y": 195,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/421/195.png",
+    "file": "data/dem/9/421/195.png",
+    "bytes": 32338,
+    "sha256": "76017c14c17e7ff5d896ed46e669c5c7f61fcfb886682b6203ad867ae285f6e8",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      5,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 422,
+    "y": 191,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/422/191.png",
+    "file": "data/dem/9/422/191.png",
+    "bytes": 83668,
+    "sha256": "5f572aeadc8114c92f5c94b3bb96ef9e05cdfa2fbc7aa3826956c189a4bd89e7",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      478,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 422,
+    "y": 192,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/422/192.png",
+    "file": "data/dem/9/422/192.png",
+    "bytes": 84311,
+    "sha256": "d58bb23629cb52b639de6160547bc883a2b9a96af009ac49f731efc1769e4062",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      95,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 422,
+    "y": 193,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/422/193.png",
+    "file": "data/dem/9/422/193.png",
+    "bytes": 65512,
+    "sha256": "6312b77abf716ce4a1234fa598b76d7324186852f391b8601541a34106c3bb68",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      10,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 422,
+    "y": 194,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/422/194.png",
+    "file": "data/dem/9/422/194.png",
+    "bytes": 34931,
+    "sha256": "bca121746c6ac45ec9dd596be6ddbd20f34a8bba896fd6dcd6e64ef3470a420b",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      3,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 422,
+    "y": 195,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/422/195.png",
+    "file": "data/dem/9/422/195.png",
+    "bytes": 33278,
+    "sha256": "064e07ccc8d5253bccbae8d30c9c603b3dcc8e39021766c6d73aa4f04073d7d8",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      2,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 423,
+    "y": 191,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/423/191.png",
+    "file": "data/dem/9/423/191.png",
+    "bytes": 83246,
+    "sha256": "86092f59571bb0489774387cbf92ad0156a2136e75696b7faa6b2f83d8e9e972",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      473,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 423,
+    "y": 192,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/423/192.png",
+    "file": "data/dem/9/423/192.png",
+    "bytes": 88528,
+    "sha256": "c8e345f22c202b537d094701ec1519888a526f6ecbd5dc842b3a696ae5d53e43",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      485,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 423,
+    "y": 193,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/423/193.png",
+    "file": "data/dem/9/423/193.png",
+    "bytes": 73337,
+    "sha256": "afef22a80e4afee32c43b764b56e693be4203c0513319875e76025fc295c57f6",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      9,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 423,
+    "y": 194,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/423/194.png",
+    "file": "data/dem/9/423/194.png",
+    "bytes": 31679,
+    "sha256": "f65a660e340960841526a71f680d1e9c1271532c03690ea614e5d3190be2eaf0",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      3,
+      0
+    ]
+  },
+  {
+    "z": 9,
+    "x": 423,
+    "y": 195,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/423/195.png",
+    "file": "data/dem/9/423/195.png",
+    "bytes": 60977,
+    "sha256": "f9fc0516ef43d097d659c42fa0c592357772f91c50e62f00796c246ffef2a327",
+    "decoded_size": [
+      256,
+      256
+    ],
+    "elevation_range": [
+      -17,
+      0
+    ]
+  },
+  {
+    "z": 10,
+    "x": 839,
+    "y": 383,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/839/383.pbf",
+    "file": "data/geo/raw/ofm/10/839/383.pbf",
+    "bytes": 40977,
+    "sha256": "91f2d480e16b248ab8b7842f54d505552e2b4fa52aa7c62c122067390f52152b",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 839,
+    "y": 384,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/839/384.pbf",
+    "file": "data/geo/raw/ofm/10/839/384.pbf",
+    "bytes": 49629,
+    "sha256": "5e0a5892dad3498d714e5b8f61948e540596f016ab3aa3523481682773d05076",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 839,
+    "y": 385,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/839/385.pbf",
+    "file": "data/geo/raw/ofm/10/839/385.pbf",
+    "bytes": 56247,
+    "sha256": "0ee459ee5583d357fd18b1b30a0027a04a5d01daeaf48c9f4c1ad1a704fe6606",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 839,
+    "y": 386,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/839/386.pbf",
+    "file": "data/geo/raw/ofm/10/839/386.pbf",
+    "bytes": 45056,
+    "sha256": "14a7963bb3215315987102ac775de4a6ea0f7f81432c97d133a740b83c104c5a",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 839,
+    "y": 387,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/839/387.pbf",
+    "file": "data/geo/raw/ofm/10/839/387.pbf",
+    "bytes": 43319,
+    "sha256": "066bc6ed65ff9649f01d36b92f9bc9f44eca77960084f01cccebd432635c0c00",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 839,
+    "y": 388,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/839/388.pbf",
+    "file": "data/geo/raw/ofm/10/839/388.pbf",
+    "bytes": 42847,
+    "sha256": "e013df74e76525b305efb794ec8f37f20cb16f9a2cef777fdc04c1a975f18230",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 839,
+    "y": 389,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/839/389.pbf",
+    "file": "data/geo/raw/ofm/10/839/389.pbf",
+    "bytes": 45801,
+    "sha256": "03d899d1bec63536513c1fb532226442efc5973445adb88f8ec17abcc9ffd1be",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 839,
+    "y": 390,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/839/390.pbf",
+    "file": "data/geo/raw/ofm/10/839/390.pbf",
+    "bytes": 52719,
+    "sha256": "c8ff48972226b90ee1cd7a9d3235df915b90b3fa44aacb390105f12241af57ee",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 840,
+    "y": 383,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/840/383.pbf",
+    "file": "data/geo/raw/ofm/10/840/383.pbf",
+    "bytes": 46702,
+    "sha256": "7de6ce74f79d14d8184b105363b1bedf237ef11f44cfcc6c9c1eb04f75bc6630",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 840,
+    "y": 384,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/840/384.pbf",
+    "file": "data/geo/raw/ofm/10/840/384.pbf",
+    "bytes": 48639,
+    "sha256": "62f0274fc7a898afa4bbc81f487f5da93f4a0c339a6ebd6aef888d64660cd434",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 840,
+    "y": 385,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/840/385.pbf",
+    "file": "data/geo/raw/ofm/10/840/385.pbf",
+    "bytes": 47808,
+    "sha256": "f09d9ec970c20db37a2cd7df01bd77c085c4476a2a88af43d15c11830b8f66f7",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 840,
+    "y": 386,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/840/386.pbf",
+    "file": "data/geo/raw/ofm/10/840/386.pbf",
+    "bytes": 55837,
+    "sha256": "e040714f00b700364c556eb00b7375f96917230b5b6fa99a87960c10b8087a71",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 840,
+    "y": 387,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/840/387.pbf",
+    "file": "data/geo/raw/ofm/10/840/387.pbf",
+    "bytes": 59235,
+    "sha256": "e77c22d13ba15d5bce11ec480f766c150ab9d513344d4dffd20ae6214c6c343a",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 840,
+    "y": 388,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/840/388.pbf",
+    "file": "data/geo/raw/ofm/10/840/388.pbf",
+    "bytes": 60386,
+    "sha256": "934a2cede3b1acbdd70f771a50d5b3cfa878172818643b6fdcaba38c457e34ae",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 840,
+    "y": 389,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/840/389.pbf",
+    "file": "data/geo/raw/ofm/10/840/389.pbf",
+    "bytes": 51238,
+    "sha256": "88b0c9b5c40bbdc8e577ee238aef9767a6fab197611dcfc570e47d0af399beea",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 840,
+    "y": 390,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/840/390.pbf",
+    "file": "data/geo/raw/ofm/10/840/390.pbf",
+    "bytes": 52992,
+    "sha256": "50e4bd8b02974026123a06219224d06c68ddc0cb64d67eb4d30d0005e8ae0609",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 841,
+    "y": 383,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/841/383.pbf",
+    "file": "data/geo/raw/ofm/10/841/383.pbf",
+    "bytes": 37958,
+    "sha256": "1e4662b8ef44d116745469874c9a41a9cf068c432e01eb8f3882302aca428587",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 841,
+    "y": 384,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/841/384.pbf",
+    "file": "data/geo/raw/ofm/10/841/384.pbf",
+    "bytes": 49797,
+    "sha256": "e3427040b78923fe30853702201fc8fc34e0d521cfa89aa2c66dcb76c882a593",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 841,
+    "y": 385,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/841/385.pbf",
+    "file": "data/geo/raw/ofm/10/841/385.pbf",
+    "bytes": 58519,
+    "sha256": "2a3e26aa073a2cd3fca9689fa119dd8c664a0043dfa3561e15011202781a8a2a",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 841,
+    "y": 386,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/841/386.pbf",
+    "file": "data/geo/raw/ofm/10/841/386.pbf",
+    "bytes": 74457,
+    "sha256": "a237c207093ebaacdf95207d909475d884ab4cb70737fafedc94652ce1ad8dda",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 841,
+    "y": 387,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/841/387.pbf",
+    "file": "data/geo/raw/ofm/10/841/387.pbf",
+    "bytes": 73002,
+    "sha256": "c69c038e3a36b7ce137a6d4d630122680b47c26093ee5ccd23efff7b13915c6b",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 841,
+    "y": 388,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/841/388.pbf",
+    "file": "data/geo/raw/ofm/10/841/388.pbf",
+    "bytes": 80021,
+    "sha256": "4c47c4321694172b4e8bb5ea8bddc6335ab61822cbfa5c071bb0e46da26d38f4",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 841,
+    "y": 389,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/841/389.pbf",
+    "file": "data/geo/raw/ofm/10/841/389.pbf",
+    "bytes": 82042,
+    "sha256": "743023fd1c8b57f22fd9d1eb59ec9a01afe01af1b4b98d0a500ed77da5b73346",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 841,
+    "y": 390,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/841/390.pbf",
+    "file": "data/geo/raw/ofm/10/841/390.pbf",
+    "bytes": 64268,
+    "sha256": "fccdb659b1183851bbb74985527387138917a3ac185a8583e35129b3ce73b73d",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 842,
+    "y": 383,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/842/383.pbf",
+    "file": "data/geo/raw/ofm/10/842/383.pbf",
+    "bytes": 38970,
+    "sha256": "61ec03ace10aa4d00631d31e92ff050f629090ba3d7d7d929dc1edb0f4203af3",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 842,
+    "y": 384,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/842/384.pbf",
+    "file": "data/geo/raw/ofm/10/842/384.pbf",
+    "bytes": 49852,
+    "sha256": "5566cfd9637e2418746df21b9d13e24b1772e80bd1eab753e79acc2b4f1ee38d",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 842,
+    "y": 385,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/842/385.pbf",
+    "file": "data/geo/raw/ofm/10/842/385.pbf",
+    "bytes": 68614,
+    "sha256": "73fd8b1ad9d5cc4d7716843e0c71158146ba92463a0907f8834a4cd443337c81",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 842,
+    "y": 386,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/842/386.pbf",
+    "file": "data/geo/raw/ofm/10/842/386.pbf",
+    "bytes": 94835,
+    "sha256": "dade4560eab998bfde15baa2c04f10222317ba19332bfd9bac641cef559ceafc",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 842,
+    "y": 387,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/842/387.pbf",
+    "file": "data/geo/raw/ofm/10/842/387.pbf",
+    "bytes": 150316,
+    "sha256": "2473e36960ca48386200722ea53b0fee67347016624f6d93b7bc35374e72b269",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 842,
+    "y": 388,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/842/388.pbf",
+    "file": "data/geo/raw/ofm/10/842/388.pbf",
+    "bytes": 160979,
+    "sha256": "01d4e9fce04302691de7dc0ebed80eb13cfa52ed937969554097b41aba63fe93",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 842,
+    "y": 389,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/842/389.pbf",
+    "file": "data/geo/raw/ofm/10/842/389.pbf",
+    "bytes": 95844,
+    "sha256": "336abef741476aeb09e1dcb28e460433e1c968133fd7454135f2ae9a6ebc6a06",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 842,
+    "y": 390,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/842/390.pbf",
+    "file": "data/geo/raw/ofm/10/842/390.pbf",
+    "bytes": 61998,
+    "sha256": "51e220835782366870760179471e4b408b03c405b52ac25e1a533c248866b7fe",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 843,
+    "y": 383,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/843/383.pbf",
+    "file": "data/geo/raw/ofm/10/843/383.pbf",
+    "bytes": 32470,
+    "sha256": "1762ce6471d674af62892f28f0652dd5e576d7494d053562221b20d8adb5e22f",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 843,
+    "y": 384,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/843/384.pbf",
+    "file": "data/geo/raw/ofm/10/843/384.pbf",
+    "bytes": 41059,
+    "sha256": "15546486d5c1b6e00fe284487c7a8d9f1322a7f1ae2265fc571b673bf1292c9f",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 843,
+    "y": 385,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/843/385.pbf",
+    "file": "data/geo/raw/ofm/10/843/385.pbf",
+    "bytes": 66791,
+    "sha256": "10ec88b158e49b62aaccbbb8c754d8011f375bbf384ecc23b90a576dd295dfb3",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 843,
+    "y": 386,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/843/386.pbf",
+    "file": "data/geo/raw/ofm/10/843/386.pbf",
+    "bytes": 90388,
+    "sha256": "227ebdee1f3e3e17d6472831b16679ddde3630f2ecf31c5078f2cd12825e73aa",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 843,
+    "y": 387,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/843/387.pbf",
+    "file": "data/geo/raw/ofm/10/843/387.pbf",
+    "bytes": 152682,
+    "sha256": "08fb4870852ae9b124f3074063e8a56ba8721b79f45c7a20b908ef65cb42f869",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 843,
+    "y": 388,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/843/388.pbf",
+    "file": "data/geo/raw/ofm/10/843/388.pbf",
+    "bytes": 139308,
+    "sha256": "fbcf39cefbd8e578b3844df0fdb45cffe636a8a17b8e0a0fea2f5f220cd6e2bd",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 843,
+    "y": 389,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/843/389.pbf",
+    "file": "data/geo/raw/ofm/10/843/389.pbf",
+    "bytes": 94708,
+    "sha256": "9de8ed53c069bd9e56eb379e2fab2ea1fb82a68610c4b05149bcd7862f81576b",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 843,
+    "y": 390,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/843/390.pbf",
+    "file": "data/geo/raw/ofm/10/843/390.pbf",
+    "bytes": 56974,
+    "sha256": "b1dcbf72824225bbd23d767ab8069f151545a4bc57a35b304fecc2d1e8304c46",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 844,
+    "y": 383,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/844/383.pbf",
+    "file": "data/geo/raw/ofm/10/844/383.pbf",
+    "bytes": 36085,
+    "sha256": "4d4515ed3a96fb3d983560e7851019f8d5cabc679275c14b5754335b170b58ab",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 844,
+    "y": 384,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/844/384.pbf",
+    "file": "data/geo/raw/ofm/10/844/384.pbf",
+    "bytes": 48804,
+    "sha256": "b116a9b8ea42284b85f8f57f56b9e1079d47bbfdc3c8205f87ae64d77c7480e7",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 844,
+    "y": 385,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/844/385.pbf",
+    "file": "data/geo/raw/ofm/10/844/385.pbf",
+    "bytes": 73969,
+    "sha256": "eeebda9810056f311384700e83e55316ee53589f364c55197bda3f24655af5d6",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 844,
+    "y": 386,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/844/386.pbf",
+    "file": "data/geo/raw/ofm/10/844/386.pbf",
+    "bytes": 81467,
+    "sha256": "2814b1bad380c7b2b3f84f26b524f25cb392c2c0c5e611778c7b7326fef823b3",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 844,
+    "y": 387,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/844/387.pbf",
+    "file": "data/geo/raw/ofm/10/844/387.pbf",
+    "bytes": 90256,
+    "sha256": "2683227f28bac99f492b4539b08e7bce9999d4a4583b9dfaa1d9255b7f5f02c1",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 844,
+    "y": 388,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/844/388.pbf",
+    "file": "data/geo/raw/ofm/10/844/388.pbf",
+    "bytes": 84471,
+    "sha256": "fc846eae64c5b8a388244d28b3ea0b51bbc39c6294e699276f871cfaa4a6f4db",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 844,
+    "y": 389,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/844/389.pbf",
+    "file": "data/geo/raw/ofm/10/844/389.pbf",
+    "bytes": 73644,
+    "sha256": "8814ade9aa21f967e5bf7421a926d995e1221d044639171e699a65914838bb9c",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 844,
+    "y": 390,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/844/390.pbf",
+    "file": "data/geo/raw/ofm/10/844/390.pbf",
+    "bytes": 75203,
+    "sha256": "82f421626b9bc22e0150d2a21578fe9c2600d786a2883f90a7ace14654600362",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 845,
+    "y": 383,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/845/383.pbf",
+    "file": "data/geo/raw/ofm/10/845/383.pbf",
+    "bytes": 36467,
+    "sha256": "55c9724aeb3edc3689443ae1dbd34ba50cea31e4023e1d1f11b361d7ce24c704",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 845,
+    "y": 384,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/845/384.pbf",
+    "file": "data/geo/raw/ofm/10/845/384.pbf",
+    "bytes": 49747,
+    "sha256": "cb4e120e97270b21bd94e3a06875a6012ca4ddc3b23d82387e29f39b55734e02",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 845,
+    "y": 385,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/845/385.pbf",
+    "file": "data/geo/raw/ofm/10/845/385.pbf",
+    "bytes": 63741,
+    "sha256": "eceefa68d2d90aa6557ead4acb71205a7bfe5524879082463094a999e3525b79",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 845,
+    "y": 386,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/845/386.pbf",
+    "file": "data/geo/raw/ofm/10/845/386.pbf",
+    "bytes": 66348,
+    "sha256": "ae368e8681b47bf2c2d0daad0bb23832d4d055d5f99616557eb3ebddec55db72",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 845,
+    "y": 387,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/845/387.pbf",
+    "file": "data/geo/raw/ofm/10/845/387.pbf",
+    "bytes": 86176,
+    "sha256": "96eb23458199ab63c3106a04b12501c45d4f1bcea949636fbeb981d49e1ffe96",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 845,
+    "y": 388,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/845/388.pbf",
+    "file": "data/geo/raw/ofm/10/845/388.pbf",
+    "bytes": 69113,
+    "sha256": "e6ccc5e2b312a8dd32e35e267c3b0097904a87c6b3527d1209d9277b20b8dc7e",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 845,
+    "y": 389,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/845/389.pbf",
+    "file": "data/geo/raw/ofm/10/845/389.pbf",
+    "bytes": 61168,
+    "sha256": "6b9be5176237a22d6eac1780844db2d6b67d663fa9164f69a8f976f81e6e420b",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 845,
+    "y": 390,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/845/390.pbf",
+    "file": "data/geo/raw/ofm/10/845/390.pbf",
+    "bytes": 135291,
+    "sha256": "c25a8019b95f5b6371a22747ced1c6a51bdcf4e230d4931a6963a3516ebf60b9",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 846,
+    "y": 383,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/846/383.pbf",
+    "file": "data/geo/raw/ofm/10/846/383.pbf",
+    "bytes": 29404,
+    "sha256": "b30091c23bef74daf7304793779ce01eb38d84be94ccc4cfd3701a9c2c99fab6",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 846,
+    "y": 384,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/846/384.pbf",
+    "file": "data/geo/raw/ofm/10/846/384.pbf",
+    "bytes": 45246,
+    "sha256": "29e7e0572854831e6aca9083411dad8e30945a62fa83a1b6b85ac64778a6d72a",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 846,
+    "y": 385,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/846/385.pbf",
+    "file": "data/geo/raw/ofm/10/846/385.pbf",
+    "bytes": 50052,
+    "sha256": "24ddb57a1f44ca8ab9f42c20bbf92ad8dfd52d1dbe93cbe96df2ba08109480ed",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 846,
+    "y": 386,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/846/386.pbf",
+    "file": "data/geo/raw/ofm/10/846/386.pbf",
+    "bytes": 61352,
+    "sha256": "20fbc5862f6031b088acb9a7e49915d9c966df1b28ed241800990182f207fb3f",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 846,
+    "y": 387,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/846/387.pbf",
+    "file": "data/geo/raw/ofm/10/846/387.pbf",
+    "bytes": 68955,
+    "sha256": "fd0867eb568f11e0994b5274e9932f58f09b1633885a4be1dbb149879cf22fad",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 846,
+    "y": 388,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/846/388.pbf",
+    "file": "data/geo/raw/ofm/10/846/388.pbf",
+    "bytes": 66353,
+    "sha256": "c9f9226395db6085d09d6a5c69451e2bec7a55748dc8d7840014e3e568126680",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 846,
+    "y": 389,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/846/389.pbf",
+    "file": "data/geo/raw/ofm/10/846/389.pbf",
+    "bytes": 66052,
+    "sha256": "9bac3e8a4b208ee7f6c803d73cb6fadfed2d8a6cb71e36abc82c2ee5008e14a9",
+    "error": "truncated gzip"
+  },
+  {
+    "z": 10,
+    "x": 846,
+    "y": 390,
+    "url": "https://tiles.openfreemap.org/planet/latest/10/846/390.pbf",
+    "file": "data/geo/raw/ofm/10/846/390.pbf",
+    "bytes": 93406,
+    "sha256": "849e5f1e0cd4e464a028e56c2996d3f19e21973e75cb2483abcabe4147fe62db",
+    "error": "truncated gzip"
+  }
+]

@@ -1,0 +1,726 @@
+{
+  "items": [
+    {
+      "id": "tianjin_01",
+      "title": "File:Tianjin Eye.jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:Tianjin_Eye.jpg",
+      "artist": "David Hulme",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "sourceDescription": "Tianjin Eye, a ferris wheel in Tianjin, China",
+      "categories": [
+        "Taken with Sony DSC-W170",
+        "Tianjin Eye",
+        "Flickr images reviewed by FlickreviewR",
+        "Flickr images missing SDC creator",
+        "Grand Canal of China on the World Heritage List",
+        "Flickr images missing SDC published in"
+      ],
+      "latitude": null,
+      "longitude": null,
+      "gpsDatum": "",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Tianjin_Eye.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Tianjin_Eye.jpg/1280px-Tianjin_Eye.jpg",
+      "originalDimensions": [
+        3648,
+        2736
+      ],
+      "originalDecoded": {
+        "size": [
+          1280,
+          960
+        ],
+        "format": "JPEG",
+        "sha256": "8ac5b89ab0dbf38cf472e3e22bfa36f52ffd34236df31254c5e42816b0051558",
+        "bytes": 233531
+      },
+      "previewDecoded": {
+        "size": [
+          1280,
+          960
+        ],
+        "format": "JPEG",
+        "sha256": "8ac5b89ab0dbf38cf472e3e22bfa36f52ffd34236df31254c5e42816b0051558",
+        "bytes": 233531
+      },
+      "metadataStatus": "source metadata read, visual check pending"
+    },
+    {
+      "id": "tianjin_02",
+      "title": "File:20230220 Guwenhua Jie.jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:20230220_Guwenhua_Jie.jpg",
+      "artist": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDescription": "Guwenhua Jie",
+      "categories": [
+        "Guwenhua Jie",
+        "Self-published work",
+        "Files with coordinates missing SDC location of creation",
+        "Tianjin photographs taken on 2023-02-20",
+        "User:Yumeto",
+        "Taken with Huawei Nova 5i"
+      ],
+      "latitude": "39.144855",
+      "longitude": "117.184471",
+      "gpsDatum": "WGS-84",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/2/29/20230220_Guwenhua_Jie.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/20230220_Guwenhua_Jie.jpg/1280px-20230220_Guwenhua_Jie.jpg",
+      "originalDimensions": [
+        5632,
+        4224
+      ],
+      "originalDecoded": {
+        "size": [
+          1280,
+          960
+        ],
+        "format": "JPEG",
+        "sha256": "d56f8f18cf5053a0466ccca00b2b406a4d3ae2458cf14a1f5ba25f6819dcd210",
+        "bytes": 380172
+      },
+      "previewDecoded": {
+        "size": [
+          1280,
+          960
+        ],
+        "format": "JPEG",
+        "sha256": "d56f8f18cf5053a0466ccca00b2b406a4d3ae2458cf14a1f5ba25f6819dcd210",
+        "bytes": 380172
+      },
+      "metadataStatus": "source metadata read, visual check pending"
+    },
+    {
+      "id": "tianjin_03",
+      "title": "File:Minyuan Stadium 21441-Tianjin (49063230818).jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:Minyuan_Stadium_21441-Tianjin_(49063230818).jpg",
+      "artist": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "sourceDescription": "Minyuan Stadium, in Tianjin, China, was used mostly for football matches and hosted the home matches of Tianjin Teda F.C. until the TEDA Football Stadium opened in 2004. The stadium held 18,000 spectators.",
+      "categories": [
+        "Minyuan Stadium",
+        "Flickr images missing SDC inception",
+        "Files with coordinates missing SDC location of creation",
+        "Flickr images reviewed by FlickreviewR 2",
+        "Photographs by Xiquinho Silva",
+        "Flickr images missing SDC published in"
+      ],
+      "latitude": "39.113836",
+      "longitude": "117.204788",
+      "gpsDatum": "WGS-84",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Minyuan_Stadium_21441-Tianjin_%2849063230818%29.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Minyuan_Stadium_21441-Tianjin_%2849063230818%29.jpg/1280px-Minyuan_Stadium_21441-Tianjin_%2849063230818%29.jpg",
+      "originalDimensions": [
+        3000,
+        2000
+      ],
+      "originalDecoded": {
+        "size": [
+          1280,
+          853
+        ],
+        "format": "JPEG",
+        "sha256": "c45822cbf1d3decc673acc9621ba0d5ab37622cf1b9294c4ceabadface3dca96",
+        "bytes": 381027
+      },
+      "previewDecoded": {
+        "size": [
+          1280,
+          853
+        ],
+        "format": "JPEG",
+        "sha256": "c45822cbf1d3decc673acc9621ba0d5ab37622cf1b9294c4ceabadface3dca96",
+        "bytes": 381027
+      },
+      "metadataStatus": "source metadata read, visual check pending"
+    },
+    {
+      "id": "tianjin_04",
+      "title": "File:Porcelain House 21635-Tianjin (48747268361).jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:Porcelain_House_21635-Tianjin_(48747268361).jpg",
+      "artist": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "sourceDescription": "Porcelain House, also known as China house, is a contemporary museum of pottery and antiques in Tianjin, China.  The museum is located in a historical colonial building, which has been radically re-decorated by its present owner, Zhang Lianzhi, using copious amounts of broken porcelain.",
+      "categories": [
+        "Porcelain House",
+        "Flickr images missing SDC inception",
+        "Files with coordinates missing SDC location of creation",
+        "Flickr images reviewed by FlickreviewR 2",
+        "Photographs by Xiquinho Silva",
+        "Flickr images missing SDC published in"
+      ],
+      "latitude": "39.130227",
+      "longitude": "117.202080",
+      "gpsDatum": "WGS-84",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Porcelain_House_21635-Tianjin_%2848747268361%29.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Porcelain_House_21635-Tianjin_%2848747268361%29.jpg/1280px-Porcelain_House_21635-Tianjin_%2848747268361%29.jpg",
+      "originalDimensions": [
+        3000,
+        1791
+      ],
+      "originalDecoded": {
+        "size": [
+          1280,
+          764
+        ],
+        "format": "JPEG",
+        "sha256": "ed491d32ecf36a3cbe7328cbb45cd4b05a97e8eeac21257ff2218a649bff891c",
+        "bytes": 400831
+      },
+      "previewDecoded": {
+        "size": [
+          1280,
+          764
+        ],
+        "format": "JPEG",
+        "sha256": "ed491d32ecf36a3cbe7328cbb45cd4b05a97e8eeac21257ff2218a649bff891c",
+        "bytes": 400831
+      },
+      "metadataStatus": "source metadata read, visual check pending"
+    },
+    {
+      "id": "tianjin_05",
+      "title": "File:Italian Style Town 21295-Tianjin (48709349507).jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:Italian_Style_Town_21295-Tianjin_(48709349507).jpg",
+      "artist": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "sourceDescription": "Italian Town in Tianjin ( 天津意式风情街) is the largest one of this kind outside Italy.  The current Italian Style Town is based on the former Italian Concession (1901-1947), one of the eight concessions which were built in the early 20th century in Tianjin.",
+      "categories": [
+        "China photographs taken on 2018-08-21",
+        "Files with coordinates missing SDC location of creation",
+        "Flickr images reviewed by FlickreviewR 2",
+        "Photographs by Xiquinho Silva",
+        "Flickr images missing SDC published in",
+        "Guangfudao Subdistrict"
+      ],
+      "latitude": "39.133472",
+      "longitude": "117.192366",
+      "gpsDatum": "WGS-84",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/0/05/Italian_Style_Town_21295-Tianjin_%2848709349507%29.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Italian_Style_Town_21295-Tianjin_%2848709349507%29.jpg/1280px-Italian_Style_Town_21295-Tianjin_%2848709349507%29.jpg",
+      "originalDimensions": [
+        3000,
+        1706
+      ],
+      "originalDecoded": {
+        "size": [
+          1280,
+          728
+        ],
+        "format": "JPEG",
+        "sha256": "69a30614d97d5cdce9849b06b6669d741146a6936a2742d71f6b39d8df06fa79",
+        "bytes": 292989
+      },
+      "previewDecoded": {
+        "size": [
+          1280,
+          728
+        ],
+        "format": "JPEG",
+        "sha256": "69a30614d97d5cdce9849b06b6669d741146a6936a2742d71f6b39d8df06fa79",
+        "bytes": 292989
+      },
+      "metadataStatus": "source metadata read, visual check pending"
+    },
+    {
+      "id": "tianjin_06",
+      "title": "File:Jinwan Plaza (20160414114705).jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:Jinwan_Plaza_(20160414114705).jpg",
+      "artist": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDescription": "​津湾广场，拍摄自天津站南广场",
+      "categories": [
+        "April 2016 in China",
+        "China photographs taken on 2016-04-14",
+        "Taken with Canon PowerShot SX50 HS",
+        "Jinwan Plaza",
+        "Self-published work"
+      ],
+      "latitude": null,
+      "longitude": null,
+      "gpsDatum": "",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/4/44/Jinwan_Plaza_%2820160414114705%29.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Jinwan_Plaza_%2820160414114705%29.jpg/1280px-Jinwan_Plaza_%2820160414114705%29.jpg",
+      "originalDimensions": [
+        4000,
+        2664
+      ],
+      "originalDecoded": {
+        "size": [
+          1280,
+          852
+        ],
+        "format": "JPEG",
+        "sha256": "e461a3587834f4b6f655b4ef1688ae7bc7770c6e4e774111e8c6af5977040a51",
+        "bytes": 328142
+      },
+      "previewDecoded": {
+        "size": [
+          1280,
+          852
+        ],
+        "format": "JPEG",
+        "sha256": "e461a3587834f4b6f655b4ef1688ae7bc7770c6e4e774111e8c6af5977040a51",
+        "bytes": 328142
+      },
+      "metadataStatus": "source metadata read, visual check pending"
+    },
+    {
+      "id": "tianjin_07",
+      "title": "File:天津世纪钟.jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E4%B8%96%E7%BA%AA%E9%92%9F.jpg",
+      "artist": "墨色鲜艳",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "sourceDescription": "Tianjin Century Clock",
+      "categories": [
+        "Tianjin Century Clock",
+        "Flickr images uploaded by Flickr upload bot"
+      ],
+      "latitude": null,
+      "longitude": null,
+      "gpsDatum": "",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/5/52/%E5%A4%A9%E6%B4%A5%E4%B8%96%E7%BA%AA%E9%92%9F.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/%E5%A4%A9%E6%B4%A5%E4%B8%96%E7%BA%AA%E9%92%9F.jpg/1280px-%E5%A4%A9%E6%B4%A5%E4%B8%96%E7%BA%AA%E9%92%9F.jpg",
+      "originalDimensions": [
+        2304,
+        3072
+      ],
+      "originalDecoded": {
+        "size": [
+          1280,
+          1707
+        ],
+        "format": "JPEG",
+        "sha256": "668764a8d9b886da0d20b814107543f7724841b956215eb384ea79118ac57d22",
+        "bytes": 475409
+      },
+      "previewDecoded": {
+        "size": [
+          1280,
+          1707
+        ],
+        "format": "JPEG",
+        "sha256": "668764a8d9b886da0d20b814107543f7724841b956215eb384ea79118ac57d22",
+        "bytes": 475409
+      },
+      "metadataStatus": "source metadata read, visual check pending"
+    },
+    {
+      "id": "tianjin_08",
+      "title": "File:Jiefang Bridge, Tianjin 20080818.jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:Jiefang_Bridge,_Tianjin_20080818.jpg",
+      "artist": "颐园新居",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceDescription": "​天津海河上的解放桥",
+      "categories": [
+        "Taken with Fujifilm FinePix F31fd",
+        "Jiefang Bridge, Tianjin",
+        "Self-published work"
+      ],
+      "latitude": null,
+      "longitude": null,
+      "gpsDatum": "",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/7/75/Jiefang_Bridge%2C_Tianjin_20080818.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Jiefang_Bridge%2C_Tianjin_20080818.jpg/960px-Jiefang_Bridge%2C_Tianjin_20080818.jpg",
+      "originalDimensions": [
+        2560,
+        1600
+      ],
+      "originalDecoded": {
+        "size": [
+          960,
+          600
+        ],
+        "format": "JPEG",
+        "bytes": 116250,
+        "sha256": "a24bdfa53490445ddf41498f6536e28accbcef02037f9432df0767ce301d698a"
+      },
+      "metadataStatus": "official metadata and bytes verified; autonomous visual identification pending"
+    },
+    {
+      "id": "tianjin_09",
+      "title": "File:天津博物馆冬1.jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E5%8D%9A%E7%89%A9%E9%A6%86%E5%86%AC1.jpg",
+      "artist": "KangTyngrwey",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "sourceDescription": "​天津博物馆西北",
+      "categories": [
+        "Tianjin Museum",
+        "Self-published work",
+        "China photographs taken on 2025-01-21"
+      ],
+      "latitude": null,
+      "longitude": null,
+      "gpsDatum": "",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%E5%A4%A9%E6%B4%A5%E5%8D%9A%E7%89%A9%E9%A6%86%E5%86%AC1.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/%E5%A4%A9%E6%B4%A5%E5%8D%9A%E7%89%A9%E9%A6%86%E5%86%AC1.jpg/960px-%E5%A4%A9%E6%B4%A5%E5%8D%9A%E7%89%A9%E9%A6%86%E5%86%AC1.jpg",
+      "originalDimensions": [
+        4367,
+        3142
+      ],
+      "originalDecoded": {
+        "size": [
+          960,
+          691
+        ],
+        "format": "JPEG",
+        "bytes": 146908,
+        "sha256": "4cee0b2b68e225ccf213d0893d1d93bac7f070da030620dfdce4e842ed50c90c"
+      },
+      "metadataStatus": "official metadata and bytes verified; autonomous visual identification pending"
+    },
+    {
+      "id": "tianjin_10",
+      "title": "File:Zhou Deng Memorial Hall Entrance 2019.jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:Zhou_Deng_Memorial_Hall_Entrance_2019.jpg",
+      "artist": "Jp16103",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDescription": "Zhou Deng Memorial Hall Entrance 2019",
+      "categories": [
+        "Zhou Enlai",
+        "Museums in Tianjin",
+        "Self-published work",
+        "Images with extracted images",
+        "Files with coordinates missing SDC location of creation",
+        "Zhou Enlai Deng Yingchao Memorial Hall"
+      ],
+      "latitude": "39.094414",
+      "longitude": "117.158294",
+      "gpsDatum": "WGS-84",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/0/06/Zhou_Deng_Memorial_Hall_Entrance_2019.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Zhou_Deng_Memorial_Hall_Entrance_2019.jpg/960px-Zhou_Deng_Memorial_Hall_Entrance_2019.jpg",
+      "originalDimensions": [
+        4032,
+        3024
+      ],
+      "originalDecoded": {
+        "size": [
+          960,
+          720
+        ],
+        "format": "JPEG",
+        "bytes": 145635,
+        "sha256": "23fca02de4c718b355414952beb8e73eecb97e835046fc3ff1f73ddf732c6709"
+      },
+      "metadataStatus": "official metadata and bytes verified; autonomous visual identification pending"
+    },
+    {
+      "id": "tianjin_11",
+      "title": "File:Tianjin Water Park 2.jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:Tianjin_Water_Park_2.jpg",
+      "artist": "E2568",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceDescription": "Tianjin Water Park",
+      "categories": [
+        "CC-Zero",
+        "Tianjin Water Park",
+        "Self-published work"
+      ],
+      "latitude": null,
+      "longitude": null,
+      "gpsDatum": "",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/7/76/Tianjin_Water_Park_2.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Tianjin_Water_Park_2.jpg/960px-Tianjin_Water_Park_2.jpg",
+      "originalDimensions": [
+        4000,
+        3000
+      ],
+      "originalDecoded": {
+        "size": [
+          960,
+          720
+        ],
+        "format": "JPEG",
+        "bytes": 181646,
+        "sha256": "7b67dea9eeffcb28ef8af083ed0778d6add297f10ac7cde4a2a94317f529ade8"
+      },
+      "metadataStatus": "official metadata and bytes verified; autonomous visual identification pending"
+    },
+    {
+      "id": "tianjin_12",
+      "title": "File:Tianjin radio and tv tower night1.jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:Tianjin_radio_and_tv_tower_night1.jpg",
+      "artist": "Gschenk",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceDescription": "Tianjin Radio and TV Tower, Tianjin, China; Taken in the night of 1 October 2009, the air is hazy from the fireworks celebrating PRC's 60s anniversary.",
+      "categories": [
+        "Taken with Canon PowerShot SX100 IS",
+        "Tianjin Radio and Television Tower",
+        "Self-published work",
+        "Files with coordinates missing SDC location of creation"
+      ],
+      "latitude": "39.092703",
+      "longitude": "117.181881",
+      "gpsDatum": "WGS-84",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/2/22/Tianjin_radio_and_tv_tower_night1.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Tianjin_radio_and_tv_tower_night1.jpg/960px-Tianjin_radio_and_tv_tower_night1.jpg",
+      "originalDimensions": [
+        2448,
+        3264
+      ],
+      "originalDecoded": {
+        "size": [
+          960,
+          1280
+        ],
+        "format": "JPEG",
+        "bytes": 386119,
+        "sha256": "3a3ff5aa9576bfb4d2a0365cc3d9468ed1454ced80fd13919709ee6d0e043845"
+      },
+      "metadataStatus": "official metadata and bytes verified; autonomous visual identification pending"
+    },
+    {
+      "id": "tianjin_13",
+      "title": "File:盘山登山道 - Route to Mount Panshan - 2015.10 - panoramio.jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%9B%98%E5%B1%B1%E7%99%BB%E5%B1%B1%E9%81%93_-_Route_to_Mount_Panshan_-_2015.10_-_panoramio.jpg",
+      "artist": "rheins",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "sourceDescription": "盘山登山道 - Route to Mount Panshan - 2015.10",
+      "categories": [
+        "October 2015 China photographs",
+        "Mount Pan",
+        "Panoramio files uploaded by Panoramio upload bot",
+        "Panoramio images reviewed by trusted users",
+        "Photos from Panoramio",
+        "Photographs taken on 2015-10-18",
+        "Files with coordinates missing SDC location of creation",
+        "Photos from Panoramio ID 5226993"
+      ],
+      "latitude": "40.082217",
+      "longitude": "117.260217",
+      "gpsDatum": "WGS-84",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%E7%9B%98%E5%B1%B1%E7%99%BB%E5%B1%B1%E9%81%93_-_Route_to_Mount_Panshan_-_2015.10_-_panoramio.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/%E7%9B%98%E5%B1%B1%E7%99%BB%E5%B1%B1%E9%81%93_-_Route_to_Mount_Panshan_-_2015.10_-_panoramio.jpg/960px-%E7%9B%98%E5%B1%B1%E7%99%BB%E5%B1%B1%E9%81%93_-_Route_to_Mount_Panshan_-_2015.10_-_panoramio.jpg",
+      "originalDimensions": [
+        3892,
+        2919
+      ],
+      "originalDecoded": {
+        "size": [
+          960,
+          720
+        ],
+        "format": "JPEG",
+        "bytes": 247117,
+        "sha256": "764df5e07d1d6bf7329df28426ed31b9db196331671d7f9040e741c0cd94086c"
+      },
+      "metadataStatus": "official metadata and bytes verified; autonomous visual identification pending"
+    },
+    {
+      "id": "tianjin_14",
+      "title": "File:黄崖关长城 - Great Wall at Huangyaguan - 2015.10 - panoramio (3).jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%BB%84%E5%B4%96%E5%85%B3%E9%95%BF%E5%9F%8E_-_Great_Wall_at_Huangyaguan_-_2015.10_-_panoramio_(3).jpg",
+      "artist": "rheins",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "sourceDescription": "黄崖关长城 - Great Wall at Huangyaguan - 2015.10",
+      "categories": [
+        "October 2015 China photographs",
+        "China photographs taken on 2015-10-17",
+        "Great Wall of China at Huangyaguan",
+        "Panoramio files uploaded by Panoramio upload bot",
+        "Panoramio images reviewed by trusted users",
+        "Photos from Panoramio",
+        "Files with coordinates missing SDC location of creation",
+        "Photos from Panoramio ID 5226993"
+      ],
+      "latitude": "40.247078",
+      "longitude": "117.445739",
+      "gpsDatum": "WGS-84",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/9/93/%E9%BB%84%E5%B4%96%E5%85%B3%E9%95%BF%E5%9F%8E_-_Great_Wall_at_Huangyaguan_-_2015.10_-_panoramio_%283%29.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/%E9%BB%84%E5%B4%96%E5%85%B3%E9%95%BF%E5%9F%8E_-_Great_Wall_at_Huangyaguan_-_2015.10_-_panoramio_%283%29.jpg/1280px-%E9%BB%84%E5%B4%96%E5%85%B3%E9%95%BF%E5%9F%8E_-_Great_Wall_at_Huangyaguan_-_2015.10_-_panoramio_%283%29.jpg",
+      "originalDimensions": [
+        4000,
+        3000
+      ],
+      "originalDecoded": {
+        "size": [
+          1280,
+          960
+        ],
+        "format": "JPEG",
+        "sha256": "e0b46fdd4922a683d239e51db463a52b89e0d0ae05ce469fe615f7e7b2b845d1",
+        "bytes": 378970
+      },
+      "previewDecoded": {
+        "size": [
+          1280,
+          960
+        ],
+        "format": "JPEG",
+        "sha256": "e0b46fdd4922a683d239e51db463a52b89e0d0ae05ce469fe615f7e7b2b845d1",
+        "bytes": 378970
+      },
+      "metadataStatus": "source metadata read, visual check pending"
+    },
+    {
+      "id": "tianjin_15",
+      "title": "File:独乐寺 - Dule Temple - 2015.10 - panoramio.jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%8B%AC%E4%B9%90%E5%AF%BA_-_Dule_Temple_-_2015.10_-_panoramio.jpg",
+      "artist": "rheins",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "sourceDescription": "独乐寺 - Dule Temple - 2015.10",
+      "categories": [
+        "China photographs taken on 2015-10-18",
+        "Dule Temple",
+        "Panoramio files uploaded by Panoramio upload bot",
+        "Panoramio images reviewed by trusted users",
+        "Photos from Panoramio",
+        "Files with coordinates missing SDC location of creation",
+        "Photos from Panoramio ID 5226993"
+      ],
+      "latitude": "40.043761",
+      "longitude": "117.396794",
+      "gpsDatum": "WGS-84",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/1/1b/%E7%8B%AC%E4%B9%90%E5%AF%BA_-_Dule_Temple_-_2015.10_-_panoramio.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/%E7%8B%AC%E4%B9%90%E5%AF%BA_-_Dule_Temple_-_2015.10_-_panoramio.jpg/1280px-%E7%8B%AC%E4%B9%90%E5%AF%BA_-_Dule_Temple_-_2015.10_-_panoramio.jpg",
+      "originalDimensions": [
+        3954,
+        2965
+      ],
+      "originalDecoded": {
+        "size": [
+          1280,
+          960
+        ],
+        "format": "JPEG",
+        "sha256": "975f92f6fd636cd4da0b02fa0982a554bd8b1f74f1532d6346382baff352eea6",
+        "bytes": 367015
+      },
+      "previewDecoded": {
+        "size": [
+          1280,
+          960
+        ],
+        "format": "JPEG",
+        "sha256": "975f92f6fd636cd4da0b02fa0982a554bd8b1f74f1532d6346382baff352eea6",
+        "bytes": 367015
+      },
+      "metadataStatus": "source metadata read, visual check pending"
+    },
+    {
+      "id": "tianjin_16",
+      "manualURL": "https://whly.tj.gov.cn/tjswlzxw/lytj/lyjg/ztjzqyly/202101/W020211228520863987111.png",
+      "page": "https://whly.tj.gov.cn/tjswlzxw/lytj/lyjg/ztjzqyly/202101/t20210113_5321940.html",
+      "artist": "天津市文化和旅游局（网页署名；原摄影者未核实）",
+      "license": "未确认开放许可；仅保留来源证据，不构成另行商业授权",
+      "checked": false,
+      "originalURL": "https://whly.tj.gov.cn/tjswlzxw/lytj/lyjg/ztjzqyly/202101/W020211228520863987111.png",
+      "previewURL": "https://whly.tj.gov.cn/tjswlzxw/lytj/lyjg/ztjzqyly/202101/W020211228520863987111.png",
+      "sourceDescription": "天津市文化和旅游局文章明确配图：蓟州溶洞彩色钟乳石",
+      "originalDecoded": {
+        "size": [
+          1269,
+          842
+        ],
+        "format": "PNG",
+        "sha256": "4f38eaeee5e88996a9d01d0169d051ca4e210cfceaaadd3517f1c704a757d924",
+        "bytes": 2514011
+      },
+      "previewDecoded": {
+        "size": [
+          1269,
+          842
+        ],
+        "format": "PNG",
+        "sha256": "d8cb5949b1b0c67c93441ae11b4a39646d2b3c18ca1809da26c9c3b78f8bf6f2",
+        "bytes": 375147
+      },
+      "metadataStatus": "source metadata read, visual check pending"
+    },
+    {
+      "id": "tianjin_17",
+      "title": "File:Taku Fort 2006.jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:Taku_Fort_2006.jpg",
+      "artist": "Tippecanoe8",
+      "license": "Public domain",
+      "licenseURL": "",
+      "sourceDescription": "Taku Forts as they exist in 2006. Taken from below the defensive works, looking up at the gun platform.",
+      "categories": [
+        "Taku Forts",
+        "Self-published work",
+        "PD-self"
+      ],
+      "latitude": null,
+      "longitude": null,
+      "gpsDatum": "",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Taku_Fort_2006.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Taku_Fort_2006.jpg/960px-Taku_Fort_2006.jpg",
+      "originalDimensions": [
+        1280,
+        1024
+      ],
+      "originalDecoded": {
+        "size": [
+          960,
+          768
+        ],
+        "format": "JPEG",
+        "bytes": 170559,
+        "sha256": "1e413d552b1e9f7567c7281944e86e3b712f37c1391d617d46b731838a80b60d"
+      },
+      "metadataStatus": "official metadata and bytes verified; autonomous visual identification pending"
+    },
+    {
+      "id": "tianjin_18",
+      "title": "File:National Maritime Museum of China 20211002.jpg",
+      "checked": false,
+      "page": "https://commons.wikimedia.org/wiki/File:National_Maritime_Museum_of_China_20211002.jpg",
+      "artist": "Amazingloong",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDescription": "​中国国家海洋博物馆 2021年10月2日拍摄",
+      "categories": [
+        "Self-published work",
+        "National Maritime Museum of China"
+      ],
+      "latitude": null,
+      "longitude": null,
+      "gpsDatum": "",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/c/ce/National_Maritime_Museum_of_China_20211002.jpg",
+      "previewURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/National_Maritime_Museum_of_China_20211002.jpg/960px-National_Maritime_Museum_of_China_20211002.jpg",
+      "originalDimensions": [
+        3000,
+        2250
+      ],
+      "originalDecoded": {
+        "size": [
+          960,
+          720
+        ],
+        "format": "JPEG",
+        "bytes": 181345,
+        "sha256": "6e6a6030db5fa6f5cc5fa1e96f116031d5f652b93832a6e36244e3ca9c250a1e"
+      },
+      "metadataStatus": "official metadata and bytes verified; autonomous visual identification pending"
+    }
+  ]
+}

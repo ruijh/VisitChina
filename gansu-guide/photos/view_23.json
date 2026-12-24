@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "zhagana",
+    "name": "扎尕那",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\zhagana\\202609_Zhagana_Scenic_Area_95.jpg",
+    "source_title": "File:202609 Zhagana Scenic Area 95.jpg",
+    "source_desc": "Zhagana Scenic Area",
+    "page": "https://commons.wikimedia.org/wiki/File:202609_Zhagana_Scenic_Area_95.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\zhagana\\\\202609_Zhagana_Scenic_Area_95.jpg\",\n  \"filename\": \"202609_Zhagana_Scenic_Area_95.jpg\",\n  \"bytes\": 544793,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/93868cd8-0073-4237-83eb-8622b10b3dec.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:35288) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于对提供图片的直接观察，对画面内容、地形地貌及地点信息评估如下：\\n\\n### 一、可见画面要素描述\\n\\n1. **地形与自然景观**\\n   * **山体与岩壁**：中远景为高耸陡峭的山峰，山体上部有裸露的深灰色石灰岩/喀斯特岩石断崖与峰丛，坡面密布深绿色的针叶林与植被。远方右侧延伸出连绵起伏的山脊。\\n   * **植被与水系**：前景及山谷坡地覆盖茂密的草甸、低矮灌木和云杉/冷杉等针叶树。右侧谷底有一条沿山谷蜿蜒的砂石河滩与细流。\\n   * **天空与光线**：天空布满厚重的灰白色阴云，光线呈多云天气的漫射光。\\n\\n2. **人工设施与构筑物**\\n   * **步道**：画面中央至底部为一条沿山坡向下延伸的木质游步道（栈道），两侧配有原木色木栏杆。\\n   * **白塔**：右侧谷底平地边缘建有一座典型的藏式白色佛塔（白塔），底座呈台阶状，顶端带金色塔尖。\\n   * **道路与车辆/人物**：右下角可见一段铺装硬化道路，路边停放一辆蓝色小型乘用车（SUV/两厢车）；路边有一名撑着遮阳伞/雨伞走动的行人；路侧立有护栏及垃圾箱/设施箱。\\n   * **基础设施**：前景栈道旁立有一根挂装有白色配电/监控设备箱和线缆的立杆。\\n\\n3. **文字信息**\\n   * 画面中无清晰可读的标识牌、路牌或文字。车辆号牌因分辨率限制不可辨识。\\n\\n---\\n\\n### 二、与“扎尕那”地点相符的证据评估\\n\\n1. **画面内可见的吻合特征**\\n   * **地貌特征**：高耸险峻的石灰岩岩峰与密林、高山草甸、河谷组合的地貌，符合甘南藏族自治州迭部县扎尕那（典型的巨型石盆与石灰岩喀斯特断崖地貌）的自然地理特征。\\n   * **人文与文化元素**：谷底显著的藏式白塔，表明该地处于藏文化分布区，与扎尕那藏族聚落与景区的文化环境相符。\\n   * **设施形制**：景区木质游览步道、山谷公路及国内常见样式的人工设施，符合中国西部高山景区的开发特征。\\n\\n2. **需完全依赖文件页语境的信息**\\n   * **具体归属（扎尕那景区）**：仅凭画面中的“石灰岩断崖 + 森林草甸 + 藏式白塔 + 景区木栈道”这一组合，无法绝对排他地锁定为迭部扎尕那（在甘南其他区域、川西或青海部分高山峡谷林区亦存在相似风貌）。将其具体定位于“扎尕那景区”，必须依赖源文件标题（`File:202609 Zhagana Scenic Area 95.jpg`）及元数据描述的上下文支持。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:2164) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

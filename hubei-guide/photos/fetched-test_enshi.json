@@ -1,0 +1,14 @@
+{
+  "id": "test_enshi",
+  "status": "failed",
+  "error": {
+    "code": "PTC_TOOL_FAILED",
+    "message": "web_fetch received non-text content (image/jpeg).",
+    "toolCallId": "ffd7f3b3-dae2-43a7-afc8-7af0faee9526"
+  },
+  "data": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/%E6%81%A9%E6%96%BD%E5%A4%A7%E5%B3%A1%E8%B0%B73_-_panoramio.jpg/250px-%E6%81%A9%E6%96%BD%E5%A4%A7%E5%B3%A1%E8%B0%B73_-_panoramio.jpg",
+    "httpStatus": 200
+  },
+  "output": "web_fetch received non-text content (image/jpeg)."
+}

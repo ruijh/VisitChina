@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "wuwei_leitai",
+    "name": "武威雷台遗址",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\wuwei_leitai\\Wuwei_Leitai_2013_12_30_14-55-41.jpg",
+    "source_title": "File:Wuwei Leitai 2013.12.30 14-55-41.jpg",
+    "source_desc": "武威雷台",
+    "page": "https://commons.wikimedia.org/wiki/File:Wuwei_Leitai_2013.12.30_14-55-41.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\wuwei_leitai\\\\Wuwei_Leitai_2013_12_30_14-55-41.jpg\",\n  \"filename\": \"Wuwei_Leitai_2013_12_30_14-55-41.jpg\",\n  \"bytes\": 851738,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/de74a3a4-7b20-48a7-9f51-d8a6fa068cf0.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:15636) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于对该图像的直接观察，现对其可见内容及与地点的对应证据进行说明：\\n\\n### 一、图像可见主体与景观描述\\n1. **核心建筑**：\\n   * 画面中后部为一座典型的中国北方传统砖木结构殿堂，面阔开间，红色立柱支撑前廊，歇山或硬山顶，带有起翘的飞檐和灰色筒板瓦屋顶。\\n   * 院落两侧及后方分布有配殿或厢房，墙体呈土红/赭石色，配有木质格扇门窗与灰瓦屋面。\\n2. **庭院设施与陈设**：\\n   * 庭院中央设有一座体量较大的多层仿古金属香炉（宝鼎），炉身圆腹、附三足，顶部分布多层小亭式飞檐结构。\\n   * 香炉及前方区域系有若干红色布条；香炉后方及大殿台阶处可见零星访客或工作人员身影。\\n3. **植被与环境**：\\n   * 院内有多株高大落叶古树，树叶已全部落光，呈现典型的冬季/旱季景象（枝干呈枯枝状，符合源文件名中的12月时间）。\\n   * 左侧大树周边围有保护栅栏，上面挂满了密集的红色祈福祈愿丝带。\\n   * 地面为铺砖与夯土地面结合的平整庭院；天空万里无云，光照强烈，呈深蓝色。\\n4. **文字标识**：\\n   * 殿门附近虽可见挂落及门侧可能的对联/标识牌，但在当前分辨率和光影下**无法清晰辨读具体的汉字名称**。\\n\\n---\\n\\n### 二、与“武威雷台遗址”地点的匹配评估\\n* **直接画面可佐证的特征**：\\n  * 建筑形制与我国西北地区（甘肃河西走廊）常见的明清风格道观/庙宇建筑群相吻合（雷台台基之上即为明清雷台观建筑群）。\\n  * 气候与环境特征（冬日晴空、干燥、落叶大乔木）与河西走廊冬春季的气候环境一致。\\n* **仅能依靠文件页与语境确认的信息**：\\n  * **具体归属**：图像中无直接可见且可辨识的“雷台”、“雷台观”、“雷祖殿”或“武威”等文字标识。因此，确认此场景即为甘肃省武威市的雷台建筑群（而非河西走廊其他明清古建庙宇），**完全依赖文件标题（`Wuwei Leitai`）及原文件页面描述**。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:12728) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

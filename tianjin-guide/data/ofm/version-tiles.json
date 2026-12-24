@@ -1,0 +1,1163 @@
+{
+  "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap contributors",
+  "sourceTileJSON": "https://tiles.openfreemap.org/planet",
+  "tilejsonVersion": "3.16.0",
+  "releaseTileTemplate": "https://tiles.openfreemap.org/planet/20261220_080001_pt/{z}/{x}/{y}.pbf",
+  "retrievedAt": "2026-12-23T02:56:30.194776+00:00",
+  "zoom": 10,
+  "bbox": [
+    116.7,
+    38.55,
+    118.15,
+    40.35
+  ],
+  "tileRange": {
+    "x0": 843,
+    "x1": 848,
+    "y0": 386,
+    "y1": 392
+  },
+  "requiredCount": 42,
+  "decodedCount": 42,
+  "complete": true,
+  "tiles": [
+    {
+      "x": 843,
+      "y": 386,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/843/386.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/843/386.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 90388,
+      "sha256": "227ebdee1f3e3e17d6472831b16679ddde3630f2ecf31c5078f2cd12825e73aa",
+      "layers": {
+        "aerodrome_label": 1,
+        "aeroway": 3,
+        "boundary": 1,
+        "landcover": 53,
+        "landuse": 27,
+        "mountain_peak": 50,
+        "park": 12,
+        "place": 433,
+        "transportation": 37,
+        "transportation_name": 40,
+        "water": 32,
+        "water_name": 4,
+        "waterway": 19
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 844,
+      "y": 386,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/844/386.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/844/386.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 81467,
+      "sha256": "2814b1bad380c7b2b3f84f26b524f25cb392c2c0c5e611778c7b7326fef823b3",
+      "layers": {
+        "aerodrome_label": 1,
+        "aeroway": 4,
+        "boundary": 1,
+        "landcover": 34,
+        "landuse": 20,
+        "mountain_peak": 38,
+        "park": 4,
+        "place": 433,
+        "transportation": 29,
+        "transportation_name": 27,
+        "water": 24,
+        "water_name": 5,
+        "waterway": 11
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 845,
+      "y": 386,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/845/386.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/845/386.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 66348,
+      "sha256": "ae368e8681b47bf2c2d0daad0bb23832d4d055d5f99616557eb3ebddec55db72",
+      "layers": {
+        "aeroway": 1,
+        "boundary": 2,
+        "landcover": 9,
+        "landuse": 1,
+        "mountain_peak": 12,
+        "park": 4,
+        "place": 428,
+        "transportation": 23,
+        "transportation_name": 17,
+        "water": 6,
+        "water_name": 4,
+        "waterway": 8
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 846,
+      "y": 386,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/846/386.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/846/386.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 61352,
+      "sha256": "20fbc5862f6031b088acb9a7e49915d9c966df1b28ed241800990182f207fb3f",
+      "layers": {
+        "boundary": 2,
+        "landcover": 29,
+        "landuse": 2,
+        "mountain_peak": 20,
+        "park": 4,
+        "place": 422,
+        "transportation": 20,
+        "transportation_name": 6,
+        "water": 2,
+        "water_name": 4,
+        "waterway": 8
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 847,
+      "y": 386,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/847/386.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/847/386.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 65602,
+      "sha256": "932851b64e5413b06b264bfc10b961a051c2072b21f826d32a2a15310acaef85",
+      "layers": {
+        "boundary": 2,
+        "landcover": 27,
+        "landuse": 5,
+        "mountain_peak": 33,
+        "park": 2,
+        "place": 410,
+        "transportation": 16,
+        "transportation_name": 19,
+        "water": 9,
+        "water_name": 3,
+        "waterway": 11
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 848,
+      "y": 386,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/848/386.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/848/386.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 75162,
+      "sha256": "df33a0dd402818643aee1b77b5048a4e726d8e5eb35b0e8c9715dde97cc9479d",
+      "layers": {
+        "boundary": 2,
+        "landcover": 56,
+        "landuse": 10,
+        "mountain_peak": 15,
+        "park": 7,
+        "place": 416,
+        "transportation": 15,
+        "transportation_name": 2,
+        "water": 17,
+        "water_name": 2,
+        "waterway": 6
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 843,
+      "y": 387,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/843/387.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/843/387.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 152682,
+      "sha256": "08fb4870852ae9b124f3074063e8a56ba8721b79f45c7a20b908ef65cb42f869",
+      "layers": {
+        "aerodrome_label": 2,
+        "aeroway": 248,
+        "boundary": 1,
+        "landcover": 149,
+        "landuse": 61,
+        "mountain_peak": 5,
+        "park": 4,
+        "place": 435,
+        "transportation": 87,
+        "transportation_name": 322,
+        "water": 78,
+        "water_name": 3,
+        "waterway": 23
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 844,
+      "y": 387,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/844/387.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/844/387.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 90256,
+      "sha256": "2683227f28bac99f492b4539b08e7bce9999d4a4583b9dfaa1d9255b7f5f02c1",
+      "layers": {
+        "aerodrome_label": 1,
+        "aeroway": 3,
+        "boundary": 2,
+        "landcover": 97,
+        "landuse": 23,
+        "mountain_peak": 21,
+        "park": 3,
+        "place": 435,
+        "transportation": 22,
+        "transportation_name": 46,
+        "water": 26,
+        "water_name": 4,
+        "waterway": 12
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 845,
+      "y": 387,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/845/387.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/845/387.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 86176,
+      "sha256": "96eb23458199ab63c3106a04b12501c45d4f1bcea949636fbeb981d49e1ffe96",
+      "layers": {
+        "boundary": 1,
+        "landcover": 91,
+        "landuse": 13,
+        "mountain_peak": 14,
+        "park": 3,
+        "place": 432,
+        "transportation": 37,
+        "transportation_name": 81,
+        "water": 15,
+        "water_name": 3,
+        "waterway": 7
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 846,
+      "y": 387,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/846/387.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/846/387.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 68955,
+      "sha256": "fd0867eb568f11e0994b5274e9932f58f09b1633885a4be1dbb149879cf22fad",
+      "layers": {
+        "boundary": 1,
+        "landcover": 44,
+        "landuse": 14,
+        "mountain_peak": 26,
+        "park": 3,
+        "place": 432,
+        "transportation": 29,
+        "transportation_name": 23,
+        "water": 7,
+        "water_name": 3,
+        "waterway": 13
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 847,
+      "y": 387,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/847/387.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/847/387.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 113952,
+      "sha256": "95487466dd96575f4e282a42944933fe142ab8dd2f01ba0a8ceea6ec78a8316e",
+      "layers": {
+        "aerodrome_label": 1,
+        "aeroway": 6,
+        "boundary": 2,
+        "landcover": 178,
+        "landuse": 26,
+        "mountain_peak": 39,
+        "park": 2,
+        "place": 426,
+        "transportation": 21,
+        "transportation_name": 31,
+        "water": 25,
+        "water_name": 4,
+        "waterway": 15
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 848,
+      "y": 387,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/848/387.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/848/387.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 130743,
+      "sha256": "4b6c150e25dadc9ea0797e4e4f682e7f67a8126837135c13dcb9fb30a80e0b71",
+      "layers": {
+        "boundary": 1,
+        "landcover": 227,
+        "landuse": 11,
+        "mountain_peak": 29,
+        "park": 5,
+        "place": 428,
+        "transportation": 19,
+        "transportation_name": 16,
+        "water": 26,
+        "water_name": 3,
+        "waterway": 16
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 843,
+      "y": 388,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/843/388.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/843/388.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 139308,
+      "sha256": "fbcf39cefbd8e578b3844df0fdb45cffe636a8a17b8e0a0fea2f5f220cd6e2bd",
+      "layers": {
+        "aerodrome_label": 2,
+        "aeroway": 25,
+        "boundary": 1,
+        "landcover": 170,
+        "landuse": 57,
+        "mountain_peak": 1,
+        "park": 3,
+        "place": 435,
+        "transportation": 76,
+        "transportation_name": 321,
+        "water": 41,
+        "water_name": 1,
+        "waterway": 22
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 844,
+      "y": 388,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/844/388.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/844/388.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 84471,
+      "sha256": "fc846eae64c5b8a388244d28b3ea0b51bbc39c6294e699276f871cfaa4a6f4db",
+      "layers": {
+        "aerodrome_label": 1,
+        "aeroway": 2,
+        "boundary": 2,
+        "landcover": 77,
+        "landuse": 14,
+        "park": 1,
+        "place": 435,
+        "transportation": 34,
+        "transportation_name": 53,
+        "water": 41,
+        "water_name": 2,
+        "waterway": 11
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 845,
+      "y": 388,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/845/388.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/845/388.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 69113,
+      "sha256": "e6ccc5e2b312a8dd32e35e267c3b0097904a87c6b3527d1209d9277b20b8dc7e",
+      "layers": {
+        "boundary": 2,
+        "landcover": 53,
+        "landuse": 5,
+        "park": 3,
+        "place": 432,
+        "transportation": 21,
+        "transportation_name": 31,
+        "water": 36,
+        "water_name": 2,
+        "waterway": 13
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 846,
+      "y": 388,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/846/388.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/846/388.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 66353,
+      "sha256": "c9f9226395db6085d09d6a5c69451e2bec7a55748dc8d7840014e3e568126680",
+      "layers": {
+        "boundary": 2,
+        "landcover": 108,
+        "landuse": 12,
+        "mountain_peak": 2,
+        "park": 2,
+        "place": 432,
+        "transportation": 21,
+        "transportation_name": 28,
+        "water": 8,
+        "water_name": 3,
+        "waterway": 10
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 847,
+      "y": 388,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/847/388.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/847/388.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 96509,
+      "sha256": "aecee6bd5b7fa1e3fe5507012388acd5364cc52b5748083fdd1119b15665bc2d",
+      "layers": {
+        "aerodrome_label": 2,
+        "aeroway": 13,
+        "boundary": 1,
+        "landcover": 147,
+        "landuse": 23,
+        "mountain_peak": 19,
+        "park": 1,
+        "place": 432,
+        "transportation": 22,
+        "transportation_name": 34,
+        "water": 16,
+        "water_name": 3,
+        "waterway": 7
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 848,
+      "y": 388,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/848/388.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/848/388.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 102131,
+      "sha256": "6722d4f39241bcc43f43d5357b4a77db5b5df5de9787d16d96e45c4c773c8cbd",
+      "layers": {
+        "aerodrome_label": 1,
+        "boundary": 1,
+        "landcover": 79,
+        "landuse": 71,
+        "mountain_peak": 32,
+        "place": 434,
+        "transportation": 23,
+        "transportation_name": 31,
+        "water": 30,
+        "water_name": 2,
+        "waterway": 13
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 843,
+      "y": 389,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/843/389.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/843/389.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 94708,
+      "sha256": "9de8ed53c069bd9e56eb379e2fab2ea1fb82a68610c4b05149bcd7862f81576b",
+      "layers": {
+        "aerodrome_label": 2,
+        "aeroway": 204,
+        "boundary": 2,
+        "landcover": 179,
+        "landuse": 21,
+        "place": 432,
+        "transportation": 39,
+        "transportation_name": 66,
+        "water": 34,
+        "waterway": 7
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 844,
+      "y": 389,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/844/389.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/844/389.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 73644,
+      "sha256": "8814ade9aa21f967e5bf7421a926d995e1221d044639171e699a65914838bb9c",
+      "layers": {
+        "boundary": 2,
+        "landcover": 27,
+        "landuse": 29,
+        "park": 1,
+        "place": 431,
+        "transportation": 25,
+        "transportation_name": 49,
+        "water": 56,
+        "waterway": 9
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 845,
+      "y": 389,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/845/389.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/845/389.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 61168,
+      "sha256": "6b9be5176237a22d6eac1780844db2d6b67d663fa9164f69a8f976f81e6e420b",
+      "layers": {
+        "aeroway": 9,
+        "boundary": 2,
+        "landcover": 45,
+        "landuse": 18,
+        "park": 4,
+        "place": 412,
+        "transportation": 22,
+        "transportation_name": 24,
+        "water": 81,
+        "waterway": 5
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 846,
+      "y": 389,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/846/389.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/846/389.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 66052,
+      "sha256": "9bac3e8a4b208ee7f6c803d73cb6fadfed2d8a6cb71e36abc82c2ee5008e14a9",
+      "layers": {
+        "boundary": 2,
+        "landcover": 355,
+        "landuse": 7,
+        "park": 4,
+        "place": 390,
+        "transportation": 21,
+        "transportation_name": 18,
+        "water": 33,
+        "waterway": 6
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 847,
+      "y": 389,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/847/389.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/847/389.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 79961,
+      "sha256": "dee1d8c51339d75e74f51caee8c6009b46c1f4dcfa2ba453cd8e3ef5e2b816e0",
+      "layers": {
+        "aerodrome_label": 1,
+        "boundary": 2,
+        "landcover": 213,
+        "landuse": 16,
+        "mountain_peak": 10,
+        "park": 4,
+        "place": 384,
+        "transportation": 29,
+        "transportation_name": 51,
+        "water": 23,
+        "water_name": 1,
+        "waterway": 8
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 848,
+      "y": 389,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/848/389.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/848/389.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 77416,
+      "sha256": "1187a6e0c643d4219257c6a1c509ff69c6a31fcdbe71cf65813624edfecf2c52",
+      "layers": {
+        "aerodrome_label": 1,
+        "boundary": 1,
+        "landcover": 137,
+        "landuse": 32,
+        "mountain_peak": 10,
+        "park": 2,
+        "place": 389,
+        "transportation": 23,
+        "transportation_name": 28,
+        "water": 44,
+        "water_name": 2,
+        "waterway": 14
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 843,
+      "y": 390,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/843/390.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/843/390.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 56974,
+      "sha256": "b1dcbf72824225bbd23d767ab8069f151545a4bc57a35b304fecc2d1e8304c46",
+      "layers": {
+        "boundary": 1,
+        "landcover": 7,
+        "landuse": 7,
+        "place": 432,
+        "transportation": 20,
+        "transportation_name": 45,
+        "water": 3,
+        "water_name": 1,
+        "waterway": 3
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 844,
+      "y": 390,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/844/390.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/844/390.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 75203,
+      "sha256": "82f421626b9bc22e0150d2a21578fe9c2600d786a2883f90a7ace14654600362",
+      "layers": {
+        "boundary": 2,
+        "landcover": 28,
+        "landuse": 37,
+        "mountain_peak": 1,
+        "park": 1,
+        "place": 425,
+        "transportation": 35,
+        "transportation_name": 56,
+        "water": 55,
+        "water_name": 1,
+        "waterway": 7
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 845,
+      "y": 390,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/845/390.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/845/390.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 135291,
+      "sha256": "c25a8019b95f5b6371a22747ced1c6a51bdcf4e230d4931a6963a3516ebf60b9",
+      "layers": {
+        "aerodrome_label": 2,
+        "aeroway": 113,
+        "boundary": 1,
+        "landcover": 157,
+        "landuse": 97,
+        "mountain_peak": 3,
+        "park": 4,
+        "place": 371,
+        "transportation": 82,
+        "transportation_name": 147,
+        "water": 110,
+        "water_name": 1,
+        "waterway": 14
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 846,
+      "y": 390,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/846/390.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/846/390.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 93406,
+      "sha256": "849e5f1e0cd4e464a028e56c2996d3f19e21973e75cb2483abcabe4147fe62db",
+      "layers": {
+        "aerodrome_label": 3,
+        "aeroway": 6,
+        "boundary": 2,
+        "landcover": 236,
+        "landuse": 48,
+        "mountain_peak": 1,
+        "park": 7,
+        "place": 301,
+        "transportation": 43,
+        "transportation_name": 112,
+        "water": 169,
+        "water_name": 2,
+        "waterway": 7
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 847,
+      "y": 390,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/847/390.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/847/390.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 57466,
+      "sha256": "a9339f34fb4e35b9c6785849adf8cf7ae0ed003abc2d2020d3e4b2350d7e750c",
+      "layers": {
+        "aerodrome_label": 1,
+        "boundary": 3,
+        "landcover": 44,
+        "landuse": 30,
+        "park": 6,
+        "place": 257,
+        "transportation": 32,
+        "transportation_name": 46,
+        "water": 117,
+        "water_name": 1,
+        "waterway": 7
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 848,
+      "y": 390,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/848/390.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/848/390.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 43440,
+      "sha256": "560cfc4814f899eb7512787688a76a1d4b734c08d79856be9316935cd9495c8b",
+      "layers": {
+        "boundary": 1,
+        "landcover": 33,
+        "landuse": 34,
+        "park": 4,
+        "place": 249,
+        "transportation": 20,
+        "transportation_name": 26,
+        "water": 64,
+        "water_name": 2,
+        "waterway": 5
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 843,
+      "y": 391,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/843/391.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/843/391.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 60544,
+      "sha256": "71db0a6a8218cd862074835b23ff6642a4fa025621a133be2351bda5153061a3",
+      "layers": {
+        "boundary": 2,
+        "landcover": 42,
+        "landuse": 12,
+        "place": 433,
+        "transportation": 17,
+        "transportation_name": 30,
+        "water": 34,
+        "water_name": 1,
+        "waterway": 5
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 844,
+      "y": 391,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/844/391.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/844/391.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 82079,
+      "sha256": "1c32418011d9dace4f388ca21f99518a95da84da28ec319213ca7dd9fe548a84",
+      "layers": {
+        "aerodrome_label": 2,
+        "boundary": 2,
+        "landcover": 163,
+        "landuse": 42,
+        "mountain_peak": 1,
+        "park": 1,
+        "place": 421,
+        "transportation": 26,
+        "transportation_name": 39,
+        "water": 84,
+        "water_name": 1,
+        "waterway": 6
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 845,
+      "y": 391,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/845/391.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/845/391.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 115685,
+      "sha256": "2ed049dff167e972acc2d8739739bf5ca0144059bbd2d86b6664c4570aacca64",
+      "layers": {
+        "aerodrome_label": 4,
+        "boundary": 1,
+        "landcover": 151,
+        "landuse": 105,
+        "mountain_peak": 2,
+        "park": 5,
+        "place": 324,
+        "transportation": 75,
+        "transportation_name": 119,
+        "water": 237,
+        "water_name": 1,
+        "waterway": 8
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 846,
+      "y": 391,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/846/391.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/846/391.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 90410,
+      "sha256": "fa00855d7e47ec1e999a7644ad040e5e114aac7cafdcfb99dca81805c18a06db",
+      "layers": {
+        "aerodrome_label": 4,
+        "aeroway": 5,
+        "boundary": 1,
+        "landcover": 68,
+        "landuse": 109,
+        "mountain_peak": 1,
+        "park": 5,
+        "place": 206,
+        "transportation": 62,
+        "transportation_name": 127,
+        "water": 215,
+        "water_name": 2,
+        "waterway": 3
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 847,
+      "y": 391,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/847/391.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/847/391.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 16576,
+      "sha256": "62c9635dab638c65ea49d9dc28a35de3496ad1e7c221cecffb1432be477d13a9",
+      "layers": {
+        "aerodrome_label": 1,
+        "boundary": 4,
+        "landcover": 10,
+        "landuse": 27,
+        "park": 6,
+        "place": 118,
+        "transportation": 7,
+        "transportation_name": 1,
+        "water": 5,
+        "water_name": 1,
+        "waterway": 2
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 848,
+      "y": 391,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/848/391.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/848/391.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 16530,
+      "sha256": "e5b55e75ec26e28e9e983f9098af0bb5059d718582c150d13d3839c2b1d562f7",
+      "layers": {
+        "boundary": 2,
+        "landuse": 28,
+        "park": 3,
+        "place": 105,
+        "transportation": 13,
+        "transportation_name": 2,
+        "water": 20,
+        "water_name": 2,
+        "waterway": 1
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 843,
+      "y": 392,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/843/392.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/843/392.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 49920,
+      "sha256": "9cb26802a974045e97306c15f9fb0b52998b98ffa1560a4a20126c05818d59e9",
+      "layers": {
+        "boundary": 2,
+        "landcover": 8,
+        "landuse": 2,
+        "place": 432,
+        "transportation": 12,
+        "transportation_name": 23,
+        "water": 14,
+        "water_name": 1,
+        "waterway": 1
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 844,
+      "y": 392,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/844/392.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/844/392.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 61542,
+      "sha256": "6a2aa5181b45db7c143905608a915fe674773883317a08ab46848f465e83dc58",
+      "layers": {
+        "aerodrome_label": 2,
+        "aeroway": 6,
+        "boundary": 2,
+        "landcover": 60,
+        "landuse": 15,
+        "park": 1,
+        "place": 422,
+        "transportation": 20,
+        "transportation_name": 37,
+        "water": 45,
+        "water_name": 1,
+        "waterway": 5
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 845,
+      "y": 392,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/845/392.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/845/392.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 57410,
+      "sha256": "3ec811ad5c4832fb32dfd54ce0c8e700df7a8c1e71bf156b5a101a4539a63557",
+      "layers": {
+        "aerodrome_label": 2,
+        "aeroway": 5,
+        "boundary": 2,
+        "landcover": 151,
+        "landuse": 16,
+        "mountain_peak": 1,
+        "park": 3,
+        "place": 342,
+        "transportation": 24,
+        "transportation_name": 31,
+        "water": 51,
+        "water_name": 1,
+        "waterway": 10
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 846,
+      "y": 392,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/846/392.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/846/392.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 41080,
+      "sha256": "5bd4a6297b5a2951b6c5081de59f78ae64806589150cf507e3ce3221e7a39447",
+      "layers": {
+        "boundary": 2,
+        "landcover": 7,
+        "landuse": 29,
+        "mountain_peak": 1,
+        "park": 4,
+        "place": 199,
+        "transportation": 22,
+        "transportation_name": 30,
+        "water": 120,
+        "water_name": 2,
+        "waterway": 7
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 847,
+      "y": 392,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/847/392.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/847/392.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 7709,
+      "sha256": "3d3bf26298376b2d1b8565c98eb878a339020caf608fb2b47b45ed1e75819644",
+      "layers": {
+        "boundary": 2,
+        "park": 2,
+        "place": 68,
+        "water": 1,
+        "water_name": 1
+      },
+      "extents": [
+        4096
+      ]
+    },
+    {
+      "x": 848,
+      "y": 392,
+      "z": 10,
+      "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/848/392.pbf",
+      "file": "data/ofm/version-20261220_080001_pt/10/848/392.pbf",
+      "valid": true,
+      "httpStatus": 200,
+      "bytes": 2140,
+      "sha256": "00b2a279dee1577f3d35d29b46744a19c89c68e7f17dcaf6dc3e815f94e3fd7d",
+      "layers": {
+        "boundary": 2,
+        "park": 1,
+        "place": 4,
+        "transportation": 1,
+        "water": 1,
+        "water_name": 2
+      },
+      "extents": [
+        4096
+      ]
+    }
+  ],
+  "license": "https://www.openstreetmap.org/copyright",
+  "projection": "WGS84 lon/lat via slippy-map inverse"
+}

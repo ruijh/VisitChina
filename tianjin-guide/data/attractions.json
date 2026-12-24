@@ -1,0 +1,200 @@
+{
+  "attractions": [
+    {
+      "id": "tianjin_01",
+      "name": "天津之眼",
+      "city": "河北区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_02",
+      "name": "古文化街",
+      "city": "南开区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_03",
+      "name": "五大道民园广场",
+      "city": "和平区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_04",
+      "name": "瓷房子",
+      "city": "和平区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_05",
+      "name": "意大利风情区",
+      "city": "河北区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_06",
+      "name": "津湾广场",
+      "city": "和平区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_07",
+      "name": "世纪钟",
+      "city": "河北区",
+      "tier": "B",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_08",
+      "name": "解放桥",
+      "city": "和平区",
+      "tier": "B",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_09",
+      "name": "天津博物馆",
+      "city": "河西区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_10",
+      "name": "周恩来邓颖超纪念馆",
+      "city": "南开区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_11",
+      "name": "水上公园",
+      "city": "南开区",
+      "tier": "B",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_12",
+      "name": "天塔",
+      "city": "河西区",
+      "tier": "B",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_13",
+      "name": "盘山风景名胜区",
+      "city": "蓟州区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_14",
+      "name": "黄崖关长城",
+      "city": "蓟州区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_15",
+      "name": "独乐寺",
+      "city": "蓟州区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_16",
+      "name": "蓟州溶洞",
+      "city": "蓟州区",
+      "tier": "B",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_17",
+      "name": "大沽口炮台遗址",
+      "city": "滨海新区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_18",
+      "name": "国家海洋博物馆",
+      "city": "滨海新区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_19",
+      "name": "滨海图书馆",
+      "city": "滨海新区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tianjin_20",
+      "name": "杨柳青古镇",
+      "city": "西青区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "order": [
+    "tianjin_01",
+    "tianjin_02",
+    "tianjin_03",
+    "tianjin_04",
+    "tianjin_05",
+    "tianjin_06",
+    "tianjin_07",
+    "tianjin_08",
+    "tianjin_09",
+    "tianjin_10",
+    "tianjin_11",
+    "tianjin_12",
+    "tianjin_13",
+    "tianjin_14",
+    "tianjin_15",
+    "tianjin_16",
+    "tianjin_17",
+    "tianjin_18",
+    "tianjin_19",
+    "tianjin_20"
+  ],
+  "tiers": {
+    "S": {
+      "name": "必游地标",
+      "color": "#ffc24b"
+    },
+    "A": {
+      "name": "深度推荐",
+      "color": "#35e0c2"
+    },
+    "B": {
+      "name": "城市漫游",
+      "color": "#b28dff"
+    }
+  }
+}

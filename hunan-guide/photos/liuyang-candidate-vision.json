@@ -1,0 +1,6 @@
+{
+  "method": "已读取七星岭原页面指定图片与链接；Pillow真实JPEG解码；mcode-tools describe_images 实际看图",
+  "passed": true,
+  "observed": "1500×999峰顶地面摄影，花岗岩山体与高山草甸、壮阔云海；无栈道/峰顶测绘标识。来源页明确为“七星岭（湖南省浏阳市大围山国家森林公园主峰）”，拍摄画面与该自然风貌一致，不能把视觉相似性当独立GPS证明。",
+  "evidenceFile": "photos/liuyang-candidate-vision.json"
+}

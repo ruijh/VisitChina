@@ -1,0 +1,9 @@
+{
+  "image_info": [
+    {
+      "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/78c95269-b405-4902-9bee-e7f547a315d8.jpg",
+      "mime_type": "image/jpeg",
+      "prompt": "左右两图底部有ID。仅描述两张图可见主体、地貌建筑、可辨文字。左enshi_canyon应为恩施大峡谷喀斯特峰柱；右mingxianling应为湖北钟祥明显陵明楼式皇家陵寝，不得误以北京献陵或孝陵内容替代。来源为Commons恩施大峡谷3 - panoramio 和 Mingxianling minglou，请检查与这些来源有无直接矛盾，输出两者是否可采用。"
+    }
+  ]
+}

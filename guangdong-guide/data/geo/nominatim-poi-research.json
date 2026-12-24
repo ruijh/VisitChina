@@ -1,0 +1,602 @@
+[
+  {
+    "q": "孙中山故居 中山",
+    "results": [
+      {
+        "place_id": 235666533,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 989308255,
+        "lat": "22.4452702",
+        "lon": "113.5230243",
+        "category": "tourism",
+        "type": "attraction",
+        "place_rank": 30,
+        "importance": 6.229419394212279e-05,
+        "addresstype": "tourism",
+        "name": "孙中山故居",
+        "display_name": "孙中山故居, 和兴街, 南朗街道, 翠亨村, 中山市, 广东省, 528454, 中国",
+        "address": {
+          "tourism": "孙中山故居",
+          "road": "和兴街",
+          "suburb": "南朗街道",
+          "village": "翠亨村",
+          "city": "中山市",
+          "state": "广东省",
+          "ISO3166-2-lvl4": "CN-GD",
+          "postcode": "528454",
+          "country": "中国",
+          "country_code": "cn"
+        },
+        "extratags": {
+          "building": "yes",
+          "historic": "yes",
+          "direction": "NE"
+        },
+        "boundingbox": [
+          "22.4451968",
+          "22.4453436",
+          "113.5229518",
+          "113.5230968"
+        ]
+      },
+      {
+        "place_id": 234543219,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4943687623,
+        "lat": "22.4437222",
+        "lon": "113.5224627",
+        "category": "highway",
+        "type": "bus_stop",
+        "place_rank": 30,
+        "importance": 6.229419394212279e-05,
+        "addresstype": "highway",
+        "name": "孙中山故居(杨殷故居)",
+        "display_name": "孙中山故居(杨殷故居), 翠亨大道, 三顷二, 南朗街道, 平山村, 中山市, 广东省, 528454, 中国",
+        "address": {
+          "highway": "孙中山故居(杨殷故居)",
+          "road": "翠亨大道",
+          "hamlet": "三顷二",
+          "suburb": "南朗街道",
+          "village": "平山村",
+          "city": "中山市",
+          "state": "广东省",
+          "ISO3166-2-lvl4": "CN-GD",
+          "postcode": "528454",
+          "country": "中国",
+          "country_code": "cn"
+        },
+        "extratags": {
+          "bus": "yes",
+          "public_transport": "platform"
+        },
+        "boundingbox": [
+          "22.4436722",
+          "22.4437722",
+          "113.5224127",
+          "113.5225127"
+        ]
+      }
+    ]
+  },
+  {
+    "q": "连州地下河 连州",
+    "results": [
+      {
+        "place_id": 225335923,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 704443046,
+        "lat": "25.0073651",
+        "lon": "112.3225839",
+        "category": "natural",
+        "type": "wood",
+        "place_rank": 22,
+        "importance": 0.10672754024567023,
+        "addresstype": "wood",
+        "name": "连州地下河",
+        "display_name": "连州地下河, 连州市, 清远市, 广东省, 中国",
+        "address": {
+          "wood": "连州地下河",
+          "county": "连州市",
+          "city": "清远市",
+          "state": "广东省",
+          "ISO3166-2-lvl4": "CN-GD",
+          "country": "中国",
+          "country_code": "cn"
+        },
+        "extratags": {
+          "tourism": "attraction",
+          "boundary": "national_park",
+          "leaf_type": "broadleaved",
+          "leaf_cycle": "evergreen",
+          "tourism:level:CN": "AAAAA",
+          "tourism:level:CN:inscription_date": "2011"
+        },
+        "boundingbox": [
+          "24.9997907",
+          "25.0148614",
+          "112.3104777",
+          "112.3333945"
+        ]
+      },
+      {
+        "place_id": 225349018,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4491538390,
+        "lat": "25.0038859",
+        "lon": "112.3189042",
+        "category": "tourism",
+        "type": "attraction",
+        "place_rank": 30,
+        "importance": 6.087357900354036e-05,
+        "addresstype": "tourism",
+        "name": "连州地下河",
+        "display_name": "连州地下河, Y764, 连州市, 清远市, 广东省, 中国",
+        "address": {
+          "tourism": "连州地下河",
+          "road": "Y764",
+          "county": "连州市",
+          "city": "清远市",
+          "state": "广东省",
+          "ISO3166-2-lvl4": "CN-GD",
+          "country": "中国",
+          "country_code": "cn"
+        },
+        "extratags": null,
+        "boundingbox": [
+          "25.0038359",
+          "25.0039359",
+          "112.3188542",
+          "112.3189542"
+        ]
+      }
+    ]
+  },
+  {
+    "q": "自力村 开平",
+    "results": [
+      {
+        "place_id": 237664964,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 838161569,
+        "lat": "22.3764959",
+        "lon": "112.5745413",
+        "category": "place",
+        "type": "village",
+        "place_rank": 19,
+        "importance": 0.14672905699244673,
+        "addresstype": "village",
+        "name": "自力村碉楼与村落",
+        "display_name": "自力村碉楼与村落, 塘口镇, 开平市, 江门市, 广东省, 中国",
+        "address": {
+          "village": "自力村碉楼与村落",
+          "town": "塘口镇",
+          "county": "开平市",
+          "city": "江门市",
+          "state": "广东省",
+          "ISO3166-2-lvl4": "CN-GD",
+          "country": "中国",
+          "country_code": "cn"
+        },
+        "extratags": {
+          "landuse": "residential",
+          "tourism": "attraction",
+          "wikidata": "Q65965432",
+          "linked_place": "village"
+        },
+        "boundingbox": [
+          "22.3754696",
+          "22.3782449",
+          "112.5734035",
+          "112.5759857"
+        ]
+      }
+    ]
+  },
+  {
+    "q": "南华寺 曲江",
+    "results": [
+      {
+        "place_id": 432663284,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 300638029,
+        "lat": "24.6491050",
+        "lon": "113.6316237",
+        "category": "historic",
+        "type": "heritage",
+        "place_rank": 30,
+        "importance": 0.43883445952664873,
+        "addresstype": "historic",
+        "name": "南华寺",
+        "display_name": "南华寺, 碧泉路, 新村, 南华村, 马坝镇, 曲江区, 韶关市, 广东省, 512100, 中国",
+        "address": {
+          "historic": "南华寺",
+          "road": "碧泉路",
+          "hamlet": "新村",
+          "village": "南华村",
+          "town": "马坝镇",
+          "district": "曲江区",
+          "region": "韶关市",
+          "state": "广东省",
+          "ISO3166-2-lvl4": "CN-GD",
+          "postcode": "512100",
+          "country": "中国",
+          "country_code": "cn"
+        },
+        "extratags": {
+          "landuse": "religious",
+          "tourism": "attraction",
+          "heritage": "2",
+          "historic": "heritage",
+          "religion": "buddhist",
+          "wikidata": "Q1847550",
+          "ncha:type": "古建筑",
+          "wikipedia": "zh:南华寺 (韶关)",
+          "denomination": "zen",
+          "opening_hours": "Mo-Su 08:00-17:00",
+          "heritage:since": "1962",
+          "historic:period": "ming–qing",
+          "ref:heritage:CN": "5-0370-3-176",
+          "protection_title": "全国重点文物保护单位",
+          "tourism:level:CN": "AAAA",
+          "heritage:operator": "ncha",
+          "wikimedia_commons": "File:Nanhua Temple gate.JPG",
+          "historic:civilization": "imperial_chinese",
+          "ncha:inscription_date": "2001-06-25",
+          "heritage:operator:wikidata": "Q7603002",
+          "heritage:operator:wikipedia": "zh:国家文物局"
+        },
+        "boundingbox": [
+          "24.6449874",
+          "24.6530809",
+          "113.6284450",
+          "113.6356987"
+        ]
+      },
+      {
+        "place_id": 225358537,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 13544801404,
+        "lat": "24.6449584",
+        "lon": "113.6309454",
+        "category": "highway",
+        "type": "bus_stop",
+        "place_rank": 30,
+        "importance": 5.479285877770684e-05,
+        "addresstype": "highway",
+        "name": "南华寺",
+        "display_name": "南华寺, 曹溪路, 惠英, 南华村, 马坝镇, 曲江区, 韶关市, 广东省, 中国",
+        "address": {
+          "highway": "南华寺",
+          "road": "曹溪路",
+          "hamlet": "惠英",
+          "village": "南华村",
+          "town": "马坝镇",
+          "district": "曲江区",
+          "region": "韶关市",
+          "state": "广东省",
+          "ISO3166-2-lvl4": "CN-GD",
+          "country": "中国",
+          "country_code": "cn"
+        },
+        "extratags": {
+          "bus": "yes",
+          "public_transport": "platform"
+        },
+        "boundingbox": [
+          "24.6449084",
+          "24.6450084",
+          "113.6308954",
+          "113.6309954"
+        ]
+      }
+    ]
+  },
+  {
+    "q": "鼎湖山 肇庆",
+    "results": [
+      {
+        "place_id": 238129989,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 6961702890,
+        "lat": "23.1766514",
+        "lon": "112.5819817",
+        "category": "railway",
+        "type": "station",
+        "place_rank": 30,
+        "importance": 0.2954185985350713,
+        "addresstype": "railway",
+        "name": "鼎湖山",
+        "display_name": "鼎湖山, 鼎湖大道, 大石, 桂城街道, 鼎湖区, 肇庆市, 广东省, 中国",
+        "address": {
+          "railway": "鼎湖山",
+          "road": "鼎湖大道",
+          "hamlet": "大石",
+          "town": "桂城街道",
+          "city": "鼎湖区",
+          "state": "广东省",
+          "ISO3166-2-lvl4": "CN-GD",
+          "country": "中国",
+          "country_code": "cn"
+        },
+        "extratags": {
+          "train": "yes",
+          "wikidata": "Q28410415",
+          "public_transport": "station"
+        },
+        "boundingbox": [
+          "23.1716514",
+          "23.1816514",
+          "112.5769817",
+          "112.5869817"
+        ]
+      },
+      {
+        "place_id": 238319061,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 5922621622,
+        "lat": "23.1765519",
+        "lon": "112.5818742",
+        "category": "railway",
+        "type": "stop",
+        "place_rank": 30,
+        "importance": 6.0002288853238995e-05,
+        "addresstype": "railway",
+        "name": "鼎湖山",
+        "display_name": "鼎湖山, 鼎湖大道, 大石, 桂城街道, 鼎湖区, 肇庆市, 广东省, 中国",
+        "address": {
+          "railway": "鼎湖山",
+          "road": "鼎湖大道",
+          "hamlet": "大石",
+          "town": "桂城街道",
+          "city": "鼎湖区",
+          "state": "广东省",
+          "ISO3166-2-lvl4": "CN-GD",
+          "country": "中国",
+          "country_code": "cn"
+        },
+        "extratags": {
+          "train": "yes",
+          "public_transport": "stop_position"
+        },
+        "boundingbox": [
+          "23.1765019",
+          "23.1766019",
+          "112.5818242",
+          "112.5819242"
+        ]
+      }
+    ]
+  },
+  {
+    "q": "泰安楼 大埔",
+    "results": [
+      {
+        "place_id": 225714882,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 610101837,
+        "lat": "24.3525314",
+        "lon": "116.6783546",
+        "category": "tourism",
+        "type": "attraction",
+        "place_rank": 30,
+        "importance": 6.353933012889323e-05,
+        "addresstype": "tourism",
+        "name": "泰安楼",
+        "display_name": "泰安楼, 内环西路, 城西社区, 下村, 大埔县, 梅州市, 广东省, 中国",
+        "address": {
+          "tourism": "泰安楼",
+          "road": "内环西路",
+          "quarter": "城西社区",
+          "hamlet": "下村",
+          "city": "大埔县",
+          "state": "广东省",
+          "ISO3166-2-lvl4": "CN-GD",
+          "country": "中国",
+          "country_code": "cn"
+        },
+        "extratags": {
+          "area": "yes"
+        },
+        "boundingbox": [
+          "24.3517996",
+          "24.3532546",
+          "116.6774170",
+          "116.6792943"
+        ]
+      },
+      {
+        "place_id": 225653100,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "relation",
+        "osm_id": 19698361,
+        "lat": "24.3525012",
+        "lon": "116.6781429",
+        "category": "building",
+        "type": "tulou",
+        "place_rank": 30,
+        "importance": 6.353933012889323e-05,
+        "addresstype": "building",
+        "name": "泰安楼",
+        "display_name": "泰安楼, 大兴路, 城西社区, 大埔县, 梅州市, 广东省, 中国",
+        "address": {
+          "building": "泰安楼",
+          "road": "大兴路",
+          "quarter": "城西社区",
+          "city": "大埔县",
+          "state": "广东省",
+          "ISO3166-2-lvl4": "CN-GD",
+          "country": "中国",
+          "country_code": "cn"
+        },
+        "extratags": null,
+        "boundingbox": [
+          "24.3521684",
+          "24.3528048",
+          "116.6780231",
+          "116.6787191"
+        ]
+      }
+    ]
+  },
+  {
+    "q": "湖光岩 湛江",
+    "results": [
+      {
+        "place_id": 238619166,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 333194742,
+        "lat": "21.1463010",
+        "lon": "110.2802941",
+        "category": "leisure",
+        "type": "park",
+        "place_rank": 24,
+        "importance": 0.080063467612726,
+        "addresstype": "park",
+        "name": "湖光岩",
+        "display_name": "湖光岩, 湖光镇, 麻章区, 湛江市, 广东省, 中国",
+        "address": {
+          "park": "湖光岩",
+          "town": "湖光镇",
+          "district": "麻章区",
+          "city": "湛江市",
+          "state": "广东省",
+          "ISO3166-2-lvl4": "CN-GD",
+          "country": "中国",
+          "country_code": "cn"
+        },
+        "extratags": null,
+        "boundingbox": [
+          "21.1373415",
+          "21.1549119",
+          "110.2698246",
+          "110.2912800"
+        ]
+      }
+    ]
+  },
+  {
+    "q": "梅关古道 南雄",
+    "results": [
+      {
+        "place_id": 225361908,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 121347949,
+        "lat": "25.3273576",
+        "lon": "114.3374784",
+        "category": "highway",
+        "type": "footway",
+        "place_rank": 27,
+        "importance": 0.04005253757534141,
+        "addresstype": "road",
+        "name": "梅关古道",
+        "display_name": "梅关古道, 雉公嵊, 梅岭村, 珠玑镇, 南雄市, 韶关市, 广东省, 中国",
+        "address": {
+          "road": "梅关古道",
+          "hamlet": "雉公嵊",
+          "village": "梅岭村",
+          "town": "珠玑镇",
+          "county": "南雄市",
+          "region": "韶关市",
+          "state": "广东省",
+          "ISO3166-2-lvl4": "CN-GD",
+          "country": "中国",
+          "country_code": "cn"
+        },
+        "extratags": {
+          "bicycle": "no",
+          "surface": "unhewn_cobblestone"
+        },
+        "boundingbox": [
+          "25.3215025",
+          "25.3336037",
+          "114.3372574",
+          "114.3400479"
+        ]
+      },
+      {
+        "place_id": 225292827,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1340418447,
+        "lat": "25.3336293",
+        "lon": "114.3395553",
+        "category": "highway",
+        "type": "footway",
+        "place_rank": 27,
+        "importance": 0.04005253757534141,
+        "addresstype": "road",
+        "name": "梅关古道",
+        "display_name": "梅关古道, 梅岭村, 珠玑镇, 南雄市, 韶关市, 广东省, 中国",
+        "address": {
+          "road": "梅关古道",
+          "village": "梅岭村",
+          "town": "珠玑镇",
+          "county": "南雄市",
+          "region": "韶关市",
+          "state": "广东省",
+          "ISO3166-2-lvl4": "CN-GD",
+          "country": "中国",
+          "country_code": "cn"
+        },
+        "extratags": {
+          "tunnel": "building_passage",
+          "bicycle": "no",
+          "surface": "unhewn_cobblestone"
+        },
+        "boundingbox": [
+          "25.3336037",
+          "25.3336548",
+          "114.3395426",
+          "114.3395680"
+        ]
+      },
+      {
+        "place_id": 225275166,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1340418446,
+        "lat": "25.3367544",
+        "lon": "114.3403196",
+        "category": "highway",
+        "type": "footway",
+        "place_rank": 27,
+        "importance": 0.04005253757534141,
+        "addresstype": "road",
+        "name": "梅关古道",
+        "display_name": "梅关古道, 大余县, 赣州市, 江西省, 中国",
+        "address": {
+          "road": "梅关古道",
+          "city": "大余县",
+          "county": "大余县",
+          "region": "赣州市",
+          "state": "江西省",
+          "ISO3166-2-lvl4": "CN-JX",
+          "country": "中国",
+          "country_code": "cn"
+        },
+        "extratags": {
+          "bicycle": "no",
+          "surface": "unhewn_cobblestone"
+        },
+        "boundingbox": [
+          "25.3336548",
+          "25.3399482",
+          "114.3393146",
+          "114.3416093"
+        ]
+      }
+    ]
+  }
+]

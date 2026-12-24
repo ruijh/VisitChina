@@ -1,0 +1,12 @@
+﻿import fs from 'node:fs/promises';
+import path from 'node:path';
+const root='E:/3D地图/jiangxi-guide',out=root+'/verify',target=root+'/dist/jiangxi-3d-travel-map.html';
+const pre=JSON.parse(await fs.readFile(out+'/verification-summary.json','utf8'));
+const r=JSON.parse(await fs.readFile(out+'/verification-final.json','utf8'));
+if(pre.stations!==19||pre.checks.offlineAllAssets!==true||pre.checks.autoProgress!==true||pre.checks.pause?.state?.paused!==true||pre.checks.pause?.state?.phase!==pre.checks.pause?.before?.phase||pre.checks.pause?.state?.t!==pre.checks.pause?.before?.t||pre.checks.completeTour?.phase!=='done'||pre.checks.completeTour?.on!==false||pre.checks.completeTour?.paused!==false)throw Error('已有十九站导览证据无效');
+if(!r.pass||r.errors.length||r.issues.length||r.checks.stillPixel!==0||!r.checks.collapsed?.closed||r.checks.collapsed.pan<1||r.checks.collapsed.zoomAfter>=r.checks.collapsed.zoomBefore||Math.abs(r.checks.collapsed.rotationAfter-r.checks.collapsed.rotationBefore)<.02||r.checks.clickSelected!==r.checks.clickTarget?.id||r.checks.from===r.checks.clickSelected||r.checks.iframe?.photo<400||r.checks.iframe?.canvasWidth<800||r.checks.mobile?.overflow||r.checks.mobile?.photo<400||r.checks.mobile?.active!==r.checks.mobile?.expected||r.checks.mobile?.touch<1||!r.checks.noNetworkRequests)throw Error('末段实测不完整');
+const summary={...pre,pass:true,errors:[],issues:[],checks:{...pre.checks,...r.checks},completedAt:new Date().toISOString(),basis:'当前成品：19站真实列表点击、自动推进/暂停、末站停止 + 独立静帧/实际邻站图钉点击/收起侧栏控制/iframe/移动触控复验',target};
+await fs.writeFile(out+'/verification-summary.json',JSON.stringify(summary,null,2));
+const tour={province:'jiangxi',target,date:new Date(),note:'19站当前版本的已保存逐站记录与末段实测；原超时版本不再用于代替当前结果',summary,stationEvidence:'完整19站记录在超时前落盘；report.json尾段因此不完整，故不以该文件作通过依据',checks:r.checks};
+await fs.writeFile(out+'/report-current.json',JSON.stringify(tour,null,2));
+console.log(JSON.stringify(summary,null,2));

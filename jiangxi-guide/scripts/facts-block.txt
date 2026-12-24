@@ -1,0 +1,43 @@
+facts = {}
+fp = os.path.join(ROOT, "research", "facts.json")
+for it in json.load(open(fp, encoding="utf-8"))["items"]:
+    facts[it["id"]] = it
+coords = {x["id"]: x for x in json.load(open(os.path.join(ROOT, "research", "coords.json"), encoding="utf-8"))}
+coords["xiannvhu"] = {"id":"xiannvhu","name_zh":"仙女湖风景名胜区","lat":27.73389,"lng":114.82806,"coordSource":"https://zh.wikipedia.org/wiki/仙女湖","coordStatus":"江口水库（仙女湖）的湖面代表点，非游客中心精确入口","coordCheck":"维基坐标27°44′02″N、114°49′41″E"}
+json.dump(list(coords.values()),open(os.path.join(DATA,"research","coords-verified.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=2)
+_cfg = json.load(open(os.path.join(DATA,"attractions.json"),encoding="utf-8"))
+ATTRACTIONS, TIER_META, TOUR_ORDER = _cfg["attractions"], _cfg["tiers"], _cfg["order"]
+assert len(coords) == len(facts) == len(ATTRACTIONS) == 19
+assert set(coords) == set(facts) == set(TOUR_ORDER)
+for feature in osm("place") + osm("water") + osm("waterway"):
+    pass
+for layer in ("place","water","waterway","water_name","mountain_peak","park"):
+    assert os.path.isfile(os.path.join(GEO,"osm_"+layer+".json")), "源数据缺失:"+layer
+selected=json.load(open(os.path.join(ROOT,"photos","selected.json"),encoding="utf-8"))
+attractions=[]
+for a in ATTRACTIONS:
+    i=a["id"]
+    f=facts.get(i,{})
+    c=coords.get(i,{})
+    if len(f.get("highlights",[]))<3 or len(f.get("tips",[]))<3 or not f.get("ticket"): raise RuntimeError("资料不完整: "+i)
+    if not c or not c.get("coordSource"): raise RuntimeError("坐标来源缺失: "+i)
+    if not prov.buffer(0.025).contains(Point(a["lng"],a["lat"])): raise RuntimeError("点位不在省域："+i)
+    ph=selected.get(i)
+    if not ph or not ph.get("page") or not ph.get("checked"): raise RuntimeError("实景照片/对应性核验缺失："+i)
+    src = os.path.join(ROOT,"photos","final",ph["file"])
+    if not os.path.isfile(src): raise RuntimeError("照片缺失："+i)
+    im=Image.open(src).convert("RGB")
+    if min(im.size)<400: raise RuntimeError("照片像素过低："+i)
+    w,h=im.size
+    if w/h>2.0:
+        nw=int(h*16/10); left=max(0,(w-nw)//2)
+        im=im.crop((left,0,left+nw,h)); w,h=im.size
+        ph=dict(ph); ph["note"]=(ph.get("note","")+"；全景图居中裁切").strip("；")
+    if max(w,h)>760:
+        scale=760/max(w,h); im=im.resize((int(w*scale),int(h*scale)),Image.LANCZOS)
+    out=os.path.join(BUILD,"photos",i+".jpg"); im.save(out,quality=76,optimize=True)
+    photo={"file":"photos/"+i+".jpg","w":im.size[0],"h":im.size[1],"title":ph.get("title",""),"artist":ph.get("artist","来源网页作者"),"license":ph.get("license","授权情况未确认 · 保留原始来源"),"licenseUrl":ph.get("licenseUrl",""),"page":ph["page"],"image":ph.get("image",""),"sourceType":ph.get("sourceType","web"),"desc":ph.get("desc",""),"note":ph.get("note","")}
+    practical={"ticket":f.get("ticket",""),"hours":f.get("hours",""),"transport":f.get("transport",""),"bestSeason":f.get("best_time",""),"duration":f.get("duration",""),"booking":f.get("booking","")}
+    attractions.append({"id":i,"name":a["name"],"tier":a["tier"],"city":f.get("city",a["city"]),"county":f.get("county",""),"lat":a["lat"],"lng":a["lng"],"coordSource":c["coordSource"],"coordNotes":c.get("coordStatus",c.get("notes","")),"coordCheck":c.get("coordCheck",""),"level":f.get("level",""),"summary":f.get("summary",""),"highlights":f["highlights"],"tips":f["tips"],"practical":practical,"sources":f.get("sources",[]),"dataNote":f.get("notes",""),"photo":photo})
+assert all(a["photo"] for a in attractions)
+print("站点/照片/定位全部齐备",len(attractions))

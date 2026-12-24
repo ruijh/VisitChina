@@ -1,0 +1,742 @@
+{
+ "hongyadong": {
+  "sheet": "photos/review/sheets/hongyadong.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/hongyadong/01_Hongya_Cave_20180520_jpg.jpg",
+    "title": "File:Hongya Cave 20180520.jpg",
+    "license": "CC BY 2.0",
+    "artist": "xiquinhosilva"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/hongyadong/02_235858303_jpeg.jpg",
+    "title": "File:洪崖洞 (235858303).jpeg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Liz Van"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/hongyadong/03_panoramio_jpg.jpg",
+    "title": "File:洪崖洞酒店 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "caoyadong"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/hongyadong/04_202308_Hongya_Cave_at_night_from_Qians.jpg",
+    "title": "File:202308 Hongya Cave at night from Qiansimen Bridge.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Jonashtand"
+   }
+  ]
+ },
+ "jiefangbei": {
+  "sheet": "photos/review/sheets/jiefangbei.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/jiefangbei/01_Jiefangbei_at_Night_20201024_jpg.jpg",
+    "title": "File:Jiefangbei at Night 20201024.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Este Momento"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/jiefangbei/02_Chongqing_Jiefangbei_jpg.jpg",
+    "title": "File:Chongqing - Jiefangbei.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ecelan"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/jiefangbei/03_Chongqing_Jiefangbei_CBD_jpg.jpg",
+    "title": "File:Chongqing Jiefangbei CBD.jpg",
+    "license": "CC BY-SA 2.5",
+    "artist": "Baycrest"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/jiefangbei/04_2015_3_panoramio_jpg.jpg",
+    "title": "File:2015解放碑-除夕之夜3 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+   }
+  ]
+ },
+ "ciqikou": {
+  "sheet": "photos/review/sheets/ciqikou.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/ciqikou/01_028_Sichuan_160811_28_29868006911_jpg.jpg",
+    "title": "File:028 Sichuan-160811 28 (29868006911).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Franco Pecchio from Milano, Italy"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/ciqikou/02_jpg.jpg",
+    "title": "File:重庆磁器口古镇远眺.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Xiumuzidiao"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/ciqikou/03_028_Sichuan_160811_28_29868006911_jpg.jpg",
+    "title": "File:028 Sichuan-160811 28 (29868006911).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Franco Pecchio from Milano, Italy"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/ciqikou/04_20250521_Wenchang_Gong_jpg.jpg",
+    "title": "File:20250521 Wenchang Gong.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Yumeto"
+   }
+  ]
+ },
+ "liziba": {
+  "sheet": "photos/review/sheets/liziba.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/liziba/01_A_train_of_Chongqing_Rail_Transit_Line.jpg",
+    "title": "File:A train of Chongqing Rail Transit Line 2 coming through a residential building at Liziba 2251.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "David290"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/liziba/02_A_train_of_Chongqing_Rail_Transit_Line.jpg",
+    "title": "File:A train of Chongqing Rail Transit Line 2 coming through a residential building at Liziba 2252.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "David290"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/liziba/03_A_train_of_Chongqing_Rail_Transit_Line.jpg",
+    "title": "File:A train of Chongqing Rail Transit Line 2 coming through a residential building at Liziba 2255.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "David290"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/liziba/04_A_train_of_Chongqing_Rail_Transit_Line.jpg",
+    "title": "File:A train of Chongqing Rail Transit Line 2 coming through a residential building at Liziba 2261.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "David290"
+   }
+  ]
+ },
+ "changjiangsuodao": {
+  "sheet": "photos/review/sheets/changjiangsuodao.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/changjiangsuodao/01_1_panoramio_jpg.jpg",
+    "title": "File:重庆 长江上的渡江索道1 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/changjiangsuodao/02_Chongqing_Changjiang_Cableway_jpg.jpg",
+    "title": "File:Chongqing Changjiang Cableway.jpg",
+    "license": "CC BY 3.0",
+    "artist": "慕尼黑啤酒"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/changjiangsuodao/03_20070923_chongqing_panorama_jpg.jpg",
+    "title": "File:20070923 chongqing panorama.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Frnkfankfrank"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/changjiangsuodao/04_Cable_Railway_over_Yangtse_River_in_Ch.jpg",
+    "title": "File:Cable Railway over Yangtse River in Chonging.JPG",
+    "license": "CC0",
+    "artist": "Nana80"
+   }
+  ]
+ },
+ "nanshanyikeshu": {
+  "sheet": "photos/review/sheets/nanshanyikeshu.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/nanshanyikeshu/01_Chongqing_skyline_at_dusk_from_Nanshan.jpg",
+    "title": "File:Chongqing skyline at dusk from Nanshan with Dongshuimen Bridge.jpg",
+    "license": "CC0",
+    "artist": "Deepak-nsk"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/nanshanyikeshu/02_Night_in_Chongqing_20250501_jpg.jpg",
+    "title": "File:Night in Chongqing (20250501).jpg",
+    "license": "CC0",
+    "artist": "Fumikas Sagisavas"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/nanshanyikeshu/03_panoramio_jpg.jpg",
+    "title": "File:雾霾中的重庆夜景 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "landagent"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/nanshanyikeshu/04_Light_up_the_sky_jpg.jpg",
+    "title": "File:Light up the sky.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Zhuohengy"
+   }
+  ]
+ },
+ "chaotianmen": {
+  "sheet": "photos/review/sheets/chaotianmen.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/chaotianmen/01_The_junction_of_Yangtze_River_and_Jial.jpg",
+    "title": "File:The junction of Yangtze River and Jialing River.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Tauno Tõhk / 陶诺"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/chaotianmen/02_Raffles_City_Chongqing_from_Jiangbeizu.jpg",
+    "title": "File:Raffles City Chongqing from Jiangbeizui.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Junyi Lou"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/chaotianmen/03_Raffles_City_Chongqing_2019_9_jpg.jpg",
+    "title": "File:Raffles City Chongqing 2019-9.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Junyi Lou"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/chaotianmen/04_Chaotianmen_2015_04_panoramio_jpg.jpg",
+    "title": "File:朝天门 - Chaotianmen - 2015.04 - panoramio.jpg",
+    "license": "CC BY 3.0",
+    "artist": "rheins"
+   }
+  ]
+ },
+ "sanxiamuseum": {
+  "sheet": "photos/review/sheets/sanxiamuseum.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/sanxiamuseum/01_Chongqing_Three_Gorges_Museum_China_JP.jpg",
+    "title": "File:Chongqing Three Gorges Museum China.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Eng.Justus Byebirooha"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/sanxiamuseum/02_Chongqing_Zhongguo_Sanxia_Bowuguan_201.jpg",
+    "title": "File:Chongqing Zhongguo Sanxia Bowuguan 2014.04.21 11-11-06.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Zhangzhugang"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/sanxiamuseum/03_Three_Gorges_Museum_Chongqing_JPG.jpg",
+    "title": "File:Three Gorges Museum Chongqing.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Eng.Justus Byebirooha"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/sanxiamuseum/04_Chongqing_Zhongguo_Sanxia_Bowuguan_201.jpg",
+    "title": "File:Chongqing Zhongguo Sanxia Bowuguan 2014.04.21 11-11-06.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Zhangzhugang"
+   }
+  ]
+ },
+ "renmindalitang": {
+  "sheet": "photos/review/sheets/renmindalitang.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/renmindalitang/01_Chongqing_Great_Hall_of_the_People_202.jpg",
+    "title": "File:Chongqing Great Hall of the People 20240721 135702 (2).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "HoweyYuan"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/renmindalitang/02_The_People_s_Great_Hall_of_Chongqing_j.jpg",
+    "title": "File:The People's Great Hall of Chongqing.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "星星"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/renmindalitang/03_Chongqing_Great_Hall_of_the_People_int.jpg",
+    "title": "File:Chongqing Great Hall of the People interior 20240721.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "HoweyYuan"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/renmindalitang/04_jpg.jpg",
+    "title": "File:重庆市人民大礼堂正门.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Iswzo"
+   }
+  ]
+ },
+ "huguangguiguan": {
+  "sheet": "photos/review/sheets/huguangguiguan.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/huguangguiguan/01_HuguangHall1_jpg.jpg",
+    "title": "File:HuguangHall1.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "china_puwa / Alex Yang"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/huguangguiguan/02_2019_2_jpg.jpg",
+    "title": "File:湖广会馆戏楼内部2019 (2).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "ScareCriterion12"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/huguangguiguan/03_Huguang_Guild_Hall_Luodai_4141732036_j.jpg",
+    "title": "File:Huguang Guild Hall, Luodai (4141732036).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Einar Fredriksen"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/huguangguiguan/04_Chongqing_Huguang_Huiguan_2014_04_21_1.jpg",
+    "title": "File:Chongqing Huguang Huiguan 2014.04.21 13-14-42.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Zhangzhugang"
+   }
+  ]
+ },
+ "baigongguan": {
+  "sheet": "photos/review/sheets/baigongguan.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/baigongguan/01_panoramio_jpg.jpg",
+    "title": "File:红岩-歌乐山-白公馆(后) - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/baigongguan/02_panoramio_jpg.jpg",
+    "title": "File:红岩-歌乐山-白公馆(前) - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/baigongguan/03_ChongqingBaigongguan_jpg.jpg",
+    "title": "File:ChongqingBaigongguan.jpg",
+    "license": "CC BY 2.5",
+    "artist": "Taken by Fanghong"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/baigongguan/04_panoramio_jpg.jpg",
+    "title": "File:红岩-歌乐山-梅园 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+   }
+  ]
+ },
+ "zhazidong": {
+  "sheet": "photos/review/sheets/zhazidong.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/zhazidong/01_ChongqingZhazidong_jpg.jpg",
+    "title": "File:ChongqingZhazidong.jpg",
+    "license": "CC BY 2.5",
+    "artist": "Taken by Fanghong"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/zhazidong/02_2016_2_jpg.jpg",
+    "title": "File:渣滓洞监狱墙壁上书写的标语（2016年2月）.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "W457137120"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/zhazidong/03_panoramio_jpg.jpg",
+    "title": "File:眺望歌乐山渣滓洞 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/zhazidong/04_panoramio_jpg.jpg",
+    "title": "File:红岩-歌乐山-渣滓洞 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+   }
+  ]
+ },
+ "dazushike": {
+  "sheet": "photos/review/sheets/dazushike.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/dazushike/01_JPG.jpg",
+    "title": "File:大足石刻.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Gisling"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/dazushike/02_Dazu_2007_685_full_view_jpg.jpg",
+    "title": "File:Dazu 2007 685 full view.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "G41rn8"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/dazushike/03_Dazu_Stone_Carving_jpg.jpg",
+    "title": "File:Dazu Stone Carving.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "User:Gisling"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/dazushike/04_Dazu_Six_Heretical_Teachers_jpg.jpg",
+    "title": "File:Dazu Six Heretical Teachers.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Gwydion M. Williams from Coventry, Great Britain"
+   }
+  ]
+ },
+ "wulongtianshengsanqiao": {
+  "sheet": "photos/review/sheets/wulongtianshengsanqiao.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/wulongtianshengsanqiao/01_Wulongtianlongqiao_JPG.jpg",
+    "title": "File:Wulongtianlongqiao.JPG",
+    "license": "Public domain",
+    "artist": "Brookqi"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/wulongtianshengsanqiao/02_Wulongtianshengsanqiao_JPG.jpg",
+    "title": "File:Wulongtianshengsanqiao.JPG",
+    "license": "Public domain",
+    "artist": "Brookqi"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/wulongtianshengsanqiao/03_Display_for_Wulong_Karst_bus_shuttle_a.jpg",
+    "title": "File:Display for Wulong Karst bus shuttle at Wulong South Railway station.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Hugo LUC"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/wulongtianshengsanqiao/04_Wulongtianshengsanqiao_JPG.jpg",
+    "title": "File:Wulongtianshengsanqiao.JPG",
+    "license": "Public domain",
+    "artist": "Brookqi"
+   }
+  ]
+ },
+ "xiannvshan": {
+  "sheet": "photos/review/sheets/xiannvshan.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/xiannvshan/01_panoramio_jpg.jpg",
+    "title": "File:武隆仙女山 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "杨志强Zhiqiang"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/xiannvshan/02_panoramio_jpg.jpg",
+    "title": "File:重庆武隆仙女山 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "杨志强Zhiqiang"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/xiannvshan/03_01_jpg.jpg",
+    "title": "File:武隆 仙女山全景 01.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Liuxingy"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/xiannvshan/04_panoramio_jpg.jpg",
+    "title": "File:重庆-武隆-天坑内天生桥 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+   }
+  ]
+ },
+ "jinfoshan": {
+  "sheet": "photos/review/sheets/jinfoshan.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/jinfoshan/01_Jinfoshan_0216_jpg.jpg",
+    "title": "File:Jinfoshan - 0216.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Shallowell"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/jinfoshan/02_panoramio_jpg.jpg",
+    "title": "File:重庆 金佛山下 (仿古)天星小镇 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/jinfoshan/03_panoramio_jpg.jpg",
+    "title": "File:重庆 金佛山 云海 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/jinfoshan/04_panoramio_jpg.jpg",
+    "title": "File:重庆 金佛山 芦花 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+   }
+  ]
+ },
+ "wushanxiaosanxia": {
+  "sheet": "photos/review/sheets/wushanxiaosanxia.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/wushanxiaosanxia/01_Wushan_County_Lesser_Three_Gorges_jpg.jpg",
+    "title": "File:Wushan County Lesser Three Gorges.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Konrad Shek"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/wushanxiaosanxia/02_Wushan_County_Lesser_Three_Gorges_5250.jpg",
+    "title": "File:Wushan County Lesser Three Gorges (5250609341).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Konrad Shek"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/wushanxiaosanxia/03_Small_three_gorge_panoramio_jpg.jpg",
+    "title": "File:Small three gorge 小三峡 - panoramio.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Jacky Lee"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/wushanxiaosanxia/04_Small_three_gorge_panoramio_Jacky_Lee_.jpg",
+    "title": "File:Small three gorge 小三峡 - panoramio - Jacky Lee.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Jacky Lee"
+   }
+  ]
+ },
+ "baidicheng": {
+  "sheet": "photos/review/sheets/baidicheng.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/baidicheng/01_Qutang_Gorge_on_Changjiang_jpg.jpg",
+    "title": "File:Qutang Gorge on Changjiang.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Tan Wei Liang Byorn"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/baidicheng/02_Qutang_Gorge_43588474294_jpg.jpg",
+    "title": "File:Qutang Gorge (43588474294).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Hugh Llewelyn from Keynsham, UK"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/baidicheng/03_Qutang_Gorge_panoramio_jpg.jpg",
+    "title": "File:Qutang Gorge 瞿塘峽 - panoramio.jpg",
+    "license": "CC BY 3.0",
+    "artist": "lienyuan lee"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/baidicheng/04_20250523_Baidi_Miao_jpg.jpg",
+    "title": "File:20250523 Baidi Miao.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Yumeto"
+   }
+  ]
+ },
+ "fengduguicheng": {
+  "sheet": "photos/review/sheets/fengduguicheng.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/fengduguicheng/01_Fengdu_Ghost_City_dragon_JPG.jpg",
+    "title": "File:Fengdu Ghost City - dragon.JPG",
+    "license": "CC BY 3.0 de",
+    "artist": "High Contrast"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/fengduguicheng/02_Gates_of_Hell_at_Fengdu_Ghost_City_JPG.jpg",
+    "title": "File:Gates of Hell at Fengdu Ghost City.JPG",
+    "license": "CC BY-SA 4.0",
+    "artist": "Jpbowen"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/fengduguicheng/03_Fengdu_Ghost_City_13_JPG.jpg",
+    "title": "File:Fengdu Ghost City -13.JPG",
+    "license": "CC BY 3.0 de",
+    "artist": "High Contrast"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/fengduguicheng/04_JPG.jpg",
+    "title": "File:幽都.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Gisling"
+   }
+  ]
+ },
+ "youyangtaohuayuan": {
+  "sheet": "photos/review/sheets/youyangtaohuayuan.jpg",
+  "tiles": [
+   {
+    "pos": 1,
+    "idx": 1,
+    "file": "photos/candidates/youyangtaohuayuan/01_panoramio_jpg.jpg",
+    "title": "File:重庆市 酉阳-桃花源 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+   },
+   {
+    "pos": 2,
+    "idx": 2,
+    "file": "photos/candidates/youyangtaohuayuan/02_panoramio_jpg.jpg",
+    "title": "File:重庆市 酉阳-进桃花源的洞口 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+   },
+   {
+    "pos": 3,
+    "idx": 3,
+    "file": "photos/candidates/youyangtaohuayuan/03_panoramio_jpg.jpg",
+    "title": "File:重庆市 酉阳-桃花源伏義洞 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+   },
+   {
+    "pos": 4,
+    "idx": 4,
+    "file": "photos/candidates/youyangtaohuayuan/04_panoramio_jpg.jpg",
+    "title": "File:重庆市 酉阳-桃花源观鱼池 - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+   }
+  ]
+ }
+}

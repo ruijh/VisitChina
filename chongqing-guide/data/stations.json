@@ -1,0 +1,1805 @@
+{
+ "meta": {
+  "province": "重庆市",
+  "provinceAdcode": "500000",
+  "count": 20,
+  "coordSystem": "WGS84",
+  "generated": "2026-12-24",
+  "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+  "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+  "objectKindVocabulary": [
+   "ancient-city-gorge",
+   "architecture",
+   "cableway",
+   "canyon-scenic",
+   "grotto",
+   "heritage-complex",
+   "karst-scenic",
+   "memorial-site",
+   "monument-plaza",
+   "mountain-scenic",
+   "museum",
+   "oldtown",
+   "plaza-landmark",
+   "scenic-area",
+   "temple-scenic",
+   "viewpoint"
+  ],
+  "preciseRule": "precisePoint=true 表示代表点对应可定位的具体建筑/景点；false 表示大范围景区，坐标为景区代表点，非精确入口，不作米级导航承诺"
+ },
+ "stations": [
+  {
+   "id": "hongyadong",
+   "name": "洪崖洞",
+   "district": "渝中区",
+   "kind": "architecture",
+   "kindLabel": "建筑群（吊脚楼风格商业建筑群）",
+   "precisePoint": true,
+   "lat": 29.56507,
+   "lon": 106.57534,
+   "osmType": "way",
+   "osmId": 939578294,
+   "wikiTitle": "洪崖洞民俗风貌区",
+   "coordNote": "代表点为洪崖洞临嘉陵江主体建筑（OSM way/939578294，tourism=attraction），位于渝中区沧白路—嘉陵江滨江路之间；建筑群沿崖分多层，入口以现场导览为准。",
+   "summary": "嘉陵江畔依崖而建的吊脚楼风格建筑群，层层叠叠约11层，夜间灯火通明，是重庆最具辨识度的城市地标与夜景名片。",
+   "highlights": [
+    "台地吊脚楼群：从嘉陵江滨江路到沧白路依崖叠建约11层，电梯与步道上下贯通",
+    "夜灯全景：暖黄灯火倒映嘉陵江，千厮门大桥与吊脚楼同框是经典明信片机位",
+    "洪崖滴翠：崖壁瀑布与仿古廊桥组成古巴渝十二景之一“洪崖滴翠”",
+    "巴渝市井体验：吊脚楼内集中火锅、小面、陈麻花、手工酸辣粉等小吃与文创店",
+    "江北嘴对岸视角：过千厮门大桥到江北嘴江滩，可拍洪崖洞、大桥与渝中天际线全景"
+   ],
+   "tips": [
+    "亮灯一般集中在傍晚至深夜，周末与节假日实行人流管控，建议工作日错峰前往",
+    "拍全景别挤在阁楼里：千厮门大桥人行道、江北嘴江滩、嘉陵江滨江路沿线更出片",
+    "附近为轨道交通1/6号线小什字站、2号线临江门站，步行约5–10分钟，不建议自驾"
+   ],
+   "practical": {
+    "ticket": "街区免费开放，内部部分演绎与商户另付费（参考，以官方当日公告为准）",
+    "booking": "一般无需预约，重大节假日可能分时段限流（参考，以官方当日公告为准）",
+    "hours": "街区全天开放，夜景亮灯通常18:30–23:00（参考，以官方当日公告为准）",
+    "transport": "轨道交通1/6号线小什字站步行约600米，或2号线临江门站步行约700米",
+    "bestSeason": "全年皆宜，秋冬江雾夜景氛围更佳",
+    "duration": "2–3小时（含夜景）"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/洪崖洞民俗风貌区",
+    "https://www.openstreetmap.org/way/939578294",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 1,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/way/939578294",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "way/939578294",
+    "osmUrl": "https://www.openstreetmap.org/way/939578294",
+    "wikiCrossCheck": [
+     "洪崖洞民俗风貌区"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "代表点为洪崖洞临嘉陵江主体建筑（OSM way/939578294，tourism=attraction），位于渝中区沧白路—嘉陵江滨江路之间；建筑群沿崖分多层，入口以现场导览为准。",
+    "precisePoint": true
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/hongyadong.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/202308_Hongya_Cave_at_night_from_Qiansimen_Bridge.jpg",
+    "author": "Jonashtand",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:202308_Hongya_Cave_at_night_from_Qiansimen_Bridge.jpg",
+    "sha256": "717b47aa0f22d088dde1a3627dc513844fd2b9308e12f4a2d17930b507df22b5",
+    "naturalWidth": 1920,
+    "naturalHeight": 1080,
+    "bytes": 859183,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "夜晚灯火通明的洪崖洞吊脚楼群依山错落，下方滨江道路车流不息。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/洪崖洞民俗风貌区",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/939578294",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "jiefangbei",
+   "name": "解放碑",
+   "district": "渝中区",
+   "kind": "monument-plaza",
+   "kindLabel": "纪念碑与城市广场",
+   "precisePoint": true,
+   "lat": 29.56011,
+   "lon": 106.57337,
+   "osmType": "node",
+   "osmId": 12076308918,
+   "wikiTitle": "抗战胜利纪功碑暨人民解放纪念碑",
+   "coordNote": "代表点为解放碑碑体（OSM node/12076308918）；中文维基“抗战胜利纪功碑暨人民解放纪念碑”坐标 29.56017,106.57336，二者吻合，误差约10米。",
+   "summary": "位于渝中半岛中心的人民解放纪念碑与商业步行街，是重庆的城市原点与抗战历史见证。",
+   "highlights": [
+    "碑体细读：抗战胜利纪功碑暨人民解放纪念碑，1947年建成，碑身镌刻抗战与解放题刻",
+    "城市原点：以解放碑为中心辐射民族路、邹容路、八一路，是重庆商业与地理的刻度原点",
+    "八一路好吃街：小面、酸辣粉、山城汤圆、烤脑花等本地小吃集中地",
+    "步行街建筑风貌：四周高楼环抱，见证渝中半岛高密度立体城市形态",
+    "步行串联：距洪崖洞约700米、长江索道约900米，可作渝中半岛一日步行起点"
+   ],
+   "tips": [
+    "跨年夜与节假日倒计时人流量极大，注意错峰与随身财物",
+    "碑体夜灯比白天更上镜，可在步行街中轴线或周边高处取景",
+    "轨道交通1/2号线较场口站、2号线临江门站步行均可到达"
+   ],
+   "practical": {
+    "ticket": "步行街与碑体外观免费参观（参考，以官方当日公告为准）",
+    "booking": "无需预约（参考，以官方当日公告为准）",
+    "hours": "步行街24小时开放，商业营业时间各异（参考，以官方当日公告为准）",
+    "transport": "轨道交通1/2号线较场口站步行约300米，6号线小什字站约700米",
+    "bestSeason": "全年皆宜，秋冬季夜间灯光更好拍",
+    "duration": "1–2小时"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/抗战胜利纪功碑暨人民解放纪念碑",
+    "https://www.openstreetmap.org/node/12076308918",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 2,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/node/12076308918",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "node/12076308918",
+    "osmUrl": "https://www.openstreetmap.org/node/12076308918",
+    "wikiCrossCheck": [
+     "抗战胜利纪功碑暨人民解放纪念碑"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "代表点为解放碑碑体（OSM node/12076308918）；中文维基“抗战胜利纪功碑暨人民解放纪念碑”坐标 29.56017,106.57336，二者吻合，误差约10米。",
+    "precisePoint": true
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/jiefangbei.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Jiefangbei_at_Night_20201024.jpg",
+    "author": "Este Momento",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jiefangbei_at_Night_20201024.jpg",
+    "sha256": "6962901d8a7670ed47689182b4d1151cb3472c63837c508828090a2b3c3e026d",
+    "naturalWidth": 1920,
+    "naturalHeight": 2560,
+    "bytes": 909322,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "夜幕下的人民解放纪念碑矗立解放碑商圈，两侧高楼亮起巨幅灯屏。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/抗战胜利纪功碑暨人民解放纪念碑",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/node/12076308918",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "ciqikou",
+   "name": "磁器口古镇",
+   "district": "沙坪坝区",
+   "kind": "oldtown",
+   "kindLabel": "古镇街区",
+   "precisePoint": true,
+   "lat": 29.58334,
+   "lon": 106.44665,
+   "osmType": "way",
+   "osmId": 1242282393,
+   "wikiTitle": "磁器口古镇",
+   "coordNote": "代表点为磁器口古镇核心街区（OSM way/1242282393，tourism=attraction），历史街区沿金碧路—正街延伸约1公里，坐标为街区代表点。",
+   "summary": "嘉陵江畔保存较好的明清风格古镇街区，因瓷器水运与码头集市兴盛，如今以陈麻花、毛血旺与茶馆民俗闻名。",
+   "highlights": [
+    "青石板正街：沿磁器口正街两侧为川东民居与吊脚楼，商号、茶馆与手工作坊密集",
+    "码头记忆：古时嘉陵江转运码头，文昌宫、宝轮寺等古建记录水陆商贸历史",
+    "陈麻花与古镇小吃：磁器口陈麻花、毛血旺、千张皮、椒盐花生是标志性味道",
+    "宝轮寺：古镇内明代寺院，依山而建，殿宇与古树相映",
+    "嘉陵江边观景：从码头至滨江步道可看嘉陵江与对岸城市新貌"
+   ],
+   "tips": [
+    "周末与节假日正街人流大，清早或傍晚进镇体验更佳",
+    "主街商业化程度高，转入横街小巷可看更安静的民居与老院落",
+    "轨道交通1号线磁器口站步行约8–10分钟，不建议自驾入镇"
+   ],
+   "practical": {
+    "ticket": "古镇街区免费开放，宝轮寺等个别点另收香花券（参考，以官方当日公告为准）",
+    "booking": "无需预约，节假日可能限流（参考，以官方当日公告为准）",
+    "hours": "街区全天开放，商铺约9:00–21:00（参考，以官方当日公告为准）",
+    "transport": "轨道交通1号线磁器口站步行约700米",
+    "bestSeason": "春秋最佳，夏季注意防暑",
+    "duration": "2–3小时"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/磁器口古镇",
+    "https://www.openstreetmap.org/way/1242282393",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 3,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/way/1242282393",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "way/1242282393",
+    "osmUrl": "https://www.openstreetmap.org/way/1242282393",
+    "wikiCrossCheck": [
+     "磁器口古镇"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "代表点为磁器口古镇核心街区（OSM way/1242282393，tourism=attraction），历史街区沿金碧路—正街延伸约1公里，坐标为街区代表点。",
+    "precisePoint": true
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/ciqikou.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/%E9%87%8D%E5%BA%86%E7%A3%81%E5%99%A8%E5%8F%A3%E5%8F%A4%E9%95%87%E8%BF%9C%E7%9C%BA.jpg",
+    "author": "Xiumuzidiao",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E7%A3%81%E5%99%A8%E5%8F%A3%E5%8F%A4%E9%95%87%E8%BF%9C%E7%9C%BA.jpg",
+    "sha256": "ef301d08d6e36331421b9416e9be4ff55641c53d6ef06590f52f653bc06c558d",
+    "naturalWidth": 1920,
+    "naturalHeight": 1439,
+    "bytes": 442283,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "白天从嘉陵江畔远眺磁器口古镇，江面小船、岸边古镇建筑与远山相映。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/磁器口古镇",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1242282393",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "liziba",
+   "name": "李子坝轻轨穿楼观景平台",
+   "district": "渝中区",
+   "kind": "viewpoint",
+   "kindLabel": "观景平台（轨道交通穿楼景观）",
+   "precisePoint": true,
+   "lat": 29.55667,
+   "lon": 106.53441,
+   "osmType": "node",
+   "osmId": 6874556537,
+   "wikiTitle": "李子坝站",
+   "coordNote": "代表点为李子坝站观景平台（OSM node/6874556537，tourism=viewpoint）；轨道交通李子坝站本体（中文维基坐标 29.55555,106.53382）紧邻平台，二者相距约120米。",
+   "summary": "轨道交通2号线李子坝站从居民楼中穿行而过，楼下专设观景平台，是重庆“8D魔幻立体城市”的经典一幕。",
+   "highlights": [
+    "轻轨穿楼：轨道交通2号线列车由楼体中部穿入穿出，隔音减振设计让居民楼与车站共存",
+    "观景平台：车站对面专设打卡观景平台，可平视列车进楼瞬间，标识与观景设施集中",
+    "李子坝抗战遗址公园：平台下方沿嘉陵江分布，保留抗战时期建筑遗迹与滨江步道",
+    "鹅岭—佛图关步道：沿山脊可串联佛图关公园、关岳庙，俯瞰两江与山城楼群",
+    "单轨2号线体验：沿嘉陵江岸地上运行的单轨，沿途可看江景与城市立面"
+   ],
+   "tips": [
+    "列车数分钟一班，想拍穿楼瞬间可提前在平台选好机位等待",
+    "观景平台在马路对面，需经人行天桥或地下通道过街，注意车流",
+    "轨道交通2号线李子坝站下车即到，可与鹅岭公园、鹅岭二厂串联半日游"
+   ],
+   "practical": {
+    "ticket": "观景平台免费开放；轨道交通按里程计价（参考，以官方当日公告为准）",
+    "booking": "无需预约（参考，以官方当日公告为准）",
+    "hours": "观景平台全天开放，列车运营通常约6:30–23:00（参考，以官方当日公告为准）",
+    "transport": "轨道交通2号线李子坝站步行约200米",
+    "bestSeason": "全年皆宜，晴天光影更佳",
+    "duration": "0.5–1小时"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/李子坝站",
+    "https://www.openstreetmap.org/node/6874556537",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 4,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/node/6874556537",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "node/6874556537",
+    "osmUrl": "https://www.openstreetmap.org/node/6874556537",
+    "wikiCrossCheck": [
+     "李子坝站"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "代表点为李子坝站观景平台（OSM node/6874556537，tourism=viewpoint）；轨道交通李子坝站本体（中文维基坐标 29.55555,106.53382）紧邻平台，二者相距约120米。",
+    "precisePoint": true
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/liziba.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/A_train_of_Chongqing_Rail_Transit_Line_2_coming_through_a_residential_building_at_Liziba_2255.jpg",
+    "author": "David290",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_train_of_Chongqing_Rail_Transit_Line_2_coming_through_a_residential_building_at_Liziba_2255.jpg",
+    "sha256": "dbc7e839a0f237bba07495473e31e3fa18d011627bf174e2853898b94b7033ec",
+    "naturalWidth": 1920,
+    "naturalHeight": 1440,
+    "bytes": 950331,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "一列单轨列车正驶入李子坝站大楼，周边依山分布着密集住宅楼与绿树。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/李子坝站",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/node/6874556537",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "changjiangsuodao",
+   "name": "长江索道",
+   "district": "渝中区",
+   "kind": "cableway",
+   "kindLabel": "客运索道（城市交通地标）",
+   "precisePoint": true,
+   "lat": 29.56058,
+   "lon": 106.57912,
+   "osmType": "way",
+   "osmId": 1499802147,
+   "wikiTitle": "長江索道",
+   "coordNote": "代表点为长江索道渝中站（新华路）一侧端点，取自 OSM way/1499802147 索道线几何端点（106.57912,29.56058）；另一端点为南岸上新街站（106.58976,29.5555），索道全长约1166米，坐标为渝中站端点而非跨江中点。",
+   "summary": "1987年投用的跨江客运索道，被称为“万里长江第一条空中走廊”，从渝中新华路横跨长江至南岸上新街，是兼具通勤与观光的城市交通地标。",
+   "highlights": [
+    "空中横跨长江：索道全长约1166米，单程约4–5分钟，可在轿厢内俯瞰长江与两岸楼宇",
+    "渝中站—上新街站：串联湖广会馆、朝天门与南岸龙门浩老街、米市街",
+    "龙门浩老街：南岸下站后紧邻开埠风貌街区，可回望渝中半岛天际线",
+    "影视与城市记忆：多部电影在此取景，是重庆立体交通的代表性符号",
+    "夜航视角：傍晚运营时段可看两岸灯火与长江夜航船舶"
+   ],
+   "tips": [
+    "节假日排队长，建议早间前往或单程过江后在南岸步行、乘车返回，避免双向排队",
+    "轿厢人多时靠窗位置有限，拍照注意站稳并听从工作人员引导",
+    "渝中站可步行至轨道交通1/6号线小什字站，南岸靠近轨道交通6号线上新街站"
+   ],
+   "practical": {
+    "ticket": "需购票乘坐，单程与往返票价不同（参考，以官方当日公告为准）",
+    "booking": "节假日建议通过官方渠道预约购票（参考，以官方当日公告为准）",
+    "hours": "通常约7:30–22:30，可能因检修或天气调整（参考，以官方当日公告为准）",
+    "transport": "轨道交通1/6号线小什字站步行约500米至渝中站",
+    "bestSeason": "全年，秋冬江雾时别有氛围",
+    "duration": "1–2小时（含排队）"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/長江索道",
+    "https://www.openstreetmap.org/way/1499802147",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 5,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/way/1499802147",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "way/1499802147",
+    "osmUrl": "https://www.openstreetmap.org/way/1499802147",
+    "wikiCrossCheck": [
+     "長江索道"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "代表点为长江索道渝中站（新华路）一侧端点，取自 OSM way/1499802147 索道线几何端点（106.57912,29.56058）；另一端点为南岸上新街站（106.58976,29.5555），索道全长约1166米，坐标为渝中站端点而非跨江中点。",
+    "precisePoint": true
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/changjiangsuodao.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/%E9%87%8D%E5%BA%86_%E9%95%BF%E6%B1%9F%E4%B8%8A%E7%9A%84%E6%B8%A1%E6%B1%9F%E7%B4%A2%E9%81%931_-_panoramio.jpg",
+    "author": "Nyx Ning",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86_%E9%95%BF%E6%B1%9F%E4%B8%8A%E7%9A%84%E6%B8%A1%E6%B1%9F%E7%B4%A2%E9%81%931_-_panoramio.jpg",
+    "sha256": "9b054c8ef685de56278c4c59467b887c1fad1c34903df5e09fbb649348d53224",
+    "naturalWidth": 1920,
+    "naturalHeight": 1080,
+    "bytes": 520089,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "白天长江索道轿厢凌空跨江，背景为渝中半岛层叠的高楼天际线。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/長江索道",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1499802147",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "nanshanyikeshu",
+   "name": "南山一棵树",
+   "district": "南岸区",
+   "kind": "viewpoint",
+   "kindLabel": "山岳观景台",
+   "precisePoint": true,
+   "lat": 29.54795,
+   "lon": 106.59883,
+   "osmType": "way",
+   "osmId": 249650423,
+   "wikiTitle": "南岸区",
+   "coordNote": "代表点为一棵树观景台（OSM way/249650423，tourism=viewpoint），位于南岸区南山街道半山；观景台为独立园区，入口与停车区以现场指引为准。",
+   "summary": "南岸南山半山的城市观景地标，因一棵黄葛树得名，隔长江正对渝中半岛，是俯瞰山城两江与夜景的经典机位。",
+   "highlights": [
+    "渝中半岛全景：正对两江交汇与解放碑—朝天门楼群，可将山、水、城同框收藏",
+    "山城夜景：傍晚至夜间万家灯火倒映两江，是“山城夜景”代表取景地之一",
+    "一棵黄葛树：观景台因黄葛树得名，树与城市同框是标志画面",
+    "南山步道与植物园：周边有南山步道、南山植物园，可徒步串联",
+    "南山泉水鸡：片区餐饮以泉水鸡闻名，下山可就近品尝"
+   ],
+   "tips": [
+    "夜景需提前占机位，周末与节假日车流大，建议乘公交或网约车上山",
+    "观景需购票入园并有观景楼层，出发前关注当日开放与限流信息",
+    "山上气温比市区略低、夜风大，备件外套"
+   ],
+   "practical": {
+    "ticket": "观景台需购票入场，观景楼与平台票种不同（参考，以官方当日公告为准）",
+    "booking": "一般现场购票，节假日建议线上预约（参考，以官方当日公告为准）",
+    "hours": "通常约9:00–22:30，夜景时段顺延（参考，以官方当日公告为准）",
+    "transport": "轨道交通换乘公交至南山街道，或打车经南山立交上山",
+    "bestSeason": "全年，秋冬通透度高时视野最佳",
+    "duration": "1–2小时"
+   },
+   "sources": [
+    "https://www.openstreetmap.org/way/249650423",
+    "https://zh.wikipedia.org/wiki/南岸区",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 6,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/way/249650423",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "way/249650423",
+    "osmUrl": "https://www.openstreetmap.org/way/249650423",
+    "wikiCrossCheck": [
+     "南岸区"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "代表点为一棵树观景台（OSM way/249650423，tourism=viewpoint），位于南岸区南山街道半山；观景台为独立园区，入口与停车区以现场指引为准。",
+    "precisePoint": true
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/nanshanyikeshu.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Chongqing_skyline_at_dusk_from_Nanshan_with_Dongshuimen_Bridge.jpg",
+    "author": "Deepak-nsk",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Chongqing_skyline_at_dusk_from_Nanshan_with_Dongshuimen_Bridge.jpg",
+    "sha256": "eb7f6f721652d06f26d8589a8d59912049379179463cda2536fa419c05d7275e",
+    "naturalWidth": 1920,
+    "naturalHeight": 1440,
+    "bytes": 642109,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "蓝调暮色中从南山俯瞰重庆长江两岸，城市灯火与晚霞云层交相辉映。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://www.openstreetmap.org/way/249650423",
+     "kind": "osm"
+    },
+    {
+     "url": "https://zh.wikipedia.org/wiki/南岸区",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "chaotianmen",
+   "name": "朝天门·来福士",
+   "district": "渝中区",
+   "kind": "plaza-landmark",
+   "kindLabel": "城市广场与地标建筑群（广场/滨江入口）",
+   "precisePoint": true,
+   "lat": 29.5697,
+   "lon": 106.58408,
+   "osmType": "way",
+   "osmId": 230583762,
+   "wikiTitle": "朝天门",
+   "wikiTitle2": "重庆来福士广场",
+   "coordNote": "代表点为朝天门广场（OSM way/230583762）；紧邻的重庆来福士广场（OSM way/1307164454，29.56756,106.58313）在西南侧约250米，同属朝天门片区。",
+   "summary": "长江与嘉陵江交汇处的朝天门码头与广场，是重庆古城门与两江水运起点；广场后方的来福士广场以“朝天扬帆”帆船造型成为新地标。",
+   "highlights": [
+    "两江交汇：在朝天门广场可看长江（浑黄）与嘉陵江（清碧）交汇形成的“夹马水”分界线",
+    "古城门记忆：朝天门为重庆老城十七座城门之首，曾是迎接圣旨的水码头",
+    "来福士“朝天扬帆”：弧形塔楼与横向水晶连廊组成的现代地标，连廊观景台可俯瞰两江",
+    "朝天门码头：两江游与三峡游轮的重要登船点，可看夜游船队进出港",
+    "滨江步道：沿嘉陵江、长江滨江路步行可至洪崖洞、湖广会馆方向"
+   ],
+   "tips": [
+    "两江游船票种与航班随季节调整，出发前在官方渠道核实登船码头与时间",
+    "想看两江清浊分界，晴天上午至中午光线直射时效果最好",
+    "轨道交通1号线朝天门站直达广场周边，节假日滨江路交通管制较多"
+   ],
+   "practical": {
+    "ticket": "朝天门广场与码头公共区域免费；两江游船、来福士观景台另行购票（参考，以官方当日公告为准）",
+    "booking": "游船与观景台建议提前线上预约购票（参考，以官方当日公告为准）",
+    "hours": "广场全天开放；游船班次与观景台营业时间另行公告（参考，以官方当日公告为准）",
+    "transport": "轨道交通1号线朝天门站步行约300米，6号线小什字站约800米",
+    "bestSeason": "全年，夜游两江灯光最美",
+    "duration": "1–2小时（不含游船）"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/朝天门",
+    "https://zh.wikipedia.org/wiki/重庆来福士广场",
+    "https://www.openstreetmap.org/way/230583762",
+    "https://www.openstreetmap.org/way/1307164454"
+   ],
+   "order": 7,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/way/230583762",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "way/230583762",
+    "osmUrl": "https://www.openstreetmap.org/way/230583762",
+    "wikiCrossCheck": [
+     "朝天门",
+     "重庆来福士广场"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "代表点为朝天门广场（OSM way/230583762）；紧邻的重庆来福士广场（OSM way/1307164454，29.56756,106.58313）在西南侧约250米，同属朝天门片区。",
+    "precisePoint": true
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/chaotianmen.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Raffles_City_Chongqing_2019-9.jpg",
+    "author": "Junyi Lou",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Raffles_City_Chongqing_2019-9.jpg",
+    "sha256": "f1d163577972f5ed32f8ac1fae0c8508b2f6130c7c36522b6e3b754b44c12a49",
+    "naturalWidth": 1920,
+    "naturalHeight": 1628,
+    "bytes": 748159,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "晴空下仰拍重庆来福士摩天楼群与高空横向水晶连廊。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/朝天门",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://zh.wikipedia.org/wiki/重庆来福士广场",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/230583762",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1307164454",
+     "kind": "osm"
+    }
+   ]
+  },
+  {
+   "id": "sanxiamuseum",
+   "name": "重庆中国三峡博物馆",
+   "district": "渝中区",
+   "kind": "museum",
+   "kindLabel": "博物馆（综合性博物馆）",
+   "precisePoint": true,
+   "lat": 29.56489,
+   "lon": 106.54656,
+   "osmType": "way",
+   "osmId": 230584222,
+   "wikiTitle": "重庆中国三峡博物馆",
+   "coordNote": "代表点为三峡博物馆馆舍（OSM way/230584222，tourism=museum）；中文维基馆址坐标 29.565,106.54722，相差约70米。",
+   "summary": "首批国家一级博物馆，以三峡文物、巴渝历史与西南民族民俗为特色，馆前广场与人民大礼堂隔街相望，是读懂重庆与三峡的入口。",
+   "highlights": [
+    "壮丽三峡：以三峡工程、三峡人文与出土文物系统呈现三峡历史变迁",
+    "远古巴渝：巴人青铜兵器、虎钮錞于等文物展示巴渝文明源流",
+    "重庆城市之路：从开埠、陪都到直辖的城市发展脉络展陈",
+    "西南民族民俗风情：土家、苗、侗等民族服饰与生活器物陈列",
+    "馆前广场与大礼堂：与人民大礼堂隔人民路相望，构成渝中文化地标组合"
+   ],
+   "tips": [
+    "基本陈列免费但需预约入馆，热门展期与节假日建议提前在官方渠道预约",
+    "周一通常闭馆（法定节假日安排另见公告），行程前务必核实",
+    "馆内展陈量大，建议预留2小时以上并租用语音导览"
+   ],
+   "practical": {
+    "ticket": "基本陈列免费开放，特展可能另行收费（参考，以官方当日公告为准）",
+    "booking": "需通过官方渠道预约，按预约时段入馆（参考，以官方当日公告为准）",
+    "hours": "通常约9:00–17:00，周一闭馆（参考，以官方当日公告为准）",
+    "transport": "轨道交通2号线曾家岩站或1号线较场口站步行可达，10号线大礼堂站临近",
+    "bestSeason": "全年，雨天与暑期室内首选",
+    "duration": "2–3小时"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/重庆中国三峡博物馆",
+    "https://www.openstreetmap.org/way/230584222",
+    "https://www.3gmuseum.cn/"
+   ],
+   "order": 8,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/way/230584222",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "way/230584222",
+    "osmUrl": "https://www.openstreetmap.org/way/230584222",
+    "wikiCrossCheck": [
+     "重庆中国三峡博物馆"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "代表点为三峡博物馆馆舍（OSM way/230584222，tourism=museum）；中文维基馆址坐标 29.565,106.54722，相差约70米。",
+    "precisePoint": true
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/sanxiamuseum.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Chongqing_Zhongguo_Sanxia_Bowuguan_2014.04.21_11-11-06.jpg",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Chongqing_Zhongguo_Sanxia_Bowuguan_2014.04.21_11-11-06.jpg",
+    "sha256": "43c0a2164a7df5de1a31331fd422f293dba300d9dd6ba2acb8098517c1a55a2b",
+    "naturalWidth": 1920,
+    "naturalHeight": 1280,
+    "bytes": 505891,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "白天重庆中国三峡博物馆正立面全景，弧形主楼前广场上有行人。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/重庆中国三峡博物馆",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/230584222",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.3gmuseum.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "renmindalitang",
+   "name": "重庆市人民大礼堂",
+   "district": "渝中区",
+   "kind": "architecture",
+   "kindLabel": "建筑（仿古民族建筑群）",
+   "precisePoint": true,
+   "lat": 29.56434,
+   "lon": 106.55041,
+   "osmType": "way",
+   "osmId": 1244287274,
+   "wikiTitle": "重庆市人民大礼堂",
+   "coordNote": "代表点为人民大礼堂主体建筑（OSM way/1244287274）；中文维基坐标 29.56444,106.54972，相差约70米。",
+   "summary": "建于20世纪50年代的仿古民族建筑群，圆形穹顶与重檐琉璃瓦气势恢宏，是全国重点文物保护单位，也是重庆重要会议场所与城市地标。",
+   "highlights": [
+    "圆形穹顶与重檐：主体融合天坛祈年殿与天安门城楼元素，由穹顶、廊柱与重檐组成",
+    "建筑对称美学：中轴对称、朱红立柱与绿色琉璃瓦，正立面与台阶宜拍照",
+    "人民广场：礼堂前广场开阔，可看市民晨练、放风筝与夜间灯光",
+    "毗邻三峡博物馆：与重庆中国三峡博物馆隔人民路相望，可串联参观",
+    "近现代建筑代表：新中国早期民族形式建筑的重要实例"
+   ],
+   "tips": [
+    "内部参观可能遇会议、演出临时调整，出发前查看官方开放公告",
+    "广场与外观随时可拍，正立面夜景开灯时段更出片",
+    "轨道交通2号线曾家岩站、10号线大礼堂站步行可达，可与博物馆串联"
+   ],
+   "practical": {
+    "ticket": "外观与广场免费；内部参观按公告购票（参考，以官方当日公告为准）",
+    "booking": "内部参观与演出需提前购票或按公告预约（参考，以官方当日公告为准）",
+    "hours": "广场全天开放，内部开放时间另行公告（参考，以官方当日公告为准）",
+    "transport": "轨道交通2号线曾家岩站步行约600米，或10号线大礼堂站",
+    "bestSeason": "全年皆宜",
+    "duration": "0.5–1小时"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/重庆市人民大礼堂",
+    "https://www.openstreetmap.org/way/1244287274",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 9,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/way/1244287274",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "way/1244287274",
+    "osmUrl": "https://www.openstreetmap.org/way/1244287274",
+    "wikiCrossCheck": [
+     "重庆市人民大礼堂"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "代表点为人民大礼堂主体建筑（OSM way/1244287274）；中文维基坐标 29.56444,106.54972，相差约70米。",
+    "precisePoint": true
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/renmindalitang.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/%E9%87%8D%E5%BA%86%E5%B8%82%E4%BA%BA%E6%B0%91%E5%A4%A7%E7%A4%BC%E5%A0%82%E6%AD%A3%E9%97%A8.jpg",
+    "author": "Iswzo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E5%B8%82%E4%BA%BA%E6%B0%91%E5%A4%A7%E7%A4%BC%E5%A0%82%E6%AD%A3%E9%97%A8.jpg",
+    "sha256": "031824af8ae0886017cfc175cc29a071c8a79acfd93baa94a31b94947cd536a2",
+    "naturalWidth": 1920,
+    "naturalHeight": 1280,
+    "bytes": 839153,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "晴空下重庆市人民大礼堂圆形穹顶与前方彩绘牌坊、人民广场全景。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/重庆市人民大礼堂",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1244287274",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "huguangguiguan",
+   "name": "湖广会馆",
+   "district": "渝中区",
+   "kind": "heritage-complex",
+   "kindLabel": "古建筑群（会馆/移民文化遗址）",
+   "precisePoint": true,
+   "lat": 29.56052,
+   "lon": 106.58288,
+   "osmType": "way",
+   "osmId": 866088553,
+   "wikiTitle": "重庆湖广会馆",
+   "coordNote": "代表点为湖广会馆建筑群（OSM way/866088553，tourism=museum）；中文维基坐标 29.56083,106.58347，相差约60米。",
+   "summary": "清代湖广填四川移民潮留下的会馆建筑群，由禹王宫、齐安公馆、广东公馆等组成，黄墙黛瓦依山就势，是重庆保存最完整的古会馆建筑群。",
+   "highlights": [
+    "禹王宫：会馆群核心建筑，祭祀大禹，戏台、天井与木雕保存精美",
+    "齐安公馆与广东公馆：不同地域商帮会馆并存，展示移民会馆制度与商帮文化",
+    "移民博物馆展陈：以“湖广填四川”为主题，讲述重庆城市人口与移民历史",
+    "黄墙黛瓦与东水门：高饱和黄色山墙与东水门古城门、长江相映，是热门拍照点",
+    "东水门大桥与长江索道同框：在会馆高处可看长江、索道与渝中半岛楼群"
+   ],
+   "tips": [
+    "馆内为木结构建筑，参观勿触摸木雕并留意台阶湿滑",
+    "会馆入口位于长江滨江路一侧，可从东水门老街步行进入",
+    "与朝天门、白象街、长江索道相邻，适合安排半日渝中古城线"
+   ],
+   "practical": {
+    "ticket": "需购票参观，优惠票种与联票以公告为准（参考，以官方当日公告为准）",
+    "booking": "可现场购票，节假日建议线上预约（参考，以官方当日公告为准）",
+    "hours": "通常约9:00–18:00，闭馆前约1小时停止入场（参考，以官方当日公告为准）",
+    "transport": "轨道交通1/6号线小什字站步行约600米，沿长江滨江路可达",
+    "bestSeason": "全年，雨后黄墙色彩更浓",
+    "duration": "1–1.5小时"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/重庆湖广会馆",
+    "https://www.openstreetmap.org/way/866088553",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 10,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/way/866088553",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "way/866088553",
+    "osmUrl": "https://www.openstreetmap.org/way/866088553",
+    "wikiCrossCheck": [
+     "重庆湖广会馆"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "代表点为湖广会馆建筑群（OSM way/866088553，tourism=museum）；中文维基坐标 29.56083,106.58347，相差约60米。",
+    "precisePoint": true
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/huguangguiguan.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Chongqing_Huguang_Huiguan_2014.04.21_13-14-42.jpg",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Chongqing_Huguang_Huiguan_2014.04.21_13-14-42.jpg",
+    "sha256": "2b375c066cfeca27802787b5b629b815b5b03c2af5827395a51e4cba8af48e22",
+    "naturalWidth": 1920,
+    "naturalHeight": 1280,
+    "bytes": 761068,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "白天俯瞰重庆湖广会馆禹王宫大殿庭院，重檐古建与两侧厢房环绕。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/重庆湖广会馆",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/866088553",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "baigongguan",
+   "name": "白公馆",
+   "district": "沙坪坝区",
+   "kind": "memorial-site",
+   "kindLabel": "革命遗址与纪念地（近现代重要史迹）",
+   "precisePoint": true,
+   "lat": 29.57921,
+   "lon": 106.42803,
+   "osmType": "way",
+   "osmId": 583826939,
+   "wikiTitle": "白公馆",
+   "coordNote": "代表点为白公馆旧址（OSM way/583826939，沙坪坝区凌云路歌乐山麓）；OSM 另有同名节点 node/14188353534（29.57889,106.42906），两点相距约100米。",
+   "summary": "歌乐山麓的原四川军阀白驹别墅，1939年后被改为军统看守所，曾关押多位革命志士，是红岩历史的重要遗址与爱国主义教育基地。",
+   "highlights": [
+    "旧址建筑：香山别墅中西合璧小楼依山而建，保留看守所房间与刑讯遗迹",
+    "红岩历史展陈：以“红岩魂”为主题，讲述狱中斗争与《红岩》人物原型",
+    "小萝卜头事迹：展出宋振中（小萝卜头）等烈士生平与遗物复制品",
+    "歌乐山烈士陵园联动：与渣滓洞、烈士陵园同属红岩联线参观片区",
+    "凌云路山麓步道：林木葱郁，可步行感受歌乐山地形与陪都遗迹"
+   ],
+   "tips": [
+    "免费参观但需预约，周一常闭馆（节假日安排以官方公告为准）",
+    "白公馆与渣滓洞相距约1.5公里，可乘景区接驳车或步行山道",
+    "馆内为庄重纪念场所，保持安静并听从现场引导"
+   ],
+   "practical": {
+    "ticket": "免费参观，需预约登记（参考，以官方当日公告为准）",
+    "booking": "通过红岩联线官方渠道预约（参考，以官方当日公告为准）",
+    "hours": "通常约9:00–17:00，周一常闭馆（参考，以官方当日公告为准）",
+    "transport": "轨道交通1号线烈士墓站换乘公交或景区接驳车至歌乐山",
+    "bestSeason": "全年，春秋山麓气候宜人",
+    "duration": "1–1.5小时"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/白公馆",
+    "https://www.openstreetmap.org/way/583826939",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 11,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/way/583826939",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "way/583826939",
+    "osmUrl": "https://www.openstreetmap.org/way/583826939",
+    "wikiCrossCheck": [
+     "白公馆"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "代表点为白公馆旧址（OSM way/583826939，沙坪坝区凌云路歌乐山麓）；OSM 另有同名节点 node/14188353534（29.57889,106.42906），两点相距约100米。",
+    "precisePoint": true
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/baigongguan.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/%E7%BA%A2%E5%B2%A9-%E6%AD%8C%E4%B9%90%E5%B1%B1-%E7%99%BD%E5%85%AC%E9%A6%86%28%E5%89%8D%29_-_panoramio.jpg",
+    "author": "Nyx Ning",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E7%BA%A2%E5%B2%A9-%E6%AD%8C%E4%B9%90%E5%B1%B1-%E7%99%BD%E5%85%AC%E9%A6%86(%E5%89%8D)_-_panoramio.jpg",
+    "sha256": "5b360e3f163ecce1005b9934f7c3944f791405671e4dddb85187f481d57994fa",
+    "naturalWidth": 1920,
+    "naturalHeight": 1440,
+    "bytes": 782605,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "白天绿树掩映下题有“香山别墅”的白公馆大门，门前石阶与护栏完好。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/白公馆",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/583826939",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "zhazidong",
+   "name": "渣滓洞",
+   "district": "沙坪坝区",
+   "kind": "memorial-site",
+   "kindLabel": "革命遗址与纪念地（近现代重要史迹）",
+   "precisePoint": true,
+   "lat": 29.58857,
+   "lon": 106.42841,
+   "osmType": "way",
+   "osmId": 734137015,
+   "wikiTitle": "渣滓洞",
+   "coordNote": "代表点为渣滓洞旧址（OSM way/734137015，歌乐山）；中文维基“渣滓洞”坐标 29.58423,106.43155 与 OSM 实体相差约500米，本站以 OSM 实体为准并保留两源差异说明。",
+   "summary": "原为小煤窑，1943年后被军统改为看守所，关押并牺牲了大量革命志士，是小说《红岩》中“渣滓洞”的原型地与全国重点文物保护单位。",
+   "highlights": [
+    "煤窑改建看守所：保留原煤窑井口与依山四合院式牢房布局，内外院分明",
+    "牢房与刑讯室遗址：复原男女牢房、刑讯室与看守所围墙，直观呈现历史现场",
+    "“11·27”殉难纪念：院内纪念墙与展陈记录1949年殉难烈士",
+    "歌乐山革命纪念馆联动：与白公馆、烈士陵园组成红岩文化参观线路",
+    "周边山林步道：歌乐山森林公园与老铁路步道可延伸徒步"
+   ],
+   "tips": [
+    "免费参观需预约，周一常闭馆，行程前查看官方公告",
+    "与白公馆相距约1.5公里，可乘景区接驳车串联",
+    "属纪念性遗址，拍照注意场合、保持肃静"
+   ],
+   "practical": {
+    "ticket": "免费参观，需预约登记（参考，以官方当日公告为准）",
+    "booking": "通过红岩联线官方渠道预约（参考，以官方当日公告为准）",
+    "hours": "通常约9:00–17:00，周一常闭馆（参考，以官方当日公告为准）",
+    "transport": "轨道交通1号线烈士墓站换乘公交或景区接驳车至歌乐山",
+    "bestSeason": "全年，春秋最佳",
+    "duration": "1–1.5小时"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/渣滓洞",
+    "https://www.openstreetmap.org/way/734137015",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 12,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/way/734137015",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "way/734137015",
+    "osmUrl": "https://www.openstreetmap.org/way/734137015",
+    "wikiCrossCheck": [
+     "渣滓洞"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "代表点为渣滓洞旧址（OSM way/734137015，歌乐山）；中文维基“渣滓洞”坐标 29.58423,106.43155 与 OSM 实体相差约500米，本站以 OSM 实体为准并保留两源差异说明。",
+    "precisePoint": true
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/zhazidong.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/%E6%B8%A3%E6%BB%93%E6%B4%9E%E7%9B%91%E7%8B%B1%E5%A2%99%E5%A3%81%E4%B8%8A%E4%B9%A6%E5%86%99%E7%9A%84%E6%A0%87%E8%AF%AD%EF%BC%882016%E5%B9%B42%E6%9C%88%EF%BC%89.jpg",
+    "author": "W457137120",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E6%B8%A3%E6%BB%93%E6%B4%9E%E7%9B%91%E7%8B%B1%E5%A2%99%E5%A3%81%E4%B8%8A%E4%B9%A6%E5%86%99%E7%9A%84%E6%A0%87%E8%AF%AD%EF%BC%882016%E5%B9%B42%E6%9C%88%EF%BC%89.jpg",
+    "sha256": "b492d98b51f98339a553237768e12399ad7c50d361e3fcf1c134f4780c29b9ba",
+    "naturalWidth": 1028,
+    "naturalHeight": 768,
+    "bytes": 73580,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "白天渣滓洞旧址灰色平房外墙上保留蓝色训条标语，游客在房前参观。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/渣滓洞",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/734137015",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "dazushike",
+   "name": "大足石刻",
+   "district": "大足区",
+   "kind": "grotto",
+   "kindLabel": "石窟石刻（摩崖造像）",
+   "precisePoint": true,
+   "lat": 29.75471,
+   "lon": 105.7934,
+   "osmType": "way",
+   "osmId": 739463157,
+   "wikiTitle": "大足石刻",
+   "wikiTitle2": "宝顶山摩崖造像",
+   "coordNote": "代表点为大足石刻宝顶山（大佛湾）核心造像区（OSM way/739463157；中文维基“宝顶山摩崖造像”坐标 29.75437,105.79407，二者吻合）。大足石刻还包括北山、南山、石门山等片区，本站仅代表宝顶山。",
+   "summary": "世界文化遗产、中国晚期石窟艺术的代表作，以宝顶山大佛湾与北山摩崖造像闻名，南宋开凿的千手观音、释迦涅槃圣迹图等将佛教艺术推向世俗化高峰。",
+   "highlights": [
+    "千手观音：宝顶山大佛湾南宋千手观音造像，修复后金箔重光，号称“千手千眼”",
+    "释迦涅槃圣迹图：长约31米的半身卧佛造像，半身入地、意境悠远",
+    "华严三圣与六道轮回图：高约7米的华严三圣立像与大型轮回图，力学与雕塑俱精",
+    "牧牛图与父母恩重经变相：宋代世俗生活题材连环浮雕，生动细腻",
+    "北山摩崖造像：距宝顶山约十余公里，以晚唐至宋代“转轮经藏窟”等造像著称"
+   ],
+   "tips": [
+    "宝顶山与北山需分别安排参观，联票与景区交通以景区公告为准",
+    "大佛湾造像在岩壁前，上午顺光且游客相对少，建议早到",
+    "景区步行与台阶多，穿舒适鞋；严禁触摸造像，洞窟内勿用闪光灯"
+   ],
+   "practical": {
+    "ticket": "需购票，宝顶山与北山可购联票，观光车另计（参考，以官方当日公告为准）",
+    "booking": "建议通过官方渠道实名预约购票（参考，以官方当日公告为准）",
+    "hours": "通常约8:30–18:00，季节浮动（参考，以官方当日公告为准）",
+    "transport": "成渝高铁大足南站转公交或打车约30分钟；重庆主城自驾约1.5小时",
+    "bestSeason": "春秋最佳，夏季注意防晒",
+    "duration": "3–4小时（宝顶山）"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/大足石刻",
+    "https://zh.wikipedia.org/wiki/宝顶山摩崖造像",
+    "https://www.openstreetmap.org/way/739463157",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 13,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/way/739463157",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "way/739463157",
+    "osmUrl": "https://www.openstreetmap.org/way/739463157",
+    "wikiCrossCheck": [
+     "大足石刻",
+     "宝顶山摩崖造像"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "代表点为大足石刻宝顶山（大佛湾）核心造像区（OSM way/739463157；中文维基“宝顶山摩崖造像”坐标 29.75437,105.79407，二者吻合）。大足石刻还包括北山、南山、石门山等片区，本站仅代表宝顶山。",
+    "precisePoint": true
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/dazushike.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%E5%A4%A7%E8%B6%B3%E7%9F%B3%E5%88%BB.JPG",
+    "author": "Gisling",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%B6%B3%E7%9F%B3%E5%88%BB.JPG",
+    "sha256": "15677aebec935e6186868ee73a40b08f57f488ab566151f30a7df91af3087ed8",
+    "naturalWidth": 1920,
+    "naturalHeight": 1271,
+    "bytes": 880536,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "大足石刻宝顶山“父母恩重经变相”摩崖造像，残存彩绘与人物群雕清晰可见。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/大足石刻",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://zh.wikipedia.org/wiki/宝顶山摩崖造像",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/739463157",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "wulongtianshengsanqiao",
+   "name": "武隆天生三桥",
+   "district": "武隆区",
+   "kind": "karst-scenic",
+   "kindLabel": "喀斯特峡谷景区（大范围景区，非精确入口）",
+   "precisePoint": false,
+   "lat": 29.43993,
+   "lon": 107.78633,
+   "osmType": "relation",
+   "osmId": 21669401,
+   "wikiTitle": "天生三桥",
+   "wikiTitle2": "武隆喀斯特",
+   "coordNote": "大范围景区，非精确入口：代表点取 OSM relation/21669401（natural=stone“天生三桥”，三座天生桥岩体范围中心）29.43993,107.78633，并非游客中心或检票口；景区入口在仙女山街道银杏大道方向，导航请以景区官方入口为准，坐标误差约500米。",
+   "summary": "世界自然遗产“中国南方喀斯特”武隆片区核心，天龙桥、青龙桥、黑龙桥三座天生石拱桥横跨羊水河峡谷，谷底天福官驿是电影取景地。",
+   "highlights": [
+    "三座天生桥：天龙桥、青龙桥、黑龙桥依次横跨峡谷，桥高逾百米，气势磅礴",
+    "天福官驿：谷底仿唐驿站建筑，青瓦灰墙与岩壁相依，为电影取景地",
+    "喀斯特漏斗与天坑：徒步下到谷底可近观岩壁溶蚀纹理、瀑布与天生桥洞",
+    "观光电梯与玻璃眺台：从崖顶乘电梯下谷，玻璃眺台可俯瞰三桥全貌",
+    "与龙水峡地缝、仙女山联动：同属武隆喀斯特旅游区，可安排两日游"
+   ],
+   "tips": [
+    "景区以步行台阶为主，单程约2公里，穿防滑运动鞋并备雨具",
+    "谷底湿度大、夏季凉爽，旺季建议上午入园避开人流高峰",
+    "门票与中转车、电梯、玻璃眺台等项目通常分开计费，以景区公告为准"
+   ],
+   "practical": {
+    "ticket": "需购票入园，中转车、电梯等项目另计（参考，以官方当日公告为准）",
+    "booking": "建议线上实名预约购票，节假日提前购票（参考，以官方当日公告为准）",
+    "hours": "通常约8:30–17:00，受季节与天气影响（参考，以官方当日公告为准）",
+    "transport": "重庆主城乘高铁至武隆站或武隆南站，转景区班车或打车约40分钟",
+    "bestSeason": "4–10月最佳，夏季避暑、秋季晴朗",
+    "duration": "3–4小时"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/天生三桥",
+    "https://zh.wikipedia.org/wiki/武隆喀斯特",
+    "https://www.openstreetmap.org/relation/21669401",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 14,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/relation/21669401",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "relation/21669401",
+    "osmUrl": "https://www.openstreetmap.org/relation/21669401",
+    "wikiCrossCheck": [
+     "天生三桥",
+     "武隆喀斯特"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "大范围景区，非精确入口：代表点取 OSM relation/21669401（natural=stone“天生三桥”，三座天生桥岩体范围中心）29.43993,107.78633，并非游客中心或检票口；景区入口在仙女山街道银杏大道方向，导航请以景区官方入口为准，坐标误差约500米。",
+    "precisePoint": false
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/wulongtianshengsanqiao.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Wulongtianshengsanqiao.JPG",
+    "author": "Brookqi",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Wulongtianshengsanqiao.JPG",
+    "sha256": "39a4813584b8e97c525beeca6dab62efdeda9bdc8aa93c463e356baa159ef2ef",
+    "naturalWidth": 1504,
+    "naturalHeight": 1000,
+    "bytes": 318830,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "俯瞰武隆天生三桥巨大的喀斯特石拱与绝壁天坑，谷底林木茂密。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/天生三桥",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://zh.wikipedia.org/wiki/武隆喀斯特",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/relation/21669401",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "xiannvshan",
+   "name": "仙女山",
+   "district": "武隆区",
+   "kind": "mountain-scenic",
+   "kindLabel": "山岳草原景区（大范围景区，非精确入口）",
+   "precisePoint": false,
+   "lat": 29.42036,
+   "lon": 107.76394,
+   "osmType": "way",
+   "osmId": 997094425,
+   "wikiTitle": "武隆喀斯特",
+   "coordNote": "大范围景区，非精确入口：代表点取武隆喀斯特旅游区游客中心（OSM way/997094425，仙女山街道银杏大道）29.42036,107.76394，仅作为进入仙女山—天生三桥片区的集散参考；仙女山国家森林公园大门与大草原位于游客中心以北数公里，误差约2–4公里，导航请以景区官方入口为准。",
+   "summary": "武隆喀斯特旅游区的高山草原与森林景区，海拔约1800–2000米，夏季平均气温约20℃，以“南国草原”、林海雪原与露营避暑著称。",
+   "highlights": [
+    "高山草原：起伏草甸与零星松林相间，可步行、骑马或乘小火车游览",
+    "夏季避暑：海拔约1800米以上，夏季凉爽，是重庆主城周边避暑胜地",
+    "冬季雪景：12月至次年2月常有积雪与雾凇，可赏雪玩雪",
+    "林海步道：原始松林、杉林栈道适合徒步与摄影",
+    "同片区联动：与天生三桥、龙水峡地缝同属武隆喀斯特旅游区，可联游"
+   ],
+   "tips": [
+    "山上昼夜温差大，夏季也需带长袖外套；冬季自驾注意道路结冰",
+    "旺季周末住宿紧张，草原露营与酒店需提前预订",
+    "门票与景区小火车、骑马等项目通常分开计费，以景区公告为准"
+   ],
+   "practical": {
+    "ticket": "需购票入园，小火车、骑马等项目另计（参考，以官方当日公告为准）",
+    "booking": "建议线上实名预约购票，旺季提前预订住宿（参考，以官方当日公告为准）",
+    "hours": "通常约8:00–17:30，季节调整（参考，以官方当日公告为准）",
+    "transport": "重庆主城乘高铁至武隆站或武隆南站，转班车或包车约1小时",
+    "bestSeason": "6–9月避暑，12–2月赏雪",
+    "duration": "半天至1天"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/武隆喀斯特",
+    "https://www.openstreetmap.org/way/997094425",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 15,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/way/997094425",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "way/997094425",
+    "osmUrl": "https://www.openstreetmap.org/way/997094425",
+    "wikiCrossCheck": [
+     "武隆喀斯特"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "大范围景区，非精确入口：代表点取武隆喀斯特旅游区游客中心（OSM way/997094425，仙女山街道银杏大道）29.42036,107.76394，仅作为进入仙女山—天生三桥片区的集散参考；仙女山国家森林公园大门与大草原位于游客中心以北数公里，误差约2–4公里，导航请以景区官方入口为准。",
+    "precisePoint": false
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/xiannvshan.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/%E6%AD%A6%E9%9A%86%E4%BB%99%E5%A5%B3%E5%B1%B1_-_panoramio.jpg",
+    "author": "杨志强Zhiqiang",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E6%AD%A6%E9%9A%86%E4%BB%99%E5%A5%B3%E5%B1%B1_-_panoramio.jpg",
+    "sha256": "9d5861b94a615f6ba18601c88ef9d05f94c8b02ad1e0dffd7b525e22ca110419",
+    "naturalWidth": 1920,
+    "naturalHeight": 1277,
+    "bytes": 623490,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "晴空绿树映衬下，仙女山高山草甸滑草场上有游客驾驶滑草车游玩。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/武隆喀斯特",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/997094425",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "jinfoshan",
+   "name": "金佛山",
+   "district": "南川区",
+   "kind": "mountain-scenic",
+   "kindLabel": "山岳型景区（世界自然遗产，大范围景区，非精确入口）",
+   "precisePoint": false,
+   "lat": 29.03443,
+   "lon": 107.19269,
+   "osmType": "node",
+   "osmId": 3929901978,
+   "wikiTitle": "金佛山",
+   "coordNote": "大范围景区，非精确入口：代表点取 OSM natural=peak 金佛山主峰（node/3929901978，高程约2238米）29.03443,107.19269，与本地 OpenFreeMap mountain_peak 要素（2238 m，29.034409,107.192659）吻合；景区含西坡、北坡等多处入口且相距较远，非精确入口坐标，请以官方导航为准。",
+   "summary": "南川区世界自然遗产“中国南方喀斯特”组成部分，主峰海拔约2238米，以喀斯特台原、绝壁栈道、古佛洞与高山杜鹃、红叶、冰雪著称。",
+   "highlights": [
+    "喀斯特台原绝壁：山顶台原四周绝壁环绕，索道登顶后步道沿崖壁延伸",
+    "古佛洞与生态石林：高山溶洞与石林景观，洞内钟乳与灯光相映",
+    "绝壁栈道与金龟朝阳：沿悬崖修建的栈道可俯瞰南川丘陵与云海",
+    "高山杜鹃与红叶：春季杜鹃、秋季彩叶，冬季积雪雾凇",
+    "碧潭幽谷与龙岩飞瀑：山麓溪谷瀑布景观，适合夏季避暑"
+   ],
+   "tips": [
+    "山顶气温比山下低约8–10℃，夏季带外套，冬季注意防滑",
+    "景区有西坡、北坡等多个入口，索道与门票组合不同，出发前查官方公告",
+    "旺季索道排队时间长，建议上午早到或错峰"
+   ],
+   "practical": {
+    "ticket": "需购票，索道与中转车另行计费（参考，以官方当日公告为准）",
+    "booking": "建议通过官方渠道实名预约购票（参考，以官方当日公告为准）",
+    "hours": "通常约8:00–17:00，索道停运时间以现场为准（参考，以官方当日公告为准）",
+    "transport": "重庆主城自驾经渝湘高速约1.5小时，或乘大巴至南川转景区班车",
+    "bestSeason": "5–10月避暑，11月红叶，12–2月冰雪",
+    "duration": "1天"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/金佛山",
+    "https://www.openstreetmap.org/node/3929901978",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 16,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/node/3929901978",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "node/3929901978",
+    "osmUrl": "https://www.openstreetmap.org/node/3929901978",
+    "wikiCrossCheck": [
+     "金佛山"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "大范围景区，非精确入口：代表点取 OSM natural=peak 金佛山主峰（node/3929901978，高程约2238米）29.03443,107.19269，与本地 OpenFreeMap mountain_peak 要素（2238 m，29.034409,107.192659）吻合；景区含西坡、北坡等多处入口且相距较远，非精确入口坐标，请以官方导航为准。",
+    "precisePoint": false
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/jinfoshan.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Jinfoshan_-_0216.jpg",
+    "author": "Shallowell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jinfoshan_-_0216.jpg",
+    "sha256": "5422cc167ce33ab885068d94919748bbbe32a8dea402062b49d679eff72da591",
+    "naturalWidth": 1920,
+    "naturalHeight": 1440,
+    "bytes": 603974,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "云雾笼罩的金佛山灰白喀斯特绝壁与天然溶洞，崖下绿植与步道隐约可见。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/金佛山",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/node/3929901978",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "wushanxiaosanxia",
+   "name": "巫山小三峡",
+   "district": "巫山县",
+   "kind": "canyon-scenic",
+   "kindLabel": "峡谷型景区（大范围景区，非精确入口）",
+   "precisePoint": false,
+   "lat": 31.09863,
+   "lon": 109.89489,
+   "osmType": "node",
+   "osmId": 4145984991,
+   "wikiTitle": "巫山县",
+   "coordNote": "大范围景区，非精确入口：代表点取 OSM node/4145984991（tourism=viewpoint“龙门峡”，位于龙门复线桥上、正处大宁河峡口，紧邻水面）31.09863,109.89489，并非游船码头；小三峡由龙门峡、巴雾峡、滴翠峡组成，游览须从约2.5公里外的巫山县城码头乘船，非精确入口坐标，误差约1公里。",
+   "summary": "长江支流大宁河上龙门峡、巴雾峡、滴翠峡三段峡谷的总称，全长约50公里，以峡深水碧、悬棺古栈道与猕猴闻名，游览从巫山县城码头乘船溯流而上。",
+   "highlights": [
+    "龙门峡：小三峡第一峡，峡口两岸绝壁如门，古有“不是夔门胜似夔门”之称",
+    "巴雾峡与滴翠峡：峡谷幽深、林木葱翠，秋季红叶与碧水相映",
+    "悬棺与古栈道遗迹：崖壁留存古代巴人悬棺与栈道孔遗迹",
+    "小小三峡（马渡河）：可换乘小游船进入更幽窄的支流峡谷",
+    "巫山县城与巫峡：与小三峡相邻，可看巫峡、神女峰与库区新城风貌"
+   ],
+   "tips": [
+    "游览须在巫山县城码头乘船，往返约半天，船票与班次以当日公告为准",
+    "库区水位与天气影响航线，出发前确认开航信息",
+    "峡谷日照强、江风大，备防晒与薄外套；远拍悬棺需长焦镜头"
+   ],
+   "practical": {
+    "ticket": "需购船票，门票与游船票种以当日公告为准（参考，以官方当日公告为准）",
+    "booking": "船票建议提前通过官方渠道预订（参考，以官方当日公告为准）",
+    "hours": "游船通常上午集中发船，水位与天气影响开航（参考，以官方当日公告为准）",
+    "transport": "重庆主城乘高铁至巫山站或飞巫山机场，转车至县城码头",
+    "bestSeason": "春秋最佳，11月红叶季",
+    "duration": "半天（约4–5小时）"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/巫山县",
+    "https://www.openstreetmap.org/node/4145984991",
+    "https://www.openstreetmap.org/way/1199745894",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 17,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/node/4145984991",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "node/4145984991",
+    "osmUrl": "https://www.openstreetmap.org/node/4145984991",
+    "wikiCrossCheck": [
+     "巫山县"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "大范围景区，非精确入口：代表点取 OSM node/4145984991（tourism=viewpoint“龙门峡”，位于龙门复线桥上、正处大宁河峡口，紧邻水面）31.09863,109.89489，并非游船码头；小三峡由龙门峡、巴雾峡、滴翠峡组成，游览须从约2.5公里外的巫山县城码头乘船，非精确入口坐标，误差约1公里。",
+    "precisePoint": false
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/wushanxiaosanxia.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Small_three_gorge_%E5%B0%8F%E4%B8%89%E5%B3%A1_-_panoramio.jpg",
+    "author": "Jacky Lee",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Small_three_gorge_%E5%B0%8F%E4%B8%89%E5%B3%A1_-_panoramio.jpg",
+    "sha256": "bb0fc6f5707880c719c7cd95a4f271f627a1605005501324ea7fc74bd4b5abb9",
+    "naturalWidth": 1920,
+    "naturalHeight": 1440,
+    "bytes": 845111,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "白天巫山小三峡碧水蜿蜒穿过幽深峡谷，两岸峭壁青翠对峙。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/巫山县",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/node/4145984991",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1199745894",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "baidicheng",
+   "name": "白帝城·瞿塘峡",
+   "district": "奉节县",
+   "kind": "ancient-city-gorge",
+   "kindLabel": "古城遗址与峡谷景区（白帝城为精确点位，瞿塘峡为大范围峡谷）",
+   "precisePoint": true,
+   "lat": 31.04341,
+   "lon": 109.57049,
+   "osmType": "node",
+   "osmId": 2411108613,
+   "wikiTitle": "白帝城",
+   "wikiTitle2": "瞿塘峡",
+   "coordNote": "代表点为白帝城景区（OSM node/2411108613；中文维基“白帝城”坐标 31.04349,109.57054，二者吻合），白帝城为白帝山上的古城遗址与祠庙群，点位误差约40米；“瞿塘峡”是西起白帝城、东至巫山大溪的峡谷水域，属大范围景观，不宣称精确入口。",
+   "summary": "长江北岸白帝山上的古城遗址与祠庙群，因刘备托孤与李白“朝辞白帝彩云间”闻名；城下即是瞿塘峡入口夔门，为第五套10元人民币背面取景地。",
+   "highlights": [
+    "白帝庙与托孤堂：明良殿、武侯祠、观星亭等古建依山分布，纪念刘备托孤",
+    "夔门：瞿塘峡西入口，两岸绝壁夹江对峙，是10元人民币背面图案取景地",
+    "瞿塘峡：长江三峡中最短最险峻的峡谷之一，乘船可看粉壁墙、孟良梯等崖壁遗迹",
+    "诗城文化：李白、杜甫、白居易等在此留下诗篇，碑林与诗赋陈列丰富",
+    "风雨廊桥与江上游览：廊桥连接白帝城与岸边，可乘船游夔门、瞿塘峡"
+   ],
+   "tips": [
+    "白帝城景区与瞿塘峡游船票务分开，游船班次受水位天气影响，以官方公告为准",
+    "夔门观景台与廊桥是拍人民币同款机位，上午顺光效果好",
+    "奉节县城至景区约20分钟车程，高铁奉节站可换乘公交或打车"
+   ],
+   "practical": {
+    "ticket": "白帝城景区需购票，瞿塘峡游船另行购票（参考，以官方当日公告为准）",
+    "booking": "建议通过官方渠道预约购票，游船提前订票（参考，以官方当日公告为准）",
+    "hours": "景区通常约8:00–18:00，游船班次另见公告（参考，以官方当日公告为准）",
+    "transport": "郑渝高铁奉节站转公交或打车约20–30分钟至白帝城",
+    "bestSeason": "春秋最佳，11–12月三峡红叶季",
+    "duration": "半天（含游船约4小时）"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/白帝城",
+    "https://zh.wikipedia.org/wiki/瞿塘峡",
+    "https://www.openstreetmap.org/node/2411108613",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 18,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/node/2411108613",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "node/2411108613",
+    "osmUrl": "https://www.openstreetmap.org/node/2411108613",
+    "wikiCrossCheck": [
+     "白帝城",
+     "瞿塘峡"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "代表点为白帝城景区（OSM node/2411108613；中文维基“白帝城”坐标 31.04349,109.57054，二者吻合），白帝城为白帝山上的古城遗址与祠庙群，点位误差约40米；“瞿塘峡”是西起白帝城、东至巫山大溪的峡谷水域，属大范围景观，不宣称精确入口。",
+    "precisePoint": true
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/baidicheng.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Qutang_Gorge_on_Changjiang.jpg",
+    "author": "Tan Wei Liang Byorn",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Qutang_Gorge_on_Changjiang.jpg",
+    "sha256": "dfd1f7da35591ac6cad1e34c6113028c9ff332a13738167c6a84b70b4cacc303",
+    "naturalWidth": 1920,
+    "naturalHeight": 1280,
+    "bytes": 449427,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "长江穿行夔门瞿塘峡，近岸白帝城半岛建筑与仿古游船停泊在碧水边。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/白帝城",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://zh.wikipedia.org/wiki/瞿塘峡",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/node/2411108613",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "fengduguicheng",
+   "name": "丰都鬼城",
+   "district": "丰都县",
+   "kind": "temple-scenic",
+   "kindLabel": "民俗文化名山景区（祠庙建筑群与山体景区）",
+   "precisePoint": true,
+   "lat": 29.88906,
+   "lon": 107.72182,
+   "osmType": "way",
+   "osmId": 1066300422,
+   "wikiTitle": "丰都县",
+   "coordNote": "代表点为丰都鬼城名山景区（OSM way/1066300422，名称“丰都鬼城”，丰都县名山街道长江北岸）；名山为集中型景区，点位误差约80米，索道与步道入口以现场指引为准。",
+   "summary": "丰都名山上的民俗文化与祠庙景区，以“鬼城”传说与阴曹地府造型建筑闻名，天子殿、奈何桥、鬼门关等景点把民间信仰具象化，是长江三峡沿线老牌名胜。",
+   "highlights": [
+    "鬼门关与奈何桥：以民间传说中的阴司关隘与桥为原型，是鬼城标志性打卡点",
+    "天子殿：名山主殿，供奉阴天子，殿宇依山而建、香火鼎盛",
+    "十八层地狱造型群：以雕塑与场景展现因果惩恶的民俗想象，造型夸张生动",
+    "名山索道与双桂山：可乘索道上山，对岸双桂山与丰都新城库区风光相望",
+    "长江与丰都新城：名山临长江，可看三峡库区江景与移民新城"
+   ],
+   "tips": [
+    "景区内台阶与坡道多，可结合索道上下山，穿舒适鞋",
+    "此处为民间信仰与民俗文化景点，参观时尊重宗教场所礼仪",
+    "丰都县城与名山隔江，过江需预留时间；游轮停靠时人流集中"
+   ],
+   "practical": {
+    "ticket": "需购票，索道等小交通另计（参考，以官方当日公告为准）",
+    "booking": "可现场购票，节假日建议线上预约（参考，以官方当日公告为准）",
+    "hours": "通常约8:00–18:00（参考，以官方当日公告为准）",
+    "transport": "重庆主城乘动车至丰都站，转公交或打车约15分钟至景区",
+    "bestSeason": "春秋最佳，夏季江边闷热",
+    "duration": "2–3小时"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/丰都县",
+    "https://www.openstreetmap.org/way/1066300422",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 19,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/way/1066300422",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "way/1066300422",
+    "osmUrl": "https://www.openstreetmap.org/way/1066300422",
+    "wikiCrossCheck": [
+     "丰都县"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "代表点为丰都鬼城名山景区（OSM way/1066300422，名称“丰都鬼城”，丰都县名山街道长江北岸）；名山为集中型景区，点位误差约80米，索道与步道入口以现场指引为准。",
+    "precisePoint": true
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/fengduguicheng.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Gates_of_Hell_at_Fengdu_Ghost_City.JPG",
+    "author": "Jpbowen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Gates_of_Hell_at_Fengdu_Ghost_City.JPG",
+    "sha256": "df53fe73fea147c912ca5ce21228797ecf699ebe4c08dba56e06f5d1271cda8f",
+    "naturalWidth": 1920,
+    "naturalHeight": 1440,
+    "bytes": 917257,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "晴日绿树掩映下，丰都鬼城景区悬挂“鬼門關”匾额的古式门楼。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/丰都县",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1066300422",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "youyangtaohuayuan",
+   "name": "酉阳桃花源",
+   "district": "酉阳土家族苗族自治县",
+   "kind": "scenic-area",
+   "kindLabel": "大范围景区（国家级森林公园，非精确入口）",
+   "precisePoint": false,
+   "lat": 28.84355,
+   "lon": 108.7577,
+   "osmType": "relation",
+   "osmId": 12284308,
+   "wikiTitle": "酉阳土家族苗族自治县",
+   "coordNote": "大范围景区，非精确入口：代表点取 OSM relation/12284308（桃花源街道范围中心）28.84355,108.7577，位于酉阳县城一带；桃花源景区紧邻县城，具体入口（游客中心、酉州古城方向）以官方导航为准，非精确入口坐标，误差约1–2公里。",
+   "summary": "酉阳县城旁的国家级森林公园与喀斯特景区，以伏羲洞、大酉洞、桃花溪、酉州古城与土家摆手舞文化为特色，把《桃花源记》的意境做成实景。",
+   "highlights": [
+    "大酉洞与伏羲洞：巨大的溶洞与天坑入口，洞内钟乳石与地下河景观",
+    "桃花溪与秦晋田园：溪流、竹林与田园景观营造“世外桃源”意境",
+    "酉州古城：土家族建筑风格古城，摆手舞、西兰卡普等非遗展示",
+    "国家级森林公园：森林覆盖率高，夏季清凉，是渝东南避暑地",
+    "土家民俗体验：土家摆手舞、油茶汤、土家织锦等非遗与美食"
+   ],
+   "tips": [
+    "景区分洞内与室外两条游线，洞内湿滑注意防滑并备薄外套",
+    "酉州古城夜间灯光与民俗演出较多，可安排住县城一晚",
+    "重庆主城至酉阳路途较远，可乘高铁至酉阳站后转车"
+   ],
+   "practical": {
+    "ticket": "需购票入园（参考，以官方当日公告为准）",
+    "booking": "建议通过官方渠道实名预约购票（参考，以官方当日公告为准）",
+    "hours": "通常约8:30–17:30（参考，以官方当日公告为准）",
+    "transport": "重庆主城乘高铁至酉阳站，转公交或打车约20分钟至景区",
+    "bestSeason": "春夏秋皆宜，夏季避暑",
+    "duration": "半天至1天"
+   },
+   "sources": [
+    "https://zh.wikipedia.org/wiki/酉阳土家族苗族自治县",
+    "https://www.openstreetmap.org/relation/12284308",
+    "https://www.cq.gov.cn/"
+   ],
+   "order": 20,
+   "coordSystem": "WGS84",
+   "osmUrl": "https://www.openstreetmap.org/relation/12284308",
+   "coordSource": {
+    "primary": "OpenStreetMap / Nominatim（OSM 实体检索）",
+    "osmFeature": "relation/12284308",
+    "osmUrl": "https://www.openstreetmap.org/relation/12284308",
+    "wikiCrossCheck": [
+     "酉阳土家族苗族自治县"
+    ],
+    "retrieved": "2026-12-24",
+    "precisionNote": "大范围景区，非精确入口：代表点取 OSM relation/12284308（桃花源街道范围中心）28.84355,108.7577，位于酉阳县城一带；桃花源景区紧邻县城，具体入口（游客中心、酉州古城方向）以官方导航为准，非精确入口坐标，误差约1–2公里。",
+    "precisePoint": false
+   },
+   "dynamicDisclaimer": "票价、开放时间、预约方式等动态信息均为参考，以官方当日公告为准。",
+   "licenseCaution": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+   "photo": {
+    "file": "photos/final/youyangtaohuayuan.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/%E9%87%8D%E5%BA%86%E5%B8%82_%E9%85%89%E9%98%B3-%E8%BF%9B%E6%A1%83%E8%8A%B1%E6%BA%90%E7%9A%84%E6%B4%9E%E5%8F%A3_-_panoramio.jpg",
+    "author": "Nyx Ning",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E5%B8%82_%E9%85%89%E9%98%B3-%E8%BF%9B%E6%A1%83%E8%8A%B1%E6%BA%90%E7%9A%84%E6%B4%9E%E5%8F%A3_-_panoramio.jpg",
+    "sha256": "6af07eb5f2ba9615511f381a1ce0dabcf4aacdb2965567e605a6a4b5621e5027",
+    "naturalWidth": 1920,
+    "naturalHeight": 1440,
+    "bytes": 552393,
+    "usageConfirmed": true,
+    "licenseWarning": null,
+    "checked": true,
+    "checkedScope": "仅画面/地点/元数据核验（2026-12-24，Wikimedia Commons文件元数据 + mcode-tools识图）；核验不等于分发授权，公开再利用须署名并遵守相应开放许可",
+    "caption": "从酉阳桃花源大酉洞内向外望去，石板步道穿过幽暗溶洞通向明亮青山。"
+   },
+   "sourcesDetailed": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/酉阳土家族苗族自治县",
+     "kind": "wikipedia"
+    },
+    {
+     "url": "https://www.openstreetmap.org/relation/12284308",
+     "kind": "osm"
+    },
+    {
+     "url": "https://www.cq.gov.cn/",
+     "kind": "official"
+    }
+   ]
+  }
+ ]
+}

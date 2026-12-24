@@ -1,0 +1,29 @@
+{
+ "image_info": [
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/8ea0ccf4-9c52-4d35-9dca-40015521b746.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是洪崖洞（重庆渝中区嘉陵江畔吊脚楼建筑群）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/67b3a1d0-d98d-45eb-b3ea-77486296ebee.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是解放碑（重庆渝中区人民解放纪念碑与商业步行街）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/dbf443d1-0051-49c1-942f-fbac7c7f87a2.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是磁器口古镇（重庆沙坪坝区嘉陵江畔古镇）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/488687d3-1669-4708-932d-57feece888bc.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是李子坝轻轨穿楼观景平台（重庆渝中区轨道交通2号线李子坝站）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/e5f881f2-c4ce-4b96-9944-98c16ca62e48.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是长江索道（重庆渝中区至南岸的跨江客运索道）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  }
+ ]
+}

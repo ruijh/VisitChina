@@ -1,0 +1,18 @@
+{
+  "name": "neimenggu-offline-travel-map",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Inner Mongolia WGS84 data and offline Three.js travel map",
+  "scripts": {
+    "data": "python pipeline/prepare_data.py",
+    "research": "python pipeline/research.py",
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "@mapbox/vector-tile": "^3.0.0",
+    "esbuild": "^0.27.4",
+    "pbf": "^5.2.1",
+    "playwright": "1.58.2"
+  }
+}

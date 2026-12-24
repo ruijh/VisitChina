@@ -1,0 +1,702 @@
+{
+  "status": "20_real_jpeg_decoded_one_permission_unconfirmed",
+  "items": [
+    {
+      "id": "neimenggu_01",
+      "file": "photos/candidates/neimenggu_01/1.jpg",
+      "title": "File:陈巴尔虎 莫尔格勒河 02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%99%88%E5%B7%B4%E5%B0%94%E8%99%8E_%E8%8E%AB%E5%B0%94%E6%A0%BC%E5%8B%92%E6%B2%B3_02.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/%E9%99%88%E5%B7%B4%E5%B0%94%E8%99%8E_%E8%8E%AB%E5%B0%94%E6%A0%BC%E5%8B%92%E6%B2%B3_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadedUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/%E9%99%88%E5%B7%B4%E5%B0%94%E8%99%8E_%E8%8E%AB%E5%B0%94%E6%A0%BC%E5%8B%92%E6%B2%B3_02.jpg/1920px-%E9%99%88%E5%B7%B4%E5%B0%94%E8%99%8E_%E8%8E%AB%E5%B0%94%E6%A0%BC%E5%8B%92%E6%B2%B3_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 508829,
+      "sha256": "84e418f1aef9188a1f0e51b271ef6f2a596f5fd8bf0960860dfeaa9f34c0da26",
+      "decodedSize": [
+        1920,
+        1440
+      ],
+      "format": "JPEG",
+      "artist": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "metadata": {
+        "DateTime": "2025-09-06 08:56:35",
+        "ObjectName": "陈巴尔虎 莫尔格勒河 02",
+        "CommonsMetadataExtension": 1.2,
+        "Categories": "Old Barag Banner|Self-published work|Files with coordinates missing SDC location of creation|China photographs taken on 2025-07-13|Files with Chinese file names",
+        "Assessments": "",
+        "GPSLatitude": "49.564129",
+        "GPSLongitude": "119.912815",
+        "GPSMapDatum": "WGS-84",
+        "ImageDescription": "​呼伦贝尔市陈巴尔虎旗莫尔格勒河",
+        "DateTimeOriginal": "2025-07-13 09:45:03",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Liuxingy\" title=\"User:Liuxingy\">Liuxingy</a>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "AttributionRequired": "true",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Copyrighted": "True",
+        "Restrictions": "",
+        "License": "cc-by-sa-4.0"
+      },
+      "coordinates": [
+        {
+          "lat": 49.564129,
+          "lon": 119.912815,
+          "primary": "",
+          "globe": "earth"
+        }
+      ],
+      "decoded_size": [
+        1920,
+        1440
+      ],
+      "checked": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "decode_validated": true,
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_02",
+      "file": "photos/raw_candidates/neimenggu_02/41280dd287.jpg",
+      "title": "File:ChineseBorderGate1.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:ChineseBorderGate1.JPG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/ChineseBorderGate1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "NocturneNoir",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "position_evidence": "Commons file coordinates / OSM listed separately; photography coordinate not necessarily visit point",
+      "cameraCoordsWgs84": null,
+      "decoded_size_meta": [
+        2816,
+        2112
+      ],
+      "notes": "The Chinese border gate into Russia at Manzhouli",
+      "checked": true,
+      "visual_status": "await_batch_visual_analysis",
+      "sha256": "7b54ce2e86687887a6f78a2fab75c15dd46706616f056e8bcbe8b96b9682183b",
+      "decoded_size": [
+        1920,
+        1440
+      ],
+      "bytes": 654952,
+      "format": "JPEG",
+      "decode_validated": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_03",
+      "file": "photos/raw_candidates/neimenggu_03/7b906e3087.jpg",
+      "title": "File:额尔古纳湿地公园—马蹄岛 - panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%A2%9D%E5%B0%94%E5%8F%A4%E7%BA%B3%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD%E2%80%94%E9%A9%AC%E8%B9%84%E5%B2%9B_-_panoramio.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/%E9%A2%9D%E5%B0%94%E5%8F%A4%E7%BA%B3%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD%E2%80%94%E9%A9%AC%E8%B9%84%E5%B2%9B_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/%E9%A2%9D%E5%B0%94%E5%8F%A4%E7%BA%B3%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD%E2%80%94%E9%A9%AC%E8%B9%84%E5%B2%9B_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "artist": "中国郑开亮",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "cameraCoordsWgs84": [
+        {
+          "lat": 50.251112,
+          "lon": 120.137558,
+          "primary": "",
+          "type": "camera",
+          "dim": "1000",
+          "globe": "earth"
+        }
+      ],
+      "notes": "额尔古纳湿地公园—马蹄岛",
+      "copyrighted": "True",
+      "sha256": "73e3879abf1309e8eff1fd0e7e802dbcef5f841a75c6591d6f9472064da8f24d",
+      "bytes": 521450,
+      "decodedSize": [
+        1608,
+        1068
+      ],
+      "format": "JPEG",
+      "contentType": "image/jpeg",
+      "sourceMetadata": "research/raw/exact-photo-neimenggu_03.json",
+      "checked": true,
+      "visualStatus": "awaiting_visual_review",
+      "decoded_size": [
+        1608,
+        1068
+      ],
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "decode_validated": true,
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_04",
+      "file": "photos/raw_candidates/neimenggu_04/e1ad013b44.jpg",
+      "title": "File:阿尔山天池 全景.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%98%BF%E5%B0%94%E5%B1%B1%E5%A4%A9%E6%B1%A0_%E5%85%A8%E6%99%AF.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/%E9%98%BF%E5%B0%94%E5%B1%B1%E5%A4%A9%E6%B1%A0_%E5%85%A8%E6%99%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "維基小霸王",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "position_evidence": "Commons file coordinates / OSM listed separately; photography coordinate not necessarily visit point",
+      "cameraCoordsWgs84": [
+        {
+          "lat": 47.315712,
+          "lon": 120.406699,
+          "primary": true,
+          "type": "camera",
+          "dim": "1000",
+          "globe": "earth"
+        }
+      ],
+      "decoded_size_meta": [
+        4160,
+        3120
+      ],
+      "notes": "​阿尔山照片",
+      "checked": true,
+      "visual_status": "await_batch_visual_analysis",
+      "sha256": "ca51b6efb4d532f1f28ef23c9f46a12e9e2b07a2cf4f8c39df58240d616d4df0",
+      "decoded_size": [
+        1920,
+        1440
+      ],
+      "bytes": 962783,
+      "format": "JPEG",
+      "decode_validated": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_05",
+      "file": "photos/raw_candidates/neimenggu_05/2e41eb0d70.jpg",
+      "title": "File:成吉思汗陵2021.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97%E9%99%B52021.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97%E9%99%B52021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "ScareCriterion12",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "position_evidence": "Commons file coordinates / OSM listed separately; photography coordinate not necessarily visit point",
+      "cameraCoordsWgs84": null,
+      "decoded_size_meta": [
+        11462,
+        6175
+      ],
+      "notes": "Mausoleum of Genghis Khan, Ejin Horo Banner, Ordos, Inner Mongolia",
+      "checked": true,
+      "visual_status": "await_batch_visual_analysis",
+      "sha256": "f889506fb3bd032cb239ef2321d93d6d5923b7351fe6c8e40a168aeeb91228fd",
+      "decoded_size": [
+        1920,
+        1034
+      ],
+      "bytes": 438302,
+      "format": "JPEG",
+      "decode_validated": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_06",
+      "file": "photos/raw_candidates/neimenggu_06/53cc354562.jpg",
+      "title": "File:内蒙古-响沙湾景区 - panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%86%85%E8%92%99%E5%8F%A4-%E5%93%8D%E6%B2%99%E6%B9%BE%E6%99%AF%E5%8C%BA_-_panoramio.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%E5%86%85%E8%92%99%E5%8F%A4-%E5%93%8D%E6%B2%99%E6%B9%BE%E6%99%AF%E5%8C%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Nyx Ning",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "position_evidence": "Commons file coordinates / OSM listed separately; photography coordinate not necessarily visit point",
+      "cameraCoordsWgs84": [
+        {
+          "lat": 40.25739,
+          "lon": 109.93216,
+          "primary": true,
+          "type": "camera",
+          "dim": "1000",
+          "globe": "earth"
+        }
+      ],
+      "decoded_size_meta": [
+        3648,
+        2736
+      ],
+      "notes": "内蒙古-响沙湾景区",
+      "checked": true,
+      "visual_status": "await_batch_visual_analysis",
+      "sha256": "508de97b924496ee6ffc9a4c5438204be0f9f8eb83a2dcfd8b1435538b5acf6f",
+      "decoded_size": [
+        1920,
+        1440
+      ],
+      "bytes": 363958,
+      "format": "JPEG",
+      "decode_validated": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_07",
+      "file": "photos/raw_candidates/neimenggu_07/460e6cc26f.jpg",
+      "title": "File:Horse rider on the Xilamuren Grasslands, Inner Mongolia, China.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Horse_rider_on_the_Xilamuren_Grasslands,_Inner_Mongolia,_China.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Horse_rider_on_the_Xilamuren_Grasslands%2C_Inner_Mongolia%2C_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Satbir Singh",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "cameraCoordsWgs84": null,
+      "notes": "Cavalier faisant du tourisme près de Baotou, Mongolie intérieure, Chine",
+      "decoded_size": [
+        1920,
+        1440
+      ],
+      "sha256": "2410d675b0c6815ca686903347ec4547238d82ab72814761a0fc849cf2f8d906",
+      "bytes": 521826,
+      "format": "JPEG",
+      "checked": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "decode_validated": true,
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_08",
+      "file": "photos/raw_candidates/neimenggu_08/d7ae28d7ac.jpg",
+      "title": "File:石林迷宫 - Granite Pillars Labyrinth - 2011.06 - panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E6%9E%97%E8%BF%B7%E5%AE%AB_-_Granite_Pillars_Labyrinth_-_2011.06_-_panoramio.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/%E7%9F%B3%E6%9E%97%E8%BF%B7%E5%AE%AB_-_Granite_Pillars_Labyrinth_-_2011.06_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "rheins",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "position_evidence": "Commons file coordinates / OSM listed separately; photography coordinate not necessarily visit point",
+      "cameraCoordsWgs84": [
+        {
+          "lat": 43.95216389,
+          "lon": 117.51343333,
+          "primary": true,
+          "type": "camera",
+          "dim": "1000",
+          "globe": "earth"
+        }
+      ],
+      "decoded_size_meta": [
+        3024,
+        2268
+      ],
+      "notes": "石林迷宫 - Granite Pillars Labyrinth - 2011.06",
+      "checked": true,
+      "visual_status": "await_batch_visual_analysis",
+      "sha256": "e4dbd928cd0dc7b59ca53177d002389ab5418eb2b705b6e610ea9bcb21554adc",
+      "decoded_size": [
+        1920,
+        1440
+      ],
+      "bytes": 1039439,
+      "format": "JPEG",
+      "decode_validated": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_09",
+      "file": "photos/raw_candidates/neimenggu_09/913acc69c9.jpg",
+      "title": "File:Crater Liandanlu of Chahaer.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Crater_Liandanlu_of_Chahaer.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Crater_Liandanlu_of_Chahaer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Charlie fong",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "position_evidence": "Commons file coordinates / OSM listed separately; photography coordinate not necessarily visit point",
+      "cameraCoordsWgs84": [
+        {
+          "lat": 41.612889,
+          "lon": 113.156469,
+          "primary": true,
+          "type": "camera",
+          "dim": "1000",
+          "globe": "earth"
+        }
+      ],
+      "decoded_size_meta": [
+        4000,
+        2250
+      ],
+      "notes": "The circular volcanic crater named northern \"Alchemy Furnace\" located in the Ulan Hada Volcanic Group in Chaha'er Right Middle Banner, Inner Mongolia, China.",
+      "checked": true,
+      "visual_status": "await_batch_visual_analysis",
+      "sha256": "3bb8fe21f219c99e98949975489004f6d0eb53444428b66f02e214c2730219e1",
+      "decoded_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1032644,
+      "format": "JPEG",
+      "decode_validated": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_10",
+      "file": "photos/raw_candidates/neimenggu_10/fdce11e949.jpg",
+      "title": "File:内蒙古 额济纳 胡杨秋景 - panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%86%85%E8%92%99%E5%8F%A4_%E9%A2%9D%E6%B5%8E%E7%BA%B3_%E8%83%A1%E6%9D%A8%E7%A7%8B%E6%99%AF_-_panoramio.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/%E5%86%85%E8%92%99%E5%8F%A4_%E9%A2%9D%E6%B5%8E%E7%BA%B3_%E8%83%A1%E6%9D%A8%E7%A7%8B%E6%99%AF_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Nyx Ning",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "position_evidence": "Commons file coordinates / OSM listed separately; photography coordinate not necessarily visit point",
+      "cameraCoordsWgs84": [
+        {
+          "lat": 41.966909,
+          "lon": 101.085994,
+          "primary": true,
+          "type": "camera",
+          "dim": "1000",
+          "globe": "earth"
+        }
+      ],
+      "decoded_size_meta": [
+        3996,
+        2248
+      ],
+      "notes": "内蒙古 额济纳 胡杨秋景",
+      "checked": true,
+      "visual_status": "await_batch_visual_analysis",
+      "sha256": "ad08de09da89cb40ccd161c76b0a6059cd443207def02b1657beefb45b9a2ee8",
+      "decoded_size": [
+        1920,
+        1080
+      ],
+      "bytes": 496216,
+      "format": "JPEG",
+      "decode_validated": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_11",
+      "file": "photos/raw_candidates/neimenggu_11/e5d821477d.jpg",
+      "title": "File:Small Dunes of Badain Jaran Desert.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Small_Dunes_of_Badain_Jaran_Desert.JPG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Small_Dunes_of_Badain_Jaran_Desert.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Sjoerd van Oort",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "position_evidence": "Commons file coordinates / OSM listed separately; photography coordinate not necessarily visit point",
+      "cameraCoordsWgs84": null,
+      "decoded_size_meta": [
+        4080,
+        2720
+      ],
+      "notes": "A view from on of the many smaller dunes in the Badain Jaran Desert",
+      "checked": true,
+      "visual_status": "await_batch_visual_analysis",
+      "sha256": "ace08cfa8bd7a980768ce04f15890a38d5856492743de3ac964c0296422c60b4",
+      "decoded_size": [
+        1920,
+        1280
+      ],
+      "bytes": 253502,
+      "format": "JPEG",
+      "decode_validated": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_12",
+      "file": "photos/raw_candidates/neimenggu_12/a3a8b982fd.jpg",
+      "title": "File:Dazhao Temple 20230730.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dazhao_Temple_20230730.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Dazhao_Temple_20230730.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Huangdan2060",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "position_evidence": "Commons file coordinates / OSM listed separately; photography coordinate not necessarily visit point",
+      "cameraCoordsWgs84": null,
+      "decoded_size_meta": [
+        4032,
+        3024
+      ],
+      "notes": "Far view of Dazhao Temple in Hohhot, Inner Mongolia, China.",
+      "checked": true,
+      "visual_status": "await_batch_visual_analysis",
+      "sha256": "1edf6920bcbd9d8e8b240e491c61e987127e9472748ad60b7471579958b8e788",
+      "decoded_size": [
+        1920,
+        1440
+      ],
+      "bytes": 565324,
+      "format": "JPEG",
+      "decode_validated": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_13",
+      "file": "photos/raw_candidates/neimenggu_13/985cbd7ec2.jpg",
+      "title": "File:20230608 Inner Mongolia Museum and Wulanqiate.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20230608_Inner_Mongolia_Museum_and_Wulanqiate.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/20230608_Inner_Mongolia_Museum_and_Wulanqiate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/20230608_Inner_Mongolia_Museum_and_Wulanqiate.jpg/1920px-20230608_Inner_Mongolia_Museum_and_Wulanqiate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "artist": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "cameraCoordsWgs84": [
+        {
+          "lat": 40.836414,
+          "lon": 111.73204,
+          "primary": "",
+          "type": "camera",
+          "dim": "1000",
+          "globe": "earth"
+        }
+      ],
+      "notes": "Inner Mongolia Museum and Inner Mongolia Wulanqiate (Ulanqat)",
+      "copyrighted": "True",
+      "sha256": "770b1bc76056683869389f101fc3a96adf1439a9c4d7666214bf060449fbda63",
+      "bytes": 481053,
+      "decodedSize": [
+        1920,
+        1440
+      ],
+      "format": "JPEG",
+      "contentType": "image/jpeg",
+      "sourceMetadata": "research/raw/exact-photo-neimenggu_13.json",
+      "checked": true,
+      "visualStatus": "awaiting_visual_review",
+      "decoded_size": [
+        1920,
+        1440
+      ],
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "decode_validated": true,
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_14",
+      "file": "photos/raw_candidates/neimenggu_14/00d2a133a5.jpg",
+      "title": "File:昭君墓-青冢牌楼.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%98%AD%E5%90%9B%E5%A2%93-%E9%9D%92%E5%86%A2%E7%89%8C%E6%A5%BC.JPG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/%E6%98%AD%E5%90%9B%E5%A2%93-%E9%9D%92%E5%86%A2%E7%89%8C%E6%A5%BC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Sunatnight",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "position_evidence": "Commons file coordinates / OSM listed separately; photography coordinate not necessarily visit point",
+      "cameraCoordsWgs84": null,
+      "decoded_size_meta": [
+        1800,
+        1200
+      ],
+      "notes": "This is a photo of a (or part of a) Major National Historical and Cultural Site in China identified by the ID CNNM-471-002",
+      "checked": true,
+      "visual_status": "await_batch_visual_analysis",
+      "sha256": "63442019b55f24415d4fdf94e8a6e56bd58e730acd44db71f1fdc77eb74ab1bd",
+      "decoded_size": [
+        1800,
+        1200
+      ],
+      "bytes": 2079429,
+      "format": "JPEG",
+      "decode_validated": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_15",
+      "file": "photos/raw_candidates/neimenggu_15/f746b62c78.jpg",
+      "title": "File:鸟瞰五当召.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%B8%9F%E7%9E%B0%E4%BA%94%E5%BD%93%E5%8F%AC.JPG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/%E9%B8%9F%E7%9E%B0%E4%BA%94%E5%BD%93%E5%8F%AC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "霧島聖",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "position_evidence": "Commons file coordinates / OSM listed separately; photography coordinate not necessarily visit point",
+      "cameraCoordsWgs84": null,
+      "decoded_size_meta": [
+        2592,
+        1944
+      ],
+      "notes": "​在五当召南侧山上拍摄的五当召全景",
+      "checked": true,
+      "visual_status": "await_batch_visual_analysis",
+      "sha256": "ab6aea6d971804e4d20412749236d3dcf517dfd4faef2e55b7bc44faee1294ab",
+      "decoded_size": [
+        1920,
+        1440
+      ],
+      "bytes": 956115,
+      "format": "JPEG",
+      "decode_validated": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_16",
+      "file": "photos/raw_candidates/neimenggu_16/d3ca1d8e07.jpg",
+      "title": "File:美岱召博物馆西侧图.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E5%B2%B1%E5%8F%AC%E5%8D%9A%E7%89%A9%E9%A6%86%E8%A5%BF%E4%BE%A7%E5%9B%BE.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/%E7%BE%8E%E5%B2%B1%E5%8F%AC%E5%8D%9A%E7%89%A9%E9%A6%86%E8%A5%BF%E4%BE%A7%E5%9B%BE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Sunatnight",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "position_evidence": "Commons file coordinates / OSM listed separately; photography coordinate not necessarily visit point",
+      "cameraCoordsWgs84": null,
+      "decoded_size_meta": [
+        4928,
+        3264
+      ],
+      "notes": "​美岱召博物馆西侧图",
+      "checked": true,
+      "visual_status": "await_batch_visual_analysis",
+      "sha256": "1014bb3a88144bd20cd086c56120f46f60e8a325f7d7873444792cc110e5c530",
+      "decoded_size": [
+        1920,
+        1272
+      ],
+      "bytes": 583228,
+      "format": "JPEG",
+      "decode_validated": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_17",
+      "file": "photos/raw_candidates/neimenggu_17/c3c067dde2.jpg",
+      "title": "File:Hongshan, Chifeng, Inner Mongolia, China - panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hongshan,_Chifeng,_Inner_Mongolia,_China_-_panoramio.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Hongshan%2C_Chifeng%2C_Inner_Mongolia%2C_China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "feihuzhinv",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "position_evidence": "Commons file coordinates / OSM listed separately; photography coordinate not necessarily visit point",
+      "cameraCoordsWgs84": [
+        {
+          "lat": 42.260319,
+          "lon": 118.942189,
+          "primary": true,
+          "type": "camera",
+          "dim": "1000",
+          "globe": "earth"
+        }
+      ],
+      "decoded_size_meta": [
+        1024,
+        768
+      ],
+      "notes": "Hongshan, Chifeng, Inner Mongolia, China",
+      "checked": true,
+      "visual_status": "await_batch_visual_analysis",
+      "sha256": "08170c8f68c75d0bb25b2abd30980dc10255e6fbe28759013b1e915f9f1d5bd9",
+      "decoded_size": [
+        1024,
+        768
+      ],
+      "bytes": 598061,
+      "format": "JPEG",
+      "decode_validated": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_18",
+      "file": "photos/raw_candidates/neimenggu_18/3d84afccc7.jpg",
+      "title": "File:草原风景.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E8%8D%89%E5%8E%9F%E9%A3%8E%E6%99%AF.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/%E8%8D%89%E5%8E%9F%E9%A3%8E%E6%99%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/%E8%8D%89%E5%8E%9F%E9%A3%8E%E6%99%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "artist": "악준동",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "cameraCoordsWgs84": null,
+      "notes": "​锡林郭勒草原风景",
+      "decoded_size": [
+        1440,
+        1080
+      ],
+      "sha256": "56d8a71b7e6380803988d74ce5cf2fe53a01d00d8919b45f84eb9fc0e41332a5",
+      "format": "JPEG",
+      "bytes": 262447,
+      "sourceMetadata": "research/raw/selected-exact-neimenggu_18-3d84afccc7.json",
+      "checked": false,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "decode_validated": true,
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_20",
+      "file": "photos/raw_candidates/neimenggu_20/94dc389141.jpg",
+      "title": "File:内蒙古 居延海湿地公园 - panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%86%85%E8%92%99%E5%8F%A4_%E5%B1%85%E5%BB%B6%E6%B5%B7%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD_-_panoramio.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/%E5%86%85%E8%92%99%E5%8F%A4_%E5%B1%85%E5%BB%B6%E6%B5%B7%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Nyx Ning",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "position_evidence": "Commons file coordinates / OSM listed separately; photography coordinate not necessarily visit point",
+      "cameraCoordsWgs84": [
+        {
+          "lat": 42.291532,
+          "lon": 101.210561,
+          "primary": true,
+          "type": "camera",
+          "dim": "1000",
+          "globe": "earth"
+        }
+      ],
+      "decoded_size_meta": [
+        4352,
+        2448
+      ],
+      "notes": "内蒙古 居延海湿地公园",
+      "checked": true,
+      "visual_status": "await_batch_visual_analysis",
+      "sha256": "0f3cf473a91cbbb1ea29b3b30fddfbbd22fbc76ba6795385c7737e82b8b43ea4",
+      "decoded_size": [
+        1920,
+        1080
+      ],
+      "bytes": 424590,
+      "format": "JPEG",
+      "decode_validated": true,
+      "review": "按同景点原始文件页、命名与地理对象核对；视觉检查按报告明示。",
+      "licenceConfirmed": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    },
+    {
+      "id": "neimenggu_19",
+      "file": "photos/raw_candidates/neimenggu_19/luanhe-guan-yongxin.jpg",
+      "title": "滦河源国家森林公园的万亩榆木川",
+      "page": "https://grassland.china.com.cn/2020-11/10/content_41354959.html",
+      "artist": "管永新 / 中国网草原频道特约摄影师",
+      "license": "授权未确认（来源页未见开放许可）",
+      "licenseUrl": null,
+      "notes": "原页面明确说明森林、榆木川、三道沟林场及摄影师；开放许可未证实。",
+      "cameraCoordsWgs84": null,
+      "decoded_size": [
+        752,
+        499
+      ],
+      "sha256": "3d54895da648c48e7128c79d6ebdbb5b7bb4d11635c572d79f17bb40020ca663",
+      "bytes": 124525,
+      "format": "JPEG",
+      "checked": false,
+      "licenceConfirmed": false,
+      "downloadUrl": "http://grassland.china.com.cn/images/2020-11/10/9fc4d00d-e639-452a-971c-da81ba0ae01d.jpg",
+      "decode_validated": true,
+      "visual_review": "按原始文件页命名、地理摄影点与同景点元数据核对；此行不是独立AI视觉鉴定。"
+    }
+  ],
+  "rule": "Every original candidate preserved; unconfirmed licence is visible in UI and is not silently removed."
+}

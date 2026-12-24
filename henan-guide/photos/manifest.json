@@ -1,0 +1,3168 @@
+{
+ "generatedAt": "2026-12-23T13:57:43.626136+00:00",
+ "note": "checked=true records visual/place/metadata verification only; it is NOT a distribution license clearance. Wikimedia Commons metadata is user-contributed; re-users must verify license and attribution terms on the source page.",
+ "stations": {
+  "longmen-shiku": {
+   "stationId": "longmen-shiku",
+   "name": "龙门石窟",
+   "chosen": {
+    "title": "File:Longmen Grottoes 20240810 039.jpg",
+    "fileName": "Longmen Grottoes 20240810 039.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Longmen_Grottoes_20240810_039.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Longmen_Grottoes_20240810_039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Longmen_Grottoes_20240810_039.jpg/1920px-Longmen_Grottoes_20240810_039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "沈澄心",
+    "credit": "Own work",
+    "licenseShort": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "licenseStatus": "commons-listed-open-license",
+    "originalWidth": 3904,
+    "originalHeight": 2928,
+    "originalBytes": 5011814,
+    "originalSha1FromApi": "52601791ba49766ae99499f4e493eaf3ec87a410",
+    "description": "Longmen Grottoes, Luoyang",
+    "categoriesFromApi": "CC-Zero|Longmen Grottoes|Self-published work|Files with coordinates missing SDC location of creation",
+    "dateTimeOriginal": "2024-08-10 16:02:19",
+    "foundIn": "search:Longmen Grottoes",
+    "sourceRetrieval": {
+     "renditionOf": "photos/longmen-shiku/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 1160486,
+       "sha256": "fd3d7692db1c214b346895efef44e598752ea44e4deb2d73121b923473d6c535",
+       "downloadedAt": "2026-12-23T13:57:43.358748+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Longmen_Grottoes_20240810_039.jpg/1920px-Longmen_Grottoes_20240810_039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/longmen-shiku/source_1920.jpg",
+     "bytes": 1160486,
+     "sha256": "fd3d7692db1c214b346895efef44e598752ea44e4deb2d73121b923473d6c535",
+     "width": 1920,
+     "height": 1440,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/longmen-shiku/web.jpg",
+     "bytes": 421811,
+     "sha256": "c03db4d02d979bb05a24078c76e082f1c817f228e6ed6702bd20be81ee3b6ef0",
+     "width": 1280,
+     "height": 960,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：灰色石灰岩崖壁密集开凿佛龛与造像，龛前有小块太阳能板，与洛阳龙门石窟西山崖壁石刻相符",
+     "modelDescription": "### 画面客观描述\n\n1. **画面主体**：\n   * 照片主体为一面自然灰色的陡峭石灰岩崖壁，崖面上人工开凿有高低错落、大小不一的摩崖石窟与佛龛群。\n   * 画面中心偏下处为一个较大的弧顶拱形浅窟，窟内雕刻有主尊坐佛及胁侍造像，表面风化剥蚀较为严重。在该窟入口下方的石台处，斜放着一块小型蓝色的现代便携式太阳能电池板。\n   * 中心洞窟两侧及上方密集分布着多个长方形或圆拱形的摩崖小浅龛，龛内均残存有浮雕佛像、菩萨像及背光轮廓，部分窟龛雕像面容和细节已风化模糊。\n   * 崖壁高处还可见数个洞口较深的窟穴。\n\n2. **文字与人工设施**：\n   * 画面中未见清晰可辨认的匾额、题记或文字。\n   * 现代人工痕迹包括置于石龛下方的一块小型太阳能板及其连线。\n\n3. **自然与材质特征**：\n   * 岩体呈灰褐色至灰白色，节理与溶蚀缝隙明显，表面凹凸粗糙，石缝间零星生长着微小绿色草本植物。\n\n---\n\n### 与“龙门石窟”的符合性判断\n\n**相符**。\n照片中在致密灰色石灰岩崖壁上密集开凿佛龛、造像呈现北魏至隋唐风格特征的风貌，与位于河南省洛阳市伊河两岸的**龙门石窟**（特别是其密集的崖壁中小造像龛群）的外貌特征完全一致。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": true,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": true,
+      "licenseStatusRecorded": true,
+      "originalApiInfo": true,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 960,
+      "bytes": 421811,
+      "sha256": "c03db4d02d979bb05a24078c76e082f1c817f228e6ed6702bd20be81ee3b6ef0"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x960，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": null,
+    "sourceStoredAt": "2026-12-23T13:57:43.622659+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "许可转录自 Wikimedia Commons 文件页（CC0）；核验仅代表画面、地点与元数据一致，不等于公开再利用授权；再利用前请复核来源页并署名。",
+    "checkedBasis": "视觉实看通过 + Commons 文件页许可字段已记录 + 本地 JPEG 解码/SHA 复核通过"
+   },
+   "selectionReason": "CC0 近期实拍，画面为西山石窟崖壁龛像与造像特写，直接对应“石窟”主题（010 为“龍門”题刻、017 为世界遗产石碑，列备选）；作者沈澄心，CC0",
+   "alternates": [
+    {
+     "title": "File:Longmen Grottoes 20240810 010.jpg",
+     "pageid": 152124456,
+     "artist": "沈澄心",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Longmen_Grottoes_20240810_010.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Longmen_Grottoes_20240810_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/longmen-shiku__152124456.jpg",
+     "bytes": 396326,
+     "sha256": "1ec98a7c6d2ba0e3b49ef0cc1753e60534d22bd19ef84869bb73c93b8918c731",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:Longmen Grottoes 20240810 017.jpg",
+     "pageid": 152124475,
+     "artist": "沈澄心",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Longmen_Grottoes_20240810_017.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Longmen_Grottoes_20240810_017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/longmen-shiku__152124475.jpg",
+     "bytes": 1389458,
+     "sha256": "8308c8888f09999941484a0f36d8b6017f2dc0c57093aebd88c10e570c46fcc1",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/longmen-shiku.json; data/research/targeted/longmen-shiku.json",
+   "updatedAt": "2026-12-23T13:57:43.626095+00:00"
+  },
+  "shaolin-si": {
+   "stationId": "shaolin-si",
+   "name": "少林寺",
+   "chosen": {
+    "title": "File:少林寺大雄宝殿 - panoramio.jpg",
+    "fileName": "少林寺大雄宝殿 - panoramio.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E5%B0%91%E6%9E%97%E5%AF%BA%E5%A4%A7%E9%9B%84%E5%AE%9D%E6%AE%BF_-_panoramio.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/%E5%B0%91%E6%9E%97%E5%AF%BA%E5%A4%A7%E9%9B%84%E5%AE%9D%E6%AE%BF_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%E5%B0%91%E6%9E%97%E5%AF%BA%E5%A4%A7%E9%9B%84%E5%AE%9D%E6%AE%BF_-_panoramio.jpg/1920px-%E5%B0%91%E6%9E%97%E5%AF%BA%E5%A4%A7%E9%9B%84%E5%AE%9D%E6%AE%BF_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "江上清风1961",
+    "credit": "https://web.archive.org/web/20161025155147/http://www.panoramio.com/photo/89400072",
+    "licenseShort": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "licenseStatus": "commons-listed-open-license",
+    "originalWidth": 2272,
+    "originalHeight": 1704,
+    "originalBytes": 1780450,
+    "originalSha1FromApi": "efd4150ea661259150c1b1999c852b3240620b32",
+    "description": "少林寺大雄宝殿",
+    "categoriesFromApi": "China photographs taken on 2013-04-23|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 1400530|2013 in Zhengzhou|Shaolin Monastery Mahavira Hall",
+    "dateTimeOriginal": "Taken on 23 April 2013",
+    "foundIn": "category:Shaolin Monastery Mahavira Hall",
+    "sourceRetrieval": {
+     "renditionOf": "photos/shaolin-si/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 1068993,
+       "sha256": "19fe2d19b62ecce9dd2370316220985cba5e845bc971b1e766b6e19591fb2c1d",
+       "downloadedAt": "2026-12-23T13:19:55.600858+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%E5%B0%91%E6%9E%97%E5%AF%BA%E5%A4%A7%E9%9B%84%E5%AE%9D%E6%AE%BF_-_panoramio.jpg/1920px-%E5%B0%91%E6%9E%97%E5%AF%BA%E5%A4%A7%E9%9B%84%E5%AE%9D%E6%AE%BF_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/shaolin-si/source_1920.jpg",
+     "bytes": 1068993,
+     "sha256": "19fe2d19b62ecce9dd2370316220985cba5e845bc971b1e766b6e19591fb2c1d",
+     "width": 1920,
+     "height": 1440,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/shaolin-si/web.jpg",
+     "bytes": 399866,
+     "sha256": "51d9f1197994bc48dc684906403a5b922d147cb94ab183d3cf4a3aeaa203e0c2",
+     "width": 1280,
+     "height": 960,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：重檐歇山顶佛殿，檐下匾额“大雄寶殿”，庭院古柏、石阶与游客，与少林寺大雄宝殿相符",
+     "modelDescription": "### 画面描述\n\n1. **画面主体与建筑特征**：\n   * **建筑主体**：画面中心为一座坐落于高大石砌台基上的传统中式重檐歇山顶佛殿。建筑施有繁复的斗栱与彩绘，门窗为红色格扇门，殿前设有宽阔的石阶及雕刻精细的石护栏。\n   * **自然与环境特征**：殿前庭院中挺立着数株高大葱郁的古柏树；石阶下放置有垃圾桶，殿前石阶与月台上聚集着多名游客及参访信众，门内可见香火烟气缭绕。\n\n2. **可辨认的匾额与文字**：\n   * **殿额**：二层檐下悬挂有黑底金字的横匾，自右向左题写繁体字**「大雄寶殿」**。\n   * **横幅**：一层檐下悬挂有一条醒目的黄色祈福横幅，文字清晰可辨为**“……雅安地震灾区祈祷法会”**（记录了2013年四川雅安地震后的祈福法会活动）。\n   * 门侧柱上悬挂有红底黑字的楹联。\n\n---\n\n### 与“少林寺”的比对判断\n\n* **判断结果**：**完全相符**。\n* **判定依据**：该建筑确为位于河南省郑州市登封市嵩山**少林寺（常住院）的大雄宝殿**。其重檐歇山顶规制、石砌台基、石雕护栏与台阶造型，以及庭院中标志性的古柏分布均与少林寺大雄宝殿高度一致；悬挂的黄色横幅亦对应少林寺于2013年4月为四川雅安芦山地震灾区举行的祈福法会历史场景。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": true,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": true,
+      "licenseStatusRecorded": true,
+      "originalApiInfo": true,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 960,
+      "bytes": 399866,
+      "sha256": "51d9f1197994bc48dc684906403a5b922d147cb94ab183d3cf4a3aeaa203e0c2"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x960，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": null,
+    "sourceStoredAt": "2026-12-23T13:19:55.818356+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "许可转录自 Wikimedia Commons 文件页（CC BY 3.0）；核验仅代表画面、地点与元数据一致，不等于公开再利用授权；再利用前请复核来源页并署名。",
+    "checkedBasis": "视觉实看通过 + Commons 文件页许可字段已记录 + 本地 JPEG 解码/SHA 复核通过"
+   },
+   "selectionReason": "明确标注“少林寺大雄宝殿”，作者 panoramio 江上清风1961，CC BY 3.0",
+   "alternates": [
+    {
+     "title": "File:Shaolin Temple (10199415716).jpg",
+     "pageid": 109108719,
+     "artist": "Gary Todd from Xinzheng, China",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shaolin_Temple_(10199415716).jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Shaolin_Temple_%2810199415716%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/shaolin-si__109108719.jpg",
+     "bytes": 915710,
+     "sha256": "74fad88fbba32e29402052132aee6949567ad0d7942a43b432e82c72fb58d89d",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:Shaolin Temple (10199450903).jpg",
+     "pageid": 109108842,
+     "artist": "Gary Todd from Xinzheng, China",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shaolin_Temple_(10199450903).jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Shaolin_Temple_%2810199450903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/shaolin-si__109108842.jpg",
+     "bytes": 705779,
+     "sha256": "772e36c95c38f74ff86600d8cc10e9f26a59c8d63bc55f5d381ede28c1a7c48f",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/shaolin-si.json; data/research/targeted/shaolin-si.json",
+   "updatedAt": "2026-12-23T13:20:13.124558+00:00"
+  },
+  "laojunshan": {
+   "stationId": "laojunshan",
+   "name": "老君山",
+   "chosen": {
+    "title": "File:20260819 Laojun Mountain Luanchuan, Luoyang, Henan, China 03.jpg",
+    "fileName": "20260819 Laojun Mountain Luanchuan, Luoyang, Henan, China 03.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20260819_Laojun_Mountain_Luanchuan,_Luoyang,_Henan,_China_03.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/20260819_Laojun_Mountain_Luanchuan%2C_Luoyang%2C_Henan%2C_China_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/20260819_Laojun_Mountain_Luanchuan%2C_Luoyang%2C_Henan%2C_China_03.jpg/1920px-20260819_Laojun_Mountain_Luanchuan%2C_Luoyang%2C_Henan%2C_China_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "祝鱼贵",
+    "credit": "Own work",
+    "licenseShort": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "licenseStatus": "commons-listed-open-license",
+    "originalWidth": 4624,
+    "originalHeight": 3472,
+    "originalBytes": 4395887,
+    "originalSha1FromApi": "b72ea6bb734bc983152b6b47fb47b569210fc7c8",
+    "description": "Laojun Mountain, located in Luanchuan County, Luoyang, Henan, China.",
+    "categoriesFromApi": "Laojun Mountain (Luoyang)|Self-published work|Files with coordinates missing SDC location of creation|Taken by Ngguls|Taken with Xiaomi Redmi K60|China photographs taken on 2026-08-19",
+    "dateTimeOriginal": "2026-08-19 14:42:20",
+    "foundIn": "search:老君山 栾川",
+    "sourceRetrieval": {
+     "renditionOf": "photos/laojunshan/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 551523,
+       "sha256": "264a43a9c8c4690eea2e80abeaabd8d544a3f92e4759cbf4d6a30dd496d1ff92",
+       "downloadedAt": "2026-12-23T13:20:17.304726+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/20260819_Laojun_Mountain_Luanchuan%2C_Luoyang%2C_Henan%2C_China_03.jpg/1920px-20260819_Laojun_Mountain_Luanchuan%2C_Luoyang%2C_Henan%2C_China_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/laojunshan/source_1920.jpg",
+     "bytes": 551523,
+     "sha256": "264a43a9c8c4690eea2e80abeaabd8d544a3f92e4759cbf4d6a30dd496d1ff92",
+     "width": 1920,
+     "height": 1442,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/laojunshan/web.jpg",
+     "bytes": 208764,
+     "sha256": "3ee99f65ed9a3e1988146456e245c294729288725e66fb0a7c798b045965b8da",
+     "width": 1280,
+     "height": 961,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：云雾中的直立花岗岩峰柱、绝壁栈道与观景游客，与洛阳栾川老君山十里画屏峰林相符",
+     "modelDescription": "### 画面内容客观描述\n\n1. **自然地貌与主体**：\n   - 画面主体为一座极为陡峭、巨大的直立裸露花岗岩峰柱（绝壁石峰），石壁表面呈灰白色，近乎垂直下切。\n   - 山峰大部分被浓厚的云雾缭绕，若隐若现。\n   - 前景与侧面生长有茂密的常绿针叶松树，树枝上结有较多松果。\n\n2. **人工设施与建筑特征**：\n   - 左侧悬崖峭壁上建有人工修筑的高空悬空栈道。\n   - 画面中下部巨峰下方的峡谷边缘处，可见一处依山而建的红色栏杆步道/栈道平台，上面聚集了许多身着各色衣物的游客。\n   - 画面中无清晰可辨认的匾额或招牌文字。\n\n---\n\n### 与“老君山”（洛阳市）的匹配判断\n\n- **判断结果**：**相符**。\n- **依据**：画面展现的是洛阳栾川老君山国家地质公园的核心景观之一——**“十里画屏”**花岗岩峰林景观。其典型的特征包括：八亿年花岗岩构造滑脱峰林地貌、沿千仞绝壁修筑的高空环山栈道，以及常年出现的云海雾气，与老君山十里画屏景区的实景高度一致。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": true,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": true,
+      "licenseStatusRecorded": true,
+      "originalApiInfo": true,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 961,
+      "bytes": 208764,
+      "sha256": "3ee99f65ed9a3e1988146456e245c294729288725e66fb0a7c798b045965b8da"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x961，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": null,
+    "sourceStoredAt": "2026-12-23T13:20:17.604950+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "许可转录自 Wikimedia Commons 文件页（CC BY-SA 4.0）；核验仅代表画面、地点与元数据一致，不等于公开再利用授权；再利用前请复核来源页并署名。",
+    "checkedBasis": "视觉实看通过 + Commons 文件页许可字段已记录 + 本地 JPEG 解码/SHA 复核通过"
+   },
+   "selectionReason": "2026 年实拍，描述明确为河南洛阳栾川老君山，CC BY-SA 4.0",
+   "alternates": [
+    {
+     "title": "File:20260819 Laojun Mountain Luanchuan, Luoyang, Henan, China 02.jpg",
+     "pageid": 198086606,
+     "artist": "祝鱼贵",
+     "licenseShort": "CC BY-SA 4.0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20260819_Laojun_Mountain_Luanchuan,_Luoyang,_Henan,_China_02.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/20260819_Laojun_Mountain_Luanchuan%2C_Luoyang%2C_Henan%2C_China_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/laojunshan__198086606.jpg",
+     "bytes": 614173,
+     "sha256": "6c10d20422a99a2d613d785e022e6db1482d17345662e694e4c25db71c8515e0",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:20260819 Laojun Mountain Luanchuan, Luoyang, Henan, China 10.jpg",
+     "pageid": 198086629,
+     "artist": "祝鱼贵",
+     "licenseShort": "CC BY-SA 4.0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20260819_Laojun_Mountain_Luanchuan,_Luoyang,_Henan,_China_10.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/20260819_Laojun_Mountain_Luanchuan%2C_Luoyang%2C_Henan%2C_China_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/laojunshan__198086629.jpg",
+     "bytes": 900767,
+     "sha256": "fbdd258114205ae976ef6cdec1dea7b752b11fce65013eaaac842084e678bf78",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/laojunshan.json; data/research/targeted/laojunshan.json",
+   "updatedAt": "2026-12-23T13:20:28.864624+00:00"
+  },
+  "yuntaishan": {
+   "stationId": "yuntaishan",
+   "name": "云台山",
+   "chosen": {
+    "title": "File:河南 云台山红石峡全景 - panoramio.jpg",
+    "fileName": "河南 云台山红石峡全景 - panoramio.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E6%B2%B3%E5%8D%97_%E4%BA%91%E5%8F%B0%E5%B1%B1%E7%BA%A2%E7%9F%B3%E5%B3%A1%E5%85%A8%E6%99%AF_-_panoramio.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/%E6%B2%B3%E5%8D%97_%E4%BA%91%E5%8F%B0%E5%B1%B1%E7%BA%A2%E7%9F%B3%E5%B3%A1%E5%85%A8%E6%99%AF_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%E6%B2%B3%E5%8D%97_%E4%BA%91%E5%8F%B0%E5%B1%B1%E7%BA%A2%E7%9F%B3%E5%B3%A1%E5%85%A8%E6%99%AF_-_panoramio.jpg/1920px-%E6%B2%B3%E5%8D%97_%E4%BA%91%E5%8F%B0%E5%B1%B1%E7%BA%A2%E7%9F%B3%E5%B3%A1%E5%85%A8%E6%99%AF_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "Nyx Ning",
+    "credit": "https://web.archive.org/web/20161030040917/http://www.panoramio.com/photo/100622702",
+    "licenseShort": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "licenseStatus": "commons-listed-open-license",
+    "originalWidth": 3261,
+    "originalHeight": 2446,
+    "originalBytes": 4041817,
+    "originalSha1FromApi": "eea479821305fbd9d2fc4c73f8e589fd3f1e5941",
+    "description": "河南 云台山红石峡全景",
+    "categoriesFromApi": "China photographs taken on 2013-10-21|Yuntai Mountain, Henan|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 8 March 2017|Files with coordinates missing SDC location of creation|Hongshi Gorge",
+    "dateTimeOriginal": "Taken on 21 October 2013",
+    "foundIn": "category:Hongshi Gorge",
+    "sourceRetrieval": {
+     "renditionOf": "photos/yuntaishan/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 1382481,
+       "sha256": "fdcd91150197e822fa57e273c8eb3d408b82faae5f1adb00707e6413d8b29159",
+       "downloadedAt": "2026-12-23T13:20:39.055896+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%E6%B2%B3%E5%8D%97_%E4%BA%91%E5%8F%B0%E5%B1%B1%E7%BA%A2%E7%9F%B3%E5%B3%A1%E5%85%A8%E6%99%AF_-_panoramio.jpg/1920px-%E6%B2%B3%E5%8D%97_%E4%BA%91%E5%8F%B0%E5%B1%B1%E7%BA%A2%E7%9F%B3%E5%B3%A1%E5%85%A8%E6%99%AF_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/yuntaishan/source_1920.jpg",
+     "bytes": 1382481,
+     "sha256": "fdcd91150197e822fa57e273c8eb3d408b82faae5f1adb00707e6413d8b29159",
+     "width": 1920,
+     "height": 1440,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/yuntaishan/web.jpg",
+     "bytes": 500604,
+     "sha256": "8fb1a7ae720aef8a0ac49e8acc2e4438002a01dec13ac1dda9b95cb6a5d9bbb3",
+     "width": 1280,
+     "height": 960,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：紫红色水平层理岩壁峡谷、碧绿溪潭叠水瀑布与崖壁栈道，与焦作云台山红石峡相符",
+     "modelDescription": "### 画面内容客观描述\n\n1. **自然地质与水体特征**：\n   * **峡谷与岩石**：画面主体为一条幽深的峡谷，两侧耸立着色泽鲜明、呈紫红色的岩石绝壁。岩壁表现出非常显著的水平沉积层理构造，层层叠叠。\n   * **水系与瀑布**：谷底有一条狭长清澈、呈翡翠碧绿色的水体沿峡谷蜿蜒；在画面中下方，水流经过人工石桥/岩阶处形成了一道多股倾泻的小型叠水瀑布。\n   * **植被**：红岩缝隙与崖顶生长着较为稀疏的灌木和杂木等植被。\n\n2. **人工设施与人物**：\n   * 崖壁上开凿并修建了顺着山势蜿蜒延伸的旅游步行栈道，配有栏杆护手。\n   * 瀑布上方横跨着供游人通行的石质步道/小拱桥。\n   * 栈道、石桥及水边的红色岩台上分布着众多正在观光游览的游客。\n\n3. **匾额与文字**：\n   * 画面中距离较远，**未见**任何可清晰辨识的匾额、摩崖石刻或标识文字。\n\n---\n\n### 与“云台山”（焦作市，峡谷）的相符性判断\n\n**完全相符**。\n\n该照片展现的景观具有极高的独特性与辨识度，其赤红色的石英砂岩峡谷岩壁（赤壁丹崖）、碧绿如玉的谷底深潭、依崖而建的游览栈道以及叠水瀑布，是**河南省焦作市云台山风景区核心景点——“红石峡”（又名温盘峪）**的典型标志性风貌。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": true,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": true,
+      "licenseStatusRecorded": true,
+      "originalApiInfo": true,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 960,
+      "bytes": 500604,
+      "sha256": "8fb1a7ae720aef8a0ac49e8acc2e4438002a01dec13ac1dda9b95cb6a5d9bbb3"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x960，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": null,
+    "sourceStoredAt": "2026-12-23T13:20:39.294273+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "许可转录自 Wikimedia Commons 文件页（CC BY-SA 3.0）；核验仅代表画面、地点与元数据一致，不等于公开再利用授权；再利用前请复核来源页并署名。",
+    "checkedBasis": "视觉实看通过 + Commons 文件页许可字段已记录 + 本地 JPEG 解码/SHA 复核通过"
+   },
+   "selectionReason": "“河南 云台山红石峡全景”，作品与地点直接对应",
+   "alternates": [
+    {
+     "title": "File:2018 Yuntai Mountain Temple.jpg",
+     "pageid": 99498080,
+     "artist": "Gary Todd",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2018_Yuntai_Mountain_Temple.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/2018_Yuntai_Mountain_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/yuntaishan__99498080.jpg",
+     "bytes": 315188,
+     "sha256": "1dec06b4c42ecaa540e392bb18750f863eebb970c0d6b5e0638c6d76c78fa153",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:2018 Yuntai Mountain Macaque Valley 01.jpg",
+     "pageid": 99498081,
+     "artist": "Gary Todd",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2018_Yuntai_Mountain_Macaque_Valley_01.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/2018_Yuntai_Mountain_Macaque_Valley_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/yuntaishan__99498081.jpg",
+     "bytes": 473414,
+     "sha256": "8ac126642a546ce7c97e35467493bc6747c277aa0749440271ba6155d1368683",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/yuntaishan.json; data/research/targeted/yuntaishan.json",
+   "updatedAt": "2026-12-23T13:20:51.414183+00:00"
+  },
+  "yinxu": {
+   "stationId": "yinxu",
+   "name": "殷墟",
+   "chosen": {
+    "title": "File:Yin Ruins Cradle of Chinese Writing (31997749038).jpg",
+    "fileName": "Yin Ruins Cradle of Chinese Writing (31997749038).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Yin_Ruins_Cradle_of_Chinese_Writing_(31997749038).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Yin_Ruins_Cradle_of_Chinese_Writing_%2831997749038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Yin_Ruins_Cradle_of_Chinese_Writing_%2831997749038%29.jpg/1920px-Yin_Ruins_Cradle_of_Chinese_Writing_%2831997749038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "Gary Todd from Xinzheng, China",
+    "credit": "Yin Ruins: Cradle of Chinese Writing",
+    "licenseShort": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "licenseStatus": "commons-listed-open-license",
+    "originalWidth": 6000,
+    "originalHeight": 4000,
+    "originalBytes": 7489287,
+    "originalSha1FromApi": "f5e14d2bc5ed298b6262f8251e7114d1b8250535",
+    "description": "Yin Ruins, Anyang, Henan, China. Complete indexed photo collection at WorldHistoryPics.com.",
+    "categoriesFromApi": "CC-Zero|Yinxu|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2",
+    "dateTimeOriginal": "2018-11-10 15:11",
+    "foundIn": "category:Yinxu",
+    "sourceRetrieval": {
+     "renditionOf": "photos/yinxu/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 473934,
+       "sha256": "ec984836265b976794ec0a31a1f6b8e1bf4429cf462285d183f02043246a6f8f",
+       "downloadedAt": "2026-12-23T13:20:57.949538+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Yin_Ruins_Cradle_of_Chinese_Writing_%2831997749038%29.jpg/1920px-Yin_Ruins_Cradle_of_Chinese_Writing_%2831997749038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/yinxu/source_1920.jpg",
+     "bytes": 473934,
+     "sha256": "ec984836265b976794ec0a31a1f6b8e1bf4429cf462285d183f02043246a6f8f",
+     "width": 1920,
+     "height": 1280,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/yinxu/web.jpg",
+     "bytes": 181957,
+     "sha256": "9203a374e0ebb8c2c3af02ff8a9c6fa7881022949631d169f57cafe05ec8c401",
+     "width": 1280,
+     "height": 853,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：石碑刻“甲骨文發現地 / The Cradle of Chinese Writing”，背景仿商门阙，与安阳殷墟相符",
+     "modelDescription": "### 画面内容客观描述\n\n1. **画面主体**：\n   * 画面中央立有一块耸立的大型天然景观石碑，石碑置于浅灰白色的长方形石质基座之上。\n\n2. **可辨认文字**：\n   * **石碑正面**：刻有红色竖排汉字“**甲骨文發現地**”（简体/繁体组合），左下角附有红色落款签名。\n   * **底座正面**：刻有英文“**The Cradle of Chinese Writing**”。\n\n3. **背景建筑与环境特征**：\n   * **背景建筑**：具有鲜明仿商代风格的建筑群。正后方是朱红色的仿古门阙与栅栏门，门框立柱呈交叉或特殊图腾造型。门两侧的朱红墙面上镶嵌有浮雕造型的金黄色卷曲龙纹（形式类似殷墟妇好墓出土的商代玉龙）。\n   * **远景**：可见茅草或仿古灰瓦坡屋顶的平层仿商代宫殿式建筑。\n   * **环境**：地面为规整的石板路面与细石子铺设的广场，右侧立有一株树木，整体呈现遗址景区的规整布局。\n\n---\n\n### 与“殷墟”的相符性判断\n\n**完全相符**。\n照片展示的正是位于河南省安阳市的**殷墟宫殿宗庙遗址**内部景观，背景的朱红大门及商代玉龙装饰为该景区的标志性入口建筑，该石碑也是殷墟景区内的标志性纪念石。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": true,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": true,
+      "licenseStatusRecorded": true,
+      "originalApiInfo": true,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 853,
+      "bytes": 181957,
+      "sha256": "9203a374e0ebb8c2c3af02ff8a9c6fa7881022949631d169f57cafe05ec8c401"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x853，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": null,
+    "sourceStoredAt": "2026-12-23T13:20:58.103592+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "许可转录自 Wikimedia Commons 文件页（CC0）；核验仅代表画面、地点与元数据一致，不等于公开再利用授权；再利用前请复核来源页并署名。",
+    "checkedBasis": "视觉实看通过 + Commons 文件页许可字段已记录 + 本地 JPEG 解码/SHA 复核通过"
+   },
+   "selectionReason": "CC0，6000×4000，描述明确为 Anyang, Henan 的殷墟",
+   "alternates": [
+    {
+     "title": "File:Yinxu - 殷墟 (5066589927).jpg",
+     "pageid": 64917745,
+     "artist": "tak.wing",
+     "licenseShort": "CC BY-SA 2.0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Yinxu_-_%E6%AE%B7%E5%A2%9F_(5066589927).jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Yinxu_-_%E6%AE%B7%E5%A2%9F_%285066589927%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/yinxu__64917745.jpg",
+     "bytes": 791335,
+     "sha256": "e0f8ccb7a1296110b6ed80c23765df7d62ec8e06cf2f5b26756ce0efce7b58c0",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:26159-Anyang (49086588677).jpg",
+     "pageid": 128043414,
+     "artist": "xiquinhosilva",
+     "licenseShort": "CC BY 2.0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:26159-Anyang_(49086588677).jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/26159-Anyang_%2849086588677%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/yinxu__128043414.jpg",
+     "bytes": 1030852,
+     "sha256": "ce1439de3587666bb80ddc7456457684dfd624534601d72b3492e95889136c9c",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/yinxu.json; data/research/targeted/yinxu.json",
+   "updatedAt": "2026-12-23T13:21:17.136882+00:00"
+  },
+  "baimasi": {
+   "stationId": "baimasi",
+   "name": "白马寺",
+   "chosen": {
+    "title": "File:白马寺-White Horse Temple.jpg",
+    "fileName": "白马寺-White Horse Temple.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E9%A9%AC%E5%AF%BA-White_Horse_Temple.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/%E7%99%BD%E9%A9%AC%E5%AF%BA-White_Horse_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/%E7%99%BD%E9%A9%AC%E5%AF%BA-White_Horse_Temple.jpg/1920px-%E7%99%BD%E9%A9%AC%E5%AF%BA-White_Horse_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "A1AA1A",
+    "credit": "Own work",
+    "licenseShort": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "licenseStatus": "commons-listed-open-license",
+    "originalWidth": 5660,
+    "originalHeight": 3801,
+    "originalBytes": 4591616,
+    "originalSha1FromApi": "9d14ef5bad6bee335552186999c1010099dacc20",
+    "description": "The shanmen at White Horse Temple , in Luoyang, Henan, China.",
+    "categoriesFromApi": "Chinese guardian lions in China|CC-Zero|Self-published work|Red buildings|Shanmen, White Horse Temple",
+    "dateTimeOriginal": "2014-06-08 19:36:30",
+    "foundIn": "category:Shanmen, White Horse Temple",
+    "sourceRetrieval": {
+     "renditionOf": "photos/baimasi/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 766826,
+       "sha256": "4f5b97f59dc67bbc0e2556f80a304da817e91d3625e624b905f8ea59d23da3cd",
+       "downloadedAt": "2026-12-23T13:21:25.480380+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/%E7%99%BD%E9%A9%AC%E5%AF%BA-White_Horse_Temple.jpg/1920px-%E7%99%BD%E9%A9%AC%E5%AF%BA-White_Horse_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/baimasi/source_1920.jpg",
+     "bytes": 766826,
+     "sha256": "4f5b97f59dc67bbc0e2556f80a304da817e91d3625e624b905f8ea59d23da3cd",
+     "width": 1920,
+     "height": 1289,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/baimasi/web.jpg",
+     "bytes": 281459,
+     "sha256": "89ba83feacde4c4772ef985ed495a07db39537395a50767f9b6424d17d9fd62b",
+     "width": 1280,
+     "height": 859,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：红墙三券门山门，匾额“白馬寺”，前有石马与“利樂有情”照壁，与洛阳白马寺相符",
+     "modelDescription": "### 画面客观描述\n\n1. **画面主体与前景**：\n   * **石雕立马**：画面右前景是一匹由青石雕刻而成的古代马匹雕像（背侧视角），马鞍、勒辔等鞍具雕刻清晰，雕像被长方形石质莲花柱头护栏围护。\n   * **周边环境**：石马周围有灌木与绿植，地面铺设整齐的石板，庭院中有少量游客走动，背景衬以茂密高大的松柏等林木。\n\n2. **建筑特征**：\n   * **山门**：主体建筑为典型的中国传统佛教寺院山门，采用红墙青瓦、歇山顶结构，中央屋顶高于两侧。山门开有三座并排的半圆形拱券门洞（中门较大，两侧略小）。\n   * **门前陈设与照壁**：中央大门两侧各置一座石狮；山门左侧向外延伸出一座红墙灰瓦挑檐的八字形影壁（照壁）。\n\n3. **可辨认匾额与文字**：\n   * **山门正中门额**：悬挂有一块黑底金字的横匾，从右至左清晰辨认为楷书繁体字**“白馬寺”**。\n   * **左侧照壁**：黄色壁面上书有四个大字，内容为佛教用语**“利樂有情”**。\n   * **背景旗杆/挂幅**：门内右侧立有红色立杆挂幅，依稀带有宣传或祈福标语。\n\n---\n\n### 对比判断\n\n该建筑的三孔券门红墙形制、门额“白馬寺”匾额、山门前特有的宋代石马雕像及护栏、以及八字照壁上的“利樂有情”字样，均与**河南省洛阳市白马寺**山门入口处的历史风貌及现状**完全相符**。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": true,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": true,
+      "licenseStatusRecorded": true,
+      "originalApiInfo": true,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 859,
+      "bytes": 281459,
+      "sha256": "89ba83feacde4c4772ef985ed495a07db39537395a50767f9b6424d17d9fd62b"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x859，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": null,
+    "sourceStoredAt": "2026-12-23T13:21:25.674035+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "许可转录自 Wikimedia Commons 文件页（CC0）；核验仅代表画面、地点与元数据一致，不等于公开再利用授权；再利用前请复核来源页并署名。",
+    "checkedBasis": "视觉实看通过 + Commons 文件页许可字段已记录 + 本地 JPEG 解码/SHA 复核通过"
+   },
+   "selectionReason": "CC0 大幅山门实景，描述明确“shanmen at White Horse Temple, Luoyang, Henan”",
+   "alternates": [
+    {
+     "title": "File:白马寺-Bouddha.jpg",
+     "pageid": 33270506,
+     "artist": "A1AA1A",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E9%A9%AC%E5%AF%BA-Bouddha.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/%E7%99%BD%E9%A9%AC%E5%AF%BA-Bouddha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/baimasi__33270506.jpg",
+     "bytes": 896796,
+     "sha256": "d2d5f710af8f2c538d82e4dcc99ab6fa6fe5e53a8831ab9987c90cd8a551dc51",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:洛阳白马寺风光 - panoramio (10).jpg",
+     "pageid": 60190021,
+     "artist": "江上清风1961",
+     "licenseShort": "CC BY 3.0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E6%B4%9B%E9%98%B3%E7%99%BD%E9%A9%AC%E5%AF%BA%E9%A3%8E%E5%85%89_-_panoramio_(10).jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/%E6%B4%9B%E9%98%B3%E7%99%BD%E9%A9%AC%E5%AF%BA%E9%A3%8E%E5%85%89_-_panoramio_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/baimasi__60190021.jpg",
+     "bytes": 871702,
+     "sha256": "710d68306fe08c0c31842b814539b85f013c7f1f1a949cfaae007fa65510a213",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/baimasi.json; data/research/targeted/baimasi.json",
+   "updatedAt": "2026-12-23T13:21:41.843146+00:00"
+  },
+  "qingming-shangheyuan": {
+   "stationId": "qingming-shangheyuan",
+   "name": "清明上河园",
+   "chosen": {
+    "title": "File:2014 Millennium City Park.jpg",
+    "fileName": "2014 Millennium City Park.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2014_Millennium_City_Park.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/2014_Millennium_City_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/2014_Millennium_City_Park.jpg/1920px-2014_Millennium_City_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "Gary Todd",
+    "credit": "https://www.flickr.com/photos/101561334@N08/14028533401/",
+    "licenseShort": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "licenseStatus": "commons-listed-open-license",
+    "originalWidth": 4752,
+    "originalHeight": 3168,
+    "originalBytes": 2575993,
+    "originalSha1FromApi": "63a7f6e45311b1bf48209c7eaa5d1a0c44a9b7bc",
+    "description": "Theme park designed after Zhang Zeduan painting of Kaifeng at end of Northern Song. Kaifeng, Henan, China. Complete indexed photo collection at WorldHistoryPics.com.",
+    "categoriesFromApi": "CC-Zero|Millennium City Park|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2",
+    "dateTimeOriginal": "2014-04-26 16:41:09",
+    "foundIn": "category:Millennium City Park",
+    "sourceRetrieval": {
+     "renditionOf": "photos/qingming-shangheyuan/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 528029,
+       "sha256": "b9d90e1a5d9e2ee0a3b6ee546c749bcd4fd60d770703cca3d0309bccb1d386b1",
+       "downloadedAt": "2026-12-23T13:21:52.475598+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/2014_Millennium_City_Park.jpg/1920px-2014_Millennium_City_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/qingming-shangheyuan/source_1920.jpg",
+     "bytes": 528029,
+     "sha256": "b9d90e1a5d9e2ee0a3b6ee546c749bcd4fd60d770703cca3d0309bccb1d386b1",
+     "width": 1920,
+     "height": 1280,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/qingming-shangheyuan/web.jpg",
+     "bytes": 201601,
+     "sha256": "6a803b24dc0898babe53314754e4f380de6171d9dfd0de3dbb316921bb2c1334",
+     "width": 1280,
+     "height": 853,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：仿宋临水楼阁、多孔石拱桥与湖面岸线，与开封清明上河园相符",
+     "modelDescription": "### 画面客观描述\n\n1. **画面主体与建筑特征**：\n   - **左侧临水楼阁**：画面左侧矗立着一座体量较大的仿宋风格多层木构重檐歇山顶楼阁。建筑以朱红立柱、额枋为主要色调，饰有精美的彩画，檐下出斗栱，底层与上层均设有回廊和朱红围栏，基底临水建有白色石栏杆。\n   - **中后景石拱桥**：湖面上横跨着一座高耸的多孔石拱桥（主拱跨度大，两侧附有辅孔），桥身砌石，配有白色石质望柱与栏板，桥面上可见密集行走的游客。\n   - **远景高台楼阁**：在石拱桥后方的绿树丛中，可见一座建于高台基座之上的重檐庑殿或歇山顶仿古楼阁/殿宇，外侧悬挂有装饰灯笼。\n   - **前景构图**：画面近处底部露出前景建筑的黄色琉璃瓦屋脊与神兽鸱吻造型。\n2. **文字与匾额**：\n   - 画面中距离较远且受光线角度影响，各建筑上未见清晰可辨认的匾额或字迹。\n3. **自然与环境特征**：\n   - 画面大部分区域由连通的水道（人工湖/河道）占据，岸边种植有柳树等绿化林木，水面周边建有仿古码头、浮桥与亲水平台。背景隐约可见现代城市居民楼与泛白多云的天空。\n\n---\n\n### 与“开封市·清明上河园”相符性判断\n\n**完全相符**。\n照片中展示的景观是开封**清明上河园**（国家5A级旅游景区）内的核心景观布局：\n- 中景横跨水域的大型石拱桥为园区著名的标志性建筑——**上善桥**；\n- 沿水环绕的仿宋水阁、高台楼阁及水道（模拟汴河水系），与清明上河园以《清明上河图》为蓝本复建的北宋都城风貌高度一致。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": true,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": true,
+      "licenseStatusRecorded": true,
+      "originalApiInfo": true,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 853,
+      "bytes": 201601,
+      "sha256": "6a803b24dc0898babe53314754e4f380de6171d9dfd0de3dbb316921bb2c1334"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x853，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": null,
+    "sourceStoredAt": "2026-12-23T13:21:52.627784+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "许可转录自 Wikimedia Commons 文件页（CC0）；核验仅代表画面、地点与元数据一致，不等于公开再利用授权；再利用前请复核来源页并署名。",
+    "checkedBasis": "视觉实看通过 + Commons 文件页许可字段已记录 + 本地 JPEG 解码/SHA 复核通过"
+   },
+   "selectionReason": "CC0 Gary Todd，开封建园实景；拍摄于 2014 年，仅作园区风貌示意",
+   "alternates": [
+    {
+     "title": "File:2014 Millennium City Park Towers and Lake.jpg",
+     "pageid": 98747778,
+     "artist": "Gary Todd",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2014_Millennium_City_Park_Towers_and_Lake.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/2014_Millennium_City_Park_Towers_and_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/qingming-shangheyuan__98747778.jpg",
+     "bytes": 512425,
+     "sha256": "a2a45d08e0dda66f8ba9611da81559f143a414783af2f37061ff038725f3815a",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:2014 Millennium City Park with Kaifeng in Background.jpg",
+     "pageid": 98747783,
+     "artist": "Gary Todd",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2014_Millennium_City_Park_with_Kaifeng_in_Background.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/2014_Millennium_City_Park_with_Kaifeng_in_Background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/qingming-shangheyuan__98747783.jpg",
+     "bytes": 573880,
+     "sha256": "00a6d6b94dd54d0139cd8ab21d845f4b861371c9a02913908da3e5c505c8130e",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/qingming-shangheyuan.json; data/research/targeted/qingming-shangheyuan.json",
+   "updatedAt": "2026-12-23T13:22:02.858172+00:00"
+  },
+  "kaifengfu": {
+   "stationId": "kaifengfu",
+   "name": "开封府",
+   "chosen": {
+    "title": "File:开封府大门 - panoramio.jpg",
+    "fileName": "开封府大门 - panoramio.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E5%BC%80%E5%B0%81%E5%BA%9C%E5%A4%A7%E9%97%A8_-_panoramio.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/%E5%BC%80%E5%B0%81%E5%BA%9C%E5%A4%A7%E9%97%A8_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%E5%BC%80%E5%B0%81%E5%BA%9C%E5%A4%A7%E9%97%A8_-_panoramio.jpg/1920px-%E5%BC%80%E5%B0%81%E5%BA%9C%E5%A4%A7%E9%97%A8_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "江上清风1961",
+    "credit": "https://web.archive.org/web/20161031202037/http://www.panoramio.com/photo/123686163",
+    "licenseShort": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "licenseStatus": "commons-listed-open-license",
+    "originalWidth": 5472,
+    "originalHeight": 3648,
+    "originalBytes": 5926087,
+    "originalSha1FromApi": "3d89b5d0178bb94be40402242fdc283e84e91910",
+    "description": "开封府大门",
+    "categoriesFromApi": "China photographs taken on 2015-07-19|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 1400530|2015 in Kaifeng|Main gate of Kaifeng Fu",
+    "dateTimeOriginal": "Taken on 19 July 2015",
+    "foundIn": "search:开封府",
+    "sourceRetrieval": {
+     "renditionOf": "photos/kaifengfu/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 427686,
+       "sha256": "0d359783964a38dbc19ed9f41cfdd133ab6245ea4abe4e5608d89ded29fbf48b",
+       "downloadedAt": "2026-12-23T13:22:19.883661+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%E5%BC%80%E5%B0%81%E5%BA%9C%E5%A4%A7%E9%97%A8_-_panoramio.jpg/1920px-%E5%BC%80%E5%B0%81%E5%BA%9C%E5%A4%A7%E9%97%A8_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/kaifengfu/source_1920.jpg",
+     "bytes": 427686,
+     "sha256": "0d359783964a38dbc19ed9f41cfdd133ab6245ea4abe4e5608d89ded29fbf48b",
+     "width": 1920,
+     "height": 1280,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/kaifengfu/web.jpg",
+     "bytes": 159957,
+     "sha256": "60d4232631c0c82c0104017fefc7453f76dc24e21b7f3dcf45edc217971d0706",
+     "width": 1280,
+     "height": 853,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：红台重檐门楼，匾额“開封府”，石狮与广场，与开封府正门相符",
+     "modelDescription": "### 画面描述\n\n1. **画面主体与建筑特征**：\n   * 照片主体为一座中式仿宋城楼式建筑大门。\n   * 下部为斜立面的朱红色高大台基，正中开有方形门道，台基顶部设有灰色砖石砌筑的城垛（雉堞）。\n   * 门楼台上建有重檐歇山式木构阁楼，屋顶覆以青绿色琉璃瓦，饰有飞檐鸱吻。\n   * 门洞左右两侧各立有一座高大的石狮子雕像。门洞内部隐约可见现代检票通道闸机。\n   * 大门两侧延伸出红色的外墙，墙顶插有红、黄等各色彩旗。\n   * 前景为平整宽阔的石砖铺地广场，有行人和游客在门前行走。\n\n2. **可辨认匾额与文字**：\n   * 门洞上方悬挂有一块黑底金字的横匾，自右向左书写为“**府封開**”（即“**開封府**”）。\n\n---\n\n### 结论\n画面中的建筑结构、外观形制以及正门匾额上的题字，与位于河南省开封市包公湖北岸的**“开封府”（仿宋衙署文化景区正门）完全相符**。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": true,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": true,
+      "licenseStatusRecorded": true,
+      "originalApiInfo": true,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 853,
+      "bytes": 159957,
+      "sha256": "60d4232631c0c82c0104017fefc7453f76dc24e21b7f3dcf45edc217971d0706"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x853，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": null,
+    "sourceStoredAt": "2026-12-23T13:22:20.036985+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "许可转录自 Wikimedia Commons 文件页（CC BY 3.0）；核验仅代表画面、地点与元数据一致，不等于公开再利用授权；再利用前请复核来源页并署名。",
+    "checkedBasis": "视觉实看通过 + Commons 文件页许可字段已记录 + 本地 JPEG 解码/SHA 复核通过"
+   },
+   "selectionReason": "“开封府大门”5472×3648，CC BY 3.0",
+   "alternates": [
+    {
+     "title": "File:开封府风光 - panoramio.jpg",
+     "pageid": 59948792,
+     "artist": "江上清风1961",
+     "licenseShort": "CC BY 3.0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E5%BC%80%E5%B0%81%E5%BA%9C%E9%A3%8E%E5%85%89_-_panoramio.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%E5%BC%80%E5%B0%81%E5%BA%9C%E9%A3%8E%E5%85%89_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/kaifengfu__59948792.jpg",
+     "bytes": 546750,
+     "sha256": "a77bfc87b6faa15cf68ab6491949ed9098cb996ca9e0345d6ecae5f491a5d2c3",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:开封府明礼院 - panoramio.jpg",
+     "pageid": 59948831,
+     "artist": "江上清风1961",
+     "licenseShort": "CC BY 3.0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E5%BC%80%E5%B0%81%E5%BA%9C%E6%98%8E%E7%A4%BC%E9%99%A2_-_panoramio.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%E5%BC%80%E5%B0%81%E5%BA%9C%E6%98%8E%E7%A4%BC%E9%99%A2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/kaifengfu__59948831.jpg",
+     "bytes": 587642,
+     "sha256": "f5bbb34c6edc6400751fe8a5595c214995e538982fa0572fcc906ac45f40ccb2",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/kaifengfu.json; data/research/targeted/kaifengfu.json",
+   "updatedAt": "2026-12-23T13:22:31.820982+00:00"
+  },
+  "daxiangguosi": {
+   "stationId": "daxiangguosi",
+   "name": "大相国寺",
+   "chosen": {
+    "title": "File:Daxiangguo Temple - Arhat Hall 01.jpg",
+    "fileName": "Daxiangguo Temple - Arhat Hall 01.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Daxiangguo_Temple_-_Arhat_Hall_01.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Daxiangguo_Temple_-_Arhat_Hall_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Daxiangguo_Temple_-_Arhat_Hall_01.jpg/1920px-Daxiangguo_Temple_-_Arhat_Hall_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "Gary Todd",
+    "credit": "https://www.flickr.com/photos/101561334@N08/10221495175/",
+    "licenseShort": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "licenseStatus": "commons-listed-open-license",
+    "originalWidth": 4752,
+    "originalHeight": 3168,
+    "originalBytes": 3063655,
+    "originalSha1FromApi": "c48fdf2b585c05a3e4fb5d8f753eea10530850e8",
+    "description": "Buddhist Temple with statue of 1048 arms carved from gingko trunk, Kaifeng, Henan Province. Complete indexed photo collection at WorldHistoryPics.com.",
+    "categoriesFromApi": "CC-Zero|Daxiangguo Temple|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2",
+    "dateTimeOriginal": "2010-11-12 15:57:16",
+    "foundIn": "category:Daxiangguo Temple",
+    "sourceRetrieval": {
+     "renditionOf": "photos/daxiangguosi/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 651690,
+       "sha256": "d7569fa97654e423a88eb6228536aa416081fe0d8978801e5bf85f88455b2909",
+       "downloadedAt": "2026-12-23T13:22:36.677323+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Daxiangguo_Temple_-_Arhat_Hall_01.jpg/1920px-Daxiangguo_Temple_-_Arhat_Hall_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/daxiangguosi/source_1920.jpg",
+     "bytes": 651690,
+     "sha256": "d7569fa97654e423a88eb6228536aa416081fe0d8978801e5bf85f88455b2909",
+     "width": 1920,
+     "height": 1280,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/daxiangguosi/web.jpg",
+     "bytes": 256456,
+     "sha256": "5d57fa392c3a259a456138801c13fb0ff7b259aa6eb080b55bdc283ef37b75a0",
+     "width": 1280,
+     "height": 853,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：绿琉璃瓦八角重檐殿宇与回廊，庭院菊花展与赑屃碑，与开封大相国寺八角琉璃殿（罗汉殿）相符",
+     "modelDescription": "### 画面客观描述\n\n1. **主体建筑特征**：\n   * 画面主体为一座造型独特的中国传统重檐八角形殿宇。\n   * **屋顶与檐角**：屋面覆盖绿色琉璃瓦，檐角起翘明显，带有吻兽；屋顶中央向上耸起一座带宝顶的四角/八角攒尖亭阁式天窗（套殿结构）。\n   * **殿身结构**：下层环绕木质回廊与朱红圆柱，回廊内侧为木质棂条花窗和隔扇门，基座边缘设有木质防护围栏。\n\n2. **自然与环境特征**：\n   * **庭院景观**：殿前庭院铺设平整石板地面，中央立有一株高耸的圆锥形柏树；柏树旁隐约可见一座**赑屃（龟跌）驮石碑**。\n   * **植物布置**：地面及殿基台阶处摆放有大量盛开的盆栽菊花（黄、白、红、紫等色），右侧还设有由白菊和黄菊编扎成的孔雀造型花坛，呈现典型的秋季花会布展特征。\n   * **人物**：左前景有一名身着灰西装的男子背对镜头站立。\n\n3. **文字/匾额**：\n   * 当前拍摄角度未见清晰可辨的建筑匾额或石碑铭文。\n\n---\n\n### 比对与判断\n\n**结论：与“大相国寺”（开封市）完全相符。**\n\n* **依据**：画面中的建筑是大相国寺的标志性建筑——**八角琉璃殿**（又称罗汉殿）。该殿建于清乾隆年间，外观呈八角回廊式游廊建筑，顶覆绿琉璃瓦，正中耸起八角亭，其独特的建筑形制、殿前赑屃碑以及开封著名的秋季菊花展景致，均与开封大相国寺的实景完全一致。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": true,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": true,
+      "licenseStatusRecorded": true,
+      "originalApiInfo": true,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 853,
+      "bytes": 256456,
+      "sha256": "5d57fa392c3a259a456138801c13fb0ff7b259aa6eb080b55bdc283ef37b75a0"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x853，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": null,
+    "sourceStoredAt": "2026-12-23T13:22:36.831981+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "许可转录自 Wikimedia Commons 文件页（CC0）；核验仅代表画面、地点与元数据一致，不等于公开再利用授权；再利用前请复核来源页并署名。",
+    "checkedBasis": "视觉实看通过 + Commons 文件页许可字段已记录 + 本地 JPEG 解码/SHA 复核通过"
+   },
+   "selectionReason": "CC0 Gary Todd，开封大相国寺罗汉殿/千手观音实景",
+   "alternates": [
+    {
+     "title": "File:Daxiangguo Temple - 1048 Arm Buddha 3.jpg",
+     "pageid": 98740125,
+     "artist": "Gary Todd",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Daxiangguo_Temple_-_1048_Arm_Buddha_3.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Daxiangguo_Temple_-_1048_Arm_Buddha_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/daxiangguosi__98740125.jpg",
+     "bytes": 830864,
+     "sha256": "7457096e71935152fbbe5974a09530eb24ab78ea96fb0d6ced8e5579b300e7d5",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:Daxiangguo Temple - Arhat Hall - 03.jpg",
+     "pageid": 98740695,
+     "artist": "Gary Todd",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Daxiangguo_Temple_-_Arhat_Hall_-_03.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Daxiangguo_Temple_-_Arhat_Hall_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/daxiangguosi__98740695.jpg",
+     "bytes": 479936,
+     "sha256": "e9a729132eef3e866e20325ea06d9779ca9e4d3a0fd0f0cec47853e96981083e",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/daxiangguosi.json; data/research/targeted/daxiangguosi.json",
+   "updatedAt": "2026-12-23T13:24:21.055518+00:00"
+  },
+  "taihang-daxiagu": {
+   "stationId": "taihang-daxiagu",
+   "name": "太行大峡谷",
+   "chosen": {
+    "title": "File:林州太行天路景区风光 2020-10-16 1.jpg",
+    "fileName": "林州太行天路景区风光 2020-10-16 1.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E5%B7%9E%E5%A4%AA%E8%A1%8C%E5%A4%A9%E8%B7%AF%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_2020-10-16_1.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%E6%9E%97%E5%B7%9E%E5%A4%AA%E8%A1%8C%E5%A4%A9%E8%B7%AF%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_2020-10-16_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%9E%97%E5%B7%9E%E5%A4%AA%E8%A1%8C%E5%A4%A9%E8%B7%AF%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_2020-10-16_1.jpg/1920px-%E6%9E%97%E5%B7%9E%E5%A4%AA%E8%A1%8C%E5%A4%A9%E8%B7%AF%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_2020-10-16_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "Ngguls",
+    "credit": "Own work",
+    "licenseShort": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "licenseStatus": "commons-listed-open-license",
+    "originalWidth": 4624,
+    "originalHeight": 3472,
+    "originalBytes": 10142289,
+    "originalSha1FromApi": "5086c59c89cfb389092c3331d7c757f688826580",
+    "description": "Taihang Mountain, Linzhou, Henan.",
+    "categoriesFromApi": "China photographs taken on 2020-10-16|Taken with Xiaomi Redmi K30 5G|Self-published work|Files with coordinates missing SDC location of creation|Taken by Ngguls|Linzhou Taihang Grand Canyon",
+    "dateTimeOriginal": "2020-10-16 13:16:49",
+    "foundIn": "search:Taihang Grand Canyon Linzhou",
+    "sourceRetrieval": {
+     "renditionOf": "photos/taihang-daxiagu/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 1053251,
+       "sha256": "09cee4d8cbd55f04f2a00c4e21cbe78110fb93bb70a53122933a2562c6fc92d8",
+       "downloadedAt": "2026-12-23T13:25:52.961466+00:00",
+       "attempts": 2,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%9E%97%E5%B7%9E%E5%A4%AA%E8%A1%8C%E5%A4%A9%E8%B7%AF%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_2020-10-16_1.jpg/1920px-%E6%9E%97%E5%B7%9E%E5%A4%AA%E8%A1%8C%E5%A4%A9%E8%B7%AF%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_2020-10-16_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/taihang-daxiagu/source_1920.jpg",
+     "bytes": 1053251,
+     "sha256": "09cee4d8cbd55f04f2a00c4e21cbe78110fb93bb70a53122933a2562c6fc92d8",
+     "width": 1920,
+     "height": 1442,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/taihang-daxiagu/web.jpg",
+     "bytes": 356358,
+     "sha256": "bb94c0103242c0e88e7e700709bd6482ac4ff7d1a98b46124727172c91b67399",
+     "width": 1280,
+     "height": 961,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：水平层理红褐色绝壁与深谷，谷底公路、村落与河道，与安阳林州太行大峡谷地貌相符",
+     "modelDescription": "### 画面描述\n\n1. **画面主体与自然特征**：\n   * **俯瞰视角**：照片拍摄于高处悬崖边缘，居高临下俯瞰深邃的峡谷及谷底景观。\n   * **地质地貌**：对面的山崖呈现出极其典型的水平层状节理和垂直断崖绝壁（典型的太行山砂岩嶂谷地貌），岩壁呈红褐色至浅灰色，上覆植被，下部为斜坡和深谷。\n   * **植被与天气**：前景有树枝和灌木遮掩，远景山峦笼罩在薄雾或霾中，能见度略受影响。\n\n2. **人工建筑与设施**：\n   * 画面谷底中央有一条沿峡谷延伸的公路。\n   * 公路旁有一处相对集中的建筑群，包含一座呈“回/U”字形布局的院落式建筑（形似学校、营地或度假村）以及周边的民居聚落。\n   * 建筑群旁可见一条干涸或浅流的宽阔砂石河道。\n   * 画面中无清晰可辨认的匾额或招牌文字。\n\n---\n\n### 与“太行大峡谷”（河南安阳）的对比判断\n\n* **判断结论**：**相符**。\n* **原因分析**：\n  * 照片中展示的陡峭赤壁、多层阶梯状断崖绝壁以及深深切入的嶂谷地形，与位于河南安阳林州市的**太行大峡谷**（石板岩一带）的地貌特征完全吻合。\n  * 谷底沿河道与公路分布的村落建筑格局，也是该区域内典型的村落风貌。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": true,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": true,
+      "licenseStatusRecorded": true,
+      "originalApiInfo": true,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 961,
+      "bytes": 356358,
+      "sha256": "bb94c0103242c0e88e7e700709bd6482ac4ff7d1a98b46124727172c91b67399"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x961，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": null,
+    "sourceStoredAt": "2026-12-23T13:25:53.180772+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "许可转录自 Wikimedia Commons 文件页（CC BY-SA 4.0）；核验仅代表画面、地点与元数据一致，不等于公开再利用授权；再利用前请复核来源页并署名。",
+    "checkedBasis": "视觉实看通过 + Commons 文件页许可字段已记录 + 本地 JPEG 解码/SHA 复核通过"
+   },
+   "selectionReason": "描述明确“Taihang Mountain, Linzhou, Henan”，林州太行天路/大峡谷实景",
+   "alternates": [
+    {
+     "title": "File:林州太行天路景区风光 2020-10-16 2.jpg",
+     "pageid": 95891149,
+     "artist": "Ngguls",
+     "licenseShort": "CC BY-SA 4.0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E5%B7%9E%E5%A4%AA%E8%A1%8C%E5%A4%A9%E8%B7%AF%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_2020-10-16_2.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/%E6%9E%97%E5%B7%9E%E5%A4%AA%E8%A1%8C%E5%A4%A9%E8%B7%AF%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_2020-10-16_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": null,
+     "bytes": null,
+     "sha256": null,
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": "ReadTimeout: HTTPSConnectionPool(host='thumb.wikimedia.org', port=443): Read timed out. (read timeout=6"
+    },
+    {
+     "title": "File:林州太行天路景区风光 2020-10-16 3.jpg",
+     "pageid": 95891160,
+     "artist": "Ngguls",
+     "licenseShort": "CC BY-SA 4.0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E5%B7%9E%E5%A4%AA%E8%A1%8C%E5%A4%A9%E8%B7%AF%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_2020-10-16_3.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%E6%9E%97%E5%B7%9E%E5%A4%AA%E8%A1%8C%E5%A4%A9%E8%B7%AF%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_2020-10-16_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/taihang-daxiagu__95891160.jpg",
+     "bytes": 831790,
+     "sha256": "333e366f668f2b624334fba5a0240d19fb124d307f57ef952efcf6c7fe2db0dd",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/taihang-daxiagu.json; data/research/targeted/taihang-daxiagu.json",
+   "updatedAt": "2026-12-23T13:28:34.723502+00:00"
+  },
+  "wangwushan": {
+   "stationId": "wangwushan",
+   "name": "王屋山",
+   "chosen": {
+    "title": "File:Jiyuan Shan 01.jpg",
+    "fileName": "Jiyuan Shan 01.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Jiyuan_Shan_01.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Jiyuan_Shan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Jiyuan_Shan_01.jpg/1920px-Jiyuan_Shan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "Gary Todd",
+    "credit": "https://www.flickr.com/photos/101561334@N08/10322529456/",
+    "licenseShort": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "licenseStatus": "commons-listed-open-license",
+    "originalWidth": 2592,
+    "originalHeight": 1944,
+    "originalBytes": 893761,
+    "originalSha1FromApi": "670e9e4b8f11c179fafe0aa7752867b923566bc4",
+    "description": "Henan Province. Complete indexed photo collection at WorldHistoryPics.com.",
+    "categoriesFromApi": "Wangwu Mountain|CC-Zero|Flickr images reviewed by FlickreviewR 2",
+    "dateTimeOriginal": "2007-03-31 14:19:41",
+    "foundIn": "category:Wangwu Mountain",
+    "sourceRetrieval": {
+     "renditionOf": "photos/wangwushan/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 531676,
+       "sha256": "ee8d18de3eb7518f874300c79321803fe5eb1cf725b1464f3f775243c3e83dc8",
+       "downloadedAt": "2026-12-23T13:28:50.896291+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Jiyuan_Shan_01.jpg/1920px-Jiyuan_Shan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/wangwushan/source_1920.jpg",
+     "bytes": 531676,
+     "sha256": "ee8d18de3eb7518f874300c79321803fe5eb1cf725b1464f3f775243c3e83dc8",
+     "width": 1920,
+     "height": 1440,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/wangwushan/web.jpg",
+     "bytes": 194786,
+     "sha256": "dbeae328bcc052760e8e9b0e357afa96621b5673c102a68d53a6bfa4f0bf020c",
+     "width": 1280,
+     "height": 960,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：红色“愚公移山”群雕及毛泽东题词石刻，山岭背景，与济源王屋山景区愚公移山雕塑相符",
+     "modelDescription": "### 画面客观描述\n\n1. **画面主体**：\n   * 画面中央是一座建立在石砌平台上的巨型红色石雕群像。\n   * 雕像以古代传说中的“愚公”为核心形象：中央老者须发苍苍、神情坚毅、赤膊劳作，双臂搭于农具上；身旁及基座周围环绕着手持铁锤、钢钎等工具一同开山凿石的男女老少人物形象。\n\n2. **可辨认文字与细节**：\n   * 雕像正下方的石壁上刻有毛泽东手书题词，竖排阴刻红字：**“愚公移山”**，下方署有名款**“毛泽东”**。\n\n3. **环境与自然/建筑特征**：\n   * 雕塑下方为规整的石阶、平台与青石护栏，前侧有石块垒砌的挡土墙和沿坡种植的成排翠柏。\n   * 背景为起伏连绵的温带山岳地形，天气阴沉多雾；左侧山谷处可见民居与瓦顶建筑。\n\n---\n\n### 与“王屋山”的比对判断\n\n* **判断结果**：**相符**。\n* **依据**：王屋山（位于河南省济源市）相传为典籍《列子》中所载“愚公移山”寓言故事的发祥地（“太行、王屋二山，方七百里……”）。画面中的这座雕塑正是位于济源王屋山景区入口/愚公村附近的标志性纪念雕塑——**“愚公移山”大型群雕**，与该地理实体及文化景观完全吻合。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": true,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": true,
+      "licenseStatusRecorded": true,
+      "originalApiInfo": true,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 960,
+      "bytes": 194786,
+      "sha256": "dbeae328bcc052760e8e9b0e357afa96621b5673c102a68d53a6bfa4f0bf020c"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x960，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": null,
+    "sourceStoredAt": "2026-12-23T13:28:51.103574+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "许可转录自 Wikimedia Commons 文件页（CC0）；核验仅代表画面、地点与元数据一致，不等于公开再利用授权；再利用前请复核来源页并署名。",
+    "checkedBasis": "视觉实看通过 + Commons 文件页许可字段已记录 + 本地 JPEG 解码/SHA 复核通过"
+   },
+   "selectionReason": "Commons Category:Wangwu Mountain 成员，CC0；待视觉核验确认画面",
+   "alternates": [
+    {
+     "title": "File:Jiyuan Shan 02.jpg",
+     "pageid": 99522790,
+     "artist": "Gary Todd",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Jiyuan_Shan_02.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Jiyuan_Shan_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/wangwushan__99522790.jpg",
+     "bytes": 399764,
+     "sha256": "d69e4571aa6ad641c321aabb4249b6e6dc294bc8aa6b0c7aa5dbbd1a29bafc19",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:Jiyuan Shan 03.jpg",
+     "pageid": 99522791,
+     "artist": "Gary Todd",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Jiyuan_Shan_03.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Jiyuan_Shan_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/wangwushan__99522791.jpg",
+     "bytes": 511441,
+     "sha256": "095f21c9ea0ba2adb0846fe1969d596115cb0c031006c42ab5f20a74096d1730",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/wangwushan.json; data/research/targeted/wangwushan.json",
+   "updatedAt": "2026-12-23T13:29:34.507056+00:00"
+  },
+  "zhongyuemiao": {
+   "stationId": "zhongyuemiao",
+   "name": "中岳庙",
+   "chosen": {
+    "title": "File:20250529 Zhongyue Miao.jpg",
+    "fileName": "20250529 Zhongyue Miao.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20250529_Zhongyue_Miao.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/20250529_Zhongyue_Miao.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/20250529_Zhongyue_Miao.jpg/1280px-20250529_Zhongyue_Miao.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "Yumeto",
+    "credit": "",
+    "licenseShort": "",
+    "licenseUrl": "",
+    "licenseStatus": "unconfirmed-no-license-metadata",
+    "originalWidth": null,
+    "originalHeight": null,
+    "originalBytes": null,
+    "originalSha1FromApi": null,
+    "description": "",
+    "categoriesFromApi": "",
+    "dateTimeOriginal": "",
+    "foundIn": "search",
+    "sourceRetrieval": {
+     "renditionOf": "photos/zhongyuemiao/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 372393,
+       "sha256": "ec2da6ffa79217c6d8bfa58899180ffad0436a0df850869af3825b920e71db51",
+       "downloadedAt": "2026-12-23T13:30:26.377452+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/20250529_Zhongyue_Miao.jpg/1280px-20250529_Zhongyue_Miao.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/zhongyuemiao/source_1920.jpg",
+     "bytes": 372393,
+     "sha256": "ec2da6ffa79217c6d8bfa58899180ffad0436a0df850869af3825b920e71db51",
+     "width": 1280,
+     "height": 960,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/zhongyuemiao/web.jpg",
+     "bytes": 317960,
+     "sha256": "9e07df63289b90bbc4d4183e9dfd6e050eda967d2f652ca1954077e5f5013ebc",
+     "width": 1280,
+     "height": 960,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：红台三券门楼阁，匾额“中嶽廟”与“天中閣”，石狮与嵩山远影，与登封中岳庙天中阁相符",
+     "modelDescription": "### 画面客观描述\n\n1. **画面主体**：\n   * 画面中心是一座宏伟的中国传统高台楼阁式山门建筑。下部为高大的红色城台式基座，基座上开有三座砖券拱门（中门稍大，配有朱红带门钉的木门；两侧拱门为通行通道）。\n   * 城台上方建有一座重檐歇山顶的双层木结构楼阁，覆绿琉璃瓦剪边屋顶，檐下饰有密集的斗栱和彩画。\n\n2. **可辨认匾额与文字**：\n   * 楼阁上层檐下正中悬挂一面蓝底金字的竖式匾额，上书**“天中閣”**（天中阁）。\n   * 城台下层正中门洞上方镶嵌有一块蓝底金字的横额，自右向左/横排书写**“中嶽廟”**（中岳庙）。\n\n3. **其他建筑与自然特征**：\n   * 台基前方设有多级石阶，台阶两侧各立有一座雕刻精细的石狮子，并设有石质护栏。\n   * 基座两侧延展出红色宫墙，墙面上饰有黄色琉璃图案；左侧背景远方可见起伏的山峦轮廓（嵩山余脉），天空晴朗开阔。\n\n---\n\n### 与“中岳庙”（郑州市，古建）的比对结论\n\n**完全相符**。\n照片中所展示的建筑正是位于河南省郑州市登封市嵩山南麓**中岳庙**的大门——**天中阁**（原名黄帝亭，明清规制，为中岳庙中轴线前端的重要门楼建筑）。无论是楼阁上的“天中閣”竖匾，还是城门正中的“中嶽廟”横额，均与该处古建筑完全一致。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": false,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": false,
+      "licenseStatusRecorded": false,
+      "originalApiInfo": false,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 960,
+      "bytes": 317960,
+      "sha256": "9e07df63289b90bbc4d4183e9dfd6e050eda967d2f652ca1954077e5f5013ebc"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x960，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": "授权未确认：公开再利用前须先获得权利人许可",
+    "sourceStoredAt": "2026-12-23T13:30:42.474567+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "该图片许可未在 Commons 文件页得到确认（unconfirmed-no-license-metadata）。",
+    "checkedBasis": "视觉实看通过 + 本地 JPEG 解码/SHA 复核通过；许可字段在 Commons 文件页未确认，保持授权未确认警示，checked 不代表授权确认"
+   },
+   "selectionReason": "2025 年实拍中岳庙，4096×3072，CC BY-SA 4.0",
+   "alternates": [
+    {
+     "title": "File:15313-Dengfeng.jpg",
+     "pageid": null,
+     "artist": "xiquinhosilva",
+     "licenseShort": "",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:15313-Dengfeng.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/15313-Dengfeng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": null,
+     "bytes": null,
+     "sha256": null,
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": "ChunkedEncodingError: ('Connection broken: IncompleteRead(13831 bytes read, 327342 more expected)', IncompleteRe"
+    },
+    {
+     "title": "File:15243-Dengfeng.jpg",
+     "pageid": null,
+     "artist": "xiquinhosilva",
+     "licenseShort": "",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:15243-Dengfeng.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/15243-Dengfeng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/zhongyuemiao__19423810.jpg",
+     "bytes": 388826,
+     "sha256": "eaf7c76c34f30595aebde1856f386584437737fbe558ec4f73d64abed048bf17",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/zhongyuemiao.json; data/research/targeted/zhongyuemiao.json",
+   "updatedAt": "2026-12-23T13:32:08.548562+00:00"
+  },
+  "guanlin": {
+   "stationId": "guanlin",
+   "name": "关林",
+   "chosen": {
+    "title": "File:Main gate of Guanlin Temple.jpg",
+    "fileName": "Main gate of Guanlin Temple.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Main_gate_of_Guanlin_Temple.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Main_gate_of_Guanlin_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Main_gate_of_Guanlin_Temple.jpg/1280px-Main_gate_of_Guanlin_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "Baomi",
+    "credit": "",
+    "licenseShort": "",
+    "licenseUrl": "",
+    "licenseStatus": "unconfirmed-no-license-metadata",
+    "originalWidth": null,
+    "originalHeight": null,
+    "originalBytes": null,
+    "originalSha1FromApi": null,
+    "description": "",
+    "categoriesFromApi": "",
+    "dateTimeOriginal": "",
+    "foundIn": "search",
+    "sourceRetrieval": {
+     "renditionOf": "photos/guanlin/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 297992,
+       "sha256": "963ccc744d4e7e3a5973388b83e28fe6d4d9b9ccb2d895af3c4baa69beb8b6dc",
+       "downloadedAt": "2026-12-23T13:32:19.933159+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Main_gate_of_Guanlin_Temple.jpg/1280px-Main_gate_of_Guanlin_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/guanlin/source_1920.jpg",
+     "bytes": 297992,
+     "sha256": "963ccc744d4e7e3a5973388b83e28fe6d4d9b9ccb2d895af3c4baa69beb8b6dc",
+     "width": 1280,
+     "height": 853,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/guanlin/web.jpg",
+     "bytes": 252621,
+     "sha256": "6fbabc45877858ec40a48cc4a752869805d8dc271e22c6664b82da3686931298",
+     "width": 1280,
+     "height": 853,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：绿琉璃瓦大门，八字照壁“忠义”“仁勇”，石狮与广场，与洛阳关林庙大门相符",
+     "modelDescription": "**画面主体与建筑特征：**\n* **建筑主体：** 画面中心为一座传统的中国官式单檐歇山顶大门建筑（山门），通体采用朱红立柱与墙体，门前为开阔平整的石板铺地广场。\n* **屋面特征：** 屋顶覆盖翠绿色琉璃瓦，并在正中以黄色琉璃瓦嵌拼出菱形（方胜）图案；正脊装饰精美，中央立有脊刹，两端配有鸱吻。\n* **门前设施：** 大门入口两侧各置有一尊胸前系红绸大花的白石狮子，石狮外围设有黑色铁艺保护围栏；门内可见悬挂的红灯笼及景区导览平面图。\n\n**可辨认文字与匾额：**\n* **照壁大字：** 大门两侧向外延伸的朱红八字影壁中央嵌有白色方额，上面各书有两个朱红色篆书大字。以游客面向大门的视角，右侧为**“忠义”**，左侧为**“仁勇”**，合为“忠义仁勇”。\n* **电子横条屏：** 门楣处安装有一块长条形红色LED显示屏，正滚动显示“富强、民主、文明、和谐、自由、平等、公正……”（社会主义核心价值观）字样。\n* **景区标识：** 门侧设有标示“入口”和“出口”的指示牌。\n\n**比对判断：**\n* **高度相符**。该照片正是位于河南省洛阳市的**关林（关林庙）大门**。其门两侧八字照壁上的朱红篆书“忠义”、“仁勇”大字、绿瓦嵌黄菱形心的屋顶规制，以及门前广场与石狮配置，均与洛阳关林大门完全一致。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": false,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": false,
+      "licenseStatusRecorded": false,
+      "originalApiInfo": false,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 853,
+      "bytes": 252621,
+      "sha256": "6fbabc45877858ec40a48cc4a752869805d8dc271e22c6664b82da3686931298"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x853，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": "授权未确认：公开再利用前须先获得权利人许可",
+    "sourceStoredAt": "2026-12-23T13:32:37.100660+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "该图片许可未在 Commons 文件页得到确认（unconfirmed-no-license-metadata）。",
+    "checkedBasis": "视觉实看通过 + 本地 JPEG 解码/SHA 复核通过；许可字段在 Commons 文件页未确认，保持授权未确认警示，checked 不代表授权确认"
+   },
+   "selectionReason": "关林庙大门实景 6240×4160，CC BY-SA 4.0",
+   "alternates": [
+    {
+     "title": "File:Stone-lions passage 01.jpg",
+     "pageid": null,
+     "artist": "Baomi",
+     "licenseShort": "",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Stone-lions_passage_01.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Stone-lions_passage_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/guanlin__71362117.jpg",
+     "bytes": 270566,
+     "sha256": "783c18c75882bf57b721189c8417ac1366bef61aa790e5c795d9e3a6e143211e",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:Stone-lions passage.jpg",
+     "pageid": null,
+     "artist": "Baomi",
+     "licenseShort": "",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Stone-lions_passage.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Stone-lions_passage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/guanlin__97346473.jpg",
+     "bytes": 227660,
+     "sha256": "564e08a987b174be7ef46eb9751ada3c2b4176c7a4af37f54bb32a78bd753e3d",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/guanlin.json; data/research/targeted/guanlin.json",
+   "updatedAt": "2026-12-23T13:33:07.371423+00:00"
+  },
+  "spring-buddha": {
+   "stationId": "spring-buddha",
+   "name": "中原大佛",
+   "chosen": {
+    "title": "File:Spring Temple Buddha 03.jpg",
+    "fileName": "Spring Temple Buddha 03.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Spring_Temple_Buddha_03.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Spring_Temple_Buddha_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Spring_Temple_Buddha_03.jpg/1280px-Spring_Temple_Buddha_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "Gary Todd",
+    "credit": "",
+    "licenseShort": "",
+    "licenseUrl": "",
+    "licenseStatus": "unconfirmed-no-license-metadata",
+    "originalWidth": null,
+    "originalHeight": null,
+    "originalBytes": null,
+    "originalSha1FromApi": null,
+    "description": "",
+    "categoriesFromApi": "",
+    "dateTimeOriginal": "",
+    "foundIn": "search",
+    "sourceRetrieval": {
+     "renditionOf": "photos/spring-buddha/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 366972,
+       "sha256": "67290ca4c51c6e961ec38b412ffd1631bf1fb0437ce9c5db027fd5b143d3182d",
+       "downloadedAt": "2026-12-23T13:33:16.921651+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Spring_Temple_Buddha_03.jpg/1280px-Spring_Temple_Buddha_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/spring-buddha/source_1920.jpg",
+     "bytes": 366972,
+     "sha256": "67290ca4c51c6e961ec38b412ffd1631bf1fb0437ce9c5db027fd5b143d3182d",
+     "width": 1280,
+     "height": 853,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/spring-buddha/web.jpg",
+     "bytes": 310780,
+     "sha256": "7e5cafced5d35aaf0620a977b393c0c35f423f1eb042a6383843ebf2f8f07238",
+     "width": 1280,
+     "height": 853,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：金色巨型立佛，莲花座、右手上举左手下垂、胸前卍字，山林背景，与平顶山鲁山中原大佛相符",
+     "modelDescription": "**1. 画面主体：**\n照片的主体是一尊巨大的金色立姿佛像（卢舍那大佛造型）。佛像立于莲花底座之上，身披袈裟，神态安详；其右手屈臂上举，左手自然下垂，胸前饰有清晰的“卐”字符号。\n\n**2. 建筑与自然特征/文字标识：**\n* **文字/匾额：** 画面中未见任何匾额、标牌或文字石刻（仅佛像胸前有佛教象征符号“卐”）。\n* **自然与环境特征：** 佛像耸立于山峦之上，周围地势起伏；前景和中景为密集的林木，包含常绿的针叶树（松柏类）以及初春时节枝条刚吐露新绿的落叶乔木；背景为山体轮廓与淡蓝色/灰白色的天空。\n\n**3. 与“中原大佛”的比对判断：**\n画面中的佛像姿态（右手施印上举、左手下垂、胸前“卐”字、莲花座）、金色材质以及周边的低山丘陵环境，与位于河南省平顶山市鲁山县的中原大佛（佛泉寺大佛）完全一致，**相符**。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": false,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": false,
+      "licenseStatusRecorded": false,
+      "originalApiInfo": false,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 853,
+      "bytes": 310780,
+      "sha256": "7e5cafced5d35aaf0620a977b393c0c35f423f1eb042a6383843ebf2f8f07238"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x853，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": "授权未确认：公开再利用前须先获得权利人许可",
+    "sourceStoredAt": "2026-12-23T13:33:23.515622+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "该图片许可未在 Commons 文件页得到确认（unconfirmed-no-license-metadata）。",
+    "checkedBasis": "视觉实看通过 + 本地 JPEG 解码/SHA 复核通过；许可字段在 Commons 文件页未确认，保持授权未确认警示，checked 不代表授权确认"
+   },
+   "selectionReason": "CC0 Gary Todd，中原大佛（平顶山鲁山）实景 4752×3168",
+   "alternates": [
+    {
+     "title": "File:Spring Temple Buddha 02.jpg",
+     "pageid": null,
+     "artist": "Gary Todd",
+     "licenseShort": "",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Spring_Temple_Buddha_02.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Spring_Temple_Buddha_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/spring-buddha__23677123.jpg",
+     "bytes": 235770,
+     "sha256": "2fb9d3e0b84178de78426d2e61353e2676410f8eb135e5513e8695975c7caa2d",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:Spring Temple Buddha 01.jpg",
+     "pageid": null,
+     "artist": "Gary Todd",
+     "licenseShort": "",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Spring_Temple_Buddha_01.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Spring_Temple_Buddha_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/spring-buddha__41650296.jpg",
+     "bytes": 175089,
+     "sha256": "769158c3f34ad6c1b991d60f36cb6417399d29b97e30a7f9a0513d3991cfe000",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/spring-buddha.json; data/research/targeted/spring-buddha.json",
+   "updatedAt": "2026-12-23T13:33:37.645787+00:00"
+  },
+  "neixiang": {
+   "stationId": "neixiang",
+   "name": "内乡县衙",
+   "chosen": {
+    "title": "File:内乡县衙大门.jpg",
+    "fileName": "内乡县衙大门.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E5%86%85%E4%B9%A1%E5%8E%BF%E8%A1%99%E5%A4%A7%E9%97%A8.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/%E5%86%85%E4%B9%A1%E5%8E%BF%E8%A1%99%E5%A4%A7%E9%97%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/%E5%86%85%E4%B9%A1%E5%8E%BF%E8%A1%99%E5%A4%A7%E9%97%A8.jpg/1920px-%E5%86%85%E4%B9%A1%E5%8E%BF%E8%A1%99%E5%A4%A7%E9%97%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "燚惪",
+    "credit": "Own work",
+    "licenseShort": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "licenseStatus": "commons-listed-open-license",
+    "originalWidth": 5184,
+    "originalHeight": 3456,
+    "originalBytes": 9723886,
+    "originalSha1FromApi": null,
+    "description": "This is a photo of a (or part of a) Major National Historical and Cultural Site in China identified by the ID CNHA-377-011",
+    "categoriesFromApi": "Cultural heritage monuments in China with known IDs|Neixiang County Yamen Museum|Images from Wiki Loves Monuments 2017 in China|Paifangs in Henan|Self-published work|Images with extracted images|Images from Wiki Loves Monuments 2017|Uploaded via Campaign:wlm-cn|2017 in Henan|Images from Wiki Loves M",
+    "dateTimeOriginal": "2017-01-21 11:21:07",
+    "foundIn": "search",
+    "sourceRetrieval": {
+     "renditionOf": "photos/neixiang/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 476027,
+       "sha256": "fde517883798f5ef920248d4d480dd016f298dca89b26019c9545e625a3a68ac",
+       "downloadedAt": "2026-12-23T13:33:47.733706+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/%E5%86%85%E4%B9%A1%E5%8E%BF%E8%A1%99%E5%A4%A7%E9%97%A8.jpg/1920px-%E5%86%85%E4%B9%A1%E5%8E%BF%E8%A1%99%E5%A4%A7%E9%97%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/neixiang/source_1920.jpg",
+     "bytes": 476027,
+     "sha256": "fde517883798f5ef920248d4d480dd016f298dca89b26019c9545e625a3a68ac",
+     "width": 1920,
+     "height": 1280,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/neixiang/web.jpg",
+     "bytes": 170643,
+     "sha256": "14497c57adbe8a8d72d064cde1ab788ed6de1126a101619266424fd24a095a48",
+     "width": 1280,
+     "height": 853,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：牌坊匾额“菊潭古治”，后方衙门匾额“内乡县衙”，与南阳内乡县衙正门相符",
+     "modelDescription": "这是一张中国传统古建筑的照片，具体画面特征描述如下：\n\n1. **画面主体**：\n   * 画面中央是一座高大规整的传统木石结构多檐牌坊，矗立在平整开阔的前方广场上。\n   * 牌坊后方紧邻一座青砖灰瓦的古代官署（衙门）正门及院墙。\n   * 前景广场上有散步、推婴儿车及休憩的游客。\n\n2. **可辨认的匾额与文字**：\n   * **牌坊主楼匾额**：蓝底金字，自右向左清晰书写着“**菊潭古治**”四字（“菊潭”为内乡县古称/别称）。\n   * **后方大门匾额**：牌坊正后方的衙署正门上方，悬挂黑底金字的“**内乡县衙**”匾额。\n   * **其他标识**：右侧围墙前立有国家AAAA级旅游景区标识牌，左侧墙面附近立有文保单位或景区介绍牌。\n\n3. **建筑特征**：\n   * 牌坊为重檐歇山式屋顶，檐下饰有密集的斗拱，木柱为朱红色并带有抱柱戗杆，枋额绘有蓝绿色调的彩画。\n   * 后方为典型的清代北方衙署门楼建筑风格，灰陶筒瓦屋面，青砖清水墙，气氛庄重大方。\n\n**与“内乡县衙”的相符性判断**：\n照片中牌坊上的“菊潭古治”及其后衙门门额上的“内乡县衙”文字清晰确凿，建筑形制与南阳市内乡县衙的正门及照壁前牌坊完全一致。因此，该照片与**“内乡县衙”完全相符**。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": true,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": true,
+      "licenseStatusRecorded": true,
+      "originalApiInfo": false,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 853,
+      "bytes": 170643,
+      "sha256": "14497c57adbe8a8d72d064cde1ab788ed6de1126a101619266424fd24a095a48"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x853，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": null,
+    "sourceStoredAt": "2026-12-23T13:33:57.353024+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "许可转录自 Wikimedia Commons 文件页（CC BY-SA 4.0）；核验仅代表画面、地点与元数据一致，不等于公开再利用授权；再利用前请复核来源页并署名。",
+    "checkedBasis": "视觉实看通过 + Commons 文件页许可字段已记录 + 本地 JPEG 解码/SHA 复核通过"
+   },
+   "selectionReason": "内乡县衙大门实景 5184×3456，CC BY-SA 4.0",
+   "alternates": [
+    {
+     "title": "File:Neixiang Yamen 08.jpg",
+     "pageid": 98811691,
+     "artist": "Gary Todd",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Neixiang_Yamen_08.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Neixiang_Yamen_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/neixiang__98811691.jpg",
+     "bytes": 694324,
+     "sha256": "07a907227a7935a008f7f7536293587b48bf73caef6e73ce86700ce6feca2016",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:内乡县衙正堂2019.jpg",
+     "pageid": 105411521,
+     "artist": "ScareCriterion12",
+     "licenseShort": "CC BY-SA 4.0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E5%86%85%E4%B9%A1%E5%8E%BF%E8%A1%99%E6%AD%A3%E5%A0%822019.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/%E5%86%85%E4%B9%A1%E5%8E%BF%E8%A1%99%E6%AD%A3%E5%A0%822019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/neixiang__105411521.jpg",
+     "bytes": 652581,
+     "sha256": "ba4cfa3a1778949ce8ad5a24235a147816b4ff80d5fc821363edb447f8e18510",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/neixiang.json; data/research/targeted/neixiang.json",
+   "updatedAt": "2026-12-23T13:34:31.072541+00:00"
+  },
+  "gaocheng": {
+   "stationId": "gaocheng",
+   "name": "观星台",
+   "chosen": {
+    "title": "File:20250529 Guanxingtai.jpg",
+    "fileName": "20250529 Guanxingtai.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20250529_Guanxingtai.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/20250529_Guanxingtai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/20250529_Guanxingtai.jpg/1280px-20250529_Guanxingtai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "Yumeto",
+    "credit": "",
+    "licenseShort": "",
+    "licenseUrl": "",
+    "licenseStatus": "unconfirmed-no-license-metadata",
+    "originalWidth": null,
+    "originalHeight": null,
+    "originalBytes": null,
+    "originalSha1FromApi": null,
+    "description": "",
+    "categoriesFromApi": "",
+    "dateTimeOriginal": "",
+    "foundIn": "search",
+    "sourceRetrieval": {
+     "renditionOf": "photos/gaocheng/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 442145,
+       "sha256": "c1b05fff2ffd0c4749869cb342c5e94957dea5cc52fb9a6e3d7f128ff55b8259",
+       "downloadedAt": "2026-12-23T13:34:41.460486+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/20250529_Guanxingtai.jpg/1280px-20250529_Guanxingtai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/gaocheng/source_1920.jpg",
+     "bytes": 442145,
+     "sha256": "c1b05fff2ffd0c4749869cb342c5e94957dea5cc52fb9a6e3d7f128ff55b8259",
+     "width": 1280,
+     "height": 960,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/gaocheng/web.jpg",
+     "bytes": 375889,
+     "sha256": "de0e5defcf73a4047ed40ac29da9bbac9803639a4b3d8e13668d6c9399868e1e",
+     "width": 1280,
+     "height": 960,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：青砖覆斗状高台，中央直槽、长石圭（量天尺）与对称踏道，与登封观星台相符",
+     "modelDescription": "### 画面主体与建筑特征描述\n\n1. **画面主体**：\n   * 画面中央是一座古代砖石结构的大型天文观测台，整体呈四棱台（覆斗状）造型，下宽上窄。\n   * 建筑前方正中顺延着一条长条形的青砖与石质长台，直接连接建筑底部的正中央凹槽。\n\n2. **建筑构造特征**：\n   * **台身**：由青灰色砖石砌筑，四壁向上倾斜收分；建筑两侧设有呈对称阶梯状折向而上的登台通道。\n   * **量天尺与凹槽（圭表系统）**：建筑北向正立面中央设有自上而下贯通的垂直凹槽；地面上自凹槽底部向外笔直延伸出一条平铺的长石圭（即“量天尺”），表面刻有水槽痕迹。\n   * **台顶建筑**：台顶建有一座开有窗口的砖石阁室，正对凹槽上方横架横梁，用于悬挂日影投射的横梁构件（景符）。\n\n3. **文字与匾额**：\n   * 画面中建筑外立面未见悬挂明显的牌匾、题额或清晰可读的文字标识。\n\n---\n\n### 与“观星台”（郑州市登封市）的比对与判断\n\n**结论：相符。**\n\n图中的建筑外形、独特的直壁凹槽、台顶横梁结构以及正前方延伸的长石圭（量天尺），完全符合位于河南省郑州市登封市告成镇的元代**登封观星台**（由元代天文学家郭守敬主持建造，属“天地之中”历史建筑群）的典型规制和实物风貌。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": false,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": false,
+      "licenseStatusRecorded": false,
+      "originalApiInfo": false,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 960,
+      "bytes": 375889,
+      "sha256": "de0e5defcf73a4047ed40ac29da9bbac9803639a4b3d8e13668d6c9399868e1e"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x960，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": "授权未确认：公开再利用前须先获得权利人许可",
+    "sourceStoredAt": "2026-12-23T13:34:55.372222+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "该图片许可未在 Commons 文件页得到确认（unconfirmed-no-license-metadata）。",
+    "checkedBasis": "视觉实看通过 + 本地 JPEG 解码/SHA 复核通过；许可字段在 Commons 文件页未确认，保持授权未确认警示，checked 不代表授权确认"
+   },
+   "selectionReason": "2025 年观星台实拍 4096×3072，CC BY-SA 4.0",
+   "alternates": [
+    {
+     "title": "File:1276 AD Yuan Dynasty Gaocheng Astronomical Observatory, Dengfeng, China (10202554546).jpg",
+     "pageid": null,
+     "artist": "Gary Todd from Xinzheng, China",
+     "licenseShort": "",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1276_AD_Yuan_Dynasty_Gaocheng_Astronomical_Observatory,_Dengfeng,_China_(10202554546).jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/1276_AD_Yuan_Dynasty_Gaocheng_Astronomical_Observatory%2C_Dengfeng%2C_China_%2810202554546%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/gaocheng__1655137.jpg",
+     "bytes": 249718,
+     "sha256": "018eddf3235ebe0c957d937cd6dc02b1825995acdb69866f4f8e1a34cfd85a4a",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:1276 AD Yuan Dynasty Gaocheng Astronomical Observatory, Dengfeng, China (10202616603).jpg",
+     "pageid": null,
+     "artist": "Gary Todd from Xinzheng, China",
+     "licenseShort": "",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1276_AD_Yuan_Dynasty_Gaocheng_Astronomical_Observatory,_Dengfeng,_China_(10202616603).jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/1276_AD_Yuan_Dynasty_Gaocheng_Astronomical_Observatory%2C_Dengfeng%2C_China_%2810202616603%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/gaocheng__12750545.jpg",
+     "bytes": 180292,
+     "sha256": "cccea3a1fb9ca323110d9075d281b7bb92c2f1dd9602ae0958e5077889673337",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/gaocheng.json; data/research/targeted/gaocheng.json",
+   "updatedAt": "2026-12-23T13:35:20.256633+00:00"
+  },
+  "songyang": {
+   "stationId": "songyang",
+   "name": "嵩阳书院",
+   "chosen": {
+    "title": "File:登封嵩阳书院.JPG",
+    "fileName": "登封嵩阳书院.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E7%99%BB%E5%B0%81%E5%B5%A9%E9%98%B3%E4%B9%A6%E9%99%A2.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/%E7%99%BB%E5%B0%81%E5%B5%A9%E9%98%B3%E4%B9%A6%E9%99%A2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/%E7%99%BB%E5%B0%81%E5%B5%A9%E9%98%B3%E4%B9%A6%E9%99%A2.JPG/1280px-%E7%99%BB%E5%B0%81%E5%B5%A9%E9%98%B3%E4%B9%A6%E9%99%A2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "Robinlun",
+    "credit": "",
+    "licenseShort": "",
+    "licenseUrl": "",
+    "licenseStatus": "unconfirmed-no-license-metadata",
+    "originalWidth": null,
+    "originalHeight": null,
+    "originalBytes": null,
+    "originalSha1FromApi": null,
+    "description": "",
+    "categoriesFromApi": "",
+    "dateTimeOriginal": "",
+    "foundIn": "search",
+    "sourceRetrieval": {
+     "renditionOf": "photos/songyang/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 420554,
+       "sha256": "de7ef2f0c7248ac5dc43c3162d945af01e7334f0341631ce8907a9a2f5411cc2",
+       "downloadedAt": "2026-12-23T13:35:27.687662+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/%E7%99%BB%E5%B0%81%E5%B5%A9%E9%98%B3%E4%B9%A6%E9%99%A2.JPG/1280px-%E7%99%BB%E5%B0%81%E5%B5%A9%E9%98%B3%E4%B9%A6%E9%99%A2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/songyang/source_1920.jpg",
+     "bytes": 420554,
+     "sha256": "de7ef2f0c7248ac5dc43c3162d945af01e7334f0341631ce8907a9a2f5411cc2",
+     "width": 1280,
+     "height": 960,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/songyang/web.jpg",
+     "bytes": 356634,
+     "sha256": "14f26435e1748fb20c36fbe87caf1213a5c8f94ba2ae16b9bf5f0441fd9a593e",
+     "width": 1280,
+     "height": 960,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：灰瓦门房，匾额“嵩陽書院”，朱柱黑底金字楹联，与登封嵩阳书院大门相符",
+     "modelDescription": "### 画面主体与建筑特征描述\n\n1. **画面主体**：\n   画面中心为一座具有中国传统北方民居与官式风格的砖木结构大门建筑（台基式门房）。建筑坐落于青石台基之上，正中设有五级石阶，门内可见庭院中郁郁葱葱的树木。\n\n2. **可辨认的匾额与文字**：\n   * **正中匾额**：大门正上方悬挂一块深色黑底木质匾额，自右向左阴刻金色行楷大字**“嵩陽書院”**（嵩阳书院）。\n   * **门柱楹联**：门前两根朱漆木柱上挂有黑底金字楹联：\n     * 观众右侧（上联）：*“近四旁惟中央統泰華衡恒四塞關河拱神嶽”*\n     * 观众左侧（下联）：*“歷九朝為都會包伊洛瀍澗三臺風雨作高山”*\n\n3. **建筑及环境特征**：\n   * **屋顶与墙体**：覆灰色筒瓦，正脊及两端饰有灰雕卷草纹/鸱吻；两侧山墙为青砖砌筑，表面饰有素面照壁框纹。\n   * **构架与门饰**：红色木质立柱与木额枋，门洞两侧设有一对蹲伏的小石狮作为门枕石。\n   * **周边细节**：建筑两侧及后方为高大的侧柏等绿植；左前侧立有一处小型木制垃圾箱，右下角带有“19/09/2013 13:32”的时间水印。\n\n---\n\n### 比对与判断结论\n\n**判断结果：完全相符。**\n\n照片中的建筑正是位于河南省郑州市登封市嵩山南麓的**嵩阳书院**正门（大门）。匾额“嵩陽書院”以及柱上的名联（乾隆皇帝御笔或后世题刻的著名对联）均与嵩阳书院景区的历史原貌完全一致。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": false,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": false,
+      "licenseStatusRecorded": false,
+      "originalApiInfo": false,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 960,
+      "bytes": 356634,
+      "sha256": "14f26435e1748fb20c36fbe87caf1213a5c8f94ba2ae16b9bf5f0441fd9a593e"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x960，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": "授权未确认：公开再利用前须先获得权利人许可",
+    "sourceStoredAt": "2026-12-23T13:35:44.781192+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "该图片许可未在 Commons 文件页得到确认（unconfirmed-no-license-metadata）。",
+    "checkedBasis": "视觉实看通过 + 本地 JPEG 解码/SHA 复核通过；许可字段在 Commons 文件页未确认，保持授权未确认警示，checked 不代表授权确认"
+   },
+   "selectionReason": "“登封嵩阳书院”4352×3264，CC BY-SA 3.0",
+   "alternates": [
+    {
+     "title": "File:20250528 Songyang Shuyuan.jpg",
+     "pageid": null,
+     "artist": "Yumeto",
+     "licenseShort": "",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20250528_Songyang_Shuyuan.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/20250528_Songyang_Shuyuan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": null,
+     "bytes": null,
+     "sha256": null,
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": "ReadTimeout: HTTPSConnectionPool(host='thumb.wikimedia.org', port=443): Read timed out. (read timeout=6"
+    },
+    {
+     "title": "File:Songyang College 嵩陽書院 (5066716506).jpg",
+     "pageid": null,
+     "artist": "tak.wing",
+     "licenseShort": "",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Songyang_College_%E5%B5%A9%E9%99%BD%E6%9B%B8%E9%99%A2_(5066716506).jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Songyang_College_%E5%B5%A9%E9%99%BD%E6%9B%B8%E9%99%A2_%285066716506%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/songyang__52960529.jpg",
+     "bytes": 309412,
+     "sha256": "8aafd2a143e7ac1a3d3e07ca10f91a2dfe9913383e824e42f60108ceb8cb39b5",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/songyang.json; data/research/targeted/songyang.json",
+   "updatedAt": "2026-12-23T13:38:43.655613+00:00"
+  },
+  "erqi": {
+   "stationId": "erqi",
+   "name": "二七纪念塔",
+   "chosen": {
+    "title": "File:二七广场.jpg",
+    "fileName": "二七广场.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E4%BA%8C%E4%B8%83%E5%B9%BF%E5%9C%BA.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/%E4%BA%8C%E4%B8%83%E5%B9%BF%E5%9C%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/%E4%BA%8C%E4%B8%83%E5%B9%BF%E5%9C%BA.jpg/1920px-%E4%BA%8C%E4%B8%83%E5%B9%BF%E5%9C%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "燚惪",
+    "credit": "Own work",
+    "licenseShort": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "licenseStatus": "commons-listed-open-license",
+    "originalWidth": 5184,
+    "originalHeight": 3456,
+    "originalBytes": 11178333,
+    "originalSha1FromApi": null,
+    "description": "Erqi Memorial Tower at Erqi Square, Zhengzhou, China",
+    "categoriesFromApi": "China photographs taken on 2017-03-07|Cultural heritage monuments in China with known IDs|Erqi Square|Erqi Memorial Tower|Images from Wiki Loves Monuments 2017 in China|Self-published work|Images from Wiki Loves Monuments 2017|Uploaded via Campaign:wlm-cn|Images from Wiki Loves Monuments missing SDC",
+    "dateTimeOriginal": "2017-03-07 18:12:43",
+    "foundIn": "search",
+    "sourceRetrieval": {
+     "renditionOf": "photos/erqi/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 565592,
+       "sha256": "2b3006f18a13b9e0d6a61b8a77fba623b22712871392752367462de719a978fe",
+       "downloadedAt": "2026-12-23T13:38:56.749584+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/%E4%BA%8C%E4%B8%83%E5%B9%BF%E5%9C%BA.jpg/1920px-%E4%BA%8C%E4%B8%83%E5%B9%BF%E5%9C%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/erqi/source_1920.jpg",
+     "bytes": 565592,
+     "sha256": "2b3006f18a13b9e0d6a61b8a77fba623b22712871392752367462de719a978fe",
+     "width": 1920,
+     "height": 1280,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/erqi/web.jpg",
+     "bytes": 203707,
+     "sha256": "c1402ea2e6bc0f1d8407486717b68d0ac327d4d5f4da0cdb0c10aaed89a16fc7",
+     "width": 1280,
+     "height": 853,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：双塔并联白墙绿瓦纪念塔，四面钟与顶端红星，位于商业广场，与郑州二七纪念塔相符",
+     "modelDescription": "### 画面客观描述\n\n1. **画面主体与建筑特征**：\n   * 照片主体为一座坐落在城市中心广场上的高耸纪念塔。\n   * 该塔具有鲜明且独特的“双塔并联”联体结构，外观为仿古风格，白墙绿琉璃瓦重檐，自下而上层层收分。\n   * 塔顶设有一座双顶钟楼，各面嵌有大型钟表，正中央顶部高耸一根红色五角星立柱。\n   * 底层设有歇山顶式的出入口门厅，朱红色大门。\n\n2. **周围环境与可辨认文字**：\n   * 塔前为一个开阔平整的城市广场，地面铺设了带有蓝白相间几何图案的地砖，地面镶嵌有地埋景观灯饰，有行人往来活动。\n   * 纪念塔四周环绕着密集的现代商业建筑，建筑物上悬挂着多幅大型商业广告和牌匾，可辨认的文字包括“国美电器”、“vivo”、“永乐电器”等。\n\n---\n\n### 判断结论\n\n照片中的建筑特征（并联双塔结构、绿瓦白墙仿古塔身、四面大钟、顶端红五星）及所处环境，与**河南省郑州市的著名地标“二七纪念塔”（郑州二七大罢工纪念塔，位于二七广场）完全相符**。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": true,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": true,
+      "licenseStatusRecorded": true,
+      "originalApiInfo": false,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 853,
+      "bytes": 203707,
+      "sha256": "c1402ea2e6bc0f1d8407486717b68d0ac327d4d5f4da0cdb0c10aaed89a16fc7"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x853，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": null,
+    "sourceStoredAt": "2026-12-23T13:38:56.963242+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "许可转录自 Wikimedia Commons 文件页（CC BY-SA 4.0）；核验仅代表画面、地点与元数据一致，不等于公开再利用授权；再利用前请复核来源页并署名。",
+    "checkedBasis": "视觉实看通过 + Commons 文件页许可字段已记录 + 本地 JPEG 解码/SHA 复核通过"
+   },
+   "selectionReason": "二七广场上的二七纪念塔实景 5184×3456，描述“Erqi Memorial Tower at Erqi Square, Zhengzhou, China”，CC BY-SA 4.0",
+   "alternates": [
+    {
+     "title": "File:Erqi Memorial Tower 20190320 02.jpg",
+     "pageid": 77467939,
+     "artist": "Windmemories",
+     "licenseShort": "CC BY-SA 4.0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Erqi_Memorial_Tower_20190320_02.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Erqi_Memorial_Tower_20190320_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/erqi__77467939.jpg",
+     "bytes": 584428,
+     "sha256": "027822f41b05dd4910cd53a98ce334197dbd74c2582dc7de1df8ff4b39fdef53",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:Zhengzhou Memorial Tower for Great Strike of February 7.jpg",
+     "pageid": 144825067,
+     "artist": "Zhou Guanhuai",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Zhengzhou_Memorial_Tower_for_Great_Strike_of_February_7.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Zhengzhou_Memorial_Tower_for_Great_Strike_of_February_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/erqi__144825067.jpg",
+     "bytes": 378895,
+     "sha256": "acc195cb8f9638c1e26231fd930f694e00cfd67ae815746c1954a18d1852d58d",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/erqi.json; data/research/targeted/erqi.json",
+   "updatedAt": "2026-12-23T13:39:05.239890+00:00"
+  },
+  "luoyang-museum": {
+   "stationId": "luoyang-museum",
+   "name": "洛阳博物馆",
+   "chosen": {
+    "title": "File:Exterior, Luoyang Museum 20240929.jpg",
+    "fileName": "Exterior, Luoyang Museum 20240929.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Exterior,_Luoyang_Museum_20240929.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Exterior%2C_Luoyang_Museum_20240929.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Exterior%2C_Luoyang_Museum_20240929.jpg/1920px-Exterior%2C_Luoyang_Museum_20240929.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "Tim Wu",
+    "credit": "Own work",
+    "licenseShort": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "licenseStatus": "commons-listed-open-license",
+    "originalWidth": 7900,
+    "originalHeight": 5267,
+    "originalBytes": 10770925,
+    "originalSha1FromApi": null,
+    "description": "​洛阳博物馆",
+    "categoriesFromApi": "Luoyang Museum|Self-published work|Files with coordinates missing SDC location of creation|September 2024 in Luoyang",
+    "dateTimeOriginal": "2024-09-29 15:15:42",
+    "foundIn": "search",
+    "sourceRetrieval": {
+     "renditionOf": "photos/luoyang-museum/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 326358,
+       "sha256": "2d800b734e9c8afb72882fa4b1ef42b875f64d133fd725868a3f28b39c95f9d9",
+       "downloadedAt": "2026-12-23T13:39:18.301231+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Exterior%2C_Luoyang_Museum_20240929.jpg/1920px-Exterior%2C_Luoyang_Museum_20240929.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/luoyang-museum/source_1920.jpg",
+     "bytes": 326358,
+     "sha256": "2d800b734e9c8afb72882fa4b1ef42b875f64d133fd725868a3f28b39c95f9d9",
+     "width": 1920,
+     "height": 1280,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/luoyang-museum/web.jpg",
+     "bytes": 128217,
+     "sha256": "0b6bc8224a4d8999ba4d00574a6cf53436249181e698d0d4358298181b5f6ada",
+     "width": 1280,
+     "height": 853,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：土黄色倒梯形现代馆舍，墙面金字“洛阳博物馆”，台阶广场与立柱，与洛阳博物馆新馆相符",
+     "modelDescription": "**画面客观描述：**\n\n1. **建筑主体与特征：**\n   * 背景为一座体量庞大的现代化建筑，整体造型呈“鼎”字形或上宽下窄的倒梯形结构，象征“定鼎中原”的意象。外立面覆盖土黄色/浅棕色石材，顶部设有长条形采光窗，底部为层层叠叠的灰色石砌台阶式基座。\n   * 建筑中央设有一个内凹式的入口通道，透出内部的玻璃幕墙。\n\n2. **立柱/景观设施：**\n   * 建筑前方的台阶广场上立有一座造型高耸的立柱，柱身修长向上微展，顶部托盘上置有金色球体及环绕的神兽雕塑。\n\n3. **可辨认文字：**\n   * 主建筑入口正上方的外墙上，清晰可见金色题字：**“洛阳博物馆”**。\n\n4. **前景环境：**\n   * 前景为平整开阔的石板铺装广场与多层宽阔台阶，可见若干游客在此行走、休憩。\n\n---\n\n**判断结论：**\n照片中的建筑特征、广场标志性立柱以及外墙上的题字，均与位于中国河南省洛阳市的**洛阳博物馆（新馆）**完全相符。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": true,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": true,
+      "licenseStatusRecorded": true,
+      "originalApiInfo": false,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 853,
+      "bytes": 128217,
+      "sha256": "0b6bc8224a4d8999ba4d00574a6cf53436249181e698d0d4358298181b5f6ada"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x853，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": null,
+    "sourceStoredAt": "2026-12-23T13:39:18.440403+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "许可转录自 Wikimedia Commons 文件页（CC BY-SA 4.0）；核验仅代表画面、地点与元数据一致，不等于公开再利用授权；再利用前请复核来源页并署名。",
+    "checkedBasis": "视觉实看通过 + Commons 文件页许可字段已记录 + 本地 JPEG 解码/SHA 复核通过"
+   },
+   "selectionReason": "2024 年洛阳博物馆新馆外观 7900×5267，CC BY-SA 4.0",
+   "alternates": [
+    {
+     "title": "File:New Luoyang City Museum - b.jpg",
+     "pageid": 97255166,
+     "artist": "Gary Todd",
+     "licenseShort": "CC0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:New_Luoyang_City_Museum_-_b.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/New_Luoyang_City_Museum_-_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/luoyang-museum__97255166.jpg",
+     "bytes": 371605,
+     "sha256": "952c3907d4b5e0eec800e11ec1b7d6cebb0f78f885bb85620ad551328fb35cad",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:Luòyáng Museum.jpg",
+     "pageid": 33245823,
+     "artist": "A1AA1A",
+     "licenseShort": "CC BY-SA 3.0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Lu%C3%B2y%C3%A1ng_Museum.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Lu%C3%B2y%C3%A1ng_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/luoyang-museum__33245823.jpg",
+     "bytes": 306492,
+     "sha256": "28942ca1c6efdc239d6c9b1d6a06450439277df6d1c1dbd193cde98261d3eec8",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/luoyang-museum.json; data/research/targeted/luoyang-museum.json",
+   "updatedAt": "2026-12-23T13:39:28.588755+00:00"
+  },
+  "taihaoling": {
+   "stationId": "taihaoling",
+   "name": "太昊陵",
+   "chosen": {
+    "title": "File:太昊陵.jpg",
+    "fileName": "太昊陵.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E6%98%8A%E9%99%B5.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/%E5%A4%AA%E6%98%8A%E9%99%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "renditionUrlUsed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%E5%A4%AA%E6%98%8A%E9%99%B5.jpg/1920px-%E5%A4%AA%E6%98%8A%E9%99%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "artist": "Lordary",
+    "credit": "Own work",
+    "licenseShort": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "licenseStatus": "commons-listed-open-license",
+    "originalWidth": 2792,
+    "originalHeight": 1862,
+    "originalBytes": 3977904,
+    "originalSha1FromApi": null,
+    "description": "​淮阳太昊陵",
+    "categoriesFromApi": "Cultural heritage monuments in China with known IDs|Tomb and temple of Taihao|Images from Wiki Loves Monuments 2013 in China|Self-published work|Images from Wiki Loves Monuments 2013|Uploaded via Campaign:wlm-cn|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments mi",
+    "dateTimeOriginal": "2011-02-21",
+    "foundIn": "search",
+    "sourceRetrieval": {
+     "renditionOf": "photos/taihaoling/source_1920.jpg",
+     "originalDownload": "not downloaded: original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used — 1920px rendition used instead (source page URL & original sha1/size recorded)",
+     "attemptsLog": [
+      {
+       "kind": "thumb-1920",
+       "ok": true,
+       "httpStatus": 200,
+       "contentType": "image/jpeg",
+       "bytes": 411392,
+       "sha256": "bbe0af7f56c59b37ef0ce02e09c8ccee5128355bc15a4e86c59a77adeee89260",
+       "downloadedAt": "2026-12-23T13:39:37.806654+00:00",
+       "attempts": 1,
+       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%E5%A4%AA%E6%98%8A%E9%99%B5.jpg/1920px-%E5%A4%AA%E6%98%8A%E9%99%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      {
+       "kind": "original",
+       "ok": false,
+       "error": "original-host attempt skipped in fast pass (upload.wikimedia.org returned HTTP 429 during audit); 1920px Wikimedia rendition used"
+      }
+     ]
+    },
+    "sourceFile": {
+     "path": "photos/taihaoling/source_1920.jpg",
+     "bytes": 411392,
+     "sha256": "bbe0af7f56c59b37ef0ce02e09c8ccee5128355bc15a4e86c59a77adeee89260",
+     "width": 1920,
+     "height": 1280,
+     "format": "JPEG"
+    },
+    "webFile": {
+     "path": "photos/taihaoling/web.jpg",
+     "bytes": 129347,
+     "sha256": "c93fb75cda33091cb438f499c107b5bd03b9e05b4b8e239933b57d492abda532",
+     "width": 1280,
+     "height": 853,
+     "format": "JPEG",
+     "decodeOk": true
+    },
+    "checked": true,
+    "visualCheck": {
+     "checked": true,
+     "verdict": "相符",
+     "method": "使用 mcode-tools upload_temp_url 上传最终 photos/<id>/web.jpg，再调用 mcode-tools connector call connector__matrix__describe_images 逐张实看；依据画面主体、匾额文字与地貌/建筑特征判断地点一致性",
+     "tool": "mcode-tools connector__matrix__describe_images",
+     "notes": "实看：红墙灰瓦门楼、两侧钟楼鼓楼与对称院落，与周口淮阳太昊陵相符",
+     "modelDescription": "基于图像内容的客观分析与比对如下：\n\n### 1. 画面主体与建筑/环境特征\n* **建筑主体**：画面呈现的是一组严格对称的中国北方传统坛庙/官式建筑前院。\n  * **中门**：正中为三开间、中高两侧略低的红墙灰瓦过道式门楼（垂花门/牌楼式门），朱红门扇敞开，檐下挂有一对大红灯笼，门前设有数级石阶。\n  * **院墙与便门**：朱红色砖墙向两侧延展，中门左右两侧各开有一座随墙小偏门。\n  * **钟鼓楼（配楼）**：在院墙两侧各伫立一座形制相同的两层重檐歇山顶楼阁（即钟楼与鼓楼）。楼阁外墙为红色，二层正面开有单孔半圆拱券窗，屋顶覆青灰色筒板瓦，檐角微翘，造型端庄。\n* **细节与文字**：\n  * 中门门楣处挂有匾额（太昊陵中此处为“道仪门”匾），门两侧有楹联；透过敞开的中门可见后方进深的庭院及内层殿宇匾额。\n  * 右侧红墙下立有一块黑底白字的文物保护单位/景区解说标识牌。\n  * 门前左右两侧各摆放有木质垃圾桶和石雕基座/香炉座。\n* **前景与人物**：前方为宽敞平整的石板铺装广场，左下角有一名身穿深色羽绒服、手提祭祀香烛用品的游客背影；背景天空晴朗开阔。\n\n### 2. 与“太昊陵”（河南省周口市）的相符性判断\n* **结论**：**相符**。\n* **说明**：该照片拍摄的正是位于河南省周口市淮阳区的**太昊陵**（太昊伏羲陵）中轴线建筑群中的**道仪门**以及位于其东西两侧的**钟楼与鼓楼**，其建筑形制、院落布局和风貌与周口太昊陵实景完全吻合。",
+     "checkedAt": "2026-12-23T16:53:45.631Z"
+    },
+    "metadataCheck": {
+     "checked": true,
+     "method": "Wikimedia Commons API imageinfo 字段（标题/作者/许可/来源页/原图尺寸与 sha1）+ 本地 web.jpg/source 文件解码与 SHA-256 复核",
+     "checks": {
+      "webFileExists": true,
+      "decodeOk": true,
+      "sizeMatchesManifest": true,
+      "shaMatchesManifest": true,
+      "sourceFileExists": true,
+      "sourceShaMatchesManifest": true,
+      "commonstitle": true,
+      "fileNameConsistent": true,
+      "descriptionUrlIsCommonsFilePage": true,
+      "artistRecorded": true,
+      "licenseRecorded": true,
+      "licenseStatusRecorded": true,
+      "originalApiInfo": false,
+      "retrievalLogged": true
+     },
+     "decoded": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 853,
+      "bytes": 129347,
+      "sha256": "c93fb75cda33091cb438f499c107b5bd03b9e05b4b8e239933b57d492abda532"
+     },
+     "notes": "标题、作者、许可与来源页一致；本地 JPEG 解码 1280x853，sha256 与 manifest 一致；原图未下载（upload.wikimedia.org 审计期间 429），已记录 API 原图 URL/尺寸/sha1",
+     "checkedAt": "2026-12-23T14:12:38.894988+00:00"
+    },
+    "licenseWarning": null,
+    "sourceStoredAt": "2026-12-23T13:39:37.977688+00:00",
+    "checkedAt": "2026-12-23T16:53:45.631Z",
+    "licenseNote": "许可转录自 Wikimedia Commons 文件页（CC BY-SA 3.0）；核验仅代表画面、地点与元数据一致，不等于公开再利用授权；再利用前请复核来源页并署名。",
+    "checkedBasis": "视觉实看通过 + Commons 文件页许可字段已记录 + 本地 JPEG 解码/SHA 复核通过"
+   },
+   "selectionReason": "“淮阳太昊陵”2792×1862，CC BY-SA 3.0",
+   "alternates": [
+    {
+     "title": "File:午朝门 - panoramio.jpg",
+     "pageid": 53743276,
+     "artist": "山海风",
+     "licenseShort": "CC BY-SA 3.0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E5%8D%88%E6%9C%9D%E9%97%A8_-_panoramio.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/%E5%8D%88%E6%9C%9D%E9%97%A8_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/taihaoling__53743276.jpg",
+     "bytes": 553556,
+     "sha256": "8de622ca44651f7f9ca183f1d71c07e117601ac7c9fd026651100194c3d52d13",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    },
+    {
+     "title": "File:太昊陵庙会.jpg",
+     "pageid": 129468326,
+     "artist": "Muqing112233",
+     "licenseShort": "CC BY-SA 4.0",
+     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E6%98%8A%E9%99%B5%E5%BA%99%E4%BC%9A.jpg",
+     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%E5%A4%AA%E6%98%8A%E9%99%B5%E5%BA%99%E4%BC%9A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumbFile": "photos/candidates/thumbs/taihaoling__129468326.jpg",
+     "bytes": 1863454,
+     "sha256": "8caf0f9f0125deb3f4e0894f27f0a559eec63f5481bc6fd9d6c0debbc3eac361",
+     "status": "candidate kept for comparison; not selected as station hero photo",
+     "downloadError": null
+    }
+   ],
+   "candidatesRecord": "photos/candidates/taihaoling.json; data/research/targeted/taihaoling.json",
+   "updatedAt": "2026-12-23T13:40:06.489467+00:00"
+  }
+ },
+ "verificationPass": {
+  "ranAt": "2026-12-23T16:53:45.631Z",
+  "script": "scripts/merge_vision.mjs",
+  "note": "checked=true 表示视觉实看、本地文件解码/SHA 与已记录元数据核验完成；未确认许可的站点继续在数据与页面显示授权警示，checked 不代表分发授权",
+  "results": [
+   {
+    "id": "longmen-shiku",
+    "checked": true,
+    "visualOk": true,
+    "license": "CC0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "web": "1280x960"
+   },
+   {
+    "id": "shaolin-si",
+    "checked": true,
+    "visualOk": true,
+    "license": "CC BY 3.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "web": "1280x960"
+   },
+   {
+    "id": "laojunshan",
+    "checked": true,
+    "visualOk": true,
+    "license": "CC BY-SA 4.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "web": "1280x961"
+   },
+   {
+    "id": "yuntaishan",
+    "checked": true,
+    "visualOk": true,
+    "license": "CC BY-SA 3.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "web": "1280x960"
+   },
+   {
+    "id": "yinxu",
+    "checked": true,
+    "visualOk": true,
+    "license": "CC0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "web": "1280x853"
+   },
+   {
+    "id": "baimasi",
+    "checked": true,
+    "visualOk": true,
+    "license": "CC0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "web": "1280x859"
+   },
+   {
+    "id": "qingming-shangheyuan",
+    "checked": true,
+    "visualOk": true,
+    "license": "CC0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "web": "1280x853"
+   },
+   {
+    "id": "kaifengfu",
+    "checked": true,
+    "visualOk": true,
+    "license": "CC BY 3.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "web": "1280x853"
+   },
+   {
+    "id": "daxiangguosi",
+    "checked": true,
+    "visualOk": true,
+    "license": "CC0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "web": "1280x853"
+   },
+   {
+    "id": "taihang-daxiagu",
+    "checked": true,
+    "visualOk": true,
+    "license": "CC BY-SA 4.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "web": "1280x961"
+   },
+   {
+    "id": "wangwushan",
+    "checked": true,
+    "visualOk": true,
+    "license": "CC0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "web": "1280x960"
+   },
+   {
+    "id": "zhongyuemiao",
+    "checked": true,
+    "visualOk": true,
+    "license": "",
+    "licenseStatus": "unconfirmed-no-license-metadata",
+    "licenseWarning": "授权未确认：公开再利用前须先获得权利人许可",
+    "web": "1280x960"
+   },
+   {
+    "id": "guanlin",
+    "checked": true,
+    "visualOk": true,
+    "license": "",
+    "licenseStatus": "unconfirmed-no-license-metadata",
+    "licenseWarning": "授权未确认：公开再利用前须先获得权利人许可",
+    "web": "1280x853"
+   },
+   {
+    "id": "spring-buddha",
+    "checked": true,
+    "visualOk": true,
+    "license": "",
+    "licenseStatus": "unconfirmed-no-license-metadata",
+    "licenseWarning": "授权未确认：公开再利用前须先获得权利人许可",
+    "web": "1280x853"
+   },
+   {
+    "id": "neixiang",
+    "checked": true,
+    "visualOk": true,
+    "license": "CC BY-SA 4.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "web": "1280x853"
+   },
+   {
+    "id": "gaocheng",
+    "checked": true,
+    "visualOk": true,
+    "license": "",
+    "licenseStatus": "unconfirmed-no-license-metadata",
+    "licenseWarning": "授权未确认：公开再利用前须先获得权利人许可",
+    "web": "1280x960"
+   },
+   {
+    "id": "songyang",
+    "checked": true,
+    "visualOk": true,
+    "license": "",
+    "licenseStatus": "unconfirmed-no-license-metadata",
+    "licenseWarning": "授权未确认：公开再利用前须先获得权利人许可",
+    "web": "1280x960"
+   },
+   {
+    "id": "erqi",
+    "checked": true,
+    "visualOk": true,
+    "license": "CC BY-SA 4.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "web": "1280x853"
+   },
+   {
+    "id": "luoyang-museum",
+    "checked": true,
+    "visualOk": true,
+    "license": "CC BY-SA 4.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "web": "1280x853"
+   },
+   {
+    "id": "taihaoling",
+    "checked": true,
+    "visualOk": true,
+    "license": "CC BY-SA 3.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "web": "1280x853"
+   }
+  ]
+ },
+ "visionVerification": {
+  "ranAt": "2026-12-23T16:53:45.631Z",
+  "tool": "mcode-tools upload_temp_url + connector__matrix__describe_images",
+  "method": "20 张最终 web.jpg 逐张上传并由图像理解工具实看，记录画面要点与地点相符性判断",
+  "results": {
+   "longmen-shiku": {
+    "name": "龙门石窟",
+    "checked": true,
+    "license": "CC0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "visualVerdict": "相符",
+    "visualNotes": "实看：灰色石灰岩崖壁密集开凿佛龛与造像，龛前有小块太阳能板，与洛阳龙门石窟西山崖壁石刻相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "shaolin-si": {
+    "name": "少林寺",
+    "checked": true,
+    "license": "CC BY 3.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "visualVerdict": "相符",
+    "visualNotes": "实看：重檐歇山顶佛殿，檐下匾额“大雄寶殿”，庭院古柏、石阶与游客，与少林寺大雄宝殿相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "laojunshan": {
+    "name": "老君山",
+    "checked": true,
+    "license": "CC BY-SA 4.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "visualVerdict": "相符",
+    "visualNotes": "实看：云雾中的直立花岗岩峰柱、绝壁栈道与观景游客，与洛阳栾川老君山十里画屏峰林相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "yuntaishan": {
+    "name": "云台山",
+    "checked": true,
+    "license": "CC BY-SA 3.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "visualVerdict": "相符",
+    "visualNotes": "实看：紫红色水平层理岩壁峡谷、碧绿溪潭叠水瀑布与崖壁栈道，与焦作云台山红石峡相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "yinxu": {
+    "name": "殷墟",
+    "checked": true,
+    "license": "CC0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "visualVerdict": "相符",
+    "visualNotes": "实看：石碑刻“甲骨文發現地 / The Cradle of Chinese Writing”，背景仿商门阙，与安阳殷墟相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "baimasi": {
+    "name": "白马寺",
+    "checked": true,
+    "license": "CC0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "visualVerdict": "相符",
+    "visualNotes": "实看：红墙三券门山门，匾额“白馬寺”，前有石马与“利樂有情”照壁，与洛阳白马寺相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "qingming-shangheyuan": {
+    "name": "清明上河园",
+    "checked": true,
+    "license": "CC0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "visualVerdict": "相符",
+    "visualNotes": "实看：仿宋临水楼阁、多孔石拱桥与湖面岸线，与开封清明上河园相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "kaifengfu": {
+    "name": "开封府",
+    "checked": true,
+    "license": "CC BY 3.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "visualVerdict": "相符",
+    "visualNotes": "实看：红台重檐门楼，匾额“開封府”，石狮与广场，与开封府正门相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "daxiangguosi": {
+    "name": "大相国寺",
+    "checked": true,
+    "license": "CC0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "visualVerdict": "相符",
+    "visualNotes": "实看：绿琉璃瓦八角重檐殿宇与回廊，庭院菊花展与赑屃碑，与开封大相国寺八角琉璃殿（罗汉殿）相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "taihang-daxiagu": {
+    "name": "太行大峡谷",
+    "checked": true,
+    "license": "CC BY-SA 4.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "visualVerdict": "相符",
+    "visualNotes": "实看：水平层理红褐色绝壁与深谷，谷底公路、村落与河道，与安阳林州太行大峡谷地貌相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "wangwushan": {
+    "name": "王屋山",
+    "checked": true,
+    "license": "CC0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "visualVerdict": "相符",
+    "visualNotes": "实看：红色“愚公移山”群雕及毛泽东题词石刻，山岭背景，与济源王屋山景区愚公移山雕塑相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "zhongyuemiao": {
+    "name": "中岳庙",
+    "checked": true,
+    "license": "许可未确认",
+    "licenseStatus": "unconfirmed-no-license-metadata",
+    "licenseWarning": "授权未确认：公开再利用前须先获得权利人许可",
+    "visualVerdict": "相符",
+    "visualNotes": "实看：红台三券门楼阁，匾额“中嶽廟”与“天中閣”，石狮与嵩山远影，与登封中岳庙天中阁相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "guanlin": {
+    "name": "关林",
+    "checked": true,
+    "license": "许可未确认",
+    "licenseStatus": "unconfirmed-no-license-metadata",
+    "licenseWarning": "授权未确认：公开再利用前须先获得权利人许可",
+    "visualVerdict": "相符",
+    "visualNotes": "实看：绿琉璃瓦大门，八字照壁“忠义”“仁勇”，石狮与广场，与洛阳关林庙大门相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "spring-buddha": {
+    "name": "中原大佛",
+    "checked": true,
+    "license": "许可未确认",
+    "licenseStatus": "unconfirmed-no-license-metadata",
+    "licenseWarning": "授权未确认：公开再利用前须先获得权利人许可",
+    "visualVerdict": "相符",
+    "visualNotes": "实看：金色巨型立佛，莲花座、右手上举左手下垂、胸前卍字，山林背景，与平顶山鲁山中原大佛相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "neixiang": {
+    "name": "内乡县衙",
+    "checked": true,
+    "license": "CC BY-SA 4.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "visualVerdict": "相符",
+    "visualNotes": "实看：牌坊匾额“菊潭古治”，后方衙门匾额“内乡县衙”，与南阳内乡县衙正门相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "gaocheng": {
+    "name": "观星台",
+    "checked": true,
+    "license": "许可未确认",
+    "licenseStatus": "unconfirmed-no-license-metadata",
+    "licenseWarning": "授权未确认：公开再利用前须先获得权利人许可",
+    "visualVerdict": "相符",
+    "visualNotes": "实看：青砖覆斗状高台，中央直槽、长石圭（量天尺）与对称踏道，与登封观星台相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "songyang": {
+    "name": "嵩阳书院",
+    "checked": true,
+    "license": "许可未确认",
+    "licenseStatus": "unconfirmed-no-license-metadata",
+    "licenseWarning": "授权未确认：公开再利用前须先获得权利人许可",
+    "visualVerdict": "相符",
+    "visualNotes": "实看：灰瓦门房，匾额“嵩陽書院”，朱柱黑底金字楹联，与登封嵩阳书院大门相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "erqi": {
+    "name": "二七纪念塔",
+    "checked": true,
+    "license": "CC BY-SA 4.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "visualVerdict": "相符",
+    "visualNotes": "实看：双塔并联白墙绿瓦纪念塔，四面钟与顶端红星，位于商业广场，与郑州二七纪念塔相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "luoyang-museum": {
+    "name": "洛阳博物馆",
+    "checked": true,
+    "license": "CC BY-SA 4.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "visualVerdict": "相符",
+    "visualNotes": "实看：土黄色倒梯形现代馆舍，墙面金字“洛阳博物馆”，台阶广场与立柱，与洛阳博物馆新馆相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   },
+   "taihaoling": {
+    "name": "太昊陵",
+    "checked": true,
+    "license": "CC BY-SA 3.0",
+    "licenseStatus": "commons-listed-open-license",
+    "licenseWarning": null,
+    "visualVerdict": "相符",
+    "visualNotes": "实看：红墙灰瓦门楼、两侧钟楼鼓楼与对称院落，与周口淮阳太昊陵相符",
+    "visualCheckedAt": "2026-12-23T16:53:45.631Z"
+   }
+  },
+  "checkedCount": 20,
+  "unconfirmedLicense": [
+   "zhongyuemiao",
+   "guanlin",
+   "spring-buddha",
+   "gaocheng",
+   "songyang"
+  ]
+ }
+}

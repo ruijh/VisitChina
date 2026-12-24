@@ -1,0 +1,207 @@
+{
+ "note": "chosen = station hero photo; alternates kept as candidates with download records",
+ "stations": {
+  "longmen-shiku": {
+   "name": "龙门石窟",
+   "chosen": "File:Longmen Grottoes 20240810 039.jpg",
+   "alternates": [
+    "File:Longmen Grottoes 20240810 010.jpg",
+    "File:Longmen Grottoes 20240810 017.jpg"
+   ],
+   "reason": "CC0 近期实拍，画面为西山石窟崖壁龛像与造像特写，直接对应“石窟”主题（010 为“龍門”题刻、017 为世界遗产石碑，列备选）；作者沈澄心，CC0"
+  },
+  "shaolin-si": {
+   "name": "少林寺",
+   "chosen": "File:少林寺大雄宝殿 - panoramio.jpg",
+   "alternates": [
+    "File:Shaolin Temple (10199415716).jpg",
+    "File:Shaolin Temple (10199450903).jpg"
+   ],
+   "reason": "明确标注“少林寺大雄宝殿”，作者 panoramio 江上清风1961，CC BY 3.0"
+  },
+  "laojunshan": {
+   "name": "老君山",
+   "chosen": "File:20260819 Laojun Mountain Luanchuan, Luoyang, Henan, China 03.jpg",
+   "alternates": [
+    "File:20260819 Laojun Mountain Luanchuan, Luoyang, Henan, China 02.jpg",
+    "File:20260819 Laojun Mountain Luanchuan, Luoyang, Henan, China 10.jpg"
+   ],
+   "reason": "2026 年实拍，描述明确为河南洛阳栾川老君山，CC BY-SA 4.0"
+  },
+  "yuntaishan": {
+   "name": "云台山",
+   "chosen": "File:河南 云台山红石峡全景 - panoramio.jpg",
+   "alternates": [
+    "File:2018 Yuntai Mountain Temple.jpg",
+    "File:2018 Yuntai Mountain Macaque Valley 01.jpg"
+   ],
+   "reason": "“河南 云台山红石峡全景”，作品与地点直接对应"
+  },
+  "yinxu": {
+   "name": "殷墟",
+   "chosen": "File:Yin Ruins Cradle of Chinese Writing (31997749038).jpg",
+   "alternates": [
+    "File:Yinxu - 殷墟 (5066589927).jpg",
+    "File:26159-Anyang (49086588677).jpg"
+   ],
+   "reason": "CC0，6000×4000，描述明确为 Anyang, Henan 的殷墟"
+  },
+  "baimasi": {
+   "name": "白马寺",
+   "chosen": "File:白马寺-White Horse Temple.jpg",
+   "alternates": [
+    "File:白马寺-Bouddha.jpg",
+    "File:洛阳白马寺风光 - panoramio (10).jpg"
+   ],
+   "reason": "CC0 大幅山门实景，描述明确“shanmen at White Horse Temple, Luoyang, Henan”"
+  },
+  "qingming-shangheyuan": {
+   "name": "清明上河园",
+   "chosen": "File:2014 Millennium City Park.jpg",
+   "alternates": [
+    "File:2014 Millennium City Park Towers and Lake.jpg",
+    "File:2014 Millennium City Park with Kaifeng in Background.jpg"
+   ],
+   "reason": "CC0 Gary Todd，开封建园实景；拍摄于 2014 年，仅作园区风貌示意"
+  },
+  "kaifengfu": {
+   "name": "开封府",
+   "chosen": "File:开封府大门 - panoramio.jpg",
+   "alternates": [
+    "File:开封府风光 - panoramio.jpg",
+    "File:开封府明礼院 - panoramio.jpg"
+   ],
+   "reason": "“开封府大门”5472×3648，CC BY 3.0"
+  },
+  "daxiangguosi": {
+   "name": "大相国寺",
+   "chosen": "File:Daxiangguo Temple - Arhat Hall 01.jpg",
+   "alternates": [
+    "File:Daxiangguo Temple - 1048 Arm Buddha 3.jpg",
+    "File:Daxiangguo Temple - Arhat Hall - 03.jpg"
+   ],
+   "reason": "CC0 Gary Todd，开封大相国寺罗汉殿/千手观音实景"
+  },
+  "taihang-daxiagu": {
+   "name": "太行大峡谷",
+   "chosen": "File:林州太行天路景区风光 2020-10-16 1.jpg",
+   "alternates": [
+    "File:林州太行天路景区风光 2020-10-16 2.jpg",
+    "File:林州太行天路景区风光 2020-10-16 3.jpg"
+   ],
+   "reason": "描述明确“Taihang Mountain, Linzhou, Henan”，林州太行天路/大峡谷实景"
+  },
+  "wangwushan": {
+   "name": "王屋山",
+   "chosen": "File:20260730 Wangwu Mountain.jpg",
+   "alternates": [
+    "File:Jiyuan Shan 01.jpg",
+    "File:Jiyuan Shan 02.jpg"
+   ],
+   "reason": "Windmemories 2026 年实拍，描述明确为“Wangwu Mountain, Jiyuan”，1800×1200，CC BY-SA 4.0"
+  },
+  "zhongyuemiao": {
+   "name": "中岳庙",
+   "chosen": "File:20250529 Zhongyue Miao.jpg",
+   "alternates": [
+    "File:15313-Dengfeng.jpg",
+    "File:15243-Dengfeng.jpg"
+   ],
+   "reason": "2025 年实拍中岳庙，4096×3072，CC BY-SA 4.0"
+  },
+  "guanlin": {
+   "name": "关林",
+   "chosen": "File:Main gate of Guanlin Temple.jpg",
+   "alternates": [
+    "File:Stone-lions passage 01.jpg",
+    "File:Stone-lions passage.jpg"
+   ],
+   "reason": "关林庙大门实景 6240×4160，CC BY-SA 4.0"
+  },
+  "spring-buddha": {
+   "name": "中原大佛",
+   "chosen": "File:Spring Temple Buddha 03.jpg",
+   "alternates": [
+    "File:Spring Temple Buddha 02.jpg",
+    "File:Spring Temple Buddha 01.jpg"
+   ],
+   "reason": "CC0 Gary Todd，中原大佛（平顶山鲁山）实景 4752×3168"
+  },
+  "neixiang": {
+   "name": "内乡县衙",
+   "chosen": "File:内乡县衙大门.jpg",
+   "alternates": [
+    "File:Neixiang Yamen 08.jpg",
+    "File:内乡县衙正堂2019.jpg"
+   ],
+   "reason": "内乡县衙大门实景 5184×3456，CC BY-SA 4.0"
+  },
+  "gaocheng": {
+   "name": "观星台",
+   "chosen": "File:20250529 Guanxingtai.jpg",
+   "alternates": [
+    "File:1276 AD Yuan Dynasty Gaocheng Astronomical Observatory, Dengfeng, China (10202554546).jpg",
+    "File:1276 AD Yuan Dynasty Gaocheng Astronomical Observatory, Dengfeng, China (10202616603).jpg"
+   ],
+   "reason": "2025 年观星台实拍 4096×3072，CC BY-SA 4.0"
+  },
+  "songyang": {
+   "name": "嵩阳书院",
+   "chosen": "File:登封嵩阳书院.JPG",
+   "alternates": [
+    "File:20250528 Songyang Shuyuan.jpg",
+    "File:Songyang College 嵩陽書院 (5066716506).jpg"
+   ],
+   "reason": "“登封嵩阳书院”4352×3264，CC BY-SA 3.0"
+  },
+  "erqi": {
+   "name": "二七纪念塔",
+   "chosen": "File:二七广场.jpg",
+   "alternates": [
+    "File:Erqi Memorial Tower 20190320 02.jpg",
+    "File:Zhengzhou Memorial Tower for Great Strike of February 7.jpg"
+   ],
+   "reason": "二七广场上的二七纪念塔实景 5184×3456，描述“Erqi Memorial Tower at Erqi Square, Zhengzhou, China”，CC BY-SA 4.0"
+  },
+  "luoyang-museum": {
+   "name": "洛阳博物馆",
+   "chosen": "File:Exterior, Luoyang Museum 20240929.jpg",
+   "alternates": [
+    "File:New Luoyang City Museum - b.jpg",
+    "File:Luòyáng Museum.jpg"
+   ],
+   "reason": "2024 年洛阳博物馆新馆外观 7900×5267，CC BY-SA 4.0"
+  },
+  "taihaoling": {
+   "name": "太昊陵",
+   "chosen": "File:太昊陵.jpg",
+   "alternates": [
+    "File:午朝门 - panoramio.jpg",
+    "File:太昊陵庙会.jpg"
+   ],
+   "reason": "“淮阳太昊陵”2792×1862，CC BY-SA 3.0"
+  }
+ },
+ "finalOrder": [
+  "longmen-shiku",
+  "shaolin-si",
+  "laojunshan",
+  "yuntaishan",
+  "yinxu",
+  "baimasi",
+  "zhongyuemiao",
+  "guanlin",
+  "luoyang-museum",
+  "gaocheng",
+  "songyang",
+  "qingming-shangheyuan",
+  "kaifengfu",
+  "daxiangguosi",
+  "erqi",
+  "taihang-daxiagu",
+  "spring-buddha",
+  "neixiang",
+  "wangwushan",
+  "taihaoling"
+ ]
+}

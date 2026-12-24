@@ -1,0 +1,28 @@
+{
+ "image_info": [
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/21fd7243-27e1-4723-ac03-2835b012c351.jpg",
+   "prompt": "这是泰宁大金湖候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为泰宁大金湖/金湖水上丹霞实景（湖泊、赤壁、甘露岩寺、游船等），推荐最适合做\"泰宁大金湖\"代表照的1-2个编号；指出无关或不属于大金湖的图片（如县城街景）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/04374e89-e0f7-4ca7-991e-bce3c4b2acc2.jpg",
+   "prompt": "这是连城冠豸山候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为冠豸山/石门湖/竹安寨实景（丹霞峰墙、湖面、生命之根等），推荐最适合做\"冠豸山\"代表照的1-2个编号；指出无关图片。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/af59cfcd-e71c-453f-86c5-0ab67a0a0f50.jpg",
+   "prompt": "这是上杭古田会议会址候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为古田会议会址/纪念馆/纪念园实景（白墙黑瓦宗祠、红旗、雕像等），推荐最适合做\"古田会议会址\"代表照的1-2个编号；指出无关图片。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/4d4e6b0e-0fdf-4cda-8cd2-23682218424c.jpg",
+   "prompt": "这是南靖云水谣古镇候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为云水谣古镇/和贵楼/怀远楼/古榕溪流实景，推荐最适合做\"云水谣\"代表照的1-2个编号；指出无关图片。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/06a9a86e-6b5c-41a3-ae80-b3d7ad80c620.jpg",
+   "prompt": "这是惠安崇武古城候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为崇武古城墙/海滨/古城街巷实景，推荐最适合做\"崇武古城\"代表照的1-2个编号；指出无关图片。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/e7358e83-d14a-42e7-b42f-8437ea32f83f.jpg",
+   "prompt": "这是漳州东山岛候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为东山岛实景（风动石、南门湾、苏峰山环岛路、海滨、关帝庙等），推荐最适合做\"东山岛\"代表照的1-2个编号；指出无关图片。"
+  }
+ ]
+}

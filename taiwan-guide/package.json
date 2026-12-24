@@ -1,0 +1,17 @@
+{
+  "name": "taiwan-3d-travel-map",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "geo": "python scripts/prepare_geo.py",
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.0",
+    "puppeteer-core": "^24.0.0",
+    "sharp": "^0.34.0",
+    "three": "^0.180.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "wuwei_leitai",
+    "name": "武威雷台遗址",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\wuwei_leitai\\Wuwei_Leitai_2013_12_30_14-53-10.jpg",
+    "source_title": "File:Wuwei Leitai 2013.12.30 14-53-10.jpg",
+    "source_desc": "武威雷台",
+    "page": "https://commons.wikimedia.org/wiki/File:Wuwei_Leitai_2013.12.30_14-53-10.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\wuwei_leitai\\\\Wuwei_Leitai_2013_12_30_14-53-10.jpg\",\n  \"filename\": \"Wuwei_Leitai_2013_12_30_14-53-10.jpg\",\n  \"bytes\": 1240308,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/692f5d6f-ee99-44ba-a64e-ff270c4cfa87.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:52348) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于此实景照片的可见内容与相关信息，详细描述与地点一致性评估如下：\\n\\n### 1. 可见画面要素描述\\n\\n* **主体结构与建筑**：\\n  * **石阶与栏杆**：前景中央为一条宽阔的灰白色石砌台阶，分段向上延伸；台阶两侧设有带望柱和抱鼓/雕花栏板的石质护栏。\\n  * **过门建筑（步云门）**：石阶顶端立有一座传统中式歇山顶单开间门楼。该建筑覆盖青灰色筒瓦，檐角微翘，斗拱与额枋处施有蓝底为主的传统彩绘。\\n  * **匾额与文字**：\\n    * 门头正中悬挂一块黑底金字匾额，题字为从右至左书写的“**步雲**”（步云）。\\n    * 穿过门洞可见内侧后方门额上悬挂另一块蓝底金字匾额，可见包含“**超**”字等字样。\\n  * **院墙**：门楼两侧向外延伸出灰瓦顶、白灰粉刷、带有青砖基座与边饰的院墙与侧殿墙身。\\n* **自然与环境要素**：\\n  * **树木**：台阶两侧与门楼周围立有多株苍劲古树，树皮粗糙斑驳，冬季落叶无叶，枝干交错掩映门楼与围墙。\\n  * **天候与光影**：背景为晴朗清澈的深蓝色天空，冬日阳光自右上方斜射，在石阶与墙面上投下清晰的枯树阴影。\\n\\n---\\n\\n### 2. 与“武威雷台遗址”相符的证据评估\\n\\n* **画面内部可验证证据**：\\n  * **地形与功能结构**：武威雷台（雷台观）为筑于高大夯土台基之上的明清道教宫观建筑群。照片中宽大的登高石阶、两侧古树及建于台顶入口处的“步云”门楼，与雷台道观前登台主道（步云门）的形制完全一致。\\n  * **气候与植被特征**：晴朗无云的蓝天和冬季干枯的落叶乔木特征，符合甘肃河西走廊武威地区典型的冬季干冷气候风貌。\\n* **需依赖文件页语境确认的部分（不可仅凭单张画面独立确证）**：\\n  * **确切地名与归属**：“步云”匾额与类似形制的明清式山门、石阶在中国多地宫观、书院中均有分布；若无源文件标题（`Wuwei Leitai`）及元数据支持，仅凭画面无法绝对排除其他同类北方山地或高台古建的可能性。\\n  * **汉墓与遗址全貌**：武威雷台遗址闻名于出土“马踏飞燕”的东汉晚期雷台汉墓，位于该夯土台之下；照片展现的是台顶的明清道观建筑入口部分，汉墓墓室及遗址其余区域在画面中不可见。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:43532) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

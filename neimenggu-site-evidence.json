@@ -1,0 +1,188 @@
+{
+  "status": "partial_source_notes_exterior_image_still_unchecked",
+  "items": [
+    {
+      "id": "neimenggu_01",
+      "lng": 119.912815,
+      "lat": 49.564129,
+      "checked": true,
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%99%88%E5%B7%B4%E5%B0%94%E8%99%8E_%E8%8E%AB%E5%B0%94%E6%A0%BC%E5%8B%92%E6%B2%B3_02.jpg",
+      "supplement": "https://www.openstreetmap.org/way/672950824",
+      "notes": "照片WGS84拍摄点处于莫尔格勒河曲水河谷，结合OSM同名way确认河段。观景代表，不是游客中心[119.7025465,49.459767]。视觉证据：自然河曲、草原缓坡、牲畜和牧场围栏。",
+      "visitorCentre": [
+        119.7025465,
+        49.459767
+      ]
+    },
+    {
+      "id": "neimenggu_02",
+      "lng": 117.3408719,
+      "lat": 49.6293909,
+      "checked": true,
+      "source": "https://www.openstreetmap.org/way/322203088",
+      "notes": "中华人民共和国满洲里国门建筑轮廓代表。OSM游客中心另在[117.3482955,49.6264045]，画面证据为国徽、中华人民共和国红色文字与跨铁路国门。",
+      "visitorCentre": [
+        117.3482955,
+        49.6264045
+      ]
+    },
+    {
+      "id": "neimenggu_03",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "source": "https://www.openstreetmap.org/node/1160242711",
+      "notes": "已有OSM游客中心[120.1408839,50.2414638]，不能以此替代湿地观景代表；待核实具体观景/景物照片。",
+      "visitorCentre": [
+        120.1408839,
+        50.2414638
+      ]
+    },
+    {
+      "id": "neimenggu_04",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "source": "https://www.openstreetmap.org/relation/21238480",
+      "notes": "园区代表与天池/杜鹃湖具体观景点另查，金江沟游客中心[120.2930054,47.2731455]不能代替自然天池景点。",
+      "visitorCentre": [
+        120.2930054,
+        47.2731455
+      ]
+    },
+    {
+      "id": "neimenggu_05",
+      "lng": 109.779066,
+      "lat": 39.3712428,
+      "checked": true,
+      "source": "https://www.openstreetmap.org/osm/1080850125",
+      "notes": "成吉思汗陵本体代表。旅游区geometry center和停车场不是陵墓主体。"
+    },
+    {
+      "id": "neimenggu_06",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "longSite": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Kubuqi.chameaux.jpg",
+      "notes": "响沙湾候选外景由明确景点题名，待实际文件坐标与审核；不将库布其沙漠全域任意点冒充景区。"
+    },
+    {
+      "id": "neimenggu_07",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "longSite": true,
+      "source": "https://www.openstreetmap.org/node/6273617",
+      "notes": "草原命名范围候选中心[111.2474392,41.4365089]；待摄影与场景代表意见，不以希拉穆仁镇中心作代表。"
+    },
+    {
+      "id": "neimenggu_08",
+      "lng": 117.5156396,
+      "lat": 43.9537324,
+      "checked": true,
+      "source": "https://www.openstreetmap.org/way/961619853",
+      "notes": "OSM克什克腾世界地质公园阿斯哈图石林园区，全部为attraction；作为园区风景代表并非游客中心。"
+    },
+    {
+      "id": "neimenggu_09",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Crater_of_Ulan_Hada_Volcano.jpg",
+      "notes": "选择明确火山锥而非Crater5停车场；待真实坐标和照片核验。"
+    },
+    {
+      "id": "neimenggu_10",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "a": 0,
+      "source": "https://commons.wikimedia.org/wiki/File:内蒙古_额济纳_胡杨林的秋天_-_panoramio.jpg",
+      "notes": "候选额济纳胡杨体，待真实文件坐标与胡杨林园区点核对。新疆胡杨及其他城市境外同名地区排除。"
+    },
+    {
+      "id": "neimenggu_11",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Small_Dunes_of_Badain_Jaran_Desert.JPG",
+      "notes": "候选明确沙漠体；如需湖泊区域必须以照片原坐标/园区资料标明，不能取阿右旗城区。"
+    },
+    {
+      "id": "neimenggu_12",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "source": "https://www.openstreetmap.org",
+      "notes": "命名呼和浩特大召，待OSM对象真实WGS84返回；原可能SSL失败未默认已核实。"
+    },
+    {
+      "id": "neimenggu_13",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "source": "https://www.openstreetmap.org",
+      "notes": "仅内蒙古博物院建筑/园区对象，排除乌兰浩特同名近似功能纪念馆。"
+    },
+    {
+      "id": "neimenggu_14",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "source": "https://www.openstreetmap.org",
+      "notes": "昭君博物院/青冢具体点，游客入口待分。"
+    },
+    {
+      "id": "neimenggu_15",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "source": "https://commons.wikimedia.org/wiki/File:五当召_-_panoramio.jpg",
+      "notes": "已见候选约110.308399,40.78743的召庙照片，但OSM主体对象仍在复核。"
+    },
+    {
+      "id": "neimenggu_16",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "source": "https://www.openstreetmap.org",
+      "notes": "土默特右旗美岱召城墙/寺院主体；待OSM经纬与区分包头城区。"
+    },
+    {
+      "id": "neimenggu_17",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "longSite": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Hongshan,__Chifeng,_Inner_Mongolia,_China_-_panoramio.jpg",
+      "notes": "红山候选取景照片约118.942,42.260，待OSM及红山公园范围交叉核对。"
+    },
+    {
+      "id": "neimenggu_18",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "longSite": true,
+      "source": "https://www.openstreetmap.org",
+      "notes": "不选锡林浩特市中心，需解析实际草原观测/公园范围资料。"
+    },
+    {
+      "id": "neimenggu_19",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "longSite": true,
+      "source": "https://www.openstreetmap.org",
+      "notes": "待滦河源/国家森林公园对象的内蒙古多伦县证据，排除河北及山西同名数据。"
+    },
+    {
+      "id": "neimenggu_20",
+      "lng": null,
+      "lat": null,
+      "checked": false,
+      "source": "https://commons.wikimedia.org/wiki/File:内蒙古_额济纳_居延海芦苇_-_panoramio.jpg",
+      "notes": "完照片拍摄点约101.200562,42.288136，待实际解码后归入湖区，不将历史居延城代替湖泊。"
+    }
+  ]
+}

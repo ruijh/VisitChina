@@ -1,0 +1,24 @@
+{
+ "image_info": [
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/180000e5-ebcf-46b2-bc6d-df952f0b9e6f.jpg",
+   "prompt": "这是平潭岛候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为平潭岛/海坛岛实景（海滩、石头厝、渔港、海蚀地貌等），推荐最适合做\"平潭岛\"代表照的1-2个编号；指出无关图片（如收费站、其他岛屿）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/e398eee5-cfe1-4920-a6bd-ffac1980192c.jpg",
+   "prompt": "这是泉州开元寺候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为泉州开元寺实景（大雄宝殿、东西塔、飞天乐伎、印度教石刻等），指出哪些只是石刻特写，推荐最适合做\"泉州开元寺\"代表照的1-2个编号；指出无关图片。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/03a3287e-817a-4c5f-851b-36177214c4e4.jpg",
+   "prompt": "这是泉州洛阳桥候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为泉州洛阳桥实景（石梁桥、船形桥墩、中亭、碑刻等），推荐最适合做\"洛阳桥\"代表照的1-2个编号；指出无关图片。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/5fe2978c-7c6e-4f98-ae6c-c585fd18aba8.jpg",
+   "prompt": "这是莆田仙游九鲤湖候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为九鲤湖景区实景（湖泊、瀑布、峡谷、祈梦祠等），指出哪些只是仙游县城/村落无关图片，推荐最适合做\"九鲤湖\"代表照的编号；若全都不相关请明确说明。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/8e99a021-bd03-45a3-9f26-a28fd4bbf006.jpg",
+   "prompt": "这是龙岩长汀古城候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为长汀古城实景（古城墙、城门、店头街、老街、古塔等），推荐最适合做\"长汀古城\"代表照的1-2个编号；指出无关图片。"
+  }
+ ]
+}

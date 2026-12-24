@@ -1,0 +1,203 @@
+{
+  "attractions": [
+    {
+      "id": "mogao",
+      "name": "敦煌莫高窟",
+      "tier": "S",
+      "city": "酒泉市敦煌市",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "mingsha",
+      "name": "鸣沙山月牙泉",
+      "tier": "S",
+      "city": "酒泉市敦煌市",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "yangguan",
+      "name": "敦煌阳关",
+      "tier": "A",
+      "city": "酒泉市敦煌市",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "yumen",
+      "name": "敦煌玉门关遗址",
+      "tier": "A",
+      "city": "酒泉市敦煌市",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "yadan",
+      "name": "敦煌雅丹景区",
+      "tier": "S",
+      "city": "酒泉市敦煌市",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "jiayuguan",
+      "name": "嘉峪关关城",
+      "tier": "S",
+      "city": "嘉峪关市",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "zhangye",
+      "name": "张掖七彩丹霞",
+      "tier": "S",
+      "city": "张掖市临泽县",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "mati",
+      "name": "马蹄寺石窟",
+      "tier": "A",
+      "city": "张掖市肃南裕固族自治县",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "zhangye_dafo",
+      "name": "张掖大佛寺",
+      "tier": "B",
+      "city": "张掖市甘州区",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "wuwei_leitai",
+      "name": "武威雷台汉墓",
+      "tier": "A",
+      "city": "武威市凉州区",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tiantishan",
+      "name": "武威天梯山石窟",
+      "tier": "B",
+      "city": "武威市凉州区",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "yellow_stone",
+      "name": "景泰黄河石林",
+      "tier": "A",
+      "city": "白银市景泰县",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "bingling",
+      "name": "永靖炳灵寺石窟",
+      "tier": "S",
+      "city": "临夏回族自治州永靖县",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "gansu_museum",
+      "name": "甘肃省博物馆",
+      "tier": "A",
+      "city": "兰州市七里河区",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "yellow_river",
+      "name": "兰州黄河母亲与滨河步道",
+      "tier": "B",
+      "city": "兰州市七里河区",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "maiji",
+      "name": "天水麦积山石窟",
+      "tier": "S",
+      "city": "天水市麦积区",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "kongtong",
+      "name": "平凉崆峒山",
+      "tier": "A",
+      "city": "平凉市崆峒区",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "guan_egou",
+      "name": "宕昌官鹅沟",
+      "tier": "B",
+      "city": "陇南市宕昌县",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "labrang",
+      "name": "夏河拉卜楞寺",
+      "tier": "A",
+      "city": "甘南藏族自治州夏河县",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "zhagana",
+      "name": "迭部扎尕那",
+      "tier": "A",
+      "city": "甘南藏族自治州迭部县",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "order": [
+    "mogao",
+    "mingsha",
+    "yangguan",
+    "yumen",
+    "yadan",
+    "jiayuguan",
+    "zhangye",
+    "mati",
+    "zhangye_dafo",
+    "wuwei_leitai",
+    "tiantishan",
+    "yellow_stone",
+    "bingling",
+    "gansu_museum",
+    "yellow_river",
+    "maiji",
+    "kongtong",
+    "guan_egou",
+    "labrang",
+    "zhagana"
+  ],
+  "tiers": {
+    "S": {
+      "label": "世界级景观",
+      "desc": "丝路名片",
+      "color": "#ffc84e"
+    },
+    "A": {
+      "label": "山水与人文",
+      "desc": "重点推荐",
+      "color": "#51c8ff"
+    },
+    "B": {
+      "label": "深度探访",
+      "desc": "在地文化",
+      "color": "#ff80be"
+    }
+  }
+}

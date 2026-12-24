@@ -1,0 +1,16 @@
+{
+  "province": "河北省",
+  "provinceId": "hebei",
+  "adcode": 130000,
+  "bbox": [
+    113.3,
+    35.9,
+    120.1,
+    42.8
+  ],
+  "centerLat": 39.3,
+  "scale": 16,
+  "elevMax": 2882,
+  "ofmZoom": 10,
+  "terrainZoom": 9
+}

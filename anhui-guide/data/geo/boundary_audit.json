@@ -1,0 +1,515 @@
+{
+ "generatedAt": "2026-12-23T15:26:44+0800",
+ "method": "DataV GeoAtlas GCJ-02 raw bytes kept untouched; standard iterative GCJ-02->WGS-84 (6 iterations, error <1e-9 deg); shapely.geometry.shape -> shapely.ops.transform -> shapely.geometry.mapping; holes and MultiPolygon preserved",
+ "sources": {
+  "province_outline": {
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/340000.json",
+   "rawFile": "raw/340000.json",
+   "rawSha256": "7941208e85d608c0dc6a437bd7e8958b02c624490f6a86f7db196209883198eb",
+   "rawBytes": 43500,
+   "coordSysRaw": "GCJ-02"
+  },
+  "province_full": {
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+   "rawFile": "raw/340000_full.json",
+   "rawSha256": "7ca3290e0458f34086df4d61fa9804e2c624d55dfe5f8f6a841844b5dcd43207",
+   "rawBytes": 127323,
+   "coordSysRaw": "GCJ-02"
+  }
+ },
+ "province": {
+  "type": "Polygon",
+  "polygons": 1,
+  "rings": 3,
+  "holes": 2,
+  "vertices": 1895,
+  "valid": true,
+  "area_km2": 139381.0,
+  "errors": [],
+  "warnings": [],
+  "bounds_wgs84": [
+   114.8781,
+   29.39782,
+   119.64427,
+   34.65169
+  ],
+  "name": "安徽省",
+  "adcode": 340000
+ },
+ "prefectures": [
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 373,
+   "valid": true,
+   "area_km2": 11433.5,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    116.6874,
+    30.95307,
+    117.96801,
+    32.53781
+   ],
+   "name": "合肥市",
+   "adcode": 340100,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 296,
+   "valid": true,
+   "area_km2": 5992.5,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    117.4784,
+    30.64345,
+    118.72843,
+    31.53997
+   ],
+   "name": "芜湖市",
+   "adcode": 340200,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 275,
+   "valid": true,
+   "area_km2": 5945.1,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    116.73035,
+    32.71806,
+    118.06885,
+    33.50305
+   ],
+   "name": "蚌埠市",
+   "adcode": 340300,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 224,
+   "valid": true,
+   "area_km2": 5510.0,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    116.35972,
+    31.90555,
+    117.20907,
+    33.00645
+   ],
+   "name": "淮南市",
+   "adcode": 340400,
+   "repaired": false
+  },
+  {
+   "type": "Polygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 254,
+   "valid": true,
+   "area_km2": 4035.2,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    117.89614,
+    31.29355,
+    118.88086,
+    32.06
+   ],
+   "name": "马鞍山市",
+   "adcode": 340500,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 2,
+   "rings": 2,
+   "holes": 0,
+   "vertices": 240,
+   "valid": true,
+   "area_km2": 2736.8,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    116.38816,
+    33.28332,
+    117.04525,
+    34.24986
+   ],
+   "name": "淮北市",
+   "adcode": 340600,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 3,
+   "rings": 3,
+   "holes": 0,
+   "vertices": 196,
+   "valid": true,
+   "area_km2": 2971.1,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    116.91565,
+    30.41692,
+    118.15939,
+    31.14245
+   ],
+   "name": "铜陵市",
+   "adcode": 340700,
+   "repaired": false
+  },
+  {
+   "type": "Polygon",
+   "polygons": 1,
+   "rings": 2,
+   "holes": 1,
+   "vertices": 323,
+   "valid": true,
+   "area_km2": 13449.5,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    115.75727,
+    29.78457,
+    117.24688,
+    31.26976
+   ],
+   "name": "安庆市",
+   "adcode": 340800,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 348,
+   "valid": true,
+   "area_km2": 9636.6,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    117.19776,
+    29.39782,
+    118.89773,
+    30.51956
+   ],
+   "name": "黄山市",
+   "adcode": 341000,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 496,
+   "valid": true,
+   "area_km2": 13462.6,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    117.15564,
+    31.85274,
+    119.22566,
+    33.21955
+   ],
+   "name": "滁州市",
+   "adcode": 341100,
+   "repaired": false
+  },
+  {
+   "type": "Polygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 399,
+   "valid": true,
+   "area_km2": 10072.5,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    114.8781,
+    32.40527,
+    116.63003,
+    33.58678
+   ],
+   "name": "阜阳市",
+   "adcode": 341200,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 490,
+   "valid": true,
+   "area_km2": 9872.9,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    116.15646,
+    33.27671,
+    118.17972,
+    34.65169
+   ],
+   "name": "宿州市",
+   "adcode": 341300,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 416,
+   "valid": true,
+   "area_km2": 15358.7,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    115.36556,
+    31.01409,
+    117.24594,
+    32.60728
+   ],
+   "name": "六安市",
+   "adcode": 341500,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 310,
+   "valid": true,
+   "area_km2": 8484.2,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    115.5407,
+    32.86086,
+    116.82126,
+    34.0782
+   ],
+   "name": "亳州市",
+   "adcode": 341600,
+   "repaired": false
+  },
+  {
+   "type": "Polygon",
+   "polygons": 1,
+   "rings": 4,
+   "holes": 3,
+   "vertices": 299,
+   "valid": true,
+   "area_km2": 8375.5,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    116.64707,
+    29.5674,
+    118.1295,
+    30.84617
+   ],
+   "name": "池州市",
+   "adcode": 341700,
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 442,
+   "valid": true,
+   "area_km2": 12288.0,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    117.96492,
+    29.94781,
+    119.64427,
+    31.32472
+   ],
+   "name": "宣城市",
+   "adcode": 341800,
+   "repaired": false
+  }
+ ],
+ "countyFiles": [
+  {
+   "file": "cities_wgs84/340100_full.json",
+   "rawSha256": "fde3f8762510ada0ee00366d9bb162543db1c1f8951aa44c01e27c97e4117b72",
+   "features": 9,
+   "errors": [],
+   "hasErrors": false
+  },
+  {
+   "file": "cities_wgs84/340200_full.json",
+   "rawSha256": "e9b76a3e6ba85b07d2ff0d04a8475a35e567bdafc2e7d632de86853416a537dc",
+   "features": 7,
+   "errors": [],
+   "hasErrors": false
+  },
+  {
+   "file": "cities_wgs84/340300_full.json",
+   "rawSha256": "48c150191e626069afb6c58a1a360ebf63ef2ecfca877442784be1530f7bde27",
+   "features": 7,
+   "errors": [],
+   "hasErrors": false
+  },
+  {
+   "file": "cities_wgs84/340400_full.json",
+   "rawSha256": "77717987f7578b96e0df52f649fed5d18ac5879e367a8ce3cb7d625736b8bccf",
+   "features": 7,
+   "errors": [],
+   "hasErrors": false
+  },
+  {
+   "file": "cities_wgs84/340500_full.json",
+   "rawSha256": "3bdff6561c3b52aa1b2d37321deeee01993b17f83a099d221892a99220c42b5f",
+   "features": 6,
+   "errors": [],
+   "hasErrors": false
+  },
+  {
+   "file": "cities_wgs84/340600_full.json",
+   "rawSha256": "1096c580a27ac973119f8c59ad64ad3f9e2a766349e50588f52c1979814c751f",
+   "features": 4,
+   "errors": [],
+   "hasErrors": false
+  },
+  {
+   "file": "cities_wgs84/340700_full.json",
+   "rawSha256": "47864627e4a4fa9970f5ac21a2f34b89cb7355586089d2e89927972c8639d839",
+   "features": 4,
+   "errors": [],
+   "hasErrors": false
+  },
+  {
+   "file": "cities_wgs84/340800_full.json",
+   "rawSha256": "14ce449f3b757d6824cbadd08ca2628179c29faf47cd4fa1b02a92f08c1c8368",
+   "features": 10,
+   "errors": [],
+   "hasErrors": false
+  },
+  {
+   "file": "cities_wgs84/341000_full.json",
+   "rawSha256": "675efd65e70d2709f1922f9b90bf847258a0e9fa8d272f83ed5b5f85fe0b7efc",
+   "features": 7,
+   "errors": [],
+   "hasErrors": false
+  },
+  {
+   "file": "cities_wgs84/341100_full.json",
+   "rawSha256": "863377ccda2a0e880b3ba0921bc6ddd46f2b1bd5b4b9fc016e4f17a094dd2d13",
+   "features": 8,
+   "errors": [],
+   "hasErrors": false
+  },
+  {
+   "file": "cities_wgs84/341200_full.json",
+   "rawSha256": "7ede922f279fe8ff95a955b03beb31338135d3f0eada2e8949fd000c07ad966f",
+   "features": 8,
+   "errors": [],
+   "hasErrors": false
+  },
+  {
+   "file": "cities_wgs84/341300_full.json",
+   "rawSha256": "f2f531a2cbc03f703a73bf36db182013cc4f0ab7daaac69a16eede1b7841eaec",
+   "features": 5,
+   "errors": [],
+   "hasErrors": false
+  },
+  {
+   "file": "cities_wgs84/341500_full.json",
+   "rawSha256": "a483a0f3103600986b4d2c2e066c00c6a1e5f46b81387d007cb3a97f53840259",
+   "features": 7,
+   "errors": [],
+   "hasErrors": false
+  },
+  {
+   "file": "cities_wgs84/341600_full.json",
+   "rawSha256": "ec9a8ef1277dc6ed0d915e797730b677e14526810ca9105aeea2dd2c17917466",
+   "features": 4,
+   "errors": [],
+   "hasErrors": false
+  },
+  {
+   "file": "cities_wgs84/341700_full.json",
+   "rawSha256": "4020c3d6d3f107fef00a9f955caac1388ba00fdcd13ca6eb1970c7685e7016a6",
+   "features": 4,
+   "errors": [],
+   "hasErrors": false
+  },
+  {
+   "file": "cities_wgs84/341800_full.json",
+   "rawSha256": "3e8452d1990cadbf72863a416b1a66d95e51325c05bf697f198bfdc78c309ca4",
+   "features": 7,
+   "errors": [],
+   "hasErrors": false
+  }
+ ],
+ "prefecturesUnion": {
+  "type": "Polygon",
+  "polygons": 1,
+  "rings": 3,
+  "holes": 2,
+  "vertices": 1895,
+  "valid": true,
+  "area_km2": 139381.0,
+  "errors": [],
+  "warnings": [],
+  "bounds_wgs84": [
+   114.8781,
+   29.39782,
+   119.64427,
+   34.65169
+  ]
+ },
+ "areaChecks": {
+  "provinceAreaKm2": 139381.0,
+  "sumOfPrefectureAreasKm2": 139624.7,
+  "prefecturesUnionAreaKm2": 139381.0,
+  "sumVsProvincePct": 0.175,
+  "unionVsProvincePct": 0.0,
+  "officialReferenceAreaKm2": 140140,
+  "provinceWithinReasonableRange": true,
+  "prefectureCount": 16,
+  "prefectureCountExpected": 16
+ },
+ "checks": {
+  "allRingsAtLeast4Points": true,
+  "allTopologyValid": true,
+  "noDegenerateRings": true,
+  "holesPreservedCount": 6,
+  "multiPolygonPreserved": true,
+  "rawVsWgsTypePreserved": true,
+  "prefectureMultiPolygonCount": 12,
+  "areaReasonable": true,
+  "noErrors": true
+ },
+ "passed": true
+}

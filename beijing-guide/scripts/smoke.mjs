@@ -1,0 +1,28 @@
+import puppeteer from 'puppeteer-core';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const target = path.join(root, 'dist', 'beijing-3d-travel-map.html');
+const out = path.join(root, 'verify'); await fs.mkdir(out, {recursive:true});
+const browser = await puppeteer.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true, timeout: 90000, args: ['--no-sandbox', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--enable-webgl', '--ignore-gpu-blocklist', '--window-size=1080,760'] });
+const page = await browser.newPage();
+await page.setViewport({ width: 1080, height: 760, deviceScaleFactor: 1 });
+const errors = [];
+page.on('pageerror', e => errors.push('pageerror: ' + e.message));
+page.on('console', m => { if (m.type() === 'error') errors.push('console: ' + m.text()); });
+await page.goto(pathToFileURL(target).href, { waitUntil: 'domcontentloaded', timeout: 120000 });
+await page.waitForFunction(() => window.__beijingMap && window.__beijingMap.ready === true, { timeout: 120000, polling: 200 });
+await new Promise(r => setTimeout(r, 1500));
+const state = await page.evaluate(() => {
+  const m = window.__beijingMap;
+  const d = window.__BEIJING_DATA__;
+  return { gpu: m.gpu, quality: m.quality, stops: m.stops.length, state: m.state(), photo: m.photo(), data: { cities: d.cities.length, peaks: d.peaks.length, rivers: d.rivers.length, lakes: d.lakes.length, grid: [d.grid.nx, d.grid.ny], hmax: d.grid.hmax, relief: d.relief } };
+});
+console.log(JSON.stringify(state, null, 2));
+console.log('ERRORS', JSON.stringify(errors));
+await page.screenshot({ path: path.join(out, 'smoke-overview.png') });
+await page.click('#panel [data-tab="list"]');
+await new Promise(r => setTimeout(r, 500));
+await page.screenshot({ path: path.join(out, 'smoke-list.png') });
+await browser.close();

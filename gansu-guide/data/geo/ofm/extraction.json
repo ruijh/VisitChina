@@ -1,0 +1,104 @@
+{
+  "complete": true,
+  "failures": [],
+  "source_tile_count": 572,
+  "expected_tile_count": 572,
+  "feature_count": 83995,
+  "layers": [
+    {
+      "layer": "aerodrome_label",
+      "geometry": 1,
+      "count": 4
+    },
+    {
+      "layer": "boundary",
+      "geometry": 2,
+      "count": 778
+    },
+    {
+      "layer": "landcover",
+      "geometry": 3,
+      "count": 15524
+    },
+    {
+      "layer": "landuse",
+      "geometry": 3,
+      "count": 1218
+    },
+    {
+      "layer": "mountain_peak",
+      "geometry": 1,
+      "count": 3535
+    },
+    {
+      "layer": "park",
+      "geometry": 1,
+      "count": 492
+    },
+    {
+      "layer": "park",
+      "geometry": 3,
+      "count": 376
+    },
+    {
+      "layer": "place",
+      "geometry": 1,
+      "count": 50779
+    },
+    {
+      "layer": "transportation",
+      "geometry": 2,
+      "count": 4013
+    },
+    {
+      "layer": "transportation_name",
+      "geometry": 2,
+      "count": 2454
+    },
+    {
+      "layer": "water",
+      "geometry": 3,
+      "count": 2869
+    },
+    {
+      "layer": "water_name",
+      "geometry": 2,
+      "count": 314
+    },
+    {
+      "layer": "waterway",
+      "geometry": 2,
+      "count": 1639
+    }
+  ],
+  "osm_place.json": {
+    "features": 50779,
+    "bytes": 63443348,
+    "sha256": "7f90e8c0a59c56f5cec9d30a655047575737da32391f26c0650f60abf0119a49"
+  },
+  "osm_water.json": {
+    "features": 2800,
+    "bytes": 42980933,
+    "sha256": "ab9b4237d85eb17acce59a63116abc3dc7830ae53156b06b80ecb79bf1021cde"
+  },
+  "osm_waterway.json": {
+    "features": 1639,
+    "bytes": 50705344,
+    "sha256": "9dc63a119589c170ee252c48adb8d586ca340bb9d1ad2c5ee8966febbf36252f"
+  },
+  "osm_water_name.json": {
+    "features": 314,
+    "bytes": 3420950,
+    "sha256": "58027da9c9746e8dc6d775ac6dd22146a550eae2de618791081d73cd6a84d54a"
+  },
+  "osm_mountain_peak.json": {
+    "features": 3535,
+    "bytes": 3929094,
+    "sha256": "31bf07e435c8b82e80195b1c33c07e38407331d708ef056c5c06d808ff8901a4"
+  },
+  "osm_park.json": {
+    "features": 61,
+    "bytes": 1818877,
+    "sha256": "78f3c2414a5db5bd3c9efeb9c9f106db4cc3c717c8509ab06b27053dc8b3f4f4"
+  }
+}

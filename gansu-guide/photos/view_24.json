@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "zhagana",
+    "name": "扎尕那",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\zhagana\\202609_Zhagana_Scenic_Area_133.jpg",
+    "source_title": "File:202609 Zhagana Scenic Area 133.jpg",
+    "source_desc": "Zhagana Scenic Area",
+    "page": "https://commons.wikimedia.org/wiki/File:202609_Zhagana_Scenic_Area_133.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\zhagana\\\\202609_Zhagana_Scenic_Area_133.jpg\",\n  \"filename\": \"202609_Zhagana_Scenic_Area_133.jpg\",\n  \"bytes\": 863085,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/bcb1d662-1032-477f-b871-01e4db2edbb5.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:40520) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于对所提供实景照片的观察，图像的可见内容、特征评估及依据说明如下：\\n\\n### 1. 照片可见主体与要素描述\\n* **地形与自然环境**：\\n  * **背景与侧翼**：右侧耸立着巨大的裸露灰色陡峭石灰岩岩壁/绝壁，山体高耸垂直；山坡中上部覆盖着深绿色的针叶林与高山草甸。\\n  * **中景缓坡**：山脚与山谷缓坡上分布着梯田、草地与小径。\\n  * **前景**：大片翠绿茂密的针叶树冠层横贯画面底部。\\n* **建筑与人工设施**：\\n  * **核心村落**：中景坐落着密集的阶梯式村寨建筑群，房屋多为2至3层的平顶木石结构（具有甘南藏区典型的榻板房外观），排列紧密。\\n  * **分散建筑与山腰设施**：左上方及中景后方的山坡台地上散布着少量独立建筑，左上角山头隐约可见一座金字塔状的特色建筑造型，山间可见盘山道路及小径痕迹。\\n* **文字**：\\n  * 画面中由于拍摄距离较远，**未见任何清晰可识读的文字或招牌标识**。\\n\\n---\\n\\n### 2. 与地点（扎尕那）相符的证据评估\\n* **高度吻合的自然与人文特征**：\\n  * **石山合抱的地形**：扎尕那（藏语意为“石匣子”）以巨型石灰岩石峰、断崖与森林环抱的封闭式盆地山谷著称，图右侧的高大石壁与大面积针叶林完全符合这一标志性喀斯特高山地貌。\\n  * **村落形态与民居风格**：依山层叠分布的村寨、农田与平顶藏式榻板木楼组合，符合扎尕那村落群（如东洼村、业日村等）的聚落形态。\\n  * **标志性构筑物**：左上部山坡上的金字塔形景观构筑物是扎尕那景区视野中的已知人工地标之一。\\n\\n---\\n\\n### 3. 需完全依赖文件页语境确认的信息\\n* **具体地点命名**：照片内无显式地名招牌，将此地明确确认为**“甘肃省甘南迭部县扎尕那景区（Zhagana Scenic Area）”**，必须依赖文件标题（`File:202609 Zhagana Scenic Area 133.jpg`）及页面描述语境。\\n* **行政区划与村寨确切名称**：画面中呈现的到底是扎尕那下辖的哪一个具体自然村（如东洼村、业日村等），单凭照片细节难以100%唯一锁定，需结合元数据或拍摄机位上下文判定。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:27196) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

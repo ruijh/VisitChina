@@ -1,0 +1,16 @@
+{
+  "province": "天津市",
+  "provinceId": "tianjin",
+  "adcode": 120000,
+  "bbox": [
+    116.7,
+    38.55,
+    118.15,
+    40.35
+  ],
+  "centerLat": 39.5,
+  "scale": 16,
+  "elevMax": 1078,
+  "ofmZoom": 10,
+  "terrainZoom": 9
+}

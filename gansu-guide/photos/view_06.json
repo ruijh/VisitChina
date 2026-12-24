@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "mati",
+    "name": "马蹄寺石窟",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\mati\\Matisi_Gisela-Brantl_18.jpg",
+    "source_title": "File:Matisi Gisela-Brantl 18.JPG",
+    "source_desc": "Die Matisi-Grotten (马蹄寺石窟群) sind buddhistische Höhlentempel am Westufer des Mati-Flusses bei der Stadt Zhangye in der chinesischen Provinz Gansu.",
+    "page": "https://commons.wikimedia.org/wiki/File:Matisi_Gisela-Brantl_18.JPG"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\mati\\\\Matisi_Gisela-Brantl_18.jpg\",\n  \"filename\": \"Matisi_Gisela-Brantl_18.jpg\",\n  \"bytes\": 1384221,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/ad94d978-b1fa-4da8-be7c-79c6831d27e5.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:37508) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于提供的实景照片，对图像可见内容及地点证据的评估如下：\\n\\n---\\n\\n### 一、照片可见内容描述\\n\\n1. **地形与地质**\\n   - **峭壁地貌**：背景为大面积直立高耸的红褐色/浅黄色砂岩岩壁（具典型风化纹理与凹坑）。\\n   - **基座与地面**：岩壁下方为长有杂草与灌木的绿色坡地；画面最底部为平整的铺砖广场，右侧可见一条沿坡而上的石阶步道。\\n\\n2. **建筑与石窟构造**\\n   - **崖壁多层石窟**：在悬崖中部凹进处分层开凿了多进洞窟：\\n     - 最下层为数个内凹的方形/圆拱形开间或佛龛；\\n     - 中层分布有五个排列整齐的方形洞窟窗口，窗口处装有暗色木护栏；\\n     - 中层上方建有上下两层嵌入岩体凹壁内的木构走廊/飞檐楼阁，外设栏杆，顶部覆以瓦顶。\\n   - **悬空小型殿龛**：在上方更高、更陡峭的岩壁上，孤立嵌入了三座小型的木构重檐亭榭式神龛（左上方两座相邻，正中高处一座）。\\n\\n3. **宗教装饰与标志物**\\n   - **经幡（风马旗）**：数条彩色的五彩经幡自中层洞窟的窗口向下拉至下方草坡，形成倒“V”字形和横向的拉线。\\n   - **彩绘玛尼石**：草坡底部左侧放置有一块不规则白石，表面绘有彩色的藏文文字（六字真言样式）。\\n   - **景观点缀与标识碑**：白石右侧立有一座红褐色雕刻石碑，碑体顶部轮廓模仿了石窟崖壁建筑造型，碑面刻有排列整齐的铭文（字号较小，无法辨读具体字句）。\\n\\n---\\n\\n### 二、与“马蹄寺石窟”相符的证据评估\\n\\n1. **画面内可见的吻合证据**：\\n   - **建筑形态与结构特征**：在直立砂岩绝壁中逐层开凿洞窟、并将多层木构阁楼及孤立小龛紧贴甚至嵌入悬崖的构造方式，与河西走廊马蹄寺石窟群（尤其是千佛洞或马蹄北寺区域的悬壁石窟外貌）完全吻合。\\n   - **文化特征**：崖壁上悬挂的经幡以及地面的藏文石刻，反映了该处石窟历史上藏传佛教与汉传佛教交融的宗教与文化特征，符合马蹄寺石窟的宗教背景。\\n   - **地貌特征**：干旱半干旱区特有的裸露红砂岩（丹霞岩壁）与山前绿地组合，符合祁连山北麓张掖一带的自然地理风貌。\\n\\n2. **只能依靠文件页语境（外部元数据）确定的信息**：\\n   - **具体地名归属**：仅凭画面无法直接辨读该石窟群确切定名为“马蹄寺石窟”（底部的铭牌文字因分辨率限制无法通读），亦无法从画面直接推导出“甘肃省张掖市”或“马蹄河西岸”等精确行政与地理位置。\\n   - **石窟的具体窟号与历史信息**：画面中展示的具体洞窟编号（如属于千佛洞第几窟区等）以及其始建年代、受保护等级，均需依赖文字资料确证。\\n   - **摄影及文件来源信息**：拍摄者（Gisela Brantl）、拍摄背景及文件名等纯属文件页元数据。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:52592) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

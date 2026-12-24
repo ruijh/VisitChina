@@ -1,0 +1,16 @@
+{
+ "image_info": [
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/ebeae7a0-2ea8-4844-8b7b-cf5416d3d83d.jpg",
+   "prompt": "这是泰宁大金湖候选照片拼图（2列4行，下方[编号]）。请逐张描述画面，判断是否为泰宁大金湖实景（金湖湖面、水上丹霞赤壁、甘露岩寺悬空寺、游船等），推荐最适合做\"泰宁大金湖\"代表照的1-2个编号；指出无关图片。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/6f9f53d9-0875-44ca-8d63-40d6b4f76510.jpg",
+   "prompt": "这是连城冠豸山候选照片拼图（2列3行，下方[编号]）。请逐张描述画面，判断是否为冠豸山实景（丹霞峰墙、石门湖、生命之根、灵芝峰、长寿亭、县城俯瞰等），推荐最适合做\"连城冠豸山\"代表照的1-2个编号；指出无关图片。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/9a840ac4-b2cd-426b-868c-56e41733c2e9.jpg",
+   "prompt": "这是唯一一张标注为九鲤湖（Nine Carps Lake）的候选照片。请描述画面内容，判断它是否真实展示九鲤湖景区（湖泊/瀑布/峡谷/祠庙等），并说明它是否适合作为\"仙游九鲤湖\"的代表照片；若不是九鲤湖或画质/主体不合格，请如实指出。"
+  }
+ ]
+}

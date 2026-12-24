@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "zhangye_dafo",
+    "name": "张掖大佛寺",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\zhangye_dafo\\Zhangye_Dafo_Si_2014_01_02_15-19-59.jpg",
+    "source_title": "File:Zhangye Dafo Si 2014.01.02 15-19-59.jpg",
+    "source_desc": "张掖大佛寺—— 牌坊",
+    "page": "https://commons.wikimedia.org/wiki/File:Zhangye_Dafo_Si_2014.01.02_15-19-59.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\zhangye_dafo\\\\Zhangye_Dafo_Si_2014_01_02_15-19-59.jpg\",\n  \"filename\": \"Zhangye_Dafo_Si_2014_01_02_15-19-59.jpg\",\n  \"bytes\": 846417,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/179ef990-d4e4-4e2b-a8c2-5a874892718b.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:7932) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于该实景照片的可见内容，进行如下事实描述与地点证据评估：\\n\\n---\\n\\n### 一、 可见主体与建筑特征\\n\\n1. **牌坊（主要主体）**：\\n   - 画面中心为一座繁复恢弘的中国传统木结构牌坊（四柱三间三楼式）。\\n   - **斗拱与屋面**：歇山顶屋面，飞檐起翘，脊上饰有脊兽与吻兽；檐下由致密且层次众多的斗拱（五踩或多踩斗拱群）层叠支撑，施蓝绿基调的旋子/苏式彩画。\\n   - **支撑结构**：由四根粗壮的红色主柱及配套的倾斜戗柱（支撑木）构成，下部配有石质夹杆石/抱鼓石基座。\\n   - **装饰构件**：主楼正额枋中央绘制精美的“双龙戏珠”彩绘图案。\\n\\n2. **匾额文字**：\\n   - **中央主匾**（蓝底金字，从右至左）：书有四字，为“**佛海西瀛**”（或西巡/西域佛教题材匾额）。\\n   - **观者左侧次间匾额**（蓝底金字，从右至左）：书“**普放光明**”。\\n   - **观者右侧次间匾额**（蓝底金字，从右至左）：书“**佛国长春**”。\\n   - 画面左下侧边缘有一指示牌，隐约可见红字“……资处”及“人生”。\\n\\n3. **背景与环境**：\\n   - **庭院与陈设**：牌坊后为整齐铺砌的石板地中庭，中轴线上放置有一座铸铁/青铜香炉及长条形供台。\\n   - **后方建筑**：远景正对一座规制宏大、进深极深的单檐或重檐木构殿宇（带有廊柱与深色木构格栅门窗），屋脊平缓雄厚。\\n   - **自然与环境**：两侧分布有落叶乔木（冬季无叶枯枝）与常绿柏树，地面有零星游客走动，背景为纯净无云的湛蓝晴空。\\n\\n---\\n\\n### 二、 地点相符性评估\\n\\n1. **画面直接可见的支撑证据**：\\n   - 牌坊的全部匾额（“佛海西瀛”、“普放光明”、“佛国长春”）直接证实该建筑属于一座具有极高规制的大型汉传佛教寺院。\\n   - 建筑形制（牌坊层叠的斗拱风格、戗柱防风结构，以及后方大佛殿的西夏至明清木结构建筑特征）符合河西走廊历史建筑的典型风貌。\\n\\n2. **需依赖文件元数据/语境确认的内容**：\\n   - 图像各匾额及建筑立面上均**未直接出现“张掖”或“大佛寺”的字样**。\\n   - 明确将该地锁定为甘肃省张掖市大佛寺（及其山门前庭院的牌坊与后方大佛殿），必须依赖源文件名（`Zhangye Dafo Si...`）以及 Wikimedia Commons 页面描述的文本语境。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:51480) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

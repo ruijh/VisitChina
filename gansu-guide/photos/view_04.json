@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "jiayuguan",
+    "name": "嘉峪关关城",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\jiayuguan\\JiayuguanFort.jpg",
+    "source_title": "File:JiayuguanFort.jpg",
+    "source_desc": "Jiayuguan Fort, Gansu, China.",
+    "page": "https://commons.wikimedia.org/wiki/File:JiayuguanFort.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\jiayuguan\\\\JiayuguanFort.jpg\",\n  \"filename\": \"JiayuguanFort.jpg\",\n  \"bytes\": 757724,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/bec23dea-babd-4e93-9005-45eacecad02f.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:11204) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于提供的实景照片，画面内容及地点比对评估如下：\\n\\n### 1. 可见主体与建筑特征\\n* **城墙与瓮城结构**：画面主体为高耸厚重的防御性城墙所围合的区域（呈瓮城或内城夹道格局）。墙体下部呈现非常清晰的黄土逐层夯筑纹理（夯土墙），墙顶修筑有整齐的砖砌女墙与垛口（雉堞），墙体表面留有少许细微竖向裂纹。右侧前景为宽阔平整的砖铺城台步道。\\n* **城门及券洞**：左下方墙体处开有一座半圆拱形门洞（券门），门洞上方镶嵌有一块长方形石质匾额。\\n* **城楼/角楼建筑**：\\n  * **左侧主体城楼**：高耸于城台之上，为典型的中国传统木构多层楼阁式建筑，具有重檐歇山顶（或多层飞檐）、黄色/褐色琉璃或泥瓦屋面、朱红色立柱及斗栱构件，梁枋间有彩画痕迹。\\n  * **远景城楼**：在城墙延伸的右后方天际线处，可见另一座形制相似的双层或多层传统木构重檐歇山顶城楼。\\n\\n### 2. 地形、环境与文字\\n* **地形与环境**：城墙围合的底部地面为平坦干燥的沙土地；右后方城墙后隐约可见少量树冠梢顶。天色呈均匀泛白的多云天光，整体呈现典型的中国西北干旱/半干旱地区防御要塞风貌。\\n* **文字**：拱券门上方虽有长方形匾额，但因分辨率限制，匾额内的字迹完全无法辨识。\\n\\n### 3. 地点相符证据评估与上下文依赖说明\\n* **与“嘉峪关关城”相符的视觉证据**：\\n  * 该处的大型黄土夯筑城体与垛口结构、双城楼对峙的布局，以及明代河西走廊风格的城楼木构重檐形式，高度契合甘肃嘉峪关关城（如光化楼、柔远楼及瓮城/外城结构）的建筑实貌与修复风貌。\\n* **需依赖文件页语境的信息**：\\n  * 照片中的门洞匾额字迹不可辨，单凭图片本身无法直接从文字证明其确为“嘉峪关”；\\n  * 明代西北边墙尚有部分堡寨采用类似夯土与木构楼阁组合，因此将其明确判定为“甘肃省嘉峪关关城（Jiayuguan Fort）”，需结合文件源标题（`File:JiayuguanFort.jpg`）与页面描述（`Jiayuguan Fort, Gansu, China`）的元数据语境予以确认。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:30704) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

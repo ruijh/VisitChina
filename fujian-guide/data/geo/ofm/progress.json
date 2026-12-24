@@ -1,0 +1,17 @@
+{
+ "zoom": 10,
+ "bbox": {
+  "lng0": 115.7,
+  "lng1": 121,
+  "lat0": 23.3,
+  "lat1": 28.6
+ },
+ "x0": 840,
+ "x1": 857,
+ "y0": 426,
+ "y1": 444,
+ "batches": 15,
+ "doneBatches": 15,
+ "tileCount": 342,
+ "failures": []
+}

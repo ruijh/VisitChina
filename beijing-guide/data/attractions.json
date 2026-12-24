@@ -1,0 +1,200 @@
+{
+  "attractions": [
+    {
+      "id": "beijing_01",
+      "name": "故宫午门",
+      "city": "东城区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_02",
+      "name": "八达岭长城",
+      "city": "延庆区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_03",
+      "name": "慕田峪长城",
+      "city": "怀柔区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_04",
+      "name": "颐和园佛香阁",
+      "city": "海淀区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_05",
+      "name": "天坛祈年殿",
+      "city": "东城区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_06",
+      "name": "天安门广场",
+      "city": "东城区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_07",
+      "name": "景山公园万春亭",
+      "city": "西城区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_08",
+      "name": "北海公园白塔",
+      "city": "西城区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_09",
+      "name": "恭王府",
+      "city": "西城区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_10",
+      "name": "雍和宫",
+      "city": "东城区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_11",
+      "name": "中国国家博物馆",
+      "city": "东城区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_12",
+      "name": "首都博物馆",
+      "city": "西城区",
+      "tier": "B",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_13",
+      "name": "圆明园大水法遗址",
+      "city": "海淀区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_14",
+      "name": "香山公园香炉峰",
+      "city": "海淀区",
+      "tier": "B",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_15",
+      "name": "北京奥林匹克公园",
+      "city": "朝阳区",
+      "tier": "B",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_16",
+      "name": "明十三陵定陵",
+      "city": "昌平区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_17",
+      "name": "居庸关长城",
+      "city": "昌平区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_18",
+      "name": "周口店遗址博物馆",
+      "city": "房山区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_19",
+      "name": "古北水镇",
+      "city": "密云区",
+      "tier": "B",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "beijing_20",
+      "name": "北京大运河博物馆",
+      "city": "通州区",
+      "tier": "B",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "order": [
+    "beijing_01",
+    "beijing_02",
+    "beijing_03",
+    "beijing_04",
+    "beijing_05",
+    "beijing_06",
+    "beijing_07",
+    "beijing_08",
+    "beijing_09",
+    "beijing_10",
+    "beijing_11",
+    "beijing_12",
+    "beijing_13",
+    "beijing_14",
+    "beijing_15",
+    "beijing_16",
+    "beijing_17",
+    "beijing_18",
+    "beijing_19",
+    "beijing_20"
+  ],
+  "tiers": {
+    "S": {
+      "name": "必游地标",
+      "color": "#ffc24b"
+    },
+    "A": {
+      "name": "深度推荐",
+      "color": "#35e0c2"
+    },
+    "B": {
+      "name": "城市漫游",
+      "color": "#b28dff"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "zhangye",
+    "name": "张掖七彩丹霞",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\zhangye\\Zhangye_Danxia.jpg",
+    "source_title": "File:Zhangye Danxia.JPG",
+    "source_desc": "View from within the Zhangye Danxia National Geological Park.",
+    "page": "https://commons.wikimedia.org/wiki/File:Zhangye_Danxia.JPG"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\zhangye\\\\Zhangye_Danxia.jpg\",\n  \"filename\": \"Zhangye_Danxia.jpg\",\n  \"bytes\": 795202,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/eefaef1d-ffa1-423e-af40-9fa876310fe8.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:5932) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"### 可见主体、地形与人工要素描述\\n\\n1. **地形与自然地貌**：\\n   * **地貌主体**：整幅画面为连绵起伏、褶皱密集的丘陵与山脊，展现出强烈的彩色沉积岩层理构造。岩层呈红、砖红、橙黄、赭石、暗褐及灰绿等多种颜色相间的条带状分布。\\n   * **侵蚀与植被**：山体表面风化剥蚀明显，呈现出刀削般的山脊线与深浅不一的冲沟；山脊和陡坡基本裸露，山谷及低洼缓坡处分布有斑块状低矮的稀疏绿色植被。\\n   * **远景与天空**：远方为层叠起伏且颜色偏灰褐色的山岭，天际线清晰平直，上方为晴朗且无云的浅蓝色天空。\\n\\n2. **人工设施**：\\n   * 中景谷地中央修有一条横穿山谷的硬质路面（颜色呈粉红/浅褐色调的道路），路段中部带有小型涵洞/暗渠结构，路旁伴有少量硬化边缘。画面中无高层建筑、电线杆或其他大型人工建筑物。\\n\\n3. **文字**：\\n   * 画面内**无任何可见文字**、指示牌或标线。\\n\\n---\\n\\n### 与地点“张掖七彩丹霞”相符的证据评估\\n\\n* **画面直接可证的视觉特征（强吻合度）**：\\n  * **独特的地质特征**：红、黄、灰绿相间的彩色丘陵（彩丘地貌）以及干旱区典型的沉积岩层理与侵蚀形态，完全符合中国西北干旱区、尤其是祁连山北麓典型的彩色丹霞/彩丘景观特征。\\n  * **景区开发痕迹**：贯穿彩色丘陵谷地的专用彩色/硬质观光公路，符合地质公园内建设的观光车道与观光基础设施特征。\\n\\n* **仅能依靠文件页语境/元数据确认的要素**：\\n  * **具体名称与行政归属**：图像中缺乏任何地名指示牌、纪念碑或带字标牌，无法仅凭画面直接读出“甘肃省张掖市”或“张掖七彩丹霞国家地质公园”的文字定名。\\n  * **具体拍摄机位/坐标**：确切的拍摄角度（如景区具体观景台编号或经纬度坐标），完全依赖源文件标题（`Zhangye Danxia.JPG`）与维基共享资源页面描述（`View from within the Zhangye Danxia National Geological Park`）提供的信息进行锁定。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:47948) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

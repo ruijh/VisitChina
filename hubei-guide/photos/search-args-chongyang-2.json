@@ -1,0 +1,9 @@
+{
+  "queries": [
+    {
+      "query": "古隆中 襄阳 景区 实景 摄影",
+      "prompt": "Choose a real photograph of the exact named place, Hubei China. Prefer Wikimedia Commons file with author and explicit CC/public domain license. Exclude AI, rendered images, maps, logos, stock-photo watermarks and unrelated cities.",
+      "task_name": "chongyang_retry"
+    }
+  ]
+}

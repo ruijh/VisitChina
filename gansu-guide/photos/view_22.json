@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "zhagana",
+    "name": "扎尕那",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\zhagana\\202609_Zhagana_Scenic_Area_133.jpg",
+    "source_title": "File:202609 Zhagana Scenic Area 133.jpg",
+    "source_desc": "Zhagana Scenic Area",
+    "page": "https://commons.wikimedia.org/wiki/File:202609_Zhagana_Scenic_Area_133.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\zhagana\\\\202609_Zhagana_Scenic_Area_133.jpg\",\n  \"filename\": \"202609_Zhagana_Scenic_Area_133.jpg\",\n  \"bytes\": 863085,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/83125643-91bd-4f58-aaf0-e37e44f2b47b.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:56460) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于该图像的实际可见内容，进行如下描述与地点评估：\\n\\n### 一、画面主体与可见元素描述\\n\\n1. **地形地貌**：\\n   * **背景右侧**：耸立着巨大、陡峭的灰色石灰岩/裸岩绝壁，岩壁垂直落差显著。\\n   * **背景及中景山坡**：覆盖着茂密的针叶林带与高山草甸，山体起伏明显。\\n   * **中景谷地与坡地**：由层层叠叠的农田、梯田与缓坡组成。\\n   * **前景**：大片葱郁的针叶树（松/杉类）树冠构成了画面下半部的绿色遮挡。\\n\\n2. **建筑与聚落**：\\n   * **核心聚落（中景）**：密集依山而建的大型藏式村落，房屋以平顶、多层的木石结构建筑为主，外观多呈原木色与土褐色，规整密集地依地形铺展在阶梯状坡地上。\\n   * **边缘与高处建筑**：村落上方边缘处有少量体量稍大的公共建筑或接待建筑；左上方更远的高坡上亦零星分布着其他村寨房舍与一条盘山道路。\\n   * **微观细节**：在村落周边及农田间可见步道、小型田埂路；无现代高层建筑。\\n\\n3. **文字**：\\n   * 全图范围内**无任何清晰可辨认的文字、地名牌或标语**。\\n\\n---\\n\\n### 二、与“扎尕那（Zhagana）”地点相符的证据评估\\n\\n1. **画面内可见的吻合证据（内在特征）**：\\n   * **石城地貌特征**：画面右上方巨大的石灰岩断崖与下方深谷、梯田、高山针叶林共存的复合景观，与甘南迭部扎尕那被称为“石头之城/石匣子”的典型高山峡谷喀斯特断崖地貌高度相符。\\n   * **聚落形态**：沿坡层叠分布的藏式榻板房/平顶土木建筑群落与梯田相映的格局，与扎尕那沟内（如东哇村、业日村或达日村一带）的传统村寨形态一致。\\n\\n2. **必须依赖文件页语境/元数据的信息**：\\n   * **精确身份判定**：由于画面中**没有拍摄到任何地名标识、路标或可读取的铭文**，若脱离文件标题（`File:202609 Zhagana Scenic Area 133.jpg`）与描述（`Zhagana Scenic Area`），仅凭视觉特征无法在绝对意义上排除川西、西藏或甘南交界处其他具类似石山藏寨地貌的区域；因此，“确认为甘肃迭部扎尕那景区”这一确切结论必须依托文件的元数据语境予以证实。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:59928) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { build } from 'esbuild';
+import { fileURLToPath } from 'node:url';
+const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const bundle=await build({entryPoints:[path.join(ROOT,'src/main.js')],bundle:true,format:'iife',minify:true,target:['es2020'],write:false,legalComments:'none',logLevel:'warning',absWorkingDir:ROOT});
+const js=bundle.outputFiles[0].text.replace(/<\/script/gi,'<\\/script');
+const css=fs.readFileSync(path.join(ROOT,'src/style.css'),'utf8');
+const html=fs.readFileSync(path.join(ROOT,'src/index.html'),'utf8').replace('/*__CSS__*/',()=>css).replace('/*__JS__*/',()=>js);
+fs.mkdirSync(path.join(ROOT,'build'),{recursive:true});
+const raw=path.join(ROOT,'build/shandong-3d-travel-map.html');
+fs.writeFileSync(raw,html);fs.copyFileSync(raw,path.join(ROOT,'dist/shandong-3d-travel-map.html'));
+const digest=crypto.createHash('sha256').update(html).digest('hex');
+fs.writeFileSync(path.join(ROOT,'build/build-manifest.json'),JSON.stringify({builtAt:new Date().toISOString(),input:'src/main.js, src/index.html, src/style.css, src/generated/data.js',output:'dist/shandong-3d-travel-map.html',bytes:Buffer.byteLength(html),sha256:digest,oldFilesUntouched:['dist/shandong-3d-guide.html','shots/verify.json']},null,2));
+console.log(JSON.stringify({bytes:Buffer.byteLength(html),sha256:digest}));

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "yellow_crane",
+    "format": "JPEG",
+    "w": 960,
+    "h": 676,
+    "source": "https://commons.wikimedia.org/wiki/File:Yellow_Crane_Tower,_2013_photo.jpg",
+    "visual": true
+  },
+  {
+    "id": "east_lake",
+    "format": "JPEG",
+    "w": 1280,
+    "h": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:East_lake_Wuhan_view_.jpg",
+    "visual": true
+  },
+  {
+    "id": "hubei_museum",
+    "format": "JPEG",
+    "w": 960,
+    "h": 720,
+    "source": "https://commons.wikimedia.org/wiki/File:Hubei_Provincial_Museum_20180406_164929.jpg",
+    "visual": true
+  },
+  {
+    "id": "hubei_art",
+    "format": "JPEG",
+    "w": 1280,
+    "h": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:Hubei-Museum-of-Art-0142.jpg",
+    "visual": true
+  },
+  {
+    "id": "gudao",
+    "format": "JPEG",
+    "w": 1280,
+    "h": 850,
+    "source": "https://commons.wikimedia.org/wiki/File:Gude_Temple.jpg",
+    "visual": true
+  },
+  {
+    "id": "mulan",
+    "format": "JPEG",
+    "w": 1080,
+    "h": 720,
+    "source": "https://www.hubei.gov.cn/jmct/jcms/lyjq/hbwajq/202208/t20220830_4284799.shtml",
+    "visual": true
+  },
+  {
+    "id": "three_gorges",
+    "format": "JPEG",
+    "w": 3072,
+    "h": 2048,
+    "source": "https://commons.wikimedia.org/wiki/File:Three_Gorges_Dam.jpg",
+    "visual": true
+  },
+  {
+    "id": "qingju",
+    "format": "JPEG",
+    "w": 1181,
+    "h": 777,
+    "source": "https://www.hubei.gov.cn/jmct/jcms/lyjq/hbwajq/202208/t20220829_4283635.shtml",
+    "visual": true
+  },
+  {
+    "id": "sanyou",
+    "format": "JPEG",
+    "w": 500,
+    "h": 223,
+    "source": "https://www.fohb.gov.cn/info/2013-04/20130427101000_737.html",
+    "visual": true
+  },
+  {
+    "id": "gezhouba",
+    "format": "JPEG",
+    "w": 1280,
+    "h": 456,
+    "source": "https://commons.wikimedia.org/wiki/File:Xiling_Gorge_2016_3.jpg",
+    "visual": true
+  },
+  {
+    "id": "wudang",
+    "format": "JPEG",
+    "w": 1280,
+    "h": 850,
+    "source": "https://commons.wikimedia.org/wiki/File:Wudangshan_pic_9.jpg",
+    "visual": true
+  },
+  {
+    "id": "shennong",
+    "format": "JPEG",
+    "w": 1280,
+    "h": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:Shennongjia,_Hubei,_China_-_panoramio_(6).jpg",
+    "visual": true
+  },
+  {
+    "id": "enshi_canyon",
+    "format": "JPEG",
+    "w": 250,
+    "h": 364,
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%81%A9%E6%96%BD%E5%A4%A7%E5%B3%A1%E8%B0%B73_-_panoramio.jpg",
+    "visual": true
+  },
+  {
+    "id": "tenglong",
+    "format": "JPEG",
+    "w": 960,
+    "h": 1280,
+    "source": "https://commons.wikimedia.org/wiki/File:Tenglong_Cave.jpg",
+    "visual": true
+  },
+  {
+    "id": "puyuan",
+    "format": "JPEG",
+    "w": 1280,
+    "h": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:Suobuya_Stone_Forest_20240726_161747.jpg",
+    "visual": true
+  },
+  {
+    "id": "tusi",
+    "format": "JPEG",
+    "w": 1280,
+    "h": 720,
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BF%AF%E7%9E%B0%E6%81%A9%E6%96%BD%E5%9C%9F%E5%8F%B8%E5%9F%8E.jpg",
+    "visual": true
+  },
+  {
+    "id": "chibi",
+    "format": "JPEG",
+    "w": 659,
+    "h": 439,
+    "source": "http://en.hubei.gov.cn/photo_gallery/scenery/201205/t20120524_1415395.shtml",
+    "visual": true
+  },
+  {
+    "id": "gui_yuan",
+    "format": "JPEG",
+    "w": 960,
+    "h": 640,
+    "source": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple,_Wuhan_(10160047775).jpg",
+    "visual": true
+  },
+  {
+    "id": "chongyang",
+    "format": "JPEG",
+    "w": 550,
+    "h": 367,
+    "source": "http://www.cnhubei.com/xwzt/2012/hbwlx04/201207/t2131878.shtml",
+    "visual": true
+  },
+  {
+    "id": "mingxianling",
+    "format": "JPEG",
+    "w": 250,
+    "h": 333,
+    "source": "https://commons.wikimedia.org/wiki/File:Mingxianling_minglou.jpg",
+    "visual": true
+  }
+]

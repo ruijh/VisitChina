@@ -1,0 +1,14 @@
+import puppeteer from "puppeteer-core";
+import path from "node:path";
+import {fileURLToPath,pathToFileURL} from "node:url";
+const project=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
+console.log(project);
+const file=path.join(project,"dist","hubei-3d-travel-map.html");
+const browser=await puppeteer.launch({executablePath:"C:/Program Files/Google/Chrome/Application/chrome.exe",headless:true,args:["--no-sandbox","--use-angle=swiftshader","--enable-unsafe-swiftshader"]});
+const page=await browser.newPage();
+page.on("console",m=>console.log("console",m.type(),m.text()));
+page.on("pageerror",e=>console.log("ERROR",e.message));
+await page.goto(pathToFileURL(file).href,{waitUntil:"domcontentloaded",timeout:90000});
+await new Promise(r=>setTimeout(r,5000));
+console.log(await page.evaluate(()=>({title:document.title,body:document.body.innerText.slice(-500),globals:Object.keys(window).filter(k=>/Map|DATA/.test(k)),ready:window.__hubeiMap?.ready})));
+await page.screenshot({path:path.join(project,"verify","diagnostic.png")});await browser.close();

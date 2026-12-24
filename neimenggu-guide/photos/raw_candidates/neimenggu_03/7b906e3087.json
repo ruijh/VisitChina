@@ -1,0 +1,34 @@
+{
+  "id": "neimenggu_03",
+  "file": "photos/raw_candidates/neimenggu_03/7b906e3087.jpg",
+  "title": "File:额尔古纳湿地公园—马蹄岛 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%A2%9D%E5%B0%94%E5%8F%A4%E7%BA%B3%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD%E2%80%94%E9%A9%AC%E8%B9%84%E5%B2%9B_-_panoramio.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/%E9%A2%9D%E5%B0%94%E5%8F%A4%E7%BA%B3%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD%E2%80%94%E9%A9%AC%E8%B9%84%E5%B2%9B_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/%E9%A2%9D%E5%B0%94%E5%8F%A4%E7%BA%B3%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD%E2%80%94%E9%A9%AC%E8%B9%84%E5%B2%9B_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "artist": "中国郑开亮",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "cameraCoordsWgs84": [
+    {
+      "lat": 50.251112,
+      "lon": 120.137558,
+      "primary": "",
+      "type": "camera",
+      "dim": "1000",
+      "globe": "earth"
+    }
+  ],
+  "notes": "额尔古纳湿地公园—马蹄岛",
+  "copyrighted": "True",
+  "sha256": "73e3879abf1309e8eff1fd0e7e802dbcef5f841a75c6591d6f9472064da8f24d",
+  "bytes": 521450,
+  "decodedSize": [
+    1608,
+    1068
+  ],
+  "format": "JPEG",
+  "contentType": "image/jpeg",
+  "sourceMetadata": "research/raw/exact-photo-neimenggu_03.json",
+  "checked": false,
+  "visualStatus": "awaiting_visual_review"
+}

@@ -1,0 +1,86 @@
+{
+  "auditedAt": "2026-12-23T17:51:08.378437+00:00",
+  "tilesDownloaded": {
+    "planned": 432,
+    "ok": 432,
+    "failed": 0,
+    "empty": 0,
+    "nonEmpty": 432,
+    "bytes": 17725190
+  },
+  "bboxLonLat": [
+    109.55,
+    20.12,
+    117.45,
+    25.65
+  ],
+  "zoom": 10,
+  "tileRange": {
+    "x0": 823,
+    "x1": 846,
+    "y0": 436,
+    "y1": 453
+  },
+  "boundaryClip": "Independent DataV 440000 WGS84 polygon union (21 city features); every output point covered; every line/polygon intersected and verified against boundary.buffer(1e-6).",
+  "rawFeatureCountsByLayer": {
+    "place": 105867,
+    "water": 6705,
+    "waterway": 2047,
+    "water_name": 785,
+    "mountain_peak": 4639,
+    "park": 1145
+  },
+  "acceptedRawCounts": {
+    "place": 63987,
+    "water": 4850,
+    "waterway": 1384,
+    "water_name": 554,
+    "mountain_peak": 3407,
+    "park": 171
+  },
+  "rejectedRawCounts": {
+    "place": 41880,
+    "water": 1855,
+    "waterway": 663,
+    "water_name": 231,
+    "mountain_peak": 1232,
+    "park": 974
+  },
+  "rejectionReasons": {},
+  "displayCounts": {
+    "places": 2120,
+    "cityTownPlaces": 1220,
+    "villages": 900,
+    "peaks": 1349,
+    "peaksWithElevation": 573,
+    "rivers": 1371,
+    "namedRivers": 1371,
+    "riverLabels": 90,
+    "lakes": 973,
+    "namedLakes": 29,
+    "lakeLabels": 39,
+    "waterLabels": 79,
+    "parkPolygons": 27,
+    "parkPoints": 16
+  },
+  "requiredLayersPresent": {
+    "place": true,
+    "water": true,
+    "waterway": true,
+    "water_name": true,
+    "mountain_peak": true,
+    "park": true
+  },
+  "outsideResidueValidation": {
+    "outsidePointCount": 0,
+    "invalidPolygonCount": 0,
+    "invalidLineCount": 0,
+    "maxOutsideDistanceDeg": 0.0,
+    "pointRoundingDrops": 1,
+    "checkedAt": "2026-12-23T17:51:01.656037+00:00"
+  },
+  "displayFile": "data/geo/display-osm.json",
+  "displaySha256": "d673ccd6a10c5d2a32f19c88e44a7276c8349b0eb3f4ae04b64834144f26cf3b",
+  "layerAudit": "research/osm-layer-audit.json",
+  "limitations": "z10 generalised vector tiles: not every small river/pond/park is named or present; unnamed water polygons keep empty names; simplified for display at ~0.00035-0.0006 degree tolerance; coordinates are WGS84 display geometry, not survey data."
+}

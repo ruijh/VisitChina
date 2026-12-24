@@ -1,0 +1,44 @@
+{
+ "generatedAt": "2026-12-23T13:47:52Z",
+ "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png",
+ "zoom": 9,
+ "tileRange": {
+  "x": [
+   419,
+   426
+  ],
+  "y": [
+   203,
+   212
+  ]
+ },
+ "tileCount": 80,
+ "tileSize": [
+  256,
+  256
+ ],
+ "allTiles256": true,
+ "sha256VerifiedTiles": 80,
+ "mosaicSize": [
+  2048,
+  2560
+ ],
+ "decodeFormula": "elevation_m = R*256 + G + B/255... → R*256 + G + B/256 - 32768",
+ "fullMosaicMinMax": [
+  -2277.0,
+  3895.0
+ ],
+ "provincePixels": 2088585,
+ "provinceValidPixels": 2088585,
+ "provinceVoidPixels": 62,
+ "provinceValidStats_m": {
+  "min": -800.0,
+  "p1": 5.0,
+  "p50": 36.0,
+  "p99": 912.0,
+  "mean": 118.34510803222656,
+  "max": 1774.0
+ },
+ "voidThreshold_m": -100,
+ "note": "省域外像元（含安徽 bbox 内邻省瓦片）不用于地形渲染；水体/空值像元（约 -1000 以下）在 build_data.py 中裁剪为 0；DEM 为 Mapzen Terrarium 公共瓦片，仅作地形示意，不作测绘依据。"
+}

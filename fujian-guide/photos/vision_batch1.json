@@ -1,0 +1,20 @@
+{
+ "image_info": [
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/08d5aadd-43d0-4ed6-8dba-4c4f4d08da37.jpg",
+   "prompt": "这是武夷山候选照片拼图（2列4行，每张下方有[编号]）。请逐张描述画面（山峰/溪流/建筑/人群等），判断是否为福建武夷山实景，并推荐最适合做\"武夷山\"代表照的1-2个编号；指出任何与武夷山无关的图。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/748627be-8e07-4f23-8e98-da92897b79f2.jpg",
+   "prompt": "这是永定土楼候选照片拼图（2列4行，每张下方有[编号]）。请逐张描述画面，判断是否为福建永定客家土楼（圆楼/方楼/村落）实景，并推荐最适合做\"永定土楼\"代表照的1-2个编号；指出无关的图。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/c4318731-7b19-4c3e-82d9-59006f469593.jpg",
+   "prompt": "这是南靖田螺坑土楼群候选照片拼图（2列4行，每张下方有[编号]）。请逐张描述画面，判断是否能看到\"四菜一汤\"田螺坑土楼群或福建土楼实景，并推荐最适合做\"田螺坑土楼群\"代表照的1-2个编号；指出无关的图。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/f684efd1-29a9-415d-8f1b-7a75a8756227.jpg",
+   "prompt": "这是鼓浪屿候选照片拼图（2列4行，每张下方有[编号]）。请逐张描述画面，判断是否为厦门鼓浪屿实景（日光岩/万国建筑/海滨/老别墅等），并推荐最适合做\"鼓浪屿\"代表照的1-2个编号；指出无关的图。"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "zhangye_dafo",
+    "name": "张掖大佛寺",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\zhangye_dafo\\Zhangye_Dafo_Si_2014_01_02_15-26-54.jpg",
+    "source_title": "File:Zhangye Dafo Si 2014.01.02 15-26-54.jpg",
+    "source_desc": "张掖大佛寺—— 大殿",
+    "page": "https://commons.wikimedia.org/wiki/File:Zhangye_Dafo_Si_2014.01.02_15-26-54.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\zhangye_dafo\\\\Zhangye_Dafo_Si_2014_01_02_15-26-54.jpg\",\n  \"filename\": \"Zhangye_Dafo_Si_2014_01_02_15-26-54.jpg\",\n  \"bytes\": 801296,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/90e110f5-7f41-49a2-bd07-9ea30277d236.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:6752) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于对所提供实景照片的客观观察，具体描述与证据评估如下：\\n\\n### 一、 可见主体与画面细节\\n\\n1. **主体建筑（大殿）**：\\n   * 画面正中央为一座规模宏大、面阔多间的中国传统重檐木结构双层大殿。\\n   * **屋顶与斗栱**：上层为坡屋顶（青灰瓦，脊饰完整），檐下密布繁复的木质斗栱支撑；各层挑檐翼角起翘，悬挂风铃。\\n   * **门窗与走廊**：二层设有环廊和精细雕刻的木质直棂/回纹栏杆；一层为对称的通长木门窗，正中设有开启的大门。\\n   * **台基与石阶**：大殿坐落在抬高的石筑台基之上，正前方有三组对称的带雕花石栏杆的石阶通往月台，栏杆旁设有刻有“卐”字纹饰的石灯台。\\n\\n2. **前景与庭院**：\\n   * 前景开阔，铺设灰白色平整石砖。\\n   * 正中置有一尊四足长方形雕纹青绿/铜质香炉（或宝鼎），侧面饰有浪花祥云等浮雕纹样。\\n   * 台基左右两侧立有高大的落叶乔木（呈冬季干枯/无叶状态），树干与枝头绑扎有大量祈福的红色丝带/红布条。\\n\\n3. **可见文字与标识**：\\n   * 二层屋檐正下方正中悬挂有一块横式木匾额；一层主入口上方亦悬有一块横匾。由于视距较远，匾额上的汉字笔画未能清晰辨读。\\n   * 正门两侧立柱悬挂有深蓝色底色的长幅对联/布幅。\\n   * 左侧树旁立有一处棕色立杆的双向景区导览指示牌（其上字迹细小不可辨）。\\n\\n4. **环境与光影**：\\n   * 背景为整片纯净明朗的湛蓝天空，无云遮挡。\\n   * 光照自画面左上方斜射，在地面投下长影，呈现出北方/西北干燥晴朗季节（结合枯木与光影角度可推测为冬春季）的特征。\\n\\n---\\n\\n### 二、 与地点（张掖大佛寺）相符的证据评估\\n\\n* **照片内直接吻合的视觉特征**：\\n  * 该大殿的大跨度面阔、双层重檐、粗壮木柱与规整的斗栱形制，与全国重点文物保护单位**张掖大佛寺大佛殿（正殿）**现存的木构外立面形式（重檐歇山顶、上下两层九开间）高度吻合。\\n  * 殿前台基、三路石踏道、石灯构件及空旷的砖铺庭院布局与大佛寺中轴线布局一致。\\n  * 背景枯立的高大杨树和晴朗干燥的气候，符合河西走廊（张掖）冬季的自然地理景观。\\n\\n* **只能依靠文件页语境/元数据确认的信息**：\\n  * **具体名称与归属**：殿阁匾额文字在照片当前分辨率下无法直接清晰拼读出“大佛寺”或具体殿宇名称，确认其为“张掖大佛寺大殿”需依赖文件元数据和标题说明。\\n  * **地理坐标与建档信息**：如站点ID（`zhangye_dafo`）、具体拍摄日期时间（2014年1月2日 15:26）均无法直接从画面像素中推导，必须依赖原始文件页所提供的语境。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:34520) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

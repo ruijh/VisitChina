@@ -1,0 +1,403 @@
+{
+ "generatedAt": "2026-12-24T10:54:34+0800",
+ "method": "DataV GeoAtlas GCJ-02 raw bytes kept untouched; standard iterative GCJ-02->WGS-84 inverse (8 iterations, residual <1e-9 deg); shapely.geometry.shape -> shapely.ops.transform -> shapely.geometry.mapping; holes and MultiPolygon preserved",
+ "sources": {
+  "province_outline": {
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/530000.json",
+   "rawFile": "raw/530000.json",
+   "rawSha256": "8e61641a2fceab329dfc81c282a0b51b90c045bc43a2f08b64f9d5ac4ffd51ac",
+   "rawBytes": 40368,
+   "coordSysRaw": "GCJ-02"
+  },
+  "province_full": {
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+   "rawFile": "raw/530000_full.json",
+   "rawSha256": "c11c7adf7581fc53e965bf0fd2b3217213f118c59ebddf4cab929c51ee00aa6e",
+   "rawBytes": 122596,
+   "coordSysRaw": "GCJ-02"
+  }
+ },
+ "province": {
+  "type": "MultiPolygon",
+  "polygons": 1,
+  "rings": 1,
+  "holes": 0,
+  "vertices": 1785,
+  "valid": true,
+  "area_km2": 381763.6,
+  "errors": [],
+  "warnings": [],
+  "bounds_wgs84": [
+   97.528393,
+   21.144353,
+   106.188918,
+   29.226132
+  ],
+  "name": "云南省",
+  "adcode": "530000",
+  "repaired": false
+ },
+ "prefectures": [
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 356,
+   "valid": true,
+   "area_km2": 20938.3,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    102.169574,
+    24.389006,
+    103.668136,
+    26.545255
+   ],
+   "name": "昆明市",
+   "adcode": "530100",
+   "repaired": false
+  },
+  {
+   "type": "Polygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 390,
+   "valid": true,
+   "area_km2": 28848.6,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    103.057691,
+    24.354811,
+    104.825488,
+    27.055249
+   ],
+   "name": "曲靖市",
+   "adcode": "530300",
+   "repaired": true
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 356,
+   "valid": true,
+   "area_km2": 14902.3,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    101.275581,
+    23.317148,
+    103.149271,
+    24.955141
+   ],
+   "name": "玉溪市",
+   "adcode": "530400",
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 261,
+   "valid": true,
+   "area_km2": 19017.8,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    98.088932,
+    24.124174,
+    100.045432,
+    25.859578
+   ],
+   "name": "保山市",
+   "adcode": "530500",
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 354,
+   "valid": true,
+   "area_km2": 22384.2,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    102.871147,
+    26.53804,
+    105.310862,
+    28.670582
+   ],
+   "name": "昭通市",
+   "adcode": "530600",
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 312,
+   "valid": true,
+   "area_km2": 20502.2,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    99.382212,
+    25.988689,
+    101.511059,
+    27.925808
+   ],
+   "name": "丽江市",
+   "adcode": "530700",
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 408,
+   "valid": true,
+   "area_km2": 44070.2,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    99.157563,
+    22.031066,
+    102.321152,
+    24.825147
+   ],
+   "name": "普洱市",
+   "adcode": "530800",
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 244,
+   "valid": true,
+   "area_km2": 23596.3,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    98.668565,
+    23.076015,
+    100.545401,
+    25.035734
+   ],
+   "name": "临沧市",
+   "adcode": "530900",
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 323,
+   "valid": true,
+   "area_km2": 28352.8,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    100.719377,
+    24.223393,
+    102.477574,
+    26.503256
+   ],
+   "name": "楚雄彝族自治州",
+   "adcode": "532300",
+   "repaired": false
+  },
+  {
+   "type": "Polygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 439,
+   "valid": true,
+   "area_km2": 32065.2,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    101.798871,
+    22.444301,
+    104.280456,
+    24.764426
+   ],
+   "name": "红河哈尼族彝族自治州",
+   "adcode": "532500",
+   "repaired": true
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 332,
+   "valid": true,
+   "area_km2": 31377.6,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    103.573157,
+    22.691242,
+    106.188918,
+    24.475764
+   ],
+   "name": "文山壮族苗族自治州",
+   "adcode": "532600",
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 222,
+   "valid": true,
+   "area_km2": 19031.2,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    99.943319,
+    21.144353,
+    101.834105,
+    22.597499
+   ],
+   "name": "西双版纳傣族自治州",
+   "adcode": "532800",
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 327,
+   "valid": true,
+   "area_km2": 28236.6,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    98.864307,
+    24.666254,
+    101.034123,
+    26.699467
+   ],
+   "name": "大理白族自治州",
+   "adcode": "532900",
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 187,
+   "valid": true,
+   "area_km2": 11144.8,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    97.528393,
+    23.843969,
+    98.726506,
+    25.338879
+   ],
+   "name": "德宏傣族景颇族自治州",
+   "adcode": "533100",
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 333,
+   "valid": true,
+   "area_km2": 14544.5,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    98.131917,
+    25.553346,
+    99.642397,
+    28.397473
+   ],
+   "name": "怒江傈僳族自治州",
+   "adcode": "533300",
+   "repaired": false
+  },
+  {
+   "type": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "vertices": 376,
+   "valid": true,
+   "area_km2": 23109.6,
+   "errors": [],
+   "warnings": [],
+   "bounds_wgs84": [
+    98.593976,
+    26.870826,
+    100.307957,
+    29.226132
+   ],
+   "name": "迪庆藏族自治州",
+   "adcode": "533400",
+   "repaired": false
+  }
+ ],
+ "conversionResiduals": {
+  "roundTripMaxLonDeg": 5.00729925079213e-07,
+  "roundTripMaxLatDeg": 4.975739500423515e-07,
+  "approxMeters": 0.0557,
+  "samples": 200
+ },
+ "prefecturesUnion": {
+  "type": "Polygon",
+  "polygons": 1,
+  "rings": 1,
+  "holes": 0,
+  "vertices": 1785,
+  "valid": true,
+  "area_km2": 381763.6,
+  "errors": [],
+  "warnings": [],
+  "bounds_wgs84": [
+   97.528393,
+   21.144353,
+   106.188918,
+   29.226132
+  ]
+ },
+ "areaChecks": {
+  "provinceAreaKm2": 381763.6,
+  "sumOfPrefectureAreasKm2": 382122.2,
+  "prefecturesUnionAreaKm2": 381763.6,
+  "sumVsProvincePct": 0.0939,
+  "unionVsProvincePct": 0.0,
+  "unionProvinceSymmetricDiffKm2": 0.0,
+  "officialReferenceAreaKm2": 394100,
+  "provinceWithinReasonableRange": true,
+  "prefectureCount": 16,
+  "prefectureCountExpected": 16,
+  "allValid": true
+ },
+ "outputs": {
+  "outline": "yunnan_outline_wgs84.json",
+  "full": "yunnan_full_wgs84.json",
+  "citiesDir": "cities_wgs84"
+ }
+}

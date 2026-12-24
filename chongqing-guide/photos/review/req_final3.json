@@ -1,0 +1,29 @@
+{
+ "image_info": [
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/bb6158da-5379-48f2-ae0c-3692d3e8e53c.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是白公馆（重庆沙坪坝区歌乐山香山别墅旧址）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/14b46d7c-afed-42e9-8be7-ae8b65a8cc3a.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是渣滓洞（重庆沙坪坝区歌山看守所旧址）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/0dbd7bf1-9e2b-4882-956d-4d7b318bb6f1.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是大足石刻（重庆大足区宝顶山摩崖造像）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/632fdd1e-f3b9-4ad7-befd-951b83f52316.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是武隆天生三桥（重庆武隆区喀斯特天生石桥峡谷）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/ac6c915a-d137-48f6-bf4e-25f832d39225.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是仙女山（重庆武隆区高山草原与森林景区）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  }
+ ]
+}

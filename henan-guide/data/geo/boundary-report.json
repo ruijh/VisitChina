@@ -1,0 +1,1098 @@
+{
+ "generatedAt": "2026-12-23T06:39:13.031124+00:00",
+ "source": "DataV GeoAtlas areas_v3",
+ "baseUrl": "https://geo.datav.aliyun.com/areas_v3/bound/",
+ "crsConversion": "GCJ-02 -> WGS-84 standard iterative inverse (published GCJ-02 offset algorithm), 40 iterations, residual < 1e-11 deg",
+ "downloads": [
+  {
+   "name": "410000.json",
+   "status": "existing",
+   "bytes": 47440,
+   "sha256": "cbcf2abc10ae108a53676b69889b36d26626c0c938a4b984b3487e59e05e31cf",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/410000.json"
+  },
+  {
+   "name": "410000_full.json",
+   "status": "existing",
+   "bytes": 153774,
+   "sha256": "34119256db754324763c8484122d71524818c9cec974207bd27a9aafe2d8ad63",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json"
+  },
+  {
+   "name": "410100_full.json",
+   "status": "existing",
+   "bytes": 105472,
+   "sha256": "2a3f630fb63d4bb465610919d31b3bd2f0bebf83f03a21707ab1caaa2e2ceb2f",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/410100_full.json"
+  },
+  {
+   "name": "410200_full.json",
+   "status": "existing",
+   "bytes": 47709,
+   "sha256": "62f6793030f3682b85f0b8408a6434e9b3736a6a92cffe6caa234f109d504822",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/410200_full.json"
+  },
+  {
+   "name": "410300_full.json",
+   "status": "existing",
+   "bytes": 84223,
+   "sha256": "8fd2a44d4f43595e543ca9d0ae6c187386080b6b2d733d38d8944cc3665bc635",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/410300_full.json"
+  },
+  {
+   "name": "410400_full.json",
+   "status": "existing",
+   "bytes": 54854,
+   "sha256": "150bda432dfe422ddb6987d11c9daf929408ae4018d0db1dd1b1f495c45f17a3",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/410400_full.json"
+  },
+  {
+   "name": "410500_full.json",
+   "status": "existing",
+   "bytes": 62825,
+   "sha256": "79b0df6f2a4c08e8637a7ceb63ae16b0dbf0acdafce0d9f38a6493e3209fcfda",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/410500_full.json"
+  },
+  {
+   "name": "410600_full.json",
+   "status": "existing",
+   "bytes": 35065,
+   "sha256": "847b577fc3ff1a7f86056fa880bf3236e626574ba3a845e4c9135fbb0ca5969e",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/410600_full.json"
+  },
+  {
+   "name": "410700_full.json",
+   "status": "existing",
+   "bytes": 61144,
+   "sha256": "2808bffb328a94c4c39055989b11f6318073135d9ee5fad4feb71d8708492f6b",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/410700_full.json"
+  },
+  {
+   "name": "410800_full.json",
+   "status": "existing",
+   "bytes": 66699,
+   "sha256": "583277a6b83121e877b8cc79273ed388007702c9bd3e10a1e7e45efb59cc96b8",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/410800_full.json"
+  },
+  {
+   "name": "410900_full.json",
+   "status": "existing",
+   "bytes": 33418,
+   "sha256": "462a148707ec12d275debfca8751d7547e74fe7210143f1ad263a64fce415b80",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/410900_full.json"
+  },
+  {
+   "name": "411000_full.json",
+   "status": "existing",
+   "bytes": 61790,
+   "sha256": "61cf4f2f77614734046969aceb07012067e72eb4a8b66740afd14fc80cbba1ac",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/411000_full.json"
+  },
+  {
+   "name": "411100_full.json",
+   "status": "existing",
+   "bytes": 44291,
+   "sha256": "73e5da53e5ab10413c63c03bccc760cc37c77bdc8c48c86c7bb0c6f0bb9158af",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/411100_full.json"
+  },
+  {
+   "name": "411200_full.json",
+   "status": "existing",
+   "bytes": 50834,
+   "sha256": "8d2a883a54e0838bf044bd7c85ab1888ab7e6fe69e5c15efa30f497df04c85a5",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/411200_full.json"
+  },
+  {
+   "name": "411300_full.json",
+   "status": "existing",
+   "bytes": 131107,
+   "sha256": "eebb624a11d6fca61a1fc47041be56d76ccdf08b4a34e0c75263fe723462f661",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/411300_full.json"
+  },
+  {
+   "name": "411400_full.json",
+   "status": "existing",
+   "bytes": 74167,
+   "sha256": "8805e34231099ccf9c8a69247eb8014b2aae61030027894ca8a66b39e5ffcf39",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/411400_full.json"
+  },
+  {
+   "name": "411500_full.json",
+   "status": "existing",
+   "bytes": 106924,
+   "sha256": "35f0a08ad2c2d908af1364348d5f45eb4c17bb73918d46c376001ec617efe8f5",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/411500_full.json"
+  },
+  {
+   "name": "411600_full.json",
+   "status": "existing",
+   "bytes": 74379,
+   "sha256": "c266d9147f7e219e48c567e7e67612c6432f7eab3817492916847a64a5c1de31",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/411600_full.json"
+  },
+  {
+   "name": "411700_full.json",
+   "status": "existing",
+   "bytes": 93069,
+   "sha256": "3c95701a0cb72e5feff6274ad55a7652b999772abe8d2f8601105991e3f2bd33",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/411700_full.json"
+  },
+  {
+   "name": "419001_full.json",
+   "status": "missing",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/419001_full.json",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "recordedAt": "2026-12-23T06:39:13.979537+00:00"
+  }
+ ],
+ "province": {
+  "adcode": "410000",
+  "name": "河南省",
+  "geomType": "MultiPolygon",
+  "areaKm2": 165631.39,
+  "bounds": [
+   110.355037,
+   31.385443,
+   116.645107,
+   36.365879
+  ],
+  "polygons": 4,
+  "rings": 5,
+  "holes": 1,
+  "minRingPoints": 4,
+  "degenerateRings": 0,
+  "zeroAreaRings": 0,
+  "center": [
+   113.50007,
+   33.87566
+  ]
+ },
+ "cities": [
+  {
+   "adcode": "410100",
+   "name": "郑州市",
+   "areaKm2": 7617.93,
+   "geomType": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "minRingPoints": 297,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    113.659318,
+    34.759093
+   ]
+  },
+  {
+   "adcode": "410200",
+   "name": "开封市",
+   "areaKm2": 6304.13,
+   "geomType": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "minRingPoints": 310,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    114.335556,
+    34.797889
+   ]
+  },
+  {
+   "adcode": "410300",
+   "name": "洛阳市",
+   "areaKm2": 15267.19,
+   "geomType": "MultiPolygon",
+   "polygons": 2,
+   "rings": 2,
+   "holes": 0,
+   "minRingPoints": 5,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    112.42816,
+    34.663984
+   ]
+  },
+  {
+   "adcode": "410400",
+   "name": "平顶山市",
+   "areaKm2": 7894.34,
+   "geomType": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "minRingPoints": 345,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    113.30145,
+    33.736693
+   ]
+  },
+  {
+   "adcode": "410500",
+   "name": "安阳市",
+   "areaKm2": 7535.37,
+   "geomType": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "minRingPoints": 484,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    114.346435,
+    36.103323
+   ]
+  },
+  {
+   "adcode": "410600",
+   "name": "鹤壁市",
+   "areaKm2": 2174.35,
+   "geomType": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "minRingPoints": 180,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    114.289524,
+    35.748316
+   ]
+  },
+  {
+   "adcode": "410700",
+   "name": "新乡市",
+   "areaKm2": 8400.75,
+   "geomType": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "minRingPoints": 320,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    113.87805,
+    35.303204
+   ]
+  },
+  {
+   "adcode": "410800",
+   "name": "焦作市",
+   "areaKm2": 4077.15,
+   "geomType": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "minRingPoints": 199,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    113.231894,
+    35.239523
+   ]
+  },
+  {
+   "adcode": "410900",
+   "name": "濮阳市",
+   "areaKm2": 4350.65,
+   "geomType": "MultiPolygon",
+   "polygons": 2,
+   "rings": 2,
+   "holes": 0,
+   "minRingPoints": 7,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    115.035387,
+    35.768219
+   ]
+  },
+  {
+   "adcode": "411000",
+   "name": "许昌市",
+   "areaKm2": 4996.16,
+   "geomType": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "minRingPoints": 292,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    113.820097,
+    34.024458
+   ]
+  },
+  {
+   "adcode": "411100",
+   "name": "漯河市",
+   "areaKm2": 2682.77,
+   "geomType": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "minRingPoints": 215,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    114.02047,
+    33.577333
+   ]
+  },
+  {
+   "adcode": "411200",
+   "name": "三门峡市",
+   "areaKm2": 9983.54,
+   "geomType": "MultiPolygon",
+   "polygons": 1,
+   "rings": 2,
+   "holes": 1,
+   "minRingPoints": 5,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    111.18809,
+    34.778299
+   ]
+  },
+  {
+   "adcode": "411300",
+   "name": "南阳市",
+   "areaKm2": 26278.69,
+   "geomType": "MultiPolygon",
+   "polygons": 3,
+   "rings": 3,
+   "holes": 0,
+   "minRingPoints": 4,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    112.535094,
+    33.001092
+   ]
+  },
+  {
+   "adcode": "411400",
+   "name": "商丘市",
+   "areaKm2": 10751.34,
+   "geomType": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "minRingPoints": 405,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    115.645006,
+    34.438426
+   ]
+  },
+  {
+   "adcode": "411500",
+   "name": "信阳市",
+   "areaKm2": 18530.3,
+   "geomType": "MultiPolygon",
+   "polygons": 1,
+   "rings": 2,
+   "holes": 1,
+   "minRingPoints": 6,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    114.06915,
+    32.125232
+   ]
+  },
+  {
+   "adcode": "411600",
+   "name": "周口市",
+   "areaKm2": 11940.45,
+   "geomType": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "minRingPoints": 429,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    114.644289,
+    33.622012
+   ]
+  },
+  {
+   "adcode": "411700",
+   "name": "驻马店市",
+   "areaKm2": 14922.02,
+   "geomType": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "minRingPoints": 489,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    114.018864,
+    32.982011
+   ]
+  },
+  {
+   "adcode": "419001",
+   "name": "济源市",
+   "areaKm2": 1924.27,
+   "geomType": "MultiPolygon",
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "minRingPoints": 131,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "centerWgs84": [
+    112.584107,
+    35.091217
+   ]
+  }
+ ],
+ "districts": [
+  {
+   "adcode": "410100",
+   "name": "郑州市",
+   "status": "ok",
+   "featureCount": 12,
+   "allValid": true
+  },
+  {
+   "adcode": "410200",
+   "name": "开封市",
+   "status": "ok",
+   "featureCount": 9,
+   "allValid": true
+  },
+  {
+   "adcode": "410300",
+   "name": "洛阳市",
+   "status": "ok",
+   "featureCount": 14,
+   "allValid": true
+  },
+  {
+   "adcode": "410400",
+   "name": "平顶山市",
+   "status": "ok",
+   "featureCount": 10,
+   "allValid": true
+  },
+  {
+   "adcode": "410500",
+   "name": "安阳市",
+   "status": "ok",
+   "featureCount": 9,
+   "allValid": true
+  },
+  {
+   "adcode": "410600",
+   "name": "鹤壁市",
+   "status": "ok",
+   "featureCount": 5,
+   "allValid": true
+  },
+  {
+   "adcode": "410700",
+   "name": "新乡市",
+   "status": "ok",
+   "featureCount": 12,
+   "allValid": true
+  },
+  {
+   "adcode": "410800",
+   "name": "焦作市",
+   "status": "ok",
+   "featureCount": 10,
+   "allValid": true
+  },
+  {
+   "adcode": "410900",
+   "name": "濮阳市",
+   "status": "ok",
+   "featureCount": 6,
+   "allValid": true
+  },
+  {
+   "adcode": "411000",
+   "name": "许昌市",
+   "status": "ok",
+   "featureCount": 6,
+   "allValid": true
+  },
+  {
+   "adcode": "411100",
+   "name": "漯河市",
+   "status": "ok",
+   "featureCount": 5,
+   "allValid": true
+  },
+  {
+   "adcode": "411200",
+   "name": "三门峡市",
+   "status": "ok",
+   "featureCount": 6,
+   "allValid": true
+  },
+  {
+   "adcode": "411300",
+   "name": "南阳市",
+   "status": "ok",
+   "featureCount": 13,
+   "allValid": true
+  },
+  {
+   "adcode": "411400",
+   "name": "商丘市",
+   "status": "ok",
+   "featureCount": 9,
+   "allValid": true
+  },
+  {
+   "adcode": "411500",
+   "name": "信阳市",
+   "status": "ok",
+   "featureCount": 10,
+   "allValid": true
+  },
+  {
+   "adcode": "411600",
+   "name": "周口市",
+   "status": "ok",
+   "featureCount": 10,
+   "allValid": true
+  },
+  {
+   "adcode": "411700",
+   "name": "驻马店市",
+   "status": "ok",
+   "featureCount": 10,
+   "allValid": true
+  },
+  {
+   "adcode": "419001",
+   "name": "济源市",
+   "status": "missing",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ],
+ "checks": {
+  "province": {
+   "label": "河南省",
+   "geomType": "MultiPolygon",
+   "valid": true,
+   "areaKm2": 165631.39,
+   "bounds": [
+    110.355037,
+    31.385443,
+    116.645107,
+    36.365879
+   ],
+   "polygons": 4,
+   "rings": 5,
+   "holes": 1,
+   "minRingPoints": 4,
+   "degenerateRings": 0,
+   "zeroAreaRings": 0,
+   "pass": true,
+   "areaDeviationFrom": {
+    "expectedKm2": 167000.0,
+    "relative": -0.0082,
+    "within5pct": true
+   },
+   "gcj02RawAreaKm2": 165697.96
+  },
+  "cities": {
+   "count": 18,
+   "allValid": true,
+   "perCity": [
+    {
+     "label": "郑州市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 7617.93,
+     "bounds": [
+      112.715735,
+      34.263409,
+      114.214833,
+      34.990089
+     ],
+     "polygons": 1,
+     "rings": 1,
+     "holes": 0,
+     "minRingPoints": 297,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": true
+    },
+    {
+     "label": "开封市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 6304.13,
+     "bounds": [
+      113.872292,
+      34.199411,
+      115.261521,
+      35.025298
+     ],
+     "polygons": 1,
+     "rings": 1,
+     "holes": 0,
+     "minRingPoints": 310,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": true
+    },
+    {
+     "label": "洛阳市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 15267.19,
+     "bounds": [
+      111.132415,
+      33.572801,
+      112.978592,
+      35.07102
+     ],
+     "polygons": 2,
+     "rings": 2,
+     "holes": 0,
+     "minRingPoints": 5,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": true
+    },
+    {
+     "label": "平顶山市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 7894.34,
+     "bounds": [
+      112.241946,
+      33.130021,
+      113.682351,
+      34.346385
+     ],
+     "polygons": 1,
+     "rings": 1,
+     "holes": 0,
+     "minRingPoints": 345,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": true
+    },
+    {
+     "label": "安阳市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 7535.37,
+     "bounds": [
+      113.630701,
+      35.2063,
+      114.982632,
+      36.365879
+     ],
+     "polygons": 1,
+     "rings": 1,
+     "holes": 0,
+     "minRingPoints": 484,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": true
+    },
+    {
+     "label": "鹤壁市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 2174.35,
+     "bounds": [
+      113.989918,
+      35.44474,
+      114.747644,
+      36.052031
+     ],
+     "polygons": 1,
+     "rings": 1,
+     "holes": 0,
+     "minRingPoints": 180,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": true
+    },
+    {
+     "label": "新乡市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 8400.75,
+     "bounds": [
+      113.37655,
+      34.878633,
+      115.011463,
+      35.837473
+     ],
+     "polygons": 1,
+     "rings": 1,
+     "holes": 0,
+     "minRingPoints": 320,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": true
+    },
+    {
+     "label": "焦作市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 4077.15,
+     "bounds": [
+      112.563249,
+      34.811826,
+      113.639412,
+      35.49516
+     ],
+     "polygons": 1,
+     "rings": 1,
+     "holes": 0,
+     "minRingPoints": 199,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": true
+    },
+    {
+     "label": "濮阳市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 4350.65,
+     "bounds": [
+      114.86889,
+      35.337764,
+      116.093457,
+      36.212655
+     ],
+     "polygons": 2,
+     "rings": 2,
+     "holes": 0,
+     "minRingPoints": 7,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": true
+    },
+    {
+     "label": "许昌市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 4996.16,
+     "bounds": [
+      113.060562,
+      33.689227,
+      114.319318,
+      34.406199
+     ],
+     "polygons": 1,
+     "rings": 1,
+     "holes": 0,
+     "minRingPoints": 292,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": false
+    },
+    {
+     "label": "漯河市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 2682.77,
+     "bounds": [
+      113.460214,
+      33.406534,
+      114.289627,
+      33.988628
+     ],
+     "polygons": 1,
+     "rings": 1,
+     "holes": 0,
+     "minRingPoints": 215,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": true
+    },
+    {
+     "label": "三门峡市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 9983.54,
+     "bounds": [
+      110.355037,
+      33.55212,
+      112.025732,
+      35.082952
+     ],
+     "polygons": 1,
+     "rings": 2,
+     "holes": 1,
+     "minRingPoints": 5,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": false
+    },
+    {
+     "label": "南阳市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 26278.69,
+     "bounds": [
+      110.977356,
+      32.271509,
+      113.808564,
+      33.802777
+     ],
+     "polygons": 3,
+     "rings": 3,
+     "holes": 0,
+     "minRingPoints": 4,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": true
+    },
+    {
+     "label": "商丘市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 10751.34,
+     "bounds": [
+      114.822835,
+      33.710381,
+      116.645107,
+      34.860003
+     ],
+     "polygons": 1,
+     "rings": 1,
+     "holes": 0,
+     "minRingPoints": 405,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": true
+    },
+    {
+     "label": "信阳市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 18530.3,
+     "bounds": [
+      113.704623,
+      31.385443,
+      115.937419,
+      32.662177
+     ],
+     "polygons": 1,
+     "rings": 2,
+     "holes": 1,
+     "minRingPoints": 6,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": false
+    },
+    {
+     "label": "周口市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 11940.45,
+     "bounds": [
+      114.085446,
+      33.054712,
+      115.648142,
+      34.33751
+     ],
+     "polygons": 1,
+     "rings": 1,
+     "holes": 0,
+     "minRingPoints": 429,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": true
+    },
+    {
+     "label": "驻马店市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 14922.02,
+     "bounds": [
+      113.091476,
+      32.281094,
+      115.213902,
+      33.531063
+     ],
+     "polygons": 1,
+     "rings": 1,
+     "holes": 0,
+     "minRingPoints": 489,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": true
+    },
+    {
+     "label": "济源市",
+     "geomType": "MultiPolygon",
+     "valid": true,
+     "areaKm2": 1924.27,
+     "bounds": [
+      112.028779,
+      34.893685,
+      112.760659,
+      35.280221
+     ],
+     "polygons": 1,
+     "rings": 1,
+     "holes": 0,
+     "minRingPoints": 131,
+     "degenerateRings": 0,
+     "zeroAreaRings": 0,
+     "pass": true,
+     "rawSourceValid": true
+    }
+   ],
+   "sumOfCityAreasKm2": 165631.39,
+   "unionOfCitiesAreaKm2": 165631.39,
+   "provinceAreaKm2": 165631.39,
+   "sumVsProvinceRelative": -0.0,
+   "unionVsProvinceRelative": -0.0,
+   "coverageGapKm2": 0.0,
+   "coverageOverlapKm2": -0.0
+  },
+  "summary": {
+   "allRingsGe4": true,
+   "allValidTopology": true,
+   "allAreasPositive": true,
+   "multiPolygonPreserved": true,
+   "holesPreserved": {
+    "provinceHoles": 1,
+    "cityHolesTotal": 2
+   },
+   "citySumWithin1pct": true,
+   "pass": true
+  }
+ },
+ "topologyRepairs": [
+  {
+   "label": "许昌市",
+   "rawValid": false,
+   "rawReason": "Self-intersection[113.818009 33.88663]",
+   "repairedBy": "shapely.make_valid(raw) + extract Polygon parts -> MultiPolygon (applied before GCJ-02->WGS-84 transform)",
+   "rawAreaKm2": 4994.02,
+   "repairedAreaKm2": 4994.02,
+   "repairedValid": true,
+   "geomTypeAfter": "MultiPolygon"
+  },
+  {
+   "label": "三门峡市",
+   "rawValid": false,
+   "rawReason": "Self-intersection[112.030231 34.782668]",
+   "repairedBy": "shapely.make_valid(raw) + extract Polygon parts -> MultiPolygon (applied before GCJ-02->WGS-84 transform)",
+   "rawAreaKm2": 9997.7,
+   "repairedAreaKm2": 9997.7,
+   "repairedValid": true,
+   "geomTypeAfter": "MultiPolygon"
+  },
+  {
+   "label": "信阳市",
+   "rawValid": false,
+   "rawReason": "Self-intersection[113.769063 32.301324]",
+   "repairedBy": "shapely.make_valid(raw) + extract Polygon parts -> MultiPolygon (applied before GCJ-02->WGS-84 transform)",
+   "rawAreaKm2": 18525.54,
+   "repairedAreaKm2": 18525.54,
+   "repairedValid": true,
+   "geomTypeAfter": "MultiPolygon"
+  },
+  {
+   "label": "平顶山市/鲁山县(raw)",
+   "rawValid": false,
+   "rawReason": "Self-intersection[113.232481 33.664109]",
+   "repairedBy": "shapely.make_valid(raw) + extract Polygon parts -> MultiPolygon (applied before GCJ-02->WGS-84 transform)",
+   "rawAreaKm2": 2407.46,
+   "repairedAreaKm2": 2407.46,
+   "repairedValid": true,
+   "geomTypeAfter": "MultiPolygon"
+  },
+  {
+   "label": "许昌市/建安区(raw)",
+   "rawValid": false,
+   "rawReason": "Self-intersection[113.900985 33.946391]",
+   "repairedBy": "shapely.make_valid(raw) + extract Polygon parts -> MultiPolygon (applied before GCJ-02->WGS-84 transform)",
+   "rawAreaKm2": 997.13,
+   "repairedAreaKm2": 997.13,
+   "repairedValid": true,
+   "geomTypeAfter": "MultiPolygon"
+  },
+  {
+   "label": "三门峡市/渑池县(raw)",
+   "rawValid": false,
+   "rawReason": "Self-intersection[112.02881 34.778972]",
+   "repairedBy": "shapely.make_valid(raw) + extract Polygon parts -> MultiPolygon (applied before GCJ-02->WGS-84 transform)",
+   "rawAreaKm2": 1376.97,
+   "repairedAreaKm2": 1376.97,
+   "repairedValid": true,
+   "geomTypeAfter": "MultiPolygon"
+  },
+  {
+   "label": "南阳市/南召县(raw)",
+   "rawValid": false,
+   "rawReason": "Self-intersection[112.665774894328 33.3202832631016]",
+   "repairedBy": "shapely.make_valid(raw) + extract Polygon parts -> MultiPolygon (applied before GCJ-02->WGS-84 transform)",
+   "rawAreaKm2": 2914.96,
+   "repairedAreaKm2": 2914.96,
+   "repairedValid": true,
+   "geomTypeAfter": "MultiPolygon"
+  },
+  {
+   "label": "南阳市/方城县(raw)",
+   "rawValid": false,
+   "rawReason": "Self-intersection[112.665571656615 33.3201110382076]",
+   "repairedBy": "shapely.make_valid(raw) + extract Polygon parts -> MultiPolygon (applied before GCJ-02->WGS-84 transform)",
+   "rawAreaKm2": 2520.33,
+   "repairedAreaKm2": 2520.33,
+   "repairedValid": true,
+   "geomTypeAfter": "MultiPolygon"
+  },
+  {
+   "label": "信阳市/浉河区(raw)",
+   "rawValid": false,
+   "rawReason": "Self-intersection[113.769068 32.301308]",
+   "repairedBy": "shapely.make_valid(raw) + extract Polygon parts -> MultiPolygon (applied before GCJ-02->WGS-84 transform)",
+   "rawAreaKm2": 1749.33,
+   "repairedAreaKm2": 1749.33,
+   "repairedValid": true,
+   "geomTypeAfter": "MultiPolygon"
+  }
+ ],
+ "gcjToWgs": {
+  "samplePoints": 225,
+  "maxForwardInverseResidualDeg": 1.4210854715202004e-14,
+  "shiftMetersMin": 525.45,
+  "shiftMetersMax": 617.97,
+  "shiftMetersMean": 592.51
+ }
+}

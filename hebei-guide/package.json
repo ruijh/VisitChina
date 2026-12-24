@@ -1,0 +1,1 @@
+{"name":"hebei-guide","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","verify":"node scripts/verify.mjs"},"dependencies":{"esbuild":"0.28.2","puppeteer-core":"26.3.0","three":"0.170.0"},"devDependencies":{"sharp":"^0.35.6"}}

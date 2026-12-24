@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+const root='E:/3D地图/jiangxi-guide';
+const html=fs.readFileSync(root+'/dist/jiangxi-3d-travel-map.html','utf8');
+const match=html.match(/<script>\s*window\.__JIANGXI_DATA__ = /);
+if(!match)throw Error('missing data prefix');
+const begin=match.index+match[0].length,json=html.slice(begin,html.indexOf('</script>',begin)).trim().replace(/;$/,''),data=JSON.parse(json),build=JSON.parse(fs.readFileSync(root+'/build/data.json','utf8'));
+const noOther=!(/汉江|清江|武当山|神农顶|湖北省|__HUBEI_DATA__|__hubeiMap/.test(html));
+const matching=data.attractions.every((a,i)=>{const b=build.attractions[i];const {src,...ph}=a.photo;return a.id===b.id&&JSON.stringify(ph)===JSON.stringify(b.photo)});
+const report={bytes:Buffer.byteLength(html),stations:data.attractions.length,allPhotosInline:data.attractions.every(a=>a.photo.src.startsWith('data:image/jpeg;base64,')),minEmbeddedWidth:data.attractions.every(a=>a.photo.w>=400),matchesBuild:matching,noHubeiTemplateData:noOther,assets:Object.entries(data.assets).map(([k,v])=>[k,v.length]),riverNames:data.rivers?.map(x=>x.name)||[]};
+fs.writeFileSync(root+'/research/inline-data-audit.json',JSON.stringify({report,pass:report.stations===19&&report.allPhotosInline&&report.minEmbeddedWidth&&matching&&noOther},null,2));
+console.log(JSON.stringify(report,null,2));if(report.stations!==19||!report.allPhotosInline||!report.minEmbeddedWidth||!matching||!noOther)process.exitCode=1;

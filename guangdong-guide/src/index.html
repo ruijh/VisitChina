@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>广东 · 3D 旅行景点导览</title>
+<meta name="description" content="可平移、缩放、自动导览的 3D 广东旅行景点地图：真实地形、真实 OSM 水系与地名、分层针柱、20 站景点实拍与游玩贴士。">
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<div id="app" class="app">
+  <aside id="sidebar" class="sidebar" aria-label="景点导览侧栏">
+    <header class="sb-head">
+      <div class="brand">
+        <div class="brand-mark">粤</div>
+        <div class="brand-text">
+          <h1>广东 · 3D 旅行导览</h1>
+          <p id="brand-sub">真实地形 · 真实水系 · 20 站针柱 · 自动导览</p>
+        </div>
+      </div>
+      <button id="btn-collapse" class="icon-btn" type="button" title="收起侧栏" aria-label="收起侧栏" aria-expanded="true">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M14.5 6.5 9 12l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 5v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+    <nav class="tabs" role="tablist">
+      <button type="button" class="tab is-on" data-tab="detail" role="tab">当前站</button>
+      <button type="button" class="tab" data-tab="list" role="tab">全部景点</button>
+    </nav>
+    <div id="tab-detail" class="tab-body"></div>
+    <div id="tab-list" class="tab-body" hidden></div>
+  </aside>
+  <main id="stage" class="stage">
+    <canvas id="gl" tabindex="0" aria-label="广东 3D 景点地图"></canvas>
+    <div id="labels" class="labels"></div>
+    <div class="hud hud-tl">
+      <button id="btn-expand" class="pill" type="button" hidden>
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M9.5 6.5 15 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>展开侧栏</span>
+      </button>
+      <div id="page-notice" class="page-notice" role="note" aria-label="许可与信息提示">
+        <b>许可与信息提示</b>
+        <span>照片许可以源页为准；连州地下河景区官网照片授权未确认：公开再利用前须先获得权利人许可。票价、开放时间、预约、交通为动态信息，仅供参考，以官方公告为准。代表点仅作省域示意，非米级导航。</span>
+      </div>
+    </div>
+    <div class="hud hud-tr">
+      <div class="tools">
+        <button id="btn-zoom-in" class="tool" type="button" title="放大" aria-label="放大">+</button>
+        <button id="btn-zoom-out" class="tool" type="button" title="缩小" aria-label="缩小">−</button>
+        <button id="btn-reset" class="tool" type="button" title="回到全景" aria-label="回到全景">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4v-5h-6v5H5a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <div class="legend" id="legend">
+        <div class="lg-title">针柱层级 · 越高越重要</div>
+        <div id="legend-rows"></div>
+        <div class="lg-help">左键拖动平移 · 滚轮缩放 · 右键拖动旋转</div>
+      </div>
+    </div>
+    <div class="hud hud-b">
+      <div class="tour">
+        <button id="btn-prev" class="tbtn" type="button" title="上一站（[ 键）" aria-label="上一站">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7 5v14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M18.5 5.6v12.8a.8.8 0 0 1-1.25.66L9 12.66a.8.8 0 0 1 0-1.32l8.25-6.4a.8.8 0 0 1 1.25.66z" fill="currentColor"/></svg>
+        </button>
+        <button id="btn-play" class="tbtn play" type="button" title="播放 / 暂停自动导览（空格键）"><span class="txt">播放导览</span></button>
+        <button id="btn-next" class="tbtn" type="button" title="下一站（] 键）" aria-label="下一站">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M17 5v14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M5.5 5.6v12.8a.8.8 0 0 0 1.25.66L15 12.66a.8.8 0 0 0 0-1.32L6.75 4.94a.8.8 0 0 0-1.25.66z" fill="currentColor"/></svg>
+        </button>
+        <div class="tinfo"><span id="counter">-- / --</span><span id="stop-name">全景</span></div>
+        <div class="tbar"><i id="prog"></i></div>
+      </div>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+  </main>
+</div>
+<div id="loading" class="loading">
+  <div class="ld-card">
+    <div class="ld-ring"></div>
+    <div class="ld-title">广东 · 3D 旅行导览</div>
+    <div class="ld-sub">正在生成地形沙盘…</div>
+  </div>
+</div>
+<script id="app-data" type="application/json">/*__DATA__*/</script>
+<script>/*__JS__*/</script>
+</body>
+</html>

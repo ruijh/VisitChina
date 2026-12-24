@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "yellow_river",
+    "name": "兰州黄河母亲雕像",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\yellow_river\\20120730_3_-_panoramio.jpg",
+    "source_title": "File:20120730甘肃兰州黄河岸边中山桥附近黄河母亲雕塑3 - panoramio.jpg",
+    "source_desc": "20120730甘肃兰州黄河岸边中山桥附近黄河母亲雕塑3",
+    "page": "https://commons.wikimedia.org/wiki/File:20120730%E7%94%98%E8%82%83%E5%85%B0%E5%B7%9E%E9%BB%84%E6%B2%B3%E5%B2%B8%E8%BE%B9%E4%B8%AD%E5%B1%B1%E6%A1%A5%E9%99%84%E8%BF%91%E9%BB%84%E6%B2%B3%E6%AF%8D%E4%BA%B2%E9%9B%95%E5%A1%913_-_panoramio.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\yellow_river\\\\20120730_3_-_panoramio.jpg\",\n  \"filename\": \"20120730_3_-_panoramio.jpg\",\n  \"bytes\": 1096065,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/d05dae99-c718-441d-a1ca-6004c3356cc5.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:42132) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于对该实景照片的客观观察，画面内容及与“兰州黄河母亲雕像”地点的符合性评估如下：\\n\\n### 一、可见主体与景物要素描述\\n\\n1. **核心主体（雕像）**：\\n   * 画面中央为一座卧姿红褐色花岗岩（石质）雕塑。\\n   * 造型为一位身躯修长、神态祥和的母亲半卧并注视着依偎身旁仰面嬉戏的男婴，雕像底座雕刻有连绵起伏的波浪纹饰。\\n2. **前景与植被**：\\n   * 雕像前方为一个大型斜面花坛，最外缘设有白色小栅栏。\\n   * 花坛由红、黄、粉色花卉组成，并使用浅绿色植被修剪成中文字样，从残余笔画与可见字形来看，右侧清晰呈现“母”、“亲”等汉字（构成“黄河母亲”字样）。\\n   * 画面左侧边缘可见一位身着条纹上衣、黄色裤子、佩戴手表的游客局部身躯。\\n3. **背景与地形**：\\n   * 中景雕像背后为绿化带及城市楼宇（现代多层及高层住宅小区）。\\n   * 远景为典型的黄土丘陵/干旱山脊地貌，山脊线上隐约可见输电铁塔。\\n   * 天空为阴云密布、云层深厚的灰白色天幕。\\n\\n---\\n\\n### 二、与“兰州黄河母亲雕像”相符的证据评估\\n\\n* **雕像造型完全一致**：照片中的石雕是著名雕塑家何鄂创作的兰州标志性城市雕塑《黄河母亲》（母亲象征黄河，男婴象征华夏子孙，基座象征黄河水波），其艺术形态、人物姿态及水波纹底座极具排他性和辨识度。\\n* **花坛文字对应**：花坛中以绿色灌木造型拼出的汉字包含“母亲”二字，与雕塑名称高度吻合。\\n* **地形环境吻合**：雕像后方狭长河谷阶地上的城市建筑与紧邻的剥蚀山体（兰州黄河两岸典型的南北两山地形），完全符合兰州黄河风情线沿岸的自然与城市地理特征。\\n\\n---\\n\\n### 三、仅能依靠文件页语境判断的信息\\n\\n以下细节无法单从画面视觉中直接证实，须依赖源文件标题及元数据语境：\\n1. **具体拍摄时间**：源标题注明的 `20120730`（2012年7月30日）。\\n2. **与中山桥的相对位置**：源描述提到的“中山桥附近”（中山桥本身未出现在画面视线内，需依靠地理先验知识或元数据确认其相对距离）。\\n3. **省市行政区划全称**：视觉上仅能确认地貌与雕像本体，“甘肃兰州”等完整行政归属信息主要来自元数据与常识印证。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:42744) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

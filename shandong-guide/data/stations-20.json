@@ -1,0 +1,2718 @@
+[
+  {
+    "id": "taishan",
+    "name": "泰山",
+    "nameEn": "Mount Tai",
+    "city": "泰安市",
+    "district": "泰山区",
+    "tier": "S",
+    "tagline": "五岳独尊，世界文化与自然双遗产",
+    "summary": "泰山位于泰安城北，主峰玉皇顶海拔1545米，是历代帝王封禅祭祀的圣山，1987年列入世界文化与自然双重遗产。自红门经十八盘登南天门、玉皇顶，可观日出云海与摩崖石刻，登顶的壮阔不负“五岳独尊”之名。",
+    "highlights": [
+      "十八盘与南天门：经典登山盘道，台阶7863级",
+      "玉皇顶观日出云海，五岳独尊石刻打卡",
+      "岱庙：历代帝王封禅行宫，存宋代壁画",
+      "碧霞祠、唐摩崖石刻等人文古迹",
+      "南天门：十八盘尽端的门楼与盘道纵深感，辨识山顶路线转换点",
+      "唐摩崖：大观峰崖壁集中保存历代题刻，适合与玉皇顶分时段细看"
+    ],
+    "tips": [
+      "红门徒步全程约5小时、7863级台阶，体力一般选中天门索道上山",
+      "门票提前7天在“泰山景区”公众号实名预约，刷身份证入园",
+      "看日出可住山顶或凌晨登顶，带防风外套，山顶温差大",
+      "夜爬红门开放至24:00，节假日名额紧张务必先约票"
+    ],
+    "duration": "1–2 天",
+    "ticket": "普通门票115元；中天门索道单程100元；门票提前7天在“泰山景区”公众号实名预约，首次检票后三日内有效（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "泰安高铁站乘公交至天平湖游客中心换乘专线车；红门、天外村均可乘车或徒步进山",
+    "lat": 36.2555,
+    "lon": 117.0984,
+    "sources": [
+      "https://www.taian.gov.cn/art/2025/4/3/art_46738_10357804.html",
+      "https://baike.baidu.com/item/%E6%B3%B0%E5%B1%B1",
+      "https://tsgw.taian.gov.cn"
+    ],
+    "booking": "通过泰山景区官方渠道查询实名分时预约；节假日、夜爬与索道分别核实。",
+    "hours": "不同入口、夜爬、车站和索道时段分别公告；天气与检修可能临时停运。",
+    "bestSeason": "4–6月、9–10月；观日出住山顶或夜爬（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "taishan",
+      "name": "泰山",
+      "lon": 117.0984,
+      "lat": 36.2555,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "summit",
+      "purpose": "泰山玉皇顶山岳代表点；示意山地位置",
+      "scope": "山地大范围，点位不代表登山入口",
+      "source": "山东OpenFreeMap place/mountain_peak与既有坐标对照",
+      "sources": [
+        "https://www.taian.gov.cn/art/2025/4/3/art_46738_10357804.html",
+        "https://baike.baidu.com/item/%E6%B3%B0%E5%B1%B1",
+        "http://tsgw.taian.gov.cn"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": [
+        {
+          "layer": "place",
+          "name": "泰山村",
+          "tile": "10/836/406"
+        },
+        {
+          "layer": "place",
+          "name": "泰山村",
+          "tile": "10/836/407"
+        },
+        {
+          "layer": "place",
+          "name": "泰山村",
+          "tile": "10/836/408"
+        },
+        {
+          "layer": "place",
+          "name": "泰山区",
+          "tile": "10/844/400"
+        },
+        {
+          "layer": "place",
+          "name": "泰山区",
+          "tile": "10/844/401"
+        },
+        {
+          "layer": "place",
+          "name": "泰山区",
+          "tile": "10/844/402"
+        },
+        {
+          "layer": "place",
+          "name": "泰山区",
+          "tile": "10/845/400"
+        },
+        {
+          "layer": "place",
+          "name": "泰山区",
+          "tile": "10/845/401"
+        },
+        {
+          "layer": "place",
+          "name": "泰山区",
+          "tile": "10/845/402"
+        },
+        {
+          "layer": "place",
+          "name": "泰山区",
+          "tile": "10/846/400"
+        },
+        {
+          "layer": "place",
+          "name": "泰山区",
+          "tile": "10/846/401"
+        },
+        {
+          "layer": "place",
+          "name": "泰山区",
+          "tile": "10/846/402"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "玉皇顶",
+          "tile": "10/844/400"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "玉皇顶",
+          "tile": "10/844/401"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "玉皇顶",
+          "tile": "10/845/400"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "玉皇顶",
+          "tile": "10/845/401"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "玉皇顶",
+          "tile": "10/849/401"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "蓬莱泰山",
+          "tile": "10/855/395"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "玉皇顶",
+          "tile": "10/855/396"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "玉皇顶",
+          "tile": "10/857/391"
+        }
+      ]
+    },
+    "photoMeta": {
+      "id": "taishan",
+      "localJpeg": "data\\photos\\final\\taishan.jpg",
+      "bytes": 137838,
+      "sha256": "5f92854ff6ad37fa44d5d5a71cf862fc87f818db0a8398cb3ee3f721e5c215eb",
+      "decodedPixelsSha256": "482d7f184a898b574142d7140000b65f945da6ea4aca03e2a75af03bae2e5ee4",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Jade_Emperor_Peak_50477-Taishan_(49055678751).jpg",
+      "title": "File:Jade Emperor Peak 50477-Taishan (49055678751).jpg",
+      "titleMeta": "<p>Jade Emperor Peak is the summit of Mount Tai, Shandong, China.\n</p>\nIn Chinese mythology, the Jade Emperor is the most powerful god in the heavens.",
+      "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/7138083@N04\">xiquinhosilva</a>",
+      "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/xiquinho/49055678751/\">50477-Taishan</a>",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "licenseTerms": "Creative Commons Attribution 2.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2018-11-03 14:34",
+      "coordinates": "36.256663 117.103919",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:Jade_Emperor_Peak_50477-Taishan_(49055678751).jpg",
+      "sourceResponseSha256": "c84e5e6d09645e9d7b14629cc33c9fe0fe5b7cf619490f3adb491d49cfe51d59",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Jade_Emperor_Peak_50477-Taishan_%2849055678751%29.jpg/960px-Jade_Emperor_Peak_50477-Taishan_%2849055678751%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "taishan",
+        "title": "File:Jade Emperor Peak 50477-Taishan (49055678751).jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Jade_Emperor_Peak_50477-Taishan_(49055678751).jpg",
+        "artist": "xiquinhosilva",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "credit": "xiquinhosilva · CC BY 2.0",
+        "caption": "xiquinhosilva · CC BY 2.0 · Wikimedia Commons",
+        "desc": "Jade Emperor Peak is the summit of Mount Tai, Shandong, China. In Chinese mythology, the Jade Emperor is the most powerful god in the heavens.",
+        "date": "2018-11-03 14:34",
+        "width": 960,
+        "height": 640,
+        "origW": 3000,
+        "origH": 1784
+      },
+      "visualEvidence": "research\\taishan.evidence.jpg"
+    }
+  },
+  {
+    "id": "qufu",
+    "name": "曲阜三孔",
+    "nameEn": "Temple and Cemetery of Confucius, Qufu",
+    "city": "济宁市",
+    "district": "曲阜市",
+    "tier": "S",
+    "tagline": "孔子的故乡，儒家圣地“三孔”",
+    "summary": "曲阜三孔由孔庙、孔府、孔林组成，是历代纪念孔子、祭祀先师的圣地。孔庙与故宫、承德避暑山庄并称全国三大古建筑群，孔府是孔子嫡系后裔府邸，孔林是世界延时最久、规模最大的家族墓地，1994年列入世界文化遗产。",
+    "highlights": [
+      "孔庙大成殿：全国三大古建筑群之一，祭孔核心",
+      "孔府九进院落：号称“天下第一家”的衍圣公府",
+      "孔林：孔子家族墓地，古柏参天，孔子墓在此",
+      "万仞宫墙开城仪式，晨钟乐舞迎宾",
+      "杏坛：孔庙中轴上纪念孔子讲学的亭式建筑",
+      "圣时门至奎文阁：观察孔庙层层递进的殿庭空间与碑亭"
+    ],
+    "tips": [
+      "按孔庙—孔府—孔林顺序游，孔林距孔府后门约1.5公里",
+      "联票更划算；开放8:30—16:30，16:30停止检票，尽量早到",
+      "孔林内可乘电瓶车或人力车，步行往返较耗体力",
+      "高铁曲阜东站乘K01路至孔庙南门站下车即到"
+    ],
+    "duration": "半天至 1 天",
+    "ticket": "三孔联票140元（孔庙80元、孔府60元、孔林10元）；开放8:30—16:30，16:30停止检票，需提前实名预约（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "高铁曲阜东站乘K01路公交至孔庙南门站；曲阜站乘K05路、3路、5路可达明故城",
+    "lat": 35.5952,
+    "lon": 116.9844,
+    "sources": [
+      "https://www.ql1d.com/general/21922849.html",
+      "https://wapbaike.baidu.com/view/1501550.htm",
+      "https://www.lyriktrip.com/zh-CN/destinations/shandong/qufu/attractions/three-confucian-sites"
+    ],
+    "booking": "实名购票按三孔官方或属地公告办理；活动日先查开放区域。",
+    "hours": "常规以白天游览为宜；入园末班、内部楼阁或活动时刻随季节调整，以官方当天公示为准。",
+    "bestSeason": "春秋两季；9月28日孔子诞辰前后活动多（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "qufu",
+      "name": "曲阜三孔",
+      "lon": 116.9844,
+      "lat": 35.5952,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "specific_building",
+      "purpose": "曲阜三孔范围内孔庙代表点",
+      "scope": "孔庙核心范围代表点，不是孔府或孔林入口",
+      "source": "既有资料、Commons孔庙GPS及山东OSM公园对照",
+      "sources": [
+        "https://www.ql1d.com/general/21922849.html",
+        "https://wapbaike.baidu.com/view/1501550.htm",
+        "https://www.lyriktrip.com/zh-CN/destinations/shandong/qufu/attractions/three-confucian-sites"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": []
+    },
+    "photoMeta": {
+      "id": "qufu",
+      "localJpeg": "data\\photos\\final\\qufu.jpg",
+      "bytes": 222101,
+      "sha256": "68f39cc9b7c285c62f8f6d35d98588fedab4cff350ba482e03cb37bc7355686a",
+      "decodedPixelsSha256": "b396bf6457657bbf6f39d0c1eb164df1fa0bb2fcd2086e7e224ba1f849022149",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Qufu_Confucian_Temple_49189-Qufu_(49055643376).jpg",
+      "title": "File:Qufu Confucian Temple 49189-Qufu (49055643376).jpg",
+      "titleMeta": "<p>The Temple of Confucius in Qufu, Shandong Province, is the largest and most renowned temple of Confucius in East Asia.\n</p>\nThe Kong Miao (Confucius Temple) was established in 478 B.C., with the current sprawling complex mostly dating from the Ming and Qing dynasties.",
+      "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/7138083@N04\">xiquinhosilva</a>",
+      "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/xiquinho/49055643376/\">49189-Qufu</a>",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "licenseTerms": "Creative Commons Attribution 2.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2018-11-02 14:57",
+      "coordinates": "35.590522 116.984205",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:Qufu_Confucian_Temple_49189-Qufu_(49055643376).jpg",
+      "sourceResponseSha256": "257a4c7cdf612bbb83bce870598ee2d6e0cea929ff3031489172100fa738260e",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Qufu_Confucian_Temple_49189-Qufu_%2849055643376%29.jpg/960px-Qufu_Confucian_Temple_49189-Qufu_%2849055643376%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "qufu",
+        "title": "File:Qufu Confucian Temple 49189-Qufu (49055643376).jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Qufu_Confucian_Temple_49189-Qufu_(49055643376).jpg",
+        "artist": "xiquinhosilva",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "credit": "xiquinhosilva · CC BY 2.0",
+        "caption": "xiquinhosilva · CC BY 2.0 · Wikimedia Commons",
+        "desc": "The Temple of Confucius in Qufu, Shandong Province, is the largest and most renowned temple of Confucius in East Asia. The Kong Miao (Confucius Temple) was esta",
+        "date": "2018-11-02 14:57",
+        "width": 960,
+        "height": 640,
+        "origW": 3000,
+        "origH": 2172
+      },
+      "visualEvidence": "research\\qufu.evidence.jpg"
+    }
+  },
+  {
+    "id": "penglai",
+    "name": "蓬莱阁",
+    "nameEn": "Penglai Pavilion",
+    "city": "烟台市",
+    "district": "蓬莱区",
+    "tier": "S",
+    "tagline": "人间仙境，八仙过海传说与古代名楼",
+    "summary": "蓬莱阁始建于北宋嘉祐六年，与黄鹤楼、岳阳楼、滕王阁并称中国古代四大名楼，因八仙过海传说与海市蜃楼奇观被称为“人间仙境”。景区依丹崖山临海而建，含水城、戚继光纪念馆、老北山，山海城阁连成一幅画卷。",
+    "highlights": [
+      "蓬莱阁古建筑群：丹崖山上观海拍阁最佳处",
+      "蓬莱水城：明代海防要塞，炮台城墙遗址",
+      "戚继光纪念馆：了解抗倭名将生平",
+      "乘八仙过海索道登老北山看黄渤海",
+      "天后宫：蓬莱阁古建筑群中的临海宫观与庭院",
+      "田横山栈道：沿海侧观察丹崖地貌，与不临水的阁区相对照"
+    ],
+    "tips": [
+      "上午光线好、游人少，先游阁群再逛水城与老北山",
+      "旺季8:00—18:00，17:00停止检票，建议提前线上购票",
+      "索道单程40元、往返60元，观光车全程20元，按需购买",
+      "带好身份证，60岁以上免票；海边风大注意防风"
+    ],
+    "duration": "3–5 小时",
+    "ticket": "成人票100元，2日内有效；索道单程40元、往返60元；8:00—18:00（17:00停止入园），可在“蓬莱阁景区”公众号购票（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "烟台蓬莱国际机场距景区约30公里；蓬莱市区打车或乘公交至北关路蓬莱阁景区",
+    "lat": 37.8263,
+    "lon": 120.7489,
+    "sources": [
+      "https://plg.com.cn/Show.asp?id=625",
+      "https://m.toutiao.com/article/7644015856929735204"
+    ],
+    "booking": "通常无需对自然公共区域另行预约；建筑登临、游船、活动及内部小景点按运营方当天公示办理。",
+    "hours": "常规以白天游览为宜；入园末班、内部楼阁或活动时刻随季节调整，以官方当天公示为准。",
+    "bestSeason": "4–10月；春夏之交偶现海市蜃楼（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "penglai",
+      "name": "蓬莱阁",
+      "lon": 120.7489,
+      "lat": 37.8263,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "specific_building",
+      "purpose": "蓬莱阁位置示意",
+      "scope": "具体建筑/文化场所代表点，不宣称馆门或售票口位置",
+      "source": "山东OpenFreeMap数据及既有坐标对照；Commons图像源页",
+      "sources": [
+        "http://plg.com.cn/Show.asp?id=625",
+        "https://m.toutiao.com/article/7644015856929735204"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": []
+    },
+    "photoMeta": {
+      "id": "penglai",
+      "localJpeg": "data\\photos\\final\\penglai.jpg",
+      "bytes": 156185,
+      "sha256": "0f31f9ed7fdcf07ad562c988252eaf7781d8f77cda6850341200904d78f3384e",
+      "decodedPixelsSha256": "b70fd034e92a085c29d7f21ac3626ea71f496341c1aa7bcdf0e5849fe19b6f7a",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:PenglaiPavilion.jpg",
+      "title": "File:PenglaiPavilion.jpg",
+      "titleMeta": "Penglai Pavilion, a fabled abode of immortals of China, in Yan Tai city in Shandong, China.",
+      "artist": "<a href=\"//www.flickr.com/people/39725869@N04\" class=\"extiw\" title=\"flickruser:39725869@N04\">Chrishcn</a>",
+      "credit": "<a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/39725869@N04/4022480968\">蓬莱阁及灯塔</a>",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "licenseTerms": "Creative Commons Attribution 2.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2009-10-17 10:35:23",
+      "coordinates": " ",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:PenglaiPavilion.jpg",
+      "sourceResponseSha256": "c77c5c8b793051e7536e584bd70657cfc70ddef77053a08961a64bde6f5117eb",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/PenglaiPavilion.jpg/960px-PenglaiPavilion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "penglai",
+        "title": "File:PenglaiPavilion.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:PenglaiPavilion.jpg",
+        "artist": "Chrishcn",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "credit": "Chrishcn · CC BY 2.0",
+        "caption": "Chrishcn · CC BY 2.0 · Wikimedia Commons",
+        "desc": "Penglai Pavilion, a fabled abode of immortals of China, in Yan Tai city in Shandong, China.",
+        "date": "2009-10-17 10:35:23",
+        "width": 960,
+        "height": 640,
+        "origW": 4752,
+        "origH": 3168
+      },
+      "visualEvidence": "research\\penglai.evidence.jpg"
+    }
+  },
+  {
+    "id": "laoshan",
+    "name": "崂山",
+    "nameEn": "Mount Laoshan",
+    "city": "青岛市",
+    "district": "崂山区",
+    "tier": "S",
+    "tagline": "海上第一名山，道教宫观与海岸奇峰",
+    "summary": "崂山主峰巨峰海拔1132米，是中国大陆海岸线最高峰，素有“海上第一名山”之称。花岗岩山体从黄海之滨拔地而起，太清宫、上清宫等道教宫观藏于山海之间，山、海、道观与奇石相映，是青岛必游的自然与文化胜地。",
+    "highlights": [
+      "太清宫：面海而建的道教全真丛林",
+      "巨峰：登1132米主峰，看云海与海岸线",
+      "仰口：觅天洞、太平宫与山顶海景",
+      "北九水：峡谷溪流，夏季避暑首选",
+      "华严游览区：山海之间的古寺与海蚀地貌观察线",
+      "棋盘石：花岗岩石蛋风化形成的巨石形态，区分于人文宫观"
+    ],
+    "tips": [
+      "分线售票：南线（太清+仰口+华严）、巨峰、北九水各买各票",
+      "自驾不能进山，停大河东游客中心换乘观光车，地铁可达",
+      "首次来选南线，太清宫进殿另收约27元，索道另计",
+      "景区7:00—17:30，15:30停止售票，提前线上实名预约"
+    ],
+    "duration": "1 天",
+    "ticket": "分线售票：南线联票130元（门票90+观光车40）、巨峰120元（80+40）、北九水95元（60+35），索道另计；提前7天在“崂山风景区”公众号预约（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "地铁4号线大河东站A口至大河东客服中心换乘观光车；北九水乘蓝谷快线至北九水站",
+    "lat": 36.1402,
+    "lon": 120.6718,
+    "sources": [
+      "https://news.qq.com/rain/a/20260930A066BO00",
+      "https://baike.baidu.com/view/2384.html",
+      "https://www.gochinatravel.org/zh/qingdao/mount-laoshan"
+    ],
+    "booking": "按太清、仰口、巨峰、北九水等游览线分别实名预约，观光车与索道另核实。",
+    "hours": "按选定游览线分别查开闭园、观光车和索道最后发车时间。",
+    "bestSeason": "4–10月；夏季北九水避暑，秋季看山海（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "laoshan",
+      "name": "崂山",
+      "lon": 120.6718,
+      "lat": 36.1402,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "large_area",
+      "purpose": "崂山山体位置示意",
+      "scope": "景区大范围；不对应单独售票线、宫殿或索道站",
+      "source": "山东OpenFreeMap place、既有资料",
+      "sources": [
+        "https://news.qq.com/rain/a/20260930A066BO00",
+        "https://baike.baidu.com/view/2384.html",
+        "https://www.gochinatravel.org/zh/qingdao/mount-laoshan"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": [
+        {
+          "layer": "place",
+          "name": "巨峰镇",
+          "tile": "10/850/403"
+        },
+        {
+          "layer": "place",
+          "name": "巨峰镇",
+          "tile": "10/850/404"
+        },
+        {
+          "layer": "place",
+          "name": "巨峰镇",
+          "tile": "10/850/405"
+        },
+        {
+          "layer": "place",
+          "name": "巨峰镇",
+          "tile": "10/851/403"
+        },
+        {
+          "layer": "place",
+          "name": "巨峰镇",
+          "tile": "10/851/404"
+        },
+        {
+          "layer": "place",
+          "name": "巨峰镇",
+          "tile": "10/851/405"
+        },
+        {
+          "layer": "place",
+          "name": "巨峰镇",
+          "tile": "10/852/403"
+        },
+        {
+          "layer": "place",
+          "name": "巨峰镇",
+          "tile": "10/852/404"
+        },
+        {
+          "layer": "place",
+          "name": "巨峰镇",
+          "tile": "10/852/405"
+        },
+        {
+          "layer": "place",
+          "name": "崂山区",
+          "tile": "10/853/400"
+        },
+        {
+          "layer": "place",
+          "name": "崂山区",
+          "tile": "10/853/401"
+        },
+        {
+          "layer": "place",
+          "name": "崂山区",
+          "tile": "10/853/402"
+        },
+        {
+          "layer": "place",
+          "name": "崂山区",
+          "tile": "10/854/400"
+        },
+        {
+          "layer": "place",
+          "name": "崂山区",
+          "tile": "10/854/401"
+        },
+        {
+          "layer": "place",
+          "name": "崂山区",
+          "tile": "10/854/402"
+        },
+        {
+          "layer": "place",
+          "name": "崂山区",
+          "tile": "10/855/400"
+        },
+        {
+          "layer": "place",
+          "name": "崂山区",
+          "tile": "10/855/401"
+        },
+        {
+          "layer": "place",
+          "name": "崂山区",
+          "tile": "10/855/402"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "崂山主峰",
+          "tile": "10/854/401"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "崂山主峰",
+          "tile": "10/855/401"
+        }
+      ]
+    },
+    "photoMeta": {
+      "id": "laoshan",
+      "localJpeg": "data\\photos\\final\\laoshan.jpg",
+      "bytes": 85214,
+      "sha256": "ee3b564fc304e577a078204f07d7e615272b8f140c1d13a66fd24edb2125cd35",
+      "decodedPixelsSha256": "15efb7b5e11669a8ab98c2ff397648080641e27618272d704888312c37de9b4d",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%E5%B4%82%E5%B1%B1.JPG",
+      "title": "File:崂山.JPG",
+      "titleMeta": "崂山",
+      "artist": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/w/index.php?title=User:Nescoffee&action=edit&redlink=1\" class=\"new\" title=\"User:Nescoffee (page does not exist)\">Nescoffee</a> assumed (based on copyright claims).",
+      "credit": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseTerms": "Creative Commons Attribution-Share Alike 3.0",
+      "restrictions": "",
+      "dateTimeOriginal": "11 July 2006 (original upload date)",
+      "coordinates": " ",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:%E5%B4%82%E5%B1%B1.JPG",
+      "sourceResponseSha256": "c995e3bd1ac415071f44a0a56737e0669192656f281c6a6b3f1d243f97cd9243",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/%E5%B4%82%E5%B1%B1.JPG/960px-%E5%B4%82%E5%B1%B1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "laoshan",
+        "title": "File:崂山.JPG",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%E5%B4%82%E5%B1%B1.JPG",
+        "artist": "Nescoffee…",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "credit": "Nescoffee… · CC BY-SA 3.0",
+        "caption": "Nescoffee… · CC BY-SA 3.0 · Wikimedia Commons",
+        "desc": "崂山",
+        "date": "11 July 2006 (original upload ",
+        "width": 960,
+        "height": 640,
+        "origW": 1932,
+        "origH": 2576
+      },
+      "visualEvidence": "research\\laoshan.evidence.jpg"
+    }
+  },
+  {
+    "id": "baotu",
+    "name": "趵突泉",
+    "nameEn": "Baotu Spring",
+    "city": "济南市",
+    "district": "历下区",
+    "tier": "S",
+    "tagline": "天下第一泉，泉城济南的灵魂",
+    "summary": "趵突泉名列济南七十二名泉之首，三股泉水终年喷涌，乾隆御题“天下第一泉”。园内漱玉泉、李清照纪念堂、万竹园与泉池亭台错落，与大明湖、五龙潭同属天下第一泉景区，冬季泉水遇冷起雾，最见泉城神韵。",
+    "highlights": [
+      "三股水泉眼：趵突腾空，济南标志景观",
+      "李清照纪念堂与漱玉泉",
+      "万竹园、沧园等园林院落",
+      "冬季水汽袅袅，与大明湖同游最佳",
+      "泺源堂：泉池北岸历史建筑，与观澜亭形成不同观泉视角",
+      "金线泉、柳絮泉：园内比较不同泉池形态和水纹，不把全园等同单一主泉"
+    ],
+    "tips": [
+      "7:00开园即入，或16:00后光线柔和、旅行团较少",
+      "门票40元，学生半价，60岁以上免票，无需预约",
+      "北门码头可乘船至大明湖，串联泉城精华",
+      "秋季水位高、泉涌最盛；夜晚可顺游五龙潭"
+    ],
+    "duration": "1–2 小时",
+    "ticket": "成人门票40元，学生票20元；开放7:00—19:00，19:00停止售票，无需预约（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "位于历下区趵突泉南路，公交、地铁至趵突泉东门或南门，步行可达大明湖、五龙潭",
+    "lat": 36.6606,
+    "lon": 117.0094,
+    "sources": [
+      "https://www.jinan.gov.cn/col/col118356/art/2026/art_9f972e13c5214995ac7328cca2092dbc.html",
+      "https://www.jinan.gov.cn/col/col118356/art/2026/art_5091525fd2244615b82340ef347bab01.html",
+      "https://txdyq.cn/article?categoryId=2070418293448081409&page=1&parentId=2070418293448081409"
+    ],
+    "booking": "常规购票或按惠民证件入园，高峰期是否预约以景区公告为准。",
+    "hours": "常规以白天游览为宜；入园末班、内部楼阁或活动时刻随季节调整，以官方当天公示为准。",
+    "bestSeason": "7:00—19:00；秋季赏泉（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "baotu",
+      "name": "趵突泉",
+      "lon": 117.0094,
+      "lat": 36.6606,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "spring_attraction",
+      "purpose": "趵突泉核心泉池代表点",
+      "scope": "核心泉池而非景区售票门",
+      "source": "山东OpenFreeMap公园与既有资料",
+      "sources": [
+        "https://www.jinan.gov.cn/col/col118356/art/2026/art_9f972e13c5214995ac7328cca2092dbc.html",
+        "https://www.jinan.gov.cn/col/col118356/art/2026/art_5091525fd2244615b82340ef347bab01.html",
+        "http://txdyq.cn/article?categoryId=2070418293448081409&page=1&parentId=2070418293448081409"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": []
+    },
+    "photoMeta": {
+      "id": "baotu",
+      "localJpeg": "data\\photos\\final\\baotu.jpg",
+      "bytes": 271306,
+      "sha256": "bba38640fea086e960cfb745d313e2a9cd782d281940f67f7c9f4f48728f1140",
+      "decodedPixelsSha256": "8c016445bc145d02fec351da8d48e0ef197c82d1c5ad36082c1225c326e5d3b8",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Baotu_Spring_during_the_2026_Spring_Festival.jpg",
+      "title": "File:Baotu Spring during the 2026 Spring Festival.jpg",
+      "titleMeta": "Festive Baotu Spring with lanterns, gushing water, and happy crowds celebrating the New Year.",
+      "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Camelliora\" title=\"User:Camelliora\">Camelliora</a>",
+      "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseTerms": "Creative Commons Attribution 4.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2026-02-19",
+      "coordinates": " ",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:Baotu_Spring_during_the_2026_Spring_Festival.jpg",
+      "sourceResponseSha256": "5c57a7d3f16e8e05433f38c45319e46d2ec4b2b8821a64946104110b94d5ea49",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Baotu_Spring_during_the_2026_Spring_Festival.jpg/960px-Baotu_Spring_during_the_2026_Spring_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "baotu",
+        "title": "File:Baotu Spring during the 2026 Spring Festival.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Baotu_Spring_during_the_2026_Spring_Festival.jpg",
+        "artist": "Camelliora",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "credit": "Camelliora · CC BY 4.0",
+        "caption": "Camelliora · CC BY 4.0 · Wikimedia Commons",
+        "desc": "Festive Baotu Spring with lanterns, gushing water, and happy crowds celebrating the New Year.",
+        "date": "2026-02-19",
+        "width": 960,
+        "height": 640,
+        "origW": 1280,
+        "origH": 834
+      },
+      "visualEvidence": "research\\baotu.evidence.jpg"
+    }
+  },
+  {
+    "id": "zhanqiao",
+    "name": "栈桥",
+    "nameEn": "Zhanqiao Pier",
+    "city": "青岛市",
+    "district": "市南区",
+    "tier": "A",
+    "tagline": "青岛百年地标，长虹远引飞阁回澜",
+    "summary": "栈桥始建于1892年，是青岛最早的军用码头，200米长的桥身探入青岛湾，尽头的双层飞檐八角亭回澜阁是“青岛十景”之首“飞阁回澜”。这里免费开放，冬春可喂海鸥，与小青岛、第六海水浴场同框，是老城漫步的第一站。",
+    "highlights": [
+      "回澜阁：桥头标志性八角亭，可登阁看海",
+      "冬季成群海鸥，喂鸥拍照最佳机位",
+      "青岛湾远眺小青岛与老城红瓦",
+      "中山路老街区、天主教堂步行可达",
+      "桥身回廊：观察长堤、栏杆与青岛湾两岸的历史岸线",
+      "回澜阁一层展陈：可了解栈桥历史沿革，具体开放以现场公告为准"
+    ],
+    "tips": [
+      "清晨或日落前后光线最好，避开正午人流高峰",
+      "栈桥免费全天开放，回澜阁入内约10元",
+      "冬季海风大注意保暖；退潮时可下到桥边礁石",
+      "地铁3号线青岛站G口出，步行约10分钟"
+    ],
+    "duration": "1–2 小时",
+    "ticket": "栈桥免费开放、全天可游，回澜阁入内约10元（8:30—16:30）；信息以现场公示为准（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "地铁3号线青岛站G口出，步行约10分钟；公交至栈桥站，位于太平路与中山路南端",
+    "lat": 36.0583,
+    "lon": 120.3154,
+    "sources": [
+      "https://baike.baidu.com/view/38902.htm",
+      "https://travelnews.qunar.com/ugc/qingdao-zhanqiao-winter-seagulls-tour",
+      "https://baike.sogou.com/v396495.htm"
+    ],
+    "booking": "通常无需对自然公共区域另行预约；建筑登临、游船、活动及内部小景点按运营方当天公示办理。",
+    "hours": "公共户外空间可散步不等于内部建筑全天开放；潮汐、风浪及养护期间服从封闭管理。",
+    "bestSeason": "全年；11月—次年3月喂海鸥（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "zhanqiao",
+      "name": "栈桥",
+      "lon": 120.3154,
+      "lat": 36.0583,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "heritage_structure",
+      "purpose": "栈桥位置示意",
+      "scope": "栈桥回澜阁或八大关花石楼附近代表点；不把城市经纬误当建筑精确坐标",
+      "source": "山东OpenFreeMap数据及既有坐标对照；Commons图像源页",
+      "sources": [
+        "https://baike.baidu.com/view/38902.htm",
+        "https://travelnews.qunar.com/ugc/qingdao-zhanqiao-winter-seagulls-tour",
+        "https://baike.sogou.com/v396495.htm"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": []
+    },
+    "photoMeta": {
+      "id": "zhanqiao",
+      "localJpeg": "data\\photos\\final\\zhanqiao.jpg",
+      "bytes": 187854,
+      "sha256": "ab7400700e0e19a041031d5abafb22fe431d334677647d8215d7dbcf61d99320",
+      "decodedPixelsSha256": "9534a0e9170de2c787fefdd47099df858758e44b1353e2d87f25dc202b9fcf78",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:20240729_Zhanqiao_01.jpg",
+      "title": "File:20240729 Zhanqiao 01.jpg",
+      "titleMeta": "Zhanqiao Pier, one of the landmarks of Qingdao",
+      "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Windmemories\" title=\"User:Windmemories\">Windmemories</a>",
+      "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseTerms": "Creative Commons Attribution-Share Alike 4.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2024-07-29 11:47:34",
+      "coordinates": "36.061661 120.313686",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:20240729_Zhanqiao_01.jpg",
+      "sourceResponseSha256": "819cd25d9c766b225cd52a3ad67309042c05ae5bdb376abe79e0dd8f4fe0ec34",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/20240729_Zhanqiao_01.jpg/960px-20240729_Zhanqiao_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "zhanqiao",
+        "title": "File:20240729 Zhanqiao 01.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:20240729_Zhanqiao_01.jpg",
+        "artist": "Windmemories",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "Windmemories · CC BY-SA 4.0",
+        "caption": "Windmemories · CC BY-SA 4.0 · Wikimedia Commons",
+        "desc": "Zhanqiao Pier, one of the landmarks of Qingdao",
+        "date": "2024-07-29 11:47:34",
+        "width": 960,
+        "height": 640,
+        "origW": 1800,
+        "origH": 1200
+      },
+      "visualEvidence": "research\\zhanqiao.evidence.jpg"
+    }
+  },
+  {
+    "id": "badaguan",
+    "name": "八大关",
+    "nameEn": "Badaguan Scenic Area",
+    "city": "青岛市",
+    "district": "市南区",
+    "tier": "A",
+    "tagline": "万国建筑博物馆，红瓦绿树碧海蓝天",
+    "summary": "八大关位于太平山南麓、汇泉湾畔，十条以关隘命名的道路交错，汇聚20多个国家建筑风格的别墅，被称为“万国建筑博物馆”。花石楼、公主楼掩映在梧桐银杏之间，四季花木与第二海水浴场相映，是青岛最出片的街区。",
+    "highlights": [
+      "花石楼：花岗岩城堡式别墅，八大关地标",
+      "公主楼：蓝绿外墙的丹麦风格建筑",
+      "第二海水浴场与太平角海岸木栈道",
+      "秋季银杏、春季碧桃，街拍婚纱取景地",
+      "宁武关路：海棠与历史街墙形成林荫步行体验",
+      "居庸关路：秋季银杏与沿街近现代建筑风貌相互映衬"
+    ],
+    "tips": [
+      "街区免费全天开放，花石楼门票约8.5元（8:00—17:00）",
+      "建议从武胜关路进、太平角出，步行约3—4小时",
+      "拍建筑选上午顺光，花石楼前早到避排队",
+      "乘地铁3号线中山公园站或太平角公园站步行前往"
+    ],
+    "duration": "2–4 小时",
+    "ticket": "八大关街区免费开放、全天可逛；花石楼门票约8.5元，开放8:00—17:00（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "地铁3号线中山公园站或太平角公园站下车步行；公交至武胜关路站，位于汇泉湾东侧",
+    "lat": 36.05,
+    "lon": 120.3484,
+    "sources": [
+      "https://baike.baidu.com/view/114103.html",
+      "https://travelnews.qunar.com/ugc/qingdao-badaguan-huashilou-walk-route",
+      "https://travelnews.qunar.com/ugc/qingdao-badaguan-october-free-walk"
+    ],
+    "booking": "通常无需对自然公共区域另行预约；建筑登临、游船、活动及内部小景点按运营方当天公示办理。",
+    "hours": "公共户外空间可散步不等于内部建筑全天开放；潮汐、风浪及养护期间服从封闭管理。",
+    "bestSeason": "4—5月、9—11月；秋日银杏最美（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "badaguan",
+      "name": "八大关",
+      "lon": 120.3484,
+      "lat": 36.05,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "heritage_structure",
+      "purpose": "八大关位置示意",
+      "scope": "栈桥回澜阁或八大关花石楼附近代表点；不把城市经纬误当建筑精确坐标",
+      "source": "山东OpenFreeMap数据及既有坐标对照；Commons图像源页",
+      "sources": [
+        "https://baike.baidu.com/view/114103.html",
+        "https://travelnews.qunar.com/ugc/qingdao-badaguan-huashilou-walk-route",
+        "https://travelnews.qunar.com/ugc/qingdao-badaguan-october-free-walk"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": []
+    },
+    "photoMeta": {
+      "id": "badaguan",
+      "localJpeg": "data\\photos\\final\\badaguan.jpg",
+      "bytes": 170714,
+      "sha256": "98c87128d553836e1da60dcfd284c43f75f6c4e29a08353c2c9b07d475cf2510",
+      "decodedPixelsSha256": "5000d2ce84957b8652e1d66405bb0542e898e3ea4cd429e1d7aed3678b4845e9",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E5%85%AB%E5%A4%A7%E5%85%B3%E8%8A%B1%E7%9F%B3%E6%A5%BC.jpg",
+      "title": "File:青岛八大观花石楼.jpg",
+      "titleMeta": "​青岛八大观花石楼",
+      "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Gisling\" title=\"User:Gisling\">Gisling</a>",
+      "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseTerms": "Creative Commons Attribution-Share Alike 3.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2011-11-08",
+      "coordinates": " ",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E5%85%AB%E5%A4%A7%E5%85%B3%E8%8A%B1%E7%9F%B3%E6%A5%BC.jpg",
+      "sourceResponseSha256": "ad07dfbee859080a0f07b699ae1b926bdf1746f2c2067359962cf66f7262c786",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%E9%9D%92%E5%B2%9B%E5%85%AB%E5%A4%A7%E5%85%B3%E8%8A%B1%E7%9F%B3%E6%A5%BC.jpg/960px-%E9%9D%92%E5%B2%9B%E5%85%AB%E5%A4%A7%E5%85%B3%E8%8A%B1%E7%9F%B3%E6%A5%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "badaguan",
+        "title": "File:青岛八大观花石楼.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E5%85%AB%E5%A4%A7%E5%85%B3%E8%8A%B1%E7%9F%B3%E6%A5%BC.jpg",
+        "artist": "Gisling",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "Gisling · CC BY-SA 3.0",
+        "caption": "Gisling · CC BY-SA 3.0 · Wikimedia Commons",
+        "desc": "​青岛八大观花石楼",
+        "date": "2011-11-08",
+        "width": 960,
+        "height": 640,
+        "origW": 3180,
+        "origH": 2156
+      },
+      "visualEvidence": "research\\badaguan.evidence.jpg"
+    }
+  },
+  {
+    "id": "beer",
+    "name": "青岛啤酒博物馆",
+    "nameEn": "Tsingtao Beer Museum",
+    "city": "青岛市",
+    "district": "市北区",
+    "tier": "A",
+    "tagline": "百年德式老厂，一杯原浆读懂青岛",
+    "summary": "青岛啤酒博物馆坐落于登州路56号1903年德式老酒厂内，是国内首家专业啤酒主题博物馆。A馆看百年历史与老设备，B馆走酿造工艺线，门票含原浆与纯生各一杯，隔壁至今仍在生产，出门就是啤酒街，是青岛最具人气的人文体验。",
+    "highlights": [
+      "A馆：百年德式厂房与历史老设备",
+      "B馆：透过生产线看啤酒酿造全流程",
+      "门票含原浆、纯生各一杯品鉴",
+      "登州路啤酒街，出门续杯吃夜宵",
+      "糖化车间：老厂房内观察早期酿造设备与红砖工业空间",
+      "发酵池与包装展线：串联原料、发酵到成品包装的工艺脉络"
+    ],
+    "tips": [
+      "提前在“青岛啤酒博物馆”公众号分时预约购票，按时段入馆",
+      "普通票成人60元，含A馆+B馆与两杯酒，游览约90分钟",
+      "旺季7—8月7:30开馆，11—4月8:30开，闭馆前1小时停止入场",
+      "地铁2号线利津路站步行约8分钟，周边停车紧张"
+    ],
+    "duration": "1.5–2 小时",
+    "ticket": "普通票成人60元（学生50元、老年30元，含A馆+B馆与原浆、纯生各一杯）；三馆票成人100元；须提前实名分时购票（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "地铁2号线利津路站C口或1号线广饶路站C口，步行约8分钟；公交至啤酒博物馆站",
+    "lat": 36.079,
+    "lon": 120.3426,
+    "sources": [
+      "https://tsingtaomuseum.com/articleTitleCus/1790371205849559041?viewName=newCanguanDetail",
+      "https://www.tsingtaomuseum.com/articleTitleCus/1823961726126940161?viewName=newPiaowu2Detail",
+      "https://m.toutiao.com/article/7653311834853818923"
+    ],
+    "booking": "博物馆实名分时预约或购票，品鉴场次以官方票务页为准。",
+    "hours": "室内馆通常白天开放并安排定期闭馆日；以各馆最新入馆截止时间和临时公告为准。",
+    "bestSeason": "全年；傍晚参观后逛啤酒街（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "beer",
+      "name": "青岛啤酒博物馆",
+      "lon": 120.3426,
+      "lat": 36.079,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "specific_building",
+      "purpose": "青岛啤酒博物馆位置示意",
+      "scope": "具体建筑/文化场所代表点，不宣称馆门或售票口位置",
+      "source": "山东OpenFreeMap数据及既有坐标对照；Commons图像源页",
+      "sources": [
+        "https://tsingtaomuseum.com/articleTitleCus/1790371205849559041?viewName=newCanguanDetail",
+        "https://www.tsingtaomuseum.com/articleTitleCus/1823961726126940161?viewName=newPiaowu2Detail",
+        "https://m.toutiao.com/article/7653311834853818923"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": []
+    },
+    "photoMeta": {
+      "id": "beer",
+      "localJpeg": "data\\photos\\final\\beer.jpg",
+      "bytes": 179007,
+      "sha256": "853b359893d6c0471482c2ac2dd6b0c7184a38381b19de4abb80c38a52f87a51",
+      "decodedPixelsSha256": "9c41400ac1037b5b5cea2147ded1fa3ac220d663aa9724f093dd0918cfb5c8da",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tsingtao_Brewery_Museum_inside_2024.jpg",
+      "title": "File:Tsingtao Brewery Museum inside 2024.jpg",
+      "titleMeta": "Tsingtao Brewery Museum inside 2024",
+      "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Suginami\" title=\"User:Suginami\">Suginami</a>",
+      "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseTerms": "Creative Commons Zero, Public Domain Dedication",
+      "restrictions": "",
+      "dateTimeOriginal": "2024-11-09",
+      "coordinates": " ",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:Tsingtao_Brewery_Museum_inside_2024.jpg",
+      "sourceResponseSha256": "2a8efc99e769387887c5acf46a39e37c3f17bdca86e1bb92a9d8abe2c34a28ce",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tsingtao_Brewery_Museum_inside_2024.jpg/960px-Tsingtao_Brewery_Museum_inside_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "beer",
+        "title": "File:Tsingtao Brewery Museum inside 2024.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Tsingtao_Brewery_Museum_inside_2024.jpg",
+        "artist": "Suginami",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "credit": "Suginami · CC0",
+        "caption": "Suginami · CC0 · Wikimedia Commons",
+        "desc": "Tsingtao Brewery Museum inside 2024",
+        "date": "2024-11-09",
+        "width": 960,
+        "height": 640,
+        "origW": 1920,
+        "origH": 1080
+      },
+      "visualEvidence": "research\\beer.evidence.jpg"
+    }
+  },
+  {
+    "id": "liugongdao",
+    "name": "刘公岛",
+    "nameEn": "Liugong Island",
+    "city": "威海市",
+    "district": "环翠区",
+    "tier": "A",
+    "tagline": "一座刘公岛，半部中国近代史",
+    "summary": "刘公岛位于威海湾口，是甲午战争的重要见证地，岛上有北洋海军提督署、中国甲午战争博物院、丁汝昌纪念馆等遗迹，也有国家森林公园、鲸馆与环岛海岸。乘船上岛既能凭吊历史，也能吹海风看海景，是威海最值得安排的一站。",
+    "highlights": [
+      "中国甲午战争博物院：北洋海军历史核心",
+      "北洋海军提督署：保存完整的海军衙门",
+      "刘公岛博览园、鲸馆与森林公园",
+      "乘船登岛看威海湾海景与海鸥",
+      "东泓炮台：岛东侧海防遗址，观察炮台与海岸射界关系",
+      "旗顶山炮台：在地势较高处回望威海湾与北洋防务格局"
+    ],
+    "tips": [
+      "进岛首班船7:30、末班16:00，出岛末班17:30",
+      "实名分时购票，提前1—2天线上下单，无需提前抢约",
+      "门票122元含往返船票与岛内展馆，观光车另计",
+      "岛上步行较多，穿舒适鞋；先看博物馆再逛海滨"
+    ],
+    "duration": "3–5 小时",
+    "ticket": "门票（含景点门票91元+往返船票31元）122元/人次；实行实名制分时购票，建议提前1—2天线上购买（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "威海市区乘公交至刘公岛旅游码头，乘轮渡约20分钟登岛；航班见“刘公岛景区”公众号",
+    "lat": 37.5057,
+    "lon": 122.1834,
+    "sources": [
+      "https://qsyxxgk.weihai.gov.cn/art/2026/4/20/art_85585_2871057.html",
+      "https://www.weihai.gov.cn:8443/jact/front/mailpubdetail.do?transactId=681155",
+      "https://www.liugongdao.com.cn/"
+    ],
+    "booking": "轮渡受风浪影响，实名购票并按当天航班安排往返。",
+    "hours": "须同时核实入岛末班登船与返程末船，不把陆上开放时间当轮渡24小时运营。",
+    "bestSeason": "5—10月；避开大风停航天（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "liugongdao",
+      "name": "刘公岛",
+      "lon": 122.1834,
+      "lat": 37.5057,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "large_area",
+      "purpose": "刘公岛岛屿代表点",
+      "scope": "岛屿/旅游区大范围，不代表轮渡码头或纪念馆",
+      "source": "既有资料及山东OSM公园对照",
+      "sources": [
+        "https://qsyxxgk.weihai.gov.cn/art/2026/4/20/art_85585_2871057.html",
+        "https://www.weihai.gov.cn:8443/jact/front/mailpubdetail.do?transactId=681155",
+        "https://www.liugongdao.com.cn/"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": [
+        {
+          "layer": "place",
+          "name": "刘公岛东村",
+          "tile": "10/858/395"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛",
+          "tile": "10/858/395"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛东村",
+          "tile": "10/858/396"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛",
+          "tile": "10/858/396"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛东村",
+          "tile": "10/858/397"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛",
+          "tile": "10/858/397"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛东村",
+          "tile": "10/859/395"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛",
+          "tile": "10/859/395"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛东村",
+          "tile": "10/859/396"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛",
+          "tile": "10/859/396"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛东村",
+          "tile": "10/859/397"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛",
+          "tile": "10/859/397"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛东村",
+          "tile": "10/860/395"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛",
+          "tile": "10/860/395"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛东村",
+          "tile": "10/860/396"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛",
+          "tile": "10/860/396"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛东村",
+          "tile": "10/860/397"
+        },
+        {
+          "layer": "place",
+          "name": "刘公岛",
+          "tile": "10/860/397"
+        }
+      ]
+    },
+    "photoMeta": {
+      "id": "liugongdao",
+      "localJpeg": "data\\photos\\final\\liugongdao.jpg",
+      "bytes": 141916,
+      "sha256": "271553a432d34722b9ab1e81f7d3688cc21f4f1d0a3174636fe7c25d98760fbc",
+      "decodedPixelsSha256": "55be2cdff87485587bdd9d353e565de78b136e58ddf67de891fe829dee60f129",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Liugongisland_warmemorialhall.jpg",
+      "title": "File:Liugongisland warmemorialhall.jpg",
+      "titleMeta": "Photograph of the war memorial hall commemorating the <a href=\"//commons.wikimedia.org/w/index.php?title=First_Sino-Japanese_War&action=edit&redlink=1\" class=\"new\" title=\"First Sino-Japanese War (page does not exist)\">First Sino-Japanese War</a> on <a href=\"//commons.wikimedia.org/w/index.php?title=Liugong_Island&action=edit&redlink=1\" class=\"new\" title=\"Liugong Island (page does not exist)\">Liugong Island</a>, <a href=\"//commons.wikimedia.org/wiki/Shandong_Province\" class=\"mw-redirect\" title=\"Shandong Province\">Shandong Province</a>, <a href=\"//commons.wikimedia.org/wiki/China\" class=\"mw-redirect\" title=\"China\">China</a>. Picture taken on <a href=\"//commons.wikimedia.org/wiki/August_16\" title=\"August 16\">August 16</a> <a href=\"//commons.wikimedia.org/wiki/2005\" title=\"2005\">2005</a> by Rolf Müller.",
+      "artist": "Rolf Müller (<a href=\"//commons.wikimedia.org/w/index.php?title=User:Rolfmueller&action=edit&redlink=1\" class=\"new\" title=\"User:Rolfmueller (page does not exist)\">User:Rolfmueller</a>)",
+      "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseTerms": "Creative Commons Attribution-Share Alike 3.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2005-08-16",
+      "coordinates": " ",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:Liugongisland_warmemorialhall.jpg",
+      "sourceResponseSha256": "a8c0a540fc506dc732ede974a3ca8e10fceeccfb14876f8d9e8c9d1f3807a329",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Liugongisland_warmemorialhall.jpg/960px-Liugongisland_warmemorialhall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "liugongdao",
+        "title": "File:Liugongisland warmemorialhall.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Liugongisland_warmemorialhall.jpg",
+        "artist": "Rolf Müller",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "credit": "Rolf Müller · CC BY-SA 3.0",
+        "caption": "Rolf Müller · CC BY-SA 3.0 · Wikimedia Commons",
+        "desc": "Photograph of the war memorial hall commemorating the First Sino-Japanese War on Liugong Island , Shandong Province , China . Picture taken on August 16 2005 by",
+        "date": "2005-08-16",
+        "width": 960,
+        "height": 640,
+        "origW": 1818,
+        "origH": 1228
+      },
+      "visualEvidence": "research\\liugongdao.evidence.jpg"
+    }
+  },
+  {
+    "id": "taierzhuang",
+    "name": "台儿庄古城",
+    "nameEn": "Taierzhuang Ancient Town",
+    "city": "枣庄市",
+    "district": "台儿庄区",
+    "tier": "A",
+    "tagline": "江北水乡，运河古城夜色最美",
+    "summary": "台儿庄古城坐落于京杭大运河中心点，肇始于秦汉、繁荣于明清，有“天下第一庄”之称。城内八种建筑风格并存，水街水巷纵横，摇橹船、火龙钢花与夜景是招牌，也是中国规模最大的古城之一，适合住一晚慢慢逛。",
+    "highlights": [
+      "夜游古城：灯光水巷，摇橹船穿行其间",
+      "火龙钢花、非遗演艺，晚间轮番上演",
+      "台儿庄大战纪念馆，抗战历史必看",
+      "八大建筑群落与水街古桥、酒坊",
+      "复兴楼：古城复兴广场周边识别抗战纪念与运河城镇重建主题",
+      "船形街：街区轮廓及滨河商铺是运河商贸城市的空间标本",
+      "天后宫：闽台商贸往来的宗教建筑遗存，区别于大战纪念场馆"
+    ],
+    "tips": [
+      "下午入园并住城内客栈，傍晚到夜里看灯光与演出",
+      "成人票118元两日有效，18岁以下免票；24小时可入园",
+      "从东门进最顺，摇橹船另购票，提前看演出时刻表",
+      "高铁枣庄站乘BRT B10直达，约70公里、1小时车程"
+    ],
+    "duration": "1–2 天",
+    "ticket": "成人门票118元/张，两日有效；18周岁以下青少年2026年全年免费入园；景区24小时营业（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "高铁枣庄站乘BRT B10路直达台儿庄，或B1至客运中心转B2；自驾导航古城停车场",
+    "lat": 34.5583,
+    "lon": 117.7396,
+    "sources": [
+      "https://tezgcgwh.zaozhuang.gov.cn/xwzx/gcdt/202604/t20260427_2275390.html",
+      "https://sd.news.cn/20260620/928b10ee6e1f4ea895ac8368ebe13be3/c.html",
+      "https://www.sdnews.com.cn/wenlv/lyjj/202602/t20260215_4640375.htm"
+    ],
+    "booking": "官方渠道购票，演艺及摇橹船场次独立查询；城内住宿不等于无限次入园。",
+    "hours": "常规以白天游览为宜；入园末班、内部楼阁或活动时刻随季节调整，以官方当天公示为准。",
+    "bestSeason": "4—10月；夜游与节假日灯会最热闹（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "taierzhuang",
+      "name": "台儿庄古城",
+      "lon": 117.7396,
+      "lat": 34.5583,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "large_area",
+      "purpose": "台儿庄古城代表点",
+      "scope": "核心古城范围，非东门或大战纪念馆",
+      "source": "既有资料及山东OSM公园对照",
+      "sources": [
+        "http://tezgcgwh.zaozhuang.gov.cn/xwzx/gcdt/202604/t20260427_2275390.html",
+        "http://sd.news.cn/20260620/928b10ee6e1f4ea895ac8368ebe13be3/c.html",
+        "https://www.sdnews.com.cn/wenlv/lyjj/202602/t20260215_4640375.htm"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": [
+        {
+          "layer": "place",
+          "name": "台儿庄区",
+          "tile": "10/845/406"
+        },
+        {
+          "layer": "place",
+          "name": "台儿庄区",
+          "tile": "10/845/407"
+        },
+        {
+          "layer": "place",
+          "name": "台儿庄区",
+          "tile": "10/845/408"
+        },
+        {
+          "layer": "place",
+          "name": "台儿庄区",
+          "tile": "10/846/406"
+        },
+        {
+          "layer": "place",
+          "name": "台儿庄区",
+          "tile": "10/846/407"
+        },
+        {
+          "layer": "place",
+          "name": "台儿庄区",
+          "tile": "10/846/408"
+        },
+        {
+          "layer": "place",
+          "name": "台儿庄区",
+          "tile": "10/847/406"
+        },
+        {
+          "layer": "place",
+          "name": "台儿庄区",
+          "tile": "10/847/407"
+        },
+        {
+          "layer": "place",
+          "name": "台儿庄区",
+          "tile": "10/847/408"
+        }
+      ]
+    },
+    "photoMeta": {
+      "id": "taierzhuang",
+      "localJpeg": "data\\photos\\final\\taierzhuang.jpg",
+      "bytes": 158145,
+      "sha256": "b96e3fdbcad3188bdf8e4370badeda7a1a319a4d3b8af148fa494afdccb9fbe9",
+      "decodedPixelsSha256": "5ef36df40eba265d3933b42b34520303f3ff9c74643dc63841aa09a2f4c44faf",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tai%27erzhuang_(ancient_town)_-_one_of_channels.jpg",
+      "title": "File:Tai'erzhuang (ancient town) - one of channels.jpg",
+      "titleMeta": "Tai'erzhuang ancient town is located on chinese Grand Canal, province Shandong",
+      "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Aok~skwiki&action=edit&redlink=1\" class=\"new\" title=\"User:Aok~skwiki (page does not exist)\">Aok~skwiki</a>",
+      "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseTerms": "Creative Commons Attribution-Share Alike 4.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2019-01-09",
+      "coordinates": " ",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:Tai%27erzhuang_(ancient_town)_-_one_of_channels.jpg",
+      "sourceResponseSha256": "3d37eda37cb58bacb423fbcf46477250505433c28fc5860f41bd33b841156ea3",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tai%27erzhuang_%28ancient_town%29_-_one_of_channels.jpg/960px-Tai%27erzhuang_%28ancient_town%29_-_one_of_channels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "taierzhuang",
+        "title": "File:Tai'erzhuang (ancient town) - one of channels.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Tai%27erzhuang_(ancient_town)_-_one_of_channels.jpg",
+        "artist": "Aok~skwiki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "Aok~skwiki · CC BY-SA 4.0",
+        "caption": "Aok~skwiki · CC BY-SA 4.0 · Wikimedia Commons",
+        "desc": "Tai'erzhuang ancient town is located on chinese Grand Canal, province Shandong",
+        "date": "2019-01-09",
+        "width": 960,
+        "height": 640,
+        "origW": 2158,
+        "origH": 1619
+      },
+      "visualEvidence": "research\\taierzhuang.evidence.jpg"
+    }
+  },
+  {
+    "id": "qingzhou",
+    "name": "青州古城",
+    "nameEn": "Qingzhou Ancient City",
+    "city": "潍坊市",
+    "district": "青州市",
+    "tier": "A",
+    "tagline": "海岱惟青州，活着的明清古城",
+    "summary": "青州古城是古九州之一青州的旧城，城建史逾2200年，曾为山东地区政治文化中心千年。如今开放的明清风格街区约1.4平方公里，偶园街、昭德古街与阜财门、偶园、青州府贡院散落其间，2万多原住民仍在此生活。",
+    "highlights": [
+      "偶园街与昭德古街：青石板路逛老字号",
+      "阜财门城楼登高看古城全景",
+      "偶园：明清园林与假山奇石",
+      "青州博物馆：县级馆藏龙兴寺造像",
+      "万年桥：横跨南阳河的古桥，与偶园街步行线形成空间联系",
+      "昭德古街：看老字号、回族聚居历史和传统生活仍在延续的街区",
+      "云门山：城外山体巨寿石刻属于另一处到访点，不与古城门混为一点"
+    ],
+    "tips": [
+      "古城街区免费全天开放，小景点17:30闭园，宜下午逛",
+      "偶园20元、阜财门5元、府贡院5元，按需买单点票",
+      "从南门阜财门进，沿偶园街一路向北逛到万年桥",
+      "高铁至青州市站，打车约20分钟到古城南门"
+    ],
+    "duration": "半天至 1 天",
+    "ticket": "古城街区免费开放，小景点另收费：阜财门5元、偶园20元、青州府贡院5元、欧阳修纪念馆10元（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "高铁至青州市站，打车约20分钟至阜财门；市区公交可达偶园街、古城南门",
+    "lat": 36.6774,
+    "lon": 118.4735,
+    "sources": [
+      "https://baike.baidu.com/item/%E6%BD%8D%E5%9D%8A%E5%B8%82%E9%9D%92%E5%B7%9E%E5%8F%A4%E5%9F%8E%E6%99%AF%E5%8C%BA/64844303",
+      "https://iapp.qingzhounews.cn/share/YS0xMjUtNDMyOTA0MTU.html",
+      "https://baike.baidu.com/item/%E9%9D%92%E5%B7%9E%E5%8F%A4%E5%9F%8E"
+    ],
+    "booking": "街区开放与收费小景点、体验项目分别查询，勿以古街可进入推断全部展馆免预约。",
+    "hours": "街区游逛与楼馆入内时段不同；日月季节及节假日安排以官方现场公告为准。",
+    "bestSeason": "4—5月、9—10月；夜晚灯光也值得逛（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "qingzhou",
+      "name": "青州古城",
+      "lon": 118.4735,
+      "lat": 36.6774,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "large_area",
+      "purpose": "青州古城代表点",
+      "scope": "古城代表点，非阜财门入口或青州博物馆",
+      "source": "Commons GPS及既有资料",
+      "sources": [
+        "https://baike.baidu.com/item/%E6%BD%8D%E5%9D%8A%E5%B8%82%E9%9D%92%E5%B7%9E%E5%8F%A4%E5%9F%8E%E6%99%AF%E5%8C%BA/64844303",
+        "https://iapp.qingzhounews.cn/share/YS0xMjUtNDMyOTA0MTU.html",
+        "https://baike.baidu.com/item/%E9%9D%92%E5%B7%9E%E5%8F%A4%E5%9F%8E"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": []
+    },
+    "photoMeta": {
+      "id": "qingzhou",
+      "localJpeg": "data\\photos\\final\\qingzhou.jpg",
+      "bytes": 262145,
+      "sha256": "67160cb4f44ee6b0dc4d165d256f5b004ed72e969904cf28f74d6e71f69f254f",
+      "decodedPixelsSha256": "1ed99852318dd83cc5aa254f8a1a4d9d081a33eb98067747f6bf718abb628587",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:20211114_%E9%9D%92%E5%B7%9E%E5%8F%A4%E5%9F%8E%E6%99%AF%E5%8C%BA_%E5%81%B6%E5%9B%AD%E8%A1%97_06.jpg",
+      "title": "File:20211114 青州古城景区 偶园街 06.jpg",
+      "titleMeta": "​青州古城景区",
+      "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Eguersi\" class=\"mw-redirect\" title=\"User:Eguersi\">Ngguls</a>",
+      "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseTerms": "Creative Commons Attribution-Share Alike 4.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2021-11-14 15:44:01",
+      "coordinates": "36.674702 118.471369",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:20211114_%E9%9D%92%E5%B7%9E%E5%8F%A4%E5%9F%8E%E6%99%AF%E5%8C%BA_%E5%81%B6%E5%9B%AD%E8%A1%97_06.jpg",
+      "sourceResponseSha256": "4c426f76143406cd18402d587bb18cba9014ce91efc4aab336f420ffcd36ec5a",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/20211114_%E9%9D%92%E5%B7%9E%E5%8F%A4%E5%9F%8E%E6%99%AF%E5%8C%BA_%E5%81%B6%E5%9B%AD%E8%A1%97_06.jpg/960px-20211114_%E9%9D%92%E5%B7%9E%E5%8F%A4%E5%9F%8E%E6%99%AF%E5%8C%BA_%E5%81%B6%E5%9B%AD%E8%A1%97_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "qingzhou",
+        "title": "File:20211114 青州古城景区 偶园街 06.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:20211114_%E9%9D%92%E5%B7%9E%E5%8F%A4%E5%9F%8E%E6%99%AF%E5%8C%BA_%E5%81%B6%E5%9B%AD%E8%A1%97_06.jpg",
+        "artist": "Ngguls",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "Ngguls · CC BY-SA 4.0",
+        "caption": "Ngguls · CC BY-SA 4.0 · Wikimedia Commons",
+        "desc": "​青州古城景区",
+        "date": "2021-11-14 15:44:01",
+        "width": 960,
+        "height": 640,
+        "origW": 4000,
+        "origH": 3000
+      },
+      "visualEvidence": "research\\qingzhou.evidence.jpg"
+    }
+  },
+  {
+    "id": "zhoucun",
+    "name": "周村古商城",
+    "nameEn": "Zhoucun Ancient Commercial Town",
+    "city": "淄博市",
+    "district": "周村区",
+    "tier": "B",
+    "tagline": "明清商埠古街，鲁商文化活标本",
+    "summary": "位于淄博周村的明清古商业街区，保存完好的街巷与老字号讲述鲁商往事。大街、银子市街、丝市街串联大染坊、状元府、票号馆等展馆，古街免费开放，适合半日慢逛与寻找影视取景地。",
+    "highlights": [
+      "大街牌坊与百年老字号",
+      "大染坊扎染与影视场景",
+      "状元府、票号馆联票展馆",
+      "周村烧饼现烤与非遗体验",
+      "今日无税碑：结合周村商业历史理解旧时税收政策",
+      "杨家大院：从宅院格局观察当地商贾生活与传统营造",
+      "瑞蚨祥等老字号：把丝绸贸易与沿街店铺建筑对应阅读"
+    ],
+    "tips": [
+      "古街免费，进大染坊等展馆建议买 50 元联票。",
+      "上午 9 点前人少，展馆约 17 点停止入馆。",
+      "南门进按银子市街—丝市街—大街顺序逛。",
+      "青石板路穿平底鞋，节假日打车比自驾省心。"
+    ],
+    "duration": "2–3 小时",
+    "ticket": "古街街区免费开放，展馆通票 50 元、学生票 25 元；展馆约 8:00–17:00，17:00 停止入馆，季节略调（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "淄博站南广场乘 4 路至周村古商城站；淄博北站有文旅专线直达。",
+    "lat": 36.798,
+    "lon": 117.8353,
+    "sources": [
+      "https://zb.bendibao.com/tour/2023121/19839.shtm",
+      "https://rf.zibo.gov.cn/art/2024/6/27/art_3168_2826052.html",
+      "https://www.seeinchina.com/E_ReadNews.asp?NewsID=199237"
+    ],
+    "booking": "通常无需对自然公共区域另行预约；建筑登临、游船、活动及内部小景点按运营方当天公示办理。",
+    "hours": "街区游逛与楼馆入内时段不同；日月季节及节假日安排以官方现场公告为准。",
+    "bestSeason": "4–5 月、9–10 月；傍晚看红灯笼夜景（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "zhoucun",
+      "name": "周村古商城",
+      "lon": 117.8353,
+      "lat": 36.798,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "large_area",
+      "purpose": "周村古商城古街代表点",
+      "scope": "街区代表点，非入口/大染坊",
+      "source": "既有资料及山东OSM公园对照",
+      "sources": [
+        "https://zb.bendibao.com/tour/2023121/19839.shtm",
+        "https://rf.zibo.gov.cn/art/2024/6/27/art_3168_2826052.html",
+        "http://www.seeinchina.com/E_ReadNews.asp?NewsID=199237"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": [
+        {
+          "layer": "place",
+          "name": "新周村",
+          "tile": "10/836/396"
+        },
+        {
+          "layer": "place",
+          "name": "新周村",
+          "tile": "10/836/397"
+        },
+        {
+          "layer": "place",
+          "name": "新周村",
+          "tile": "10/836/398"
+        },
+        {
+          "layer": "place",
+          "name": "周村",
+          "tile": "10/836/401"
+        },
+        {
+          "layer": "place",
+          "name": "周村",
+          "tile": "10/836/402"
+        },
+        {
+          "layer": "place",
+          "name": "周村",
+          "tile": "10/836/403"
+        },
+        {
+          "layer": "place",
+          "name": "周村镇",
+          "tile": "10/837/392"
+        },
+        {
+          "layer": "place",
+          "name": "周村",
+          "tile": "10/837/392"
+        },
+        {
+          "layer": "place",
+          "name": "周村镇",
+          "tile": "10/837/393"
+        },
+        {
+          "layer": "place",
+          "name": "周村",
+          "tile": "10/837/393"
+        },
+        {
+          "layer": "place",
+          "name": "周村镇",
+          "tile": "10/837/394"
+        },
+        {
+          "layer": "place",
+          "name": "周村",
+          "tile": "10/837/394"
+        },
+        {
+          "layer": "place",
+          "name": "周村",
+          "tile": "10/837/394"
+        },
+        {
+          "layer": "place",
+          "name": "周村",
+          "tile": "10/837/395"
+        },
+        {
+          "layer": "place",
+          "name": "周村",
+          "tile": "10/837/395"
+        },
+        {
+          "layer": "place",
+          "name": "周村",
+          "tile": "10/837/396"
+        },
+        {
+          "layer": "place",
+          "name": "周村",
+          "tile": "10/837/396"
+        },
+        {
+          "layer": "place",
+          "name": "周村",
+          "tile": "10/837/396"
+        },
+        {
+          "layer": "place",
+          "name": "新周村",
+          "tile": "10/837/396"
+        },
+        {
+          "layer": "place",
+          "name": "周村",
+          "tile": "10/837/397"
+        }
+      ]
+    },
+    "photoMeta": {
+      "id": "zhoucun",
+      "localJpeg": "data\\photos\\final\\zhoucun.jpg",
+      "bytes": 169795,
+      "sha256": "cf90cc713e31061662077d54f81edb7ba0a210d2a6449f7aa6d64fda9b88ffc3",
+      "decodedPixelsSha256": "c4e12f222871515ca7d72f4bcf94ff4b4d9dda72850406d654d16dfebd617609",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Zhoucun_dajie.jpg",
+      "title": "File:Zhoucun dajie.jpg",
+      "titleMeta": "​Zhoucun dajie",
+      "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%E7%95%99%E5%AE%88%E7%A7%91%E5%AD%A6%E5%AE%B6&action=edit&redlink=1\" class=\"new\" title=\"User:留守科学家 (page does not exist)\">留守科学家</a>",
+      "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseTerms": "Creative Commons Attribution-Share Alike 4.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2017-07-02 15:52:36",
+      "coordinates": " ",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:Zhoucun_dajie.jpg",
+      "sourceResponseSha256": "6462933d31ae9b773bb67ad6d0860cc4ad71eddec1b854fa89077b8600643568",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Zhoucun_dajie.jpg/960px-Zhoucun_dajie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "zhoucun",
+        "title": "File:Zhoucun dajie.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Zhoucun_dajie.jpg",
+        "artist": "留守科学家",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "留守科学家 · CC BY-SA 4.0",
+        "caption": "留守科学家 · CC BY-SA 4.0 · Wikimedia Commons",
+        "desc": "​Zhoucun dajie",
+        "date": "2017-07-02 15:52:36",
+        "width": 960,
+        "height": 640,
+        "origW": 4047,
+        "origH": 2688
+      },
+      "visualEvidence": "research\\zhoucun.evidence.jpg"
+    }
+  },
+  {
+    "id": "weifang",
+    "name": "潍坊风筝博物馆",
+    "nameEn": "World Kite Museum of Weifang",
+    "city": "潍坊市",
+    "district": "奎文区",
+    "tier": "B",
+    "tagline": "世界最大风筝专业博物馆",
+    "summary": "位于潍坊奎文区行政街的全国首座风筝艺术专业博物馆，馆藏中外风筝与文物千余件。从鲁班风筝到龙头蜈蚣，系统展示风筝历史、流派与潍坊国际风筝会，建筑本身也取龙头蜈蚣造型，适合亲子与非遗爱好者。",
+    "highlights": [
+      "龙头蜈蚣风筝巨型展品",
+      "世界风筝精品与文物",
+      "风筝扎制与年画体验",
+      "龙头造型馆舍建筑",
+      "民间工艺厅：比较风筝与年画、剪纸等地方工艺的材料和造型",
+      "世界风筝精品：按国家和地区辨析软翅、硬翅、板式等风筝类别",
+      "互动体验区：了解竹骨架扎制、裱糊和彩绘分工，需以当天活动为准"
+    ],
+    "tips": [
+      "免费参观，门口扫码或线上预约，通常周一闭馆。",
+      "5–9 月开到 17:00，10–4 月 16:30 闭馆。",
+      "预留 1.5–2 小时，重点看龙头蜈蚣与精品厅。",
+      "出馆步行到风筝广场，傍晚可顺逛白浪河。"
+    ],
+    "duration": "1.5–2 小时",
+    "ticket": "免费开放，门口扫码或线上预约；5–9 月周二至周日 9:00–17:00（16:30 停止入场），10–4 月至 16:30（16:00 停止入场），周一闭馆（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "潍坊站乘 5 路至风筝广场站步行约 370 米；59、68、20 路至博物馆站。",
+    "lat": 36.7037,
+    "lon": 119.1092,
+    "sources": [
+      "https://wf.bendibao.com/jingdian/weifangfengbowuguan/",
+      "https://baike.baidu.com/view/162991.htm",
+      "https://travelnews.qunar.com/ugc/weifang-kite-museum-cherry-season"
+    ],
+    "booking": "免费不免票，按馆方要求预约；闭馆日与团队活动提前核实。",
+    "hours": "室内馆通常白天开放并安排定期闭馆日；以各馆最新入馆截止时间和临时公告为准。",
+    "bestSeason": "4 月风筝会前后最热闹，室内全年可看（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "weifang",
+      "name": "潍坊风筝博物馆",
+      "lon": 119.1092,
+      "lat": 36.7037,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "specific_building",
+      "purpose": "潍坊风筝博物馆位置示意",
+      "scope": "具体建筑/文化场所代表点，不宣称馆门或售票口位置",
+      "source": "山东OpenFreeMap数据及既有坐标对照；Commons图像源页",
+      "sources": [
+        "https://wf.bendibao.com/jingdian/weifangfengbowuguan/",
+        "https://baike.baidu.com/view/162991.htm",
+        "https://travelnews.qunar.com/ugc/weifang-kite-museum-cherry-season"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": []
+    },
+    "photoMeta": {
+      "id": "weifang",
+      "localJpeg": "data\\photos\\final\\weifang.jpg",
+      "bytes": 151609,
+      "sha256": "fec7b360281544a23e429c91b35d7beb71620cd393dd27a3641fc6479a0f3ea4",
+      "decodedPixelsSha256": "5e81b7131d8606de914d6a8f85cb7689d95924ea3d3d93d389a3d4420d0a279a",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Weifang_World_Kite_Museum.jpg",
+      "title": "File:Weifang World Kite Museum.jpg",
+      "titleMeta": "Weifang World Kite Museum",
+      "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Ngguls\" title=\"User:Ngguls\">Ngguls</a>",
+      "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseTerms": "Creative Commons Attribution-Share Alike 4.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2019-11-28 14:12:20",
+      "coordinates": "36.701840 119.109106",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:Weifang_World_Kite_Museum.jpg",
+      "sourceResponseSha256": "9acf0b449fc72701161950e4bce75e23dda6501e85dd91921d93251237300083",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Weifang_World_Kite_Museum.jpg/960px-Weifang_World_Kite_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "weifang",
+        "title": "File:Weifang World Kite Museum.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Weifang_World_Kite_Museum.jpg",
+        "artist": "Ngguls",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "Ngguls · CC BY-SA 4.0",
+        "caption": "Ngguls · CC BY-SA 4.0 · Wikimedia Commons",
+        "desc": "Weifang World Kite Museum",
+        "date": "2019-11-28 14:12:20",
+        "width": 960,
+        "height": 640,
+        "origW": 4000,
+        "origH": 3000
+      },
+      "visualEvidence": "research\\weifang.evidence.jpg"
+    }
+  },
+  {
+    "id": "guangyue",
+    "name": "光岳楼",
+    "nameEn": "Guangyue Tower",
+    "city": "聊城市",
+    "district": "东昌府区",
+    "tier": "B",
+    "tagline": "六百年木构名楼，聊城古城中轴",
+    "summary": "雄踞聊城东昌府古城中心的光岳楼，始建于明洪武七年，是我国现存古老的木构楼阁之一，为宋元向明清建筑过渡的代表作。登楼可俯瞰十字街与东昌湖，与山陕会馆、水上古城串联成半日古城线。",
+    "highlights": [
+      "明代木构楼阁与碑刻",
+      "登楼俯瞰古城十字街",
+      "东昌湖与水上古城",
+      "山陕会馆运河遗存",
+      "墩台十字券洞：从楼下观察古城街道交汇的通行格局",
+      "木构梁架与斗栱：辨识楼阁承重体系和层层出檐",
+      "清代匾额与碑刻：结合重修历史阅读楼内文字遗存"
+    ],
+    "tips": [
+      "登楼门票约 30 元，建议上午光线好时上楼。",
+      "从古城楼北大街步行可达，周边停车位紧张。",
+      "联游山陕会馆与东昌湖，傍晚湖边看日落。",
+      "楼内楼梯陡窄，老人小孩上下注意脚下。"
+    ],
+    "duration": "1–1.5 小时（古城半日）",
+    "ticket": "登楼成人票约 30 元；开放时间约 8:30–17:30（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "聊城站打车约 15 分钟至古城中心古楼广场，步行即达。",
+    "lat": 36.4442,
+    "lon": 115.9642,
+    "sources": [
+      "https://wlj.liaocheng.gov.cn/channel_t_296_26899/doc_665d29d006018bf42d0224a4.html",
+      "https://m.qlwb.com.cn/detail/23994705.html"
+    ],
+    "booking": "通常无需对自然公共区域另行预约；建筑登临、游船、活动及内部小景点按运营方当天公示办理。",
+    "hours": "街区游逛与楼馆入内时段不同；日月季节及节假日安排以官方现场公告为准。",
+    "bestSeason": "春秋；傍晚可顺游东昌湖（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "guangyue",
+      "name": "光岳楼",
+      "lon": 115.9642,
+      "lat": 36.4442,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "specific_building",
+      "purpose": "光岳楼位置示意",
+      "scope": "具体建筑/文化场所代表点，不宣称馆门或售票口位置",
+      "source": "山东OpenFreeMap数据及既有坐标对照；Commons图像源页",
+      "sources": [
+        "http://wlj.liaocheng.gov.cn/channel_t_296_26899/doc_665d29d006018bf42d0224a4.html",
+        "https://m.qlwb.com.cn/detail/23994705.html"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": []
+    },
+    "photoMeta": {
+      "id": "guangyue",
+      "localJpeg": "data\\photos\\final\\guangyue.jpg",
+      "bytes": 88495,
+      "sha256": "dfe0ae2aaac94ab4193bbc5ac5ced64c0199bc24dad5ccfe4206fa785037b255",
+      "decodedPixelsSha256": "88b9a425605e388773f8e8107629f5357b2242c78901ec303dc171c5658c1a4f",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%E5%85%89%E5%B2%B3%E6%A5%BC_04.jpg",
+      "title": "File:光岳楼 04.jpg",
+      "titleMeta": "Guangyue Tower",
+      "artist": "多多看书<small>（其即时通讯软件昵称）</small>",
+      "credit": "上传者获得原作者授权上传",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseTerms": "Creative Commons Attribution-Share Alike 4.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2019-08",
+      "coordinates": " ",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:%E5%85%89%E5%B2%B3%E6%A5%BC_04.jpg",
+      "sourceResponseSha256": "8d6fadf9075cf3e8cd0511f4545b10a0e82120766e42dc4b4abe2063feb76719",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/%E5%85%89%E5%B2%B3%E6%A5%BC_04.jpg/960px-%E5%85%89%E5%B2%B3%E6%A5%BC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "guangyue",
+        "title": "File:光岳楼 04.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%E5%85%89%E5%B2%B3%E6%A5%BC_04.jpg",
+        "artist": "多多看书 （其即时通讯软件昵称）",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "多多看书 （其即时通讯软件昵称） · CC BY-SA 4.0",
+        "caption": "多多看书 （其即时通讯软件昵称） · CC BY-SA 4.0 · Wikimedia Commons",
+        "desc": "Guangyue Tower",
+        "date": "2019-08",
+        "width": 960,
+        "height": 640,
+        "origW": 1600,
+        "origH": 2133
+      },
+      "visualEvidence": "research\\guangyue.evidence.jpg"
+    }
+  },
+  {
+    "id": "wanpingkou",
+    "name": "万平口海滨风景区",
+    "nameEn": "Wanpingkou Seaside Scenic Area",
+    "city": "日照市",
+    "district": "东港区",
+    "tier": "B",
+    "tagline": "日照城市客厅，金沙滩看海上日出",
+    "summary": "位于日照东港区的开放式海滨景区，拥有约五公里平缓沙滩与天然潟湖，因“万艘船只平安抵达口岸”得名。1 号门潮汐塔、太阳广场与婚庆公园是标志看点，可看日出、踏浪、骑行，适合亲子和情侣休闲。",
+    "highlights": [
+      "约 5 公里黄金沙滩",
+      "潮汐塔与万平石地标",
+      "1 号门海上日出",
+      "潟湖与阳光海岸绿道",
+      "万平石：海滨广场地标，可与潮汐塔分别定位观察",
+      "沙雕与岸线：步行认识沙滩宽度及近岸地形，注意活动展区变化",
+      "婚拍海岸：防波堤与海湾背景构成区别于沙滩浴场的游憩空间",
+      "海上运动区：按管理方公示了解帆船等项目，不把景观代表点当上下船点"
+    ],
+    "tips": [
+      "免费开放，看日出选 1 号门，提前查日出时间。",
+      "五个入口相距较远，自驾或租电动车串联。",
+      "夏季下海在救生员区域，注意浪大与防晒。",
+      "赶海查大潮低潮表，勿单独深入礁石区。"
+    ],
+    "duration": "2–4 小时",
+    "ticket": "景区免费开放，全天可进入；部分游乐项目与冲淋单独收费（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "日照站或日照西站打车约 15–25 分钟；公交至万平口站。",
+    "lat": 35.4056,
+    "lon": 119.5579,
+    "sources": [
+      "https://baike.baidu.com/view/74570.htm",
+      "https://wapbaike.baidu.com/view/7484274.htm",
+      "https://www.seeinchina.com/E_ReadNews.asp?NewsID=199227"
+    ],
+    "booking": "通常无需对自然公共区域另行预约；建筑登临、游船、活动及内部小景点按运营方当天公示办理。",
+    "hours": "公共户外空间可散步不等于内部建筑全天开放；潮汐、风浪及养护期间服从封闭管理。",
+    "bestSeason": "5–10 月下海；春秋人少适合看日出（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "wanpingkou",
+      "name": "万平口海滨风景区",
+      "lon": 119.5579,
+      "lat": 35.4056,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "large_area",
+      "purpose": "万平口海洋公园海岸代表点",
+      "scope": "海岸景区代表点，非潮汐塔或1号门",
+      "source": "既有资料及山东OSM公园对照",
+      "sources": [
+        "https://baike.baidu.com/view/74570.htm",
+        "https://wapbaike.baidu.com/view/7484274.htm",
+        "http://www.seeinchina.com/E_ReadNews.asp?NewsID=199227"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": [
+        {
+          "layer": "water_name",
+          "name": "万平口",
+          "tile": "10/851/403"
+        },
+        {
+          "layer": "water_name",
+          "name": "万平口",
+          "tile": "10/851/404"
+        },
+        {
+          "layer": "water_name",
+          "name": "万平口",
+          "tile": "10/851/405"
+        },
+        {
+          "layer": "water_name",
+          "name": "万平口",
+          "tile": "10/852/403"
+        },
+        {
+          "layer": "water_name",
+          "name": "万平口",
+          "tile": "10/852/404"
+        },
+        {
+          "layer": "water_name",
+          "name": "万平口",
+          "tile": "10/852/405"
+        },
+        {
+          "layer": "water_name",
+          "name": "万平口",
+          "tile": "10/853/403"
+        },
+        {
+          "layer": "water_name",
+          "name": "万平口",
+          "tile": "10/853/404"
+        },
+        {
+          "layer": "water_name",
+          "name": "万平口",
+          "tile": "10/853/405"
+        }
+      ]
+    },
+    "photoMeta": {
+      "id": "wanpingkou",
+      "localJpeg": "data\\photos\\final\\wanpingkou.jpg",
+      "bytes": 78225,
+      "sha256": "8a7c67ef47143995b3a3c5e75ea9cb71e20a47c8e9993366c84b346a89466f41",
+      "decodedPixelsSha256": "d173e6ba12549461cc38016370394d1b11b2f946427d23b04c5564ddd59dd651",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E7%85%A7%E5%B8%82%E4%B8%87%E5%B9%B3%E5%8F%A3%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD2022.jpg",
+      "title": "File:日照市万平口海洋公园2022.jpg",
+      "titleMeta": "​2022年拍摄的日照市万平口海洋公园",
+      "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Iswzo&action=edit&redlink=1\" class=\"new\" title=\"User:Iswzo (page does not exist)\">Iswzo</a>",
+      "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseTerms": "Creative Commons Attribution-Share Alike 4.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2022-08-20 14:38:34",
+      "coordinates": " ",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E7%85%A7%E5%B8%82%E4%B8%87%E5%B9%B3%E5%8F%A3%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD2022.jpg",
+      "sourceResponseSha256": "8439dfd610910242ab301f4f7228e7ac6b128c91d9e60cf858a3ffb21c3eeb51",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/%E6%97%A5%E7%85%A7%E5%B8%82%E4%B8%87%E5%B9%B3%E5%8F%A3%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD2022.jpg/960px-%E6%97%A5%E7%85%A7%E5%B8%82%E4%B8%87%E5%B9%B3%E5%8F%A3%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "wanpingkou",
+        "title": "File:日照市万平口海洋公园2022.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E7%85%A7%E5%B8%82%E4%B8%87%E5%B9%B3%E5%8F%A3%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD2022.jpg",
+        "artist": "Iswzo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "Iswzo · CC BY-SA 4.0",
+        "caption": "Iswzo · CC BY-SA 4.0 · Wikimedia Commons",
+        "desc": "​2022年拍摄的日照市万平口海洋公园",
+        "date": "2022-08-20 14:38:34",
+        "width": 960,
+        "height": 640,
+        "origW": 5472,
+        "origH": 3648
+      },
+      "visualEvidence": "research\\wanpingkou.evidence.jpg"
+    }
+  },
+  {
+    "id": "weishanhu",
+    "name": "微山湖",
+    "nameEn": "Weishan Lake",
+    "city": "济宁市",
+    "district": "微山县",
+    "tier": "B",
+    "tagline": "北方最大淡水湖，荷花与铁道游击队",
+    "summary": "位于济宁微山县的北方最大淡水湖，湖面辽阔、荷田连片，微山岛是游览核心。岛上有微子文化苑、铁道游击队纪念园与生态荷园，可乘船赏荷、登望湖阁、看红色实景演艺，夏秋最美。",
+    "highlights": [
+      "微山岛荷园与芦苇荡",
+      "微子文化苑望湖阁",
+      "铁道游击队纪念园",
+      "乘船游湖与渔家宴",
+      "微山岛：通过轮渡区分湖上岛屿与湖区湿地两类空间",
+      "微子文化苑：把湖景游线与微子历史陈列相互补充",
+      "铁道游击队纪念园：在湖区看抗战地方史，不与孔庙等内陆线路混淆",
+      "芦苇荡与千亩荷花：看植被、水面、洲滩所构成的湿地层次"
+    ],
+    "tips": [
+      "上岛需在塘湖码头乘轮渡，车渡与客渡时间不同。",
+      "微山岛套票约 130 元，观光车另计，按需购买。",
+      "看荷花选 6–8 月，清晨或傍晚光线最好。",
+      "进岛先确认末班船，旺季提前订岛上住宿。"
+    ],
+    "duration": "1 天（含微山岛）",
+    "ticket": "微山岛门票约 130 元，含微子文化苑、铁道游击队纪念园等；轮渡、观光车另收费，湿地公园首道门票通常免费（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "微山县城或枣庄薛城打车至塘湖码头，换乘轮渡上微山岛。",
+    "lat": 34.6554,
+    "lon": 117.2337,
+    "sources": [
+      "https://www.weishan.gov.cn/art/2025/8/18/art_28966_2759993.html",
+      "https://jining.bendibao.com/tour/2020427/4357.shtm",
+      "https://news.qq.com/rain/a/20250501A037CG00"
+    ],
+    "booking": "湖区、微山岛、船票与具体展馆分属不同服务，分别确认是否需预约。",
+    "hours": "常规以白天游览为宜；入园末班、内部楼阁或活动时刻随季节调整，以官方当天公示为准。",
+    "bestSeason": "6–8 月赏荷，9–10 月秋荷芦荡（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "weishanhu",
+      "name": "微山湖",
+      "lon": 117.2337,
+      "lat": 34.6554,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "large_area",
+      "purpose": "微山湖湖域代表点",
+      "scope": "湖域景观点位，非码头或铁道游击队纪念园",
+      "source": "既有资料、Commons微山湖GPS及山东OSM水域",
+      "sources": [
+        "http://www.weishan.gov.cn/art/2025/8/18/art_28966_2759993.html",
+        "https://jining.bendibao.com/tour/2020427/4357.shtm",
+        "https://news.qq.com/rain/a/20250501A037CG00"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": [
+        {
+          "layer": "place",
+          "name": "微山岛镇",
+          "tile": "10/844/405"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛",
+          "tile": "10/844/405"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛镇",
+          "tile": "10/844/406"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛",
+          "tile": "10/844/406"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛镇",
+          "tile": "10/844/407"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛",
+          "tile": "10/844/407"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛镇",
+          "tile": "10/845/405"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛",
+          "tile": "10/845/405"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛镇",
+          "tile": "10/845/406"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛",
+          "tile": "10/845/406"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛镇",
+          "tile": "10/845/407"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛",
+          "tile": "10/845/407"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛镇",
+          "tile": "10/846/405"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛",
+          "tile": "10/846/405"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛镇",
+          "tile": "10/846/406"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛",
+          "tile": "10/846/406"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛镇",
+          "tile": "10/846/407"
+        },
+        {
+          "layer": "place",
+          "name": "微山岛",
+          "tile": "10/846/407"
+        },
+        {
+          "layer": "park",
+          "name": "滕州微山湖湿地红荷风景区",
+          "tile": "10/844/405"
+        },
+        {
+          "layer": "water_name",
+          "name": "微山湖",
+          "tile": "10/844/405"
+        }
+      ]
+    },
+    "photoMeta": {
+      "id": "weishanhu",
+      "localJpeg": "data\\photos\\final\\weishanhu.jpg",
+      "bytes": 151302,
+      "sha256": "fdd3d42d3e19fd8bfe8f8328a46490f1307eb8c46cacef16d7c0f7aff356105c",
+      "decodedPixelsSha256": "8cb427205e6576d01ba96d4d29c483527376f3f7883aa59949f3de2bea55d640",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%E5%BE%AE%E5%B1%B1%E6%B9%96.jpg",
+      "title": "File:微山湖.jpg",
+      "titleMeta": "Weishan Lake",
+      "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Vitsuha\" title=\"User:Vitsuha\">Vitsuha</a>",
+      "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseTerms": "Creative Commons Attribution-Share Alike 4.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2019-07-13 15:03:24",
+      "coordinates": "34.675827 117.253357",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:%E5%BE%AE%E5%B1%B1%E6%B9%96.jpg",
+      "sourceResponseSha256": "c4aca49f62eabefaa2602e0a0a114cff20f9fbf174ee344a09f825f65557862c",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/%E5%BE%AE%E5%B1%B1%E6%B9%96.jpg/960px-%E5%BE%AE%E5%B1%B1%E6%B9%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "weishanhu",
+        "title": "File:微山湖.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%E5%BE%AE%E5%B1%B1%E6%B9%96.jpg",
+        "artist": "Vitsuha",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "Vitsuha · CC BY-SA 4.0",
+        "caption": "Vitsuha · CC BY-SA 4.0 · Wikimedia Commons",
+        "desc": "Weishan Lake",
+        "date": "2019-07-13 15:03:24",
+        "width": 960,
+        "height": 640,
+        "origW": 3648,
+        "origH": 2736
+      },
+      "visualEvidence": "research\\weishanhu.evidence.jpg"
+    }
+  },
+  {
+    "id": "qianfoshan",
+    "name": "千佛山",
+    "nameEn": "Qianfo Mountain (Thousand Buddha Mountain)",
+    "city": "济南市",
+    "district": "历下区",
+    "tier": "B",
+    "tagline": "济南三大名胜，登高看泉城全景",
+    "summary": "位于济南历下区的泰山余脉，古称历山，隋代依山凿佛建寺后得名千佛山。兴国禅寺、千佛崖造像、历山院与弥勒胜苑串成登山线，海拔不高却可俯瞰泉城天际线，是市民晨练与游客登高首选。",
+    "highlights": [
+      "兴国禅寺与千佛崖造像",
+      "历山院舜文化遗迹",
+      "弥勒胜苑金色大佛",
+      "山顶俯瞰济南城景",
+      "历山院：观察舜文化与山中寺庙院落的关系",
+      "万佛洞：依现场开放观看近代石窟造像陈列，区别于千佛崖古迹",
+      "观音园：园林铺装与宗教造像构成山下另一条安静游线",
+      "山间盘道：不靠索道时逐段观察山体与城市天际线变化"
+    ],
+    "tips": [
+      "门票 30 元，网购或扫码入园，索道另收费。",
+      "北门进按兴国禅寺—千佛崖—历山院顺序登顶。",
+      "早上 7:30 前入园避开旅行团，光线也柔和。",
+      "索道约 9:00–16:30 运营，大风降雨会停运。"
+    ],
+    "duration": "2–3 小时",
+    "ticket": "成人票 30 元，学生半票 15 元，60 岁以上免票；景区约 5:00–22:30、18:00 停止入园，索道单程约 20 元（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "公交 K2、K16、K48、K51、K56、K62、BRT3 路等至千佛山站。",
+    "lat": 36.6364,
+    "lon": 117.0296,
+    "sources": [
+      "https://www.jngygp.cn/admissionFee/scenic?id=3",
+      "https://m.jn.bendibao.com/job/81721.shtm",
+      "https://www.365135.com/lygl/36403.shtml"
+    ],
+    "booking": "通常无需对自然公共区域另行预约；建筑登临、游船、活动及内部小景点按运营方当天公示办理。",
+    "hours": "常规以白天游览为宜；入园末班、内部楼阁或活动时刻随季节调整，以官方当天公示为准。",
+    "bestSeason": "春秋；三月三庙会、九月九山会（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "qianfoshan",
+      "name": "千佛山",
+      "lon": 117.0296,
+      "lat": 36.6364,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "large_area",
+      "purpose": "千佛山公园代表点",
+      "scope": "山体公园代表点，非北门、兴国禅寺或千佛崖",
+      "source": "Commons GPS、既有资料及OpenFreeMap名称",
+      "sources": [
+        "https://www.jngygp.cn/admissionFee/scenic?id=3",
+        "https://m.jn.bendibao.com/job/81721.shtm",
+        "https://www.365135.com/lygl/36403.shtml"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": [
+        {
+          "layer": "mountain_peak",
+          "name": "千佛山",
+          "tile": "10/844/399"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "千佛山",
+          "tile": "10/844/400"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "千佛山",
+          "tile": "10/845/399"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "千佛山",
+          "tile": "10/845/400"
+        }
+      ]
+    },
+    "photoMeta": {
+      "id": "qianfoshan",
+      "localJpeg": "data\\photos\\final\\qianfoshan.jpg",
+      "bytes": 182831,
+      "sha256": "25dc640ac56d57359ccaae5db69fb9d5ae77869fb4342075ba3aecaa8ac96079",
+      "decodedPixelsSha256": "3dd1320e558d469e15de9668fba9fedca53deea993ed176bb4c549422adc8e08",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mountain_of_One_Thousand_Buddhas-20150520-RM-110702.jpg",
+      "title": "File:Mountain of One Thousand Buddhas-20150520-RM-110702.jpg",
+      "titleMeta": "Mountain of One Thousand Buddhas in Jinan, China",
+      "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Ermell\" title=\"User:Ermell\">Ermell</a>",
+      "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseTerms": "Creative Commons Attribution-Share Alike 4.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2015-05-20 11:07:02",
+      "coordinates": "36.636642 117.030428",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:Mountain_of_One_Thousand_Buddhas-20150520-RM-110702.jpg",
+      "sourceResponseSha256": "c6c783949268f4f5062d8925533220fc3c43defc5b6512448576ad9f45955575",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Mountain_of_One_Thousand_Buddhas-20150520-RM-110702.jpg/960px-Mountain_of_One_Thousand_Buddhas-20150520-RM-110702.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "qianfoshan",
+        "title": "File:Mountain of One Thousand Buddhas-20150520-RM-110702.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Mountain_of_One_Thousand_Buddhas-20150520-RM-110702.jpg",
+        "artist": "Ermell",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "Ermell · CC BY-SA 4.0",
+        "caption": "Ermell · CC BY-SA 4.0 · Wikimedia Commons",
+        "desc": "Mountain of One Thousand Buddhas in Jinan, China",
+        "date": "2015-05-20 11:07:02",
+        "width": 960,
+        "height": 640,
+        "origW": 4608,
+        "origH": 2949
+      },
+      "visualEvidence": "research\\qianfoshan.evidence.jpg"
+    }
+  },
+  {
+    "id": "xinhaoshan",
+    "name": "信号山公园",
+    "nameEn": "Signal Hill Park",
+    "city": "青岛市",
+    "district": "市南区",
+    "tier": "B",
+    "tagline": "红瓦绿树最佳俯瞰点，三座红蘑菇楼",
+    "summary": "位于青岛市南区老城中心的 98 米小山，德占时期曾设信号台，山顶三座红顶蘑菇楼是青岛地标。登旋转观景楼可 360 度俯瞰栈桥、小青岛、基督教堂与迎宾馆，是拍摄“红瓦绿树、碧海蓝天”的经典机位。",
+    "highlights": [
+      "旋转观景楼360度视野",
+      "三座红顶蘑菇楼",
+      "俯瞰栈桥与小青岛",
+      "五龙潭、石鹰与连心桥",
+      "踏浪观景台：山下不同高度的青岛湾与德式建筑眺望位",
+      "连心桥：林木、山石和小桥形成小尺度园路体验",
+      "五龙潭喷泉：山脚山腰的园林水景点，与顶端旋转观景楼分明不同",
+      "青岛湾老城天际线：从高处辨析红瓦屋顶、海湾与远处栈桥方位"
+    ],
+    "tips": [
+      "公园免费，旋转观景楼约 10 元，约 16:30 停止入场。",
+      "下午 4 点后上山，光线柔和并可等老城晚霞。",
+      "北门进西门出，顺路逛迎宾馆与大学路。",
+      "山顶风大，台阶多，穿防滑鞋并带薄外套。"
+    ],
+    "duration": "1–1.5 小时",
+    "ticket": "公园免费开放，旋转观景楼 10 元、学生半价；公园约 6:00–20:30（淡季至 20:00），观景楼约 16:30 停止入场（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "地铁 4 号线信号山（青大附院）站 B2 口步行约 400 米；公交至信号山公园站。",
+    "lat": 36.0663,
+    "lon": 120.3264,
+    "sources": [
+      "https://m.qd.bendibao.com/edu/64977.shtm",
+      "https://www.qing5.com/2025/0516/533202.shtml",
+      "https://www.inqingdao.com/zh/explore/attractions/signal-hill-park"
+    ],
+    "booking": "通常无需对自然公共区域另行预约；建筑登临、游船、活动及内部小景点按运营方当天公示办理。",
+    "hours": "常规以白天游览为宜；入园末班、内部楼阁或活动时刻随季节调整，以官方当天公示为准。",
+    "bestSeason": "春秋晴天；傍晚 16:00 后拍老城（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "xinhaoshan",
+      "name": "信号山公园",
+      "lon": 120.3264,
+      "lat": 36.0663,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "specific_building",
+      "purpose": "信号山公园位置示意",
+      "scope": "具体建筑/文化场所代表点，不宣称馆门或售票口位置",
+      "source": "山东OpenFreeMap数据及既有坐标对照；Commons图像源页",
+      "sources": [
+        "https://m.qd.bendibao.com/edu/64977.shtm",
+        "http://www.qing5.com/2025/0516/533202.shtml",
+        "https://www.inqingdao.com/zh/explore/attractions/signal-hill-park"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": [
+        {
+          "layer": "mountain_peak",
+          "name": "信号山",
+          "tile": "10/854/401"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "信号山",
+          "tile": "10/854/402"
+        }
+      ]
+    },
+    "photoMeta": {
+      "id": "xinhaoshan",
+      "localJpeg": "data\\photos\\final\\xinhaoshan.jpg",
+      "bytes": 204003,
+      "sha256": "5dcad23cc54bafe8f16d6d4b0b6d6c82de784ab10cd90258bec0aa16892da5c8",
+      "decodedPixelsSha256": "8df346289799855621ee542538bb67a1bf0023bd58fea455c6f84d6c270ee73a",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:20240729_Qingdao_Signal_Hill.jpg",
+      "title": "File:20240729 Qingdao Signal Hill.jpg",
+      "titleMeta": "Qingdao Signal Hill",
+      "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Windmemories\" title=\"User:Windmemories\">Windmemories</a>",
+      "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseTerms": "Creative Commons Attribution-Share Alike 4.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2024-07-29 12:05:39",
+      "coordinates": "36.058217 120.315461",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:20240729_Qingdao_Signal_Hill.jpg",
+      "sourceResponseSha256": "5600f25fb7421890194334acd1444dbd000125135e11b4d8aaec1e2dad1c7ec1",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/20240729_Qingdao_Signal_Hill.jpg/960px-20240729_Qingdao_Signal_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "xinhaoshan",
+        "title": "File:20240729 Qingdao Signal Hill.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:20240729_Qingdao_Signal_Hill.jpg",
+        "artist": "Windmemories",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "Windmemories · CC BY-SA 4.0",
+        "caption": "Windmemories · CC BY-SA 4.0 · Wikimedia Commons",
+        "desc": "Qingdao Signal Hill",
+        "date": "2024-07-29 12:05:39",
+        "width": 960,
+        "height": 640,
+        "origW": 1800,
+        "origH": 1200
+      },
+      "visualEvidence": "research\\xinhaoshan.evidence.jpg"
+    }
+  },
+  {
+    "id": "chengshantou",
+    "name": "成山头",
+    "nameEn": "Chengshantou Scenic Area",
+    "city": "威海市",
+    "district": "荣成市",
+    "tier": "B",
+    "tagline": "中国大陆最东端，天尽头看日出",
+    "summary": "位于威海荣成成山镇的中国大陆海岸最东端，三面环海、海蚀崖与礁石峥嵘，古称“天尽头”。始皇庙、秦桥遗迹、国际灯塔与拜日台串成主线，清晨可迎黄海第一缕日出，兼具山海奇观与秦汉历史。",
+    "highlights": [
+      "天尽头碑与拜日台日出",
+      "始皇庙、秦桥遗迹",
+      "海蚀崖与走天涯栈道",
+      "国际灯塔与好运角",
+      "秦代立石：结合始皇东巡传说理解海岸的人文叙事",
+      "国际灯塔：观察岬角通航环境，与祭海群雕分处观看",
+      "海蚀柱与礁石：沿合规游线看岩石受海浪侵蚀的岬角地貌",
+      "走天涯栈道：临海栈道串联岬角转折，强风时服从临时管控"
+    ],
+    "tips": [
+      "看日出提前查时间，夏季约 4:40–5:00，开门即入。",
+      "先逛好运角天尽头，再看始皇庙与福文化区。",
+      "海边风大雾多，带防风外套，下午早离场。",
+      "门票约 148 元，线上购票常比现场便宜。"
+    ],
+    "duration": "3–4 小时",
+    "ticket": "成人票约 148 元，2025 年改造期曾优惠至 98 元；开放时间约 4:00–18:00，日出场次以景区公告为准（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "威海市区自驾经环海公路约 1 小时可达；也可从荣成市区打车前往。",
+    "lat": 37.3931,
+    "lon": 122.6997,
+    "sources": [
+      "https://www.xixiakou.com/xxkta/352.html",
+      "https://baike.baidu.com/item/%E6%88%90%E5%B1%B1%E5%A4%B4%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA/4708411",
+      "https://travelnews.qunar.com/ugc/rongcheng-chengshantou-sunrise-drive"
+    ],
+    "booking": "通常无需对自然公共区域另行预约；建筑登临、游船、活动及内部小景点按运营方当天公示办理。",
+    "hours": "常规以白天游览为宜；入园末班、内部楼阁或活动时刻随季节调整，以官方当天公示为准。",
+    "bestSeason": "5–10 月；夏季清晨看海上日出（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "chengshantou",
+      "name": "成山头",
+      "lon": 122.6997,
+      "lat": 37.3931,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "large_area",
+      "purpose": "成山头风景区海岸代表点",
+      "scope": "景区海岸范围，非灯塔或始皇庙入口",
+      "source": "既有资料及山东OSM公园对照",
+      "sources": [
+        "https://www.xixiakou.com/xxkta/352.html",
+        "https://baike.baidu.com/item/%E6%88%90%E5%B1%B1%E5%A4%B4%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA/4708411",
+        "https://travelnews.qunar.com/ugc/rongcheng-chengshantou-sunrise-drive"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": [
+        {
+          "layer": "mountain_peak",
+          "name": "成山头",
+          "tile": "10/860/396"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "成山头",
+          "tile": "10/860/397"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "成山头",
+          "tile": "10/861/396"
+        },
+        {
+          "layer": "mountain_peak",
+          "name": "成山头",
+          "tile": "10/861/397"
+        },
+        {
+          "layer": "park",
+          "name": "荣成成山头海洋生态系统自然保护区",
+          "tile": "10/860/396"
+        },
+        {
+          "layer": "park",
+          "name": "荣成成山头海洋生态系统自然保护区",
+          "tile": "10/860/396"
+        },
+        {
+          "layer": "park",
+          "name": "荣成成山头海洋生态系统自然保护区",
+          "tile": "10/860/397"
+        },
+        {
+          "layer": "park",
+          "name": "荣成成山头海洋生态系统自然保护区",
+          "tile": "10/860/397"
+        },
+        {
+          "layer": "park",
+          "name": "荣成成山头海洋生态系统自然保护区",
+          "tile": "10/860/398"
+        },
+        {
+          "layer": "park",
+          "name": "荣成成山头海洋生态系统自然保护区",
+          "tile": "10/861/396"
+        },
+        {
+          "layer": "park",
+          "name": "荣成成山头海洋生态系统自然保护区",
+          "tile": "10/861/396"
+        },
+        {
+          "layer": "park",
+          "name": "荣成成山头海洋生态系统自然保护区",
+          "tile": "10/861/397"
+        },
+        {
+          "layer": "park",
+          "name": "荣成成山头海洋生态系统自然保护区",
+          "tile": "10/861/397"
+        },
+        {
+          "layer": "park",
+          "name": "荣成成山头海洋生态系统自然保护区",
+          "tile": "10/861/398"
+        },
+        {
+          "layer": "park",
+          "name": "荣成成山头海洋生态系统自然保护区",
+          "tile": "10/862/396"
+        },
+        {
+          "layer": "park",
+          "name": "荣成成山头海洋生态系统自然保护区",
+          "tile": "10/862/397"
+        },
+        {
+          "layer": "park",
+          "name": "荣成成山头海洋生态系统自然保护区",
+          "tile": "10/862/398"
+        }
+      ]
+    },
+    "photoMeta": {
+      "id": "chengshantou",
+      "localJpeg": "data\\photos\\final\\chengshantou.jpg",
+      "bytes": 115865,
+      "sha256": "9352ad426cbce5bf6396395fec3ecb8364613e4223dd5d95420e5399f281e9bf",
+      "decodedPixelsSha256": "0252b9cf01d56e783b41ff2a71c061714c31047d14822b3f1a10a85ac0f8a0a1",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E5%B1%B1%E5%A4%B4_-_altar-fountain_complex_with_statues_of_various_Chinese_gods_in_Weihai,_Shandong.jpg",
+      "title": "File:成山头 - altar-fountain complex with statues of various Chinese gods in Weihai, Shandong.jpg",
+      "titleMeta": "Altar-fountain with incense burners and statues of various deities including the Great Sun Goddess (太陽神 <i>Tàiyángshén</i>) and the Ancestral Mother (媽祖 <i>Māzǔ</i>), surrounded by the four Dragon Gods (龍神 <i>Lóngshén</i>) and various lesser deities at Chengshan Peak (成山头 <i>Chéngshāntóu</i>), in Weihai, Shandong.",
+      "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.panoramio.com/user/1243742?with_photo_id=56988160\">guan</a>",
+      "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.panoramio.com/photo/56988160\">https://www.panoramio.com/photo/56988160</a>",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseTerms": "Creative Commons Attribution 3.0",
+      "restrictions": "",
+      "dateTimeOriginal": "Taken on 4 August 2011",
+      "coordinates": "37.406369 122.698488",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E5%B1%B1%E5%A4%B4_-_altar-fountain_complex_with_statues_of_various_Chinese_gods_in_Weihai,_Shandong.jpg",
+      "sourceResponseSha256": "793ad340fb4b3ee9e88972e65b01bfc83193f091edf6ef9dcbe9c56e44ac0bb0",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/%E6%88%90%E5%B1%B1%E5%A4%B4_-_altar-fountain_complex_with_statues_of_various_Chinese_gods_in_Weihai%2C_Shandong.jpg/960px-%E6%88%90%E5%B1%B1%E5%A4%B4_-_altar-fountain_complex_with_statues_of_various_Chinese_gods_in_Weihai%2C_Shandong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "chengshantou",
+        "title": "File:成山头 - altar-fountain complex with statues of various Chinese gods in Weihai, Shandong.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E5%B1%B1%E5%A4%B4_-_altar-fountain_complex_with_statues_of_various_Chinese_gods_in_Weihai,_Shandong.jpg",
+        "artist": "guan",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "credit": "guan · CC BY 3.0",
+        "caption": "guan · CC BY 3.0 · Wikimedia Commons",
+        "desc": "Altar-fountain with incense burners and statues of various deities including the Great Sun Goddess (太陽神 Tàiyángshén ) and the Ancestral Mother (媽祖 Māzǔ ), surro",
+        "date": "Taken on 4 August 2011",
+        "width": 960,
+        "height": 640,
+        "origW": 4608,
+        "origH": 3072
+      },
+      "visualEvidence": "research\\chengshantou.evidence.jpg"
+    }
+  },
+  {
+    "id": "yangjiabu",
+    "name": "杨家埠民间艺术大观园",
+    "nameEn": "Yangjiabu Folk Art Garden",
+    "city": "潍坊市",
+    "district": "寒亭区",
+    "tier": "B",
+    "tagline": "木版年画与风筝扎制非遗体验",
+    "summary": "位于潍坊寒亭区的 4A 级民俗景区，是杨家埠木版年画与潍坊风筝的重要传承地。园内风筝博物馆、年画作坊、古民居街与民俗演艺集中，可看匠人刻版套印、亲手印年画扎风筝，适合亲子与非遗爱好者。",
+    "highlights": [
+      "杨家埠木版年画作坊",
+      "风筝博物馆与巨型蜈蚣",
+      "青石板古街与四合院",
+      "非遗手作与民俗演艺",
+      "木版套色年画：分辨刻版、分色套印、晾晒等制作环节",
+      "风筝扎制作坊：把骨架扎制与绘画装裱的工艺对应到实物",
+      "明代古槐与村落：在民俗展陈之外识别村庄生活空间",
+      "民俗展馆：对照传统节令、生活器具和木版年画的传播关系"
+    ],
+    "tips": [
+      "门票约 60 元，年画印制、风筝 DIY 多需另付费。",
+      "南门进依次逛风筝馆、年画作坊、古街。",
+      "皮影戏等演出常有固定场次，入园先看时刻表。",
+      "从潍坊站打车约 40 分钟，预留 2–3 小时。"
+    ],
+    "duration": "2–3 小时",
+    "ticket": "成人票约 60 元，学生及儿童优待票约 30 元；开放时间约 8:00–18:00（17:00 停止入园，淡季或有调整）（查证于 2026 年 12 月，以官方最新公告为准）。 票价描述仅为旧资料中的参考，不作固定收费承诺，请查官方当日价格、优待及联票范围。",
+    "transport": "潍坊站打车约 40 分钟；市区乘公交至杨家埠站，自驾可免费停车。",
+    "lat": 36.7583,
+    "lon": 119.2156,
+    "sources": [
+      "https://www.wfwhy.gov.cn/lyfw/jq/701677463674949.shtml",
+      "https://m.ctrip.com/html5/you/sight/luzhou604/60787.html"
+    ],
+    "booking": "街区开放与收费小景点、体验项目分别查询，勿以古街可进入推断全部展馆免预约。",
+    "hours": "常规以白天游览为宜；入园末班、内部楼阁或活动时刻随季节调整，以官方当天公示为准。",
+    "bestSeason": "4 月风筝会前后；室内外全年可游（花期、候鸟等自然现象受天气影响，不保证看到）",
+    "factsSourceNote": "既有28站真实资料经字段独立拆分与看点补充；价格与动态营业信息采用非固定承诺。",
+    "point": {
+      "id": "yangjiabu",
+      "name": "杨家埠民间艺术大观园",
+      "lon": 119.2156,
+      "lat": 36.7583,
+      "crs": "WGS84 EPSG:4326 (often written lon,lat)",
+      "pointType": "specific_building",
+      "purpose": "杨家埠民间艺术大观园位置示意",
+      "scope": "具体建筑/文化场所代表点，不宣称馆门或售票口位置",
+      "source": "山东OpenFreeMap数据及既有坐标对照；Commons图像源页",
+      "sources": [
+        "https://www.wfwhy.gov.cn/lyfw/jq/701677463674949.shtml",
+        "https://m.ctrip.com/html5/you/sight/luzhou604/60787.html"
+      ],
+      "navigation": "仅用于省域地图展示，非米级导航；实际集合点、入口、交通与开放请以官方信息为准",
+      "sourcePhotoCoordinates": "see research/commons-current.json; raw WGS84 if available; no geolocation inference from visual",
+      "relatedOsm": []
+    },
+    "photoMeta": {
+      "id": "yangjiabu",
+      "localJpeg": "data\\photos\\final\\yangjiabu.jpg",
+      "bytes": 195203,
+      "sha256": "af2c1fc019d59a6f1a3b9c8d380ab3eeab6c3e937e453a4b36de2477cd7cda48",
+      "decodedPixelsSha256": "341a86728ba8349111333bd863d43616d898a7b43a09c35dbbb472ff79a12fca",
+      "format": "JPEG",
+      "pixelSize": [
+        960,
+        640
+      ],
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:20210913_%E4%B8%AD%E5%9B%BD%E6%9D%A8%E5%AE%B6%E5%9F%A0%E6%B0%91%E9%97%B4%E8%89%BA%E6%9C%AF%E5%A4%A7%E8%A7%82%E5%9B%AD_33.jpg",
+      "title": "File:20210913 中国杨家埠民间艺术大观园 33.jpg",
+      "titleMeta": "​中国杨家埠民间艺术大观园，位于山东潍坊寒亭区",
+      "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Eguersi\" class=\"mw-redirect\" title=\"User:Eguersi\">Ngguls</a>",
+      "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseTerms": "Creative Commons Attribution-Share Alike 4.0",
+      "restrictions": "",
+      "dateTimeOriginal": "2021-09-13 16:04:04",
+      "coordinates": "36.759694 119.216419",
+      "sourceApi": "https://commons.wikimedia.org/wiki/File:20210913_%E4%B8%AD%E5%9B%BD%E6%9D%A8%E5%AE%B6%E5%9F%A0%E6%B0%91%E9%97%B4%E8%89%BA%E6%9C%AF%E5%A4%A7%E8%A7%82%E5%9B%AD_33.jpg",
+      "sourceResponseSha256": "a43310d9ae7d442199394007d71738e314943f7afd70f77644de5a642464302d",
+      "commonsThumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/20210913_%E4%B8%AD%E5%9B%BD%E6%9D%A8%E5%AE%B6%E5%9F%A0%E6%B0%91%E9%97%B4%E8%89%BA%E6%9C%AF%E5%A4%A7%E8%A7%82%E5%9B%AD_33.jpg/960px-20210913_%E4%B8%AD%E5%9B%BD%E6%9D%A8%E5%AE%B6%E5%9F%A0%E6%B0%91%E9%97%B4%E8%89%BA%E6%9C%AF%E5%A4%A7%E8%A7%82%E5%9B%AD_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "metadataFromExistingCopy": {
+        "id": "yangjiabu",
+        "title": "File:20210913 中国杨家埠民间艺术大观园 33.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:20210913_%E4%B8%AD%E5%9B%BD%E6%9D%A8%E5%AE%B6%E5%9F%A0%E6%B0%91%E9%97%B4%E8%89%BA%E6%9C%AF%E5%A4%A7%E8%A7%82%E5%9B%AD_33.jpg",
+        "artist": "Ngguls",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "Ngguls · CC BY-SA 4.0",
+        "caption": "Ngguls · CC BY-SA 4.0 · Wikimedia Commons",
+        "desc": "​中国杨家埠民间艺术大观园，位于山东潍坊寒亭区",
+        "date": "2021-09-13 16:04:04",
+        "width": 960,
+        "height": 640,
+        "origW": 3280,
+        "origH": 2464
+      },
+      "visualEvidence": "research\\yangjiabu.evidence.jpg"
+    }
+  }
+]

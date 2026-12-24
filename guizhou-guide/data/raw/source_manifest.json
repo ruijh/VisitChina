@@ -1,0 +1,37 @@
+{
+ "source": "DataV GeoAtlas areas_v3",
+ "items": {
+  "province": {
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/520000.json",
+   "path": "data/raw/guizhou_520000.json",
+   "bytes": 51427,
+   "sha256": "ee3331b6f363c4e52c5333e4ba50ccdd0d2946e9f1cf6dcfe213cc5d15eb01f5",
+   "fetchedAt": "2026-12-24T09:54:23+0800",
+   "crs": "GCJ-02 (DataV GeoAtlas, raw bytes preserved untouched)",
+   "featureCount": 1,
+   "names": [
+    "贵州省"
+   ]
+  },
+  "province_full": {
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/520000_full.json",
+   "path": "data/raw/guizhou_520000_full.json",
+   "bytes": 130185,
+   "sha256": "3336ddee76a8d33a5841f928c764ec4e4bb33988ec59d08efc75000251af1cf6",
+   "fetchedAt": "2026-12-24T09:54:23+0800",
+   "crs": "GCJ-02 (DataV GeoAtlas, raw bytes preserved untouched)",
+   "featureCount": 9,
+   "names": [
+    "贵阳市",
+    "六盘水市",
+    "遵义市",
+    "安顺市",
+    "毕节市",
+    "铜仁市",
+    "黔西南布依族苗族自治州",
+    "黔东南苗族侗族自治州",
+    "黔南布依族苗族自治州"
+   ]
+  }
+ }
+}

@@ -1,0 +1,12 @@
+import puppeteer from 'puppeteer-core';
+import fs from 'node:fs/promises';
+const file='file:///E:/3D%E5%9C%B0%E5%9B%BE/tianjin+guide/dist/tianjin-3d-travel-map.html'.replace('tianjin+guide','tianjin-guide');
+const browser=await puppeteer.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,timeout:60000,args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+const p=await browser.newPage();await p.setViewport({width:1440,height:960});await p.emulateMediaFeatures([{name:'prefers-reduced-motion',value:'reduce'}]);
+p.on('pageerror',e=>console.log('pageerr',e.message));p.on('console',m=>{if(m.type()==='error')console.log('console',m.text())});
+await p.goto(file,{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>window.__tianjinMap?.ready,{timeout:90000});
+await new Promise(r=>setTimeout(r,1400));
+const init=await p.evaluate(()=>({state:window.__tianjinMap.state(),pins:window.__tianjinMap.stops.map(s=>window.__tianjinMap.pin(s.id)),labels:window.__tianjinMap.mapselect?.labelData||{},elements:window.__tianjinMap.stops.map(s=>{const pin=window.__tianjinMap.pin(s.id);if(!pin.screen)return{id:s.id,screen:null};const yscreen=innerHeight/2;const ypart=(pin.screen.y+pin.baseScreen.y)/2;return{id:s.id,...pin,labelRect:pin.labelRect,partEl:document.elementFromPoint(pin.screen.x,ypart)?.outerHTML?.slice(0,110),partY:ypart}})}));
+console.log(JSON.stringify(init,null,2).slice(0,35000));await p.screenshot({path:'E:/3D地图/tianjin-guide/verify/probe.png'});
+await fs.writeFile('E:/3D地图/tianjin-guide/verify/probe.json',JSON.stringify(init,null,2));
+await browser.close();

@@ -1,0 +1,16 @@
+places=collections.defaultdict(list)
+for feature in osm("place"):
+    nm,r=feature["props"].get("name"),feature["rings"][0][0] if feature["rings"] and feature["rings"][0] else None
+    if nm and r:places[nm].append((feature["props"].get("capital") or 0,feature["props"].get("class"),r[0],r[1]))
+cities=[]
+PREF_SEATS=["南昌","景德镇","萍乡","九江","新余","鹰潭","赣州","吉安","宜春","抚州","上浮"]
+PREF_SEATS[-1]="上饶"
+for nm in PREF_SEATS:
+    rows=[x for x in places.get(nm+"市",[]) if prov.contains(Point(x[2],x[3]))]
+    if not rows:sys.exit("江西地市位置缺失："+nm)
+    cap,cls,lng,lat=max(rows,key=lambda x:-x[0])
+    cities.append({"name":nm,"lng":round(lng,5),"lat":round(lat,5),"level":1})
+COUNTY_SEATS=["庐山","井冈山","浮梁","玉山","婺源","贵溪","乐平","宁都","信丰","龙南","永新","泰和","遂川","万安","吉水","永丰","分宜","德兴","鄱阳","德安","修水","武宁","都昌","湖口","彭泽","瑞昌","金溪","南城","黎川","南丰","乐安","资溪"]
+for nm in COUNTY_SEATS:
+    rows=[x for suf in ("县","市") for x in places.get(nm+suf,[]) if x[1] in ("city","town") and prov.contains(Point(x[2],x[3]))]
+    if rows:cities.append({"name":nm,"lng":round(rows[0][2],5),"lat":round(rows[0][3],5),"level":2})

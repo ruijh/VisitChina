@@ -1,0 +1,15 @@
+{
+  "id": "puyuan",
+  "status": "failed",
+  "error": {
+    "code": "PTC_TOOL_FAILED",
+    "message": "<!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { display: flex; flex-direction: column; min-height: 100vh; background: #fff; font: 14px/22px system-ui, -apple-system, 'Segoe UI', Roboto, Lato, Helvetica, Arial, sans-serif; color: #202122; }\n.content { box-sizing: border-box; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 32px; margin: 0 auto; padding: 32px; max-width: 640px; text-align: center; }\n.footer { border-top: 1px solid #eaecf0; background: #f8f9fa; padding: 2em 1em; font-size: 12px; text-align: center; }\n#logo { display: block; }\na img { border: 0; }\n.content-text { display: flex; flex-direction: column; gap: 8px; }\nh1 { font-size: 18px; line-height: 28px; font-weight: bold; }\na { color: #36c; text-decoration: none; }…",
+    "toolCallId": "d74ca466-3973-4df2-a3f2-7c625d888fcd"
+  },
+  "data": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Suobuya_Stone_Forest_20240726_161747.jpg",
+    "httpStatus": 429,
+    "retryAfter": "600"
+  },
+  "output": "<!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { display: flex; flex-direction: column; min-height: 100vh; background: #fff; font: 14px/22px system-ui, -apple-system, 'Segoe UI', Roboto, Lato, Helvetica, Arial, sans-serif; color: #202122; }\n.content { box-sizing: border-box; flex: 1; disp"
+}

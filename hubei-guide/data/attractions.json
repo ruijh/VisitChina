@@ -1,0 +1,243 @@
+{
+  "attractions": [
+    {
+      "id": "yellow_crane",
+      "name": "黄鹤楼公园",
+      "tier": "S",
+      "city": "武汉市",
+      "lat": 30.547081,
+      "lng": 114.2970471,
+      "coordSource": "https://www.openstreetmap.org/way/81641900",
+      "coordNotes": "WGS84；OSM黄鹤楼建筑物way 81641900的中心，位于黄鹤楼公园内。该点是主楼而非公园某入口；Wikidata Q462372（30.54694444,114.29694444）交叉一致。"
+    },
+    {
+      "id": "east_lake",
+      "name": "武汉东湖生态旅游风景区",
+      "tier": "S",
+      "city": "武汉市",
+      "lat": 30.565081,
+      "lng": 114.3663725,
+      "coordSource": "https://www.openstreetmap.org/way/126869652",
+      "coordNotes": "WGS84；代表点选听涛景区听涛大门（OSM tourism=attraction，way 126869652），不是全湖几何中心。听涛片区整体见 relation/20297518；多片区景区不以此点代替磨山、落雁入口。"
+    },
+    {
+      "id": "hubei_museum",
+      "name": "湖北省博物馆",
+      "tier": "A",
+      "city": "武汉市",
+      "lat": 30.5640058,
+      "lng": 114.3599758,
+      "coordSource": "https://www.openstreetmap.org/way/363656371",
+      "coordNotes": "WGS84；湖北省博物馆独立建筑多边形way 363656371中心，对应东湖路160号省博。与湖北美术馆使用不同建筑和坐标。"
+    },
+    {
+      "id": "hubei_art",
+      "name": "湖北美术馆",
+      "tier": "A",
+      "city": "武汉市",
+      "lat": 30.5663176,
+      "lng": 114.3600466,
+      "coordSource": "https://www.openstreetmap.org/way/363656367",
+      "coordNotes": "WGS84；湖北美术馆独立建筑多边形way 363656367中心（amenity=arts_centre）。Wikidata Q124884487交叉一致；不与相邻的湖北省博物馆共用坐标。"
+    },
+    {
+      "id": "gudao",
+      "name": "古德寺",
+      "tier": "B",
+      "city": "武汉市",
+      "lat": 30.6211527,
+      "lng": 114.3019151,
+      "coordSource": "https://www.openstreetmap.org/way/1031544924",
+      "coordNotes": "WGS84；武汉江岸区古德寺院落way 1031544924中心（amenity=place_of_worship）。Wikidata Q10913316交叉一致，已排除青海同名古德寺Q108031566。"
+    },
+    {
+      "id": "mulan",
+      "name": "木兰天池",
+      "tier": "A",
+      "city": "武汉市",
+      "lat": 31.1782322,
+      "lng": 114.2667944,
+      "coordSource": "https://roamhomeland.com/spot/15889",
+      "coordNotes": "WGS84近似代表点：原始页面点位通过高德地图打开，故按GCJ-02转换为WGS84，迭代五次。OSM/Wikidata未提供可交叉核验的精确入口，不能作为导航或测绘坐标。"
+    },
+    {
+      "id": "three_gorges",
+      "name": "三峡大坝旅游区",
+      "tier": "S",
+      "city": "宜昌市",
+      "lat": 30.8346135,
+      "lng": 111.0192825,
+      "coordSource": "https://www.openstreetmap.org/node/7657980624",
+      "coordNotes": "WGS84；选旅游区坛子岭观景参观点（OSM natural=peak，node 7657980624）作为代表点，不是坝体工程中心，亦非游客换乘中心或船闸坐标。"
+    },
+    {
+      "id": "qingju",
+      "name": "清江画廊风景区",
+      "tier": "A",
+      "city": "宜昌市",
+      "lat": 30.470533,
+      "lng": 111.146513,
+      "coordSource": "https://www.wikidata.org/wiki/Q67015413",
+      "coordNotes": "WGS84；Wikidata清江画廊风景区（Qingjiang Gallery）条目P625坐标。为整体风景区代表点，不宣称为游船码头或游客中心；具体码头需按当日游线另行核对。"
+    },
+    {
+      "id": "sanyou",
+      "name": "三峡人家风景区",
+      "tier": "A",
+      "city": "宜昌市",
+      "lat": 30.7867376,
+      "lng": 111.1484975,
+      "coordSource": "https://www.openstreetmap.org/way/1394919629",
+      "coordNotes": "WGS84；宜昌夷陵区三峡人家风景区面状对象中心（OSM leisure=nature_reserve）。用于地图景区代表点，不宣称为王家坪游客中心或登船码头。"
+    },
+    {
+      "id": "gezhouba",
+      "name": "西陵峡风景区",
+      "tier": "A",
+      "city": "宜昌市",
+      "lat": 30.76728,
+      "lng": 111.26052,
+      "coordSource": "https://www.wikidata.org/wiki/Q10866404",
+      "coordNotes": "WGS84；对应西陵峡口三游洞摩崖（Wikidata Q10866404，30°46′2.208″N、111°15′37.872″E）作为三游洞片区代表点。ID仅按facts.json保留；不是葛洲坝船闸。"
+    },
+    {
+      "id": "wudang",
+      "name": "武当山风景区",
+      "tier": "S",
+      "city": "十堰市",
+      "lat": 32.400833333,
+      "lng": 111.003888889,
+      "coordSource": "https://www.wikidata.org/wiki/Q4034",
+      "coordNotes": "WGS84；Wikidata武当山Q4034山地代表坐标。由于景区范围大，该点不宣称为游客中心、南岩或索道站；OSM宽泛风景区面状中心未采用。"
+    },
+    {
+      "id": "shennong",
+      "name": "神农架生态旅游区",
+      "tier": "S",
+      "city": "神农架林区",
+      "lat": 31.4399826,
+      "lng": 110.3072111,
+      "coordSource": "https://www.openstreetmap.org/node/5333328928",
+      "coordNotes": "WGS84；选六个分区之一的神农顶主峰OSM节点（natural=peak）作大区域代表点，不是联票统一入口。与Wikidata神农顶约31.448,110.304相近，点位细节存在差异。"
+    },
+    {
+      "id": "enshi_canyon",
+      "name": "恩施大峡谷",
+      "tier": "S",
+      "city": "恩施州恩施市",
+      "lat": 30.424202,
+      "lng": 109.1746676,
+      "coordSource": "https://www.openstreetmap.org/way/1026443273",
+      "coordNotes": "WGS84；恩施大峡谷风景区面状对象中心（OSM leisure=nature_reserve）。不代表七星寨、云龙地缝或某一个游客中心入口。"
+    },
+    {
+      "id": "tenglong",
+      "name": "腾龙洞风景区",
+      "tier": "A",
+      "city": "恩施州利川市",
+      "lat": 30.3353891,
+      "lng": 108.9819851,
+      "coordSource": "https://www.openstreetmap.org/node/9460677384",
+      "coordNotes": "WGS84；利川腾龙洞的OSM cave_entrance节点，比整片区中心更接近实际参观点。Wikidata Q7699818坐标约108.983,30.3364交叉一致。"
+    },
+    {
+      "id": "puyuan",
+      "name": "梭布垭石林景区",
+      "tier": "B",
+      "city": "恩施州恩施市",
+      "lat": 30.5771244,
+      "lng": 109.5729313,
+      "coordSource": "https://www.openstreetmap.org/way/1389170553",
+      "coordNotes": "WGS84；恩施太阳河一带梭布垭石林OSM leisure=nature_reserve面状对象中心。为景区代表点，不单独对应青龙台、莲花寨等分区入口。"
+    },
+    {
+      "id": "tusi",
+      "name": "恩施土司城",
+      "tier": "B",
+      "city": "恩施州恩施市",
+      "lat": 30.3034018,
+      "lng": 109.4675726,
+      "coordSource": "https://www.openstreetmap.org/way/1374029282",
+      "coordNotes": "WGS84；恩施市小渡船街道恩施土司城建筑/城垣对象中心（OSM historic=fort）。明确不是咸丰县唐崖土司城址（后者约29.69083,109.00556，未采用）。"
+    },
+    {
+      "id": "chibi",
+      "name": "三国赤壁古战场",
+      "tier": "B",
+      "city": "咸宁市",
+      "lat": 29.8818877,
+      "lng": 113.6247528,
+      "coordSource": "https://www.openstreetmap.org/way/1462190588",
+      "coordNotes": "WGS84；赤壁市赤壁镇三国赤壁古战场公园对象中心（OSM leisure=park）。为景区地图代表点，不单独对应摩崖石刻或陈列馆。"
+    },
+    {
+      "id": "gui_yuan",
+      "name": "归元禅寺",
+      "tier": "B",
+      "city": "武汉市",
+      "lat": 30.5478422,
+      "lng": 114.2536903,
+      "coordSource": "https://www.openstreetmap.org/way/132728732",
+      "coordNotes": "WGS84；武汉汉阳区归元禅寺院落way 132728732中心（amenity=place_of_worship）。Wikidata Q5616939坐标30.548082,114.254673交叉核对。"
+    },
+    {
+      "id": "chongyang",
+      "name": "古隆中景区",
+      "tier": "B",
+      "city": "襄阳市",
+      "lat": 31.9966798,
+      "lng": 112.0204095,
+      "coordSource": "https://www.openstreetmap.org/way/781979921",
+      "coordNotes": "WGS84；襄阳隆中景区公园对象中心（OSM名称“隆中景区”，way 781979921）。严格对应facts.json的chongyang ID，与重阳节无关；Wikidata Q130891可作地名交叉参考。"
+    },
+    {
+      "id": "mingxianling",
+      "name": "明显陵文化旅游区",
+      "tier": "A",
+      "city": "荆门市",
+      "lat": 31.205675,
+      "lng": 112.62976,
+      "coordSource": "https://www.wikidata.org/wiki/Q11087935",
+      "coordNotes": "WGS84；Wikidata明显陵条目Q11087935的P625坐标，指向钟祥明代显陵主体。作为陵区代表点，不宣称为售票处或游客中心。"
+    }
+  ],
+  "order": [
+    "yellow_crane",
+    "east_lake",
+    "hubei_museum",
+    "hubei_art",
+    "gudao",
+    "mulan",
+    "three_gorges",
+    "qingju",
+    "sanyou",
+    "gezhouba",
+    "wudang",
+    "shennong",
+    "enshi_canyon",
+    "tenglong",
+    "puyuan",
+    "tusi",
+    "chibi",
+    "gui_yuan",
+    "chongyang",
+    "mingxianling"
+  ],
+  "tiers": {
+    "S": {
+      "label": "自然与名胜",
+      "desc": "湖北经典",
+      "color": "#ffc84e"
+    },
+    "A": {
+      "label": "山水人文",
+      "desc": "重点推荐",
+      "color": "#51c8ff"
+    },
+    "B": {
+      "label": "城市与土司",
+      "desc": "深度探索",
+      "color": "#ff80be"
+    }
+  }
+}

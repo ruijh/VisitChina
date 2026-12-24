@@ -1,0 +1,232 @@
+{
+  "attractions": [
+    {
+      "id": "lushan",
+      "name": "庐山风景名胜区",
+      "tier": "S",
+      "lat": 29.5725,
+      "lng": 115.97333,
+      "city": "九江市·庐山市",
+      "coordSource": "https://www.wikidata.org/wiki/Q622616",
+      "notes": "山体代表点，非单一入口；与独立收录的如琴湖区分；中文条目与英文维基历史坐标不一致，采用 Wikidata 现行值。"
+    },
+    {
+      "id": "jinggangshan",
+      "name": "井冈山",
+      "tier": "S",
+      "lat": 26.60361,
+      "lng": 114.19583,
+      "city": "吉安市·井冈山市",
+      "coordSource": "https://www.wikidata.org/wiki/Q1326780",
+      "notes": "山体代表点，不是井冈山市政府驻地。"
+    },
+    {
+      "id": "wuyuan",
+      "name": "篁岭景区",
+      "tier": "S",
+      "lat": 29.3201205,
+      "lng": 118.1170726,
+      "city": "上饶市·婺源县",
+      "coordSource": "https://www.openstreetmap.org/node/5404580598",
+      "notes": "篁岭旅游景观点，非婺源县城；江湾镇晓鳙村。"
+    },
+    {
+      "id": "sanqingshan",
+      "name": "三清山",
+      "tier": "S",
+      "lat": 28.91583,
+      "lng": 118.06444,
+      "city": "上饶市·玉山县",
+      "coordSource": "https://zh.wikipedia.org/wiki/%E4%B8%89%E6%B8%85%E5%B1%B1",
+      "notes": "山体条目代表点，非游客中心；Wikidata Q873358 有另一山体坐标。"
+    },
+    {
+      "id": "jiangxia",
+      "name": "武功山金顶（白鹤峰）",
+      "tier": "S",
+      "lat": 27.45528,
+      "lng": 114.17333,
+      "city": "萍乡市·芦溪县",
+      "coordSource": "https://www.wikidata.org/wiki/Q3322189",
+      "notes": "金顶山体坐标，非萍乡游客中心；Wikidata 另有较低精度坐标。"
+    },
+    {
+      "id": "longhushan",
+      "name": "龙虎山",
+      "tier": "S",
+      "lat": 28.0678817,
+      "lng": 116.9912267,
+      "city": "鹰潭市·贵溪市",
+      "coordSource": "https://www.openstreetmap.org/node/1579236244",
+      "notes": "江西贵溪山峰；非广西隆安同名景区，亦非龙虎山镇区。"
+    },
+    {
+      "id": "tengwang_pavilion",
+      "name": "滕王阁",
+      "tier": "A",
+      "lat": 28.68404,
+      "lng": 115.87565,
+      "city": "南昌市·东湖区",
+      "coordSource": "https://www.wikidata.org/wiki/Q1375487",
+      "notes": "滕王阁建筑；勿用滕王阁地铁站坐标。"
+    },
+    {
+      "id": "jingdezhen",
+      "name": "景德镇中国陶瓷博物馆",
+      "tier": "A",
+      "lat": 29.2958469,
+      "lng": 117.1705945,
+      "city": "景德镇市·昌江区",
+      "coordSource": "https://www.openstreetmap.org/way/1292781678",
+      "notes": "博物馆建筑中心；修正原有的非馆址坐标。"
+    },
+    {
+      "id": "haihunhou",
+      "name": "南昌汉代海昏侯国遗址博物馆",
+      "tier": "A",
+      "lat": 29.0336689,
+      "lng": 115.9348982,
+      "city": "南昌市·新建区",
+      "coordSource": "https://www.openstreetmap.org/relation/20148055",
+      "notes": "大塘坪乡博物馆园区中心；非海昏侯墓考古站位点。"
+    },
+    {
+      "id": "jinggandaoling",
+      "name": "景德镇御窑博物馆",
+      "tier": "A",
+      "lat": 29.2992333,
+      "lng": 117.2018446,
+      "city": "景德镇市·珠山区",
+      "coordSource": "https://www.openstreetmap.org/node/1678279417",
+      "notes": "陶阳里御窑博物馆具体节点。"
+    },
+    {
+      "id": "tianliang",
+      "name": "江西省博物馆（新馆）",
+      "tier": "A",
+      "lat": 28.70926,
+      "lng": 115.87698,
+      "city": "南昌市·红谷滩区",
+      "coordSource": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E8%A5%BF%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86",
+      "notes": "中文条目新馆坐标；勿沿用 Wikidata 首选的旧馆坐标。"
+    },
+    {
+      "id": "bailudong",
+      "name": "白鹿洞书院",
+      "tier": "A",
+      "lat": 29.51961,
+      "lng": 116.03719,
+      "city": "九江市·庐山市",
+      "coordSource": "https://www.wikidata.org/wiki/Q414476",
+      "notes": "替换南昌梅岭；白鹿镇书院。采用中文条目与 Wikidata 现行值，英文维基曾标至牯岭北约 17 km 的错误位置。"
+    },
+    {
+      "id": "taoyuan",
+      "name": "婺源江湾景区",
+      "tier": "A",
+      "lat": 29.37292,
+      "lng": 118.04985,
+      "city": "上饶市·婺源县",
+      "coordSource": "https://www.wikidata.org/wiki/Q31853425",
+      "notes": "江湾镇区坐标，非独立景区入口精确测绘；勿混上海江湾镇。"
+    },
+    {
+      "id": "yao",
+      "name": "瑶里古镇",
+      "tier": "A",
+      "lat": 29.5323,
+      "lng": 117.5679,
+      "city": "景德镇市·浮梁县",
+      "coordSource": "https://www.wikidata.org/wiki/Q3496635",
+      "notes": "镇域代表点，非瑶里古镇游客中心精确坐标。"
+    },
+    {
+      "id": "ruqin",
+      "name": "庐山如琴湖·花径",
+      "tier": "B",
+      "lat": 29.5682718,
+      "lng": 115.9662873,
+      "city": "九江市·庐山市",
+      "coordSource": "https://www.openstreetmap.org/relation/12480890",
+      "notes": "替换铜鼓月形湾；如琴湖湖面中心，牯岭镇花径社区；泛指庐山但不等于整座庐山。"
+    },
+    {
+      "id": "qingyuan",
+      "name": "青原山·净居寺",
+      "tier": "B",
+      "lat": 27.063644,
+      "lng": 115.05947,
+      "city": "吉安市·青原区",
+      "coordSource": "https://www.wikidata.org/wiki/Q4505427",
+      "notes": "定位到净居寺建筑，作为青原山代表点；非整座山体或青原区中心。"
+    },
+    {
+      "id": "jizhou",
+      "name": "吉州窑遗址（吉州窑遗址公园）",
+      "tier": "B",
+      "lat": 27.02898,
+      "lng": 115.01491,
+      "city": "吉安市·吉安县",
+      "coordSource": "https://www.wikidata.org/wiki/Q1689733",
+      "notes": "替换宜春明月山；永和镇全国重点文物保护单位坐标，非博物馆单体中心，勿混河北磁州窑。"
+    },
+    {
+      "id": "poyang1",
+      "name": "鄱阳湖国家湿地公园（乌金汊景区）",
+      "tier": "B",
+      "lat": 29.15722,
+      "lng": 116.6025,
+      "city": "上饶市·鄱阳县",
+      "coordSource": "https://www.poyang.gov.cn/poyang/chengshimingpian/202004/2d06d9c78a1f4d958484c322c967a56d.shtml",
+      "notes": "替换大觉山；约 29°09′26″N、116°36′09″E，取配套停车场范围西南端为乌金汊景区入口参考点，停车场规划坐标非官方 WGS84 实测中心，仅五位小数为格式，不代表米级精度。非整湖或湿地范围中心。"
+    },
+    {
+      "id": "xiannvhu",
+      "name": "仙女湖风景名胜区",
+      "tier": "B",
+      "lat": 27.73389,
+      "lng": 114.82806,
+      "city": "新余市·渝水区",
+      "coordSource": "https://zh.wikipedia.org/wiki/仙女湖",
+      "coordNotes": "江口水库（仙女湖）的湖面代表点，非游客中心精确入口"
+    }
+  ],
+  "order": [
+    "lushan",
+    "jinggangshan",
+    "wuyuan",
+    "sanqingshan",
+    "jiangxia",
+    "longhushan",
+    "tengwang_pavilion",
+    "jingdezhen",
+    "haihunhou",
+    "jinggandaoling",
+    "tianliang",
+    "bailudong",
+    "taoyuan",
+    "yao",
+    "xiannvhu",
+    "ruqin",
+    "qingyuan",
+    "jizhou",
+    "poyang1"
+  ],
+  "tiers": {
+    "S": {
+      "label": "名山大川",
+      "desc": "江西必游",
+      "color": "#ffc84e"
+    },
+    "A": {
+      "label": "历史人文",
+      "desc": "经典推荐",
+      "color": "#51c8ff"
+    },
+    "B": {
+      "label": "山水人文",
+      "desc": "深度探索",
+      "color": "#ff80be"
+    }
+  }
+}

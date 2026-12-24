@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const [inp, idsCsv, outp] = process.argv.slice(2);
+let raw = fs.readFileSync(inp, 'utf8').replace(/^\uFEFF/, '');
+raw = raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1);
+const j = JSON.parse(raw);
+const ids = idsCsv.split(',');
+const out = {};
+(j.results || []).forEach((r, i) => { out[ids[i]] = { ok: !!r.success, description: r.description || '', error: r.error || '' }; });
+fs.writeFileSync(outp, JSON.stringify(out, null, 1));
+for (const [id, v] of Object.entries(out)) console.log('=== ' + id + ' ok=' + v.ok + '\n' + v.description.slice(0, 1100));

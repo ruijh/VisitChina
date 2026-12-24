@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "mingsha",
+    "name": "鸣沙山月牙泉",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\mingsha\\Crescent_Lake_from_the_Singing_Sand_Dunes_20230918101214_.jpg",
+    "source_title": "File:Crescent Lake from the Singing Sand Dunes (20230918101214).jpg",
+    "source_desc": "Taken right after the end of siren.",
+    "page": "https://commons.wikimedia.org/wiki/File:Crescent_Lake_from_the_Singing_Sand_Dunes_(20230918101214).jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\mingsha\\\\Crescent_Lake_from_the_Singing_Sand_Dunes_20230918101214_.jpg\",\n  \"filename\": \"Crescent_Lake_from_the_Singing_Sand_Dunes_20230918101214_.jpg\",\n  \"bytes\": 498446,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/ef235a32-661d-42c2-a592-3dcdc7592b14.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:27940) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"### 1. 画面可见内容描述\\n\\n*   **地形与自然景观：**\\n    *   **沙丘地貌：** 画面主体为大面积起伏平缓、线条流畅的天然沙丘（鸣沙山沙山特征），沙面色泽均匀。\\n    *   **月牙形水体：** 沙丘环抱的低洼处有一处显著呈弧弯月牙状的蓝色湖泊（月牙泉），湖水清澈呈深蓝色，水面边缘设有拦网或浮标。\\n    *   **植被：** 水湾内缘长有一圈黄绿相间的芦苇/水草；湖侧建筑群旁有一片平整的绿色草坪和密集的绿化树木；画面远景顶端边缘可见防风林带和农田绿洲。\\n*   **建筑与设施：**\\n    *   **仿古建筑群：** 位于湖弯内侧绿化带旁，核心为一座多层仿古木构阁楼（重檐歇山/攒尖顶形式），伴有数栋青灰色屋顶的附属性传统院落建筑。\\n    *   **步道与附属设施：** 左下角有一条铺设在沙地上的浅色弧形主步行栈道；沙地上分布有几处小型遮阳木亭或茅草遮阳棚；沿湖周缘及沙坡边界设有防护绳网或栏杆。\\n*   **人群与活动：**\\n    *   栈道上、建筑前广场以及月牙湖北侧平坦沙地上密集分布着大量微小游客身影，多数着装鲜艳，在沙地及水岸边游览散步。\\n*   **可见文字：**\\n    *   建筑立面和门额上依稀可见匾额及标牌痕迹，但因航拍/远景视距与分辨率限制，**无法清晰辨读具体字样**。\\n\\n---\\n\\n### 2. 与地点“鸣沙山月牙泉”相符的证据评估\\n\\n*   **纯画面可验证的证据：**\\n    *   **极其独特的地理标志景观：** 巨型沙丘腹地中深嵌的天然弧形/月牙形泉湖与周边芦苇丛，与中国甘肃敦煌鸣沙山月牙泉的标志性地形完全吻合。\\n    *   **标志性建筑形制：** 湖侧矗立的多层仿古歇山顶阁楼群，其形制、体量与布局与月牙泉景区的标志性建筑“月泉阁”及附属建筑高度一致。\\n    *   **远景地貌对应：** 画面顶部沙梁之后可见明显的敦煌绿洲灌溉林带地貌。\\n*   **仅能依靠文件页语境/元数据确认的信息：**\\n    *   **拍摄时间与日期：** 标题中的具体时间戳（`20230918101214`，即2023年9月18日10时12分），无法通过画面直接测定。\\n    *   **页面描述语境：** 描述提及的“Taken right after the end of siren”（警报结束刚拍摄），系防空警报（九一八事变纪念日防空警报试鸣）相关背景，属于声音与特定社会事件，静止图像中无法获取听觉或此类直接信息。\\n    *   **景区的法定命名与行政属性：** 画面能确认景观与月牙泉相符，但其法定中文名称“鸣沙山月牙泉风景名胜区”及具体管理归属等信息属于外部知识。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:28288) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

@@ -1,0 +1,1 @@
+import datetime,hashlib,json0from pathlib import Path0R=Path(__file__).resolve().parents[1]0f=R/"dist"/"shandong-3d-travel-map.html"0print(f.stat().st_size)0print({x["id"] for x in []})

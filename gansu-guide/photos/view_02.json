@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "yumen",
+    "name": "玉门关小方盘城",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\yumen\\Yumenguan.jpg",
+    "source_title": "File:Yumenguan.jpg",
+    "source_desc": "敦煌玉门关小方城遗址",
+    "page": "https://commons.wikimedia.org/wiki/File:Yumenguan.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\yumen\\\\Yumenguan.jpg\",\n  \"filename\": \"Yumenguan.jpg\",\n  \"bytes\": 468627,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/d337baee-f4fa-43f9-bb60-73cc9adb3803.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:57956) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于此图像的可见内容，进行如下客观描述与证据评估：\\n\\n### 1. 照片可见内容描述\\n\\n* **主体建筑/遗迹**：\\n  * 画面中心为一座高耸、结构基本呈方形的古代夯土城堡/要塞遗址。\\n  * 建筑通体呈土黄色，墙体表面带有明显的水平夯筑层理以及长年风蚀造成的凹凸不平痕迹；墙脚区域因风化出现明显的底部内凹剥蚀。\\n  * 正面偏左下方设有一处拱券状门洞，门洞内部及整个遗迹外围均设有金属防护栏杆隔离。\\n* **地形与环境**：\\n  * 前景为大面积干燥、平坦的碎石砂质地面（戈壁地貌）。\\n  * 远景地平线平缓开阔，植被极度稀疏，呈现出典型的荒漠/戈壁景观。\\n  * 天空晴朗无云，呈浅蓝微灰的单调色调。\\n* **文字细节**：\\n  * 遗址右下角围栏处挂有一幅红底白字的宣传横幅，受分辨率及拍摄距离限制，横幅上的具体汉字无法完全清晰辨读（仅隐约可见部分方块汉字笔画），画面中无其他清晰可见的地名铭牌或文字标识。\\n\\n---\\n\\n### 2. 与“玉门关小方盘城”相符的证据评估\\n\\n* **图像内部可见的吻合特征**：\\n  * **形制风格**：遗迹的夯土结构、大致方形的高台堡垒轮廓、门洞位置以及风化形态，与甘肃敦煌玉门关遗址核心建筑“小方盘城”的公开建筑特征高度吻合。\\n  * **地理环境**：开阔干旱的戈壁荒漠背景，符合河西走廊西端敦煌疏勒河流域戈壁滩的自然风貌。\\n  * **管理保护现状**：周边的现代金属围栏及中文红色宣传横幅，符合中国境内全国重点文物保护单位/世界文化遗产的现场管护状态。\\n\\n* **必须依赖文件页语境确认的信息**：\\n  * 画面中**不存在**可直接识读的“玉门关”或“小方盘城”等确凿地名铭牌。\\n  * 仅凭图像视觉特征，只能确定其为中国西北荒漠地区的一座大型汉代风格夯土城障/要塞遗址；要将其准确且唯一地确认为“玉门关小方盘城”，**必须依赖源文件名（`File:Yumenguan.jpg`）及上传页面的文字描述语境**。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:17276) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

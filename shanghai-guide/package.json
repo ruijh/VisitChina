@@ -1,0 +1,26 @@
+{
+  "name": "shanghai-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "上海 3D 旅行景点导览地图（独立子项目）",
+  "scripts": {
+    "build-data": "node scripts/build-basemap.mjs && node scripts/build-data.mjs && node scripts/build-photos.mjs",
+    "build": "node scripts/build.mjs",
+    "smoke": "node scripts/shot.mjs",
+    "verify": "node scripts/final-verify.mjs",
+    "audit": "node scripts/audit.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "playwright-core": "^1.66.1",
+    "puppeteer-core": "^26.3.0",
+    "sharp": "^0.35.6",
+    "three": "^0.170.0"
+  },
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

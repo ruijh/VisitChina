@@ -1,0 +1,267 @@
+{
+ "generatedAt": "2026-12-24T09:54:36+0800",
+ "method": "DataV raw GCJ-02 bytes preserved; standard iterative inverse to WGS-84 (12 iterations); shapely shape()/transform()/mapping(); 9 prefecture geometries assembled into union",
+ "sources": {
+  "province": {
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/520000.json",
+   "path": "data/raw/guizhou_520000.json",
+   "bytes": 51427,
+   "sha256": "ee3331b6f363c4e52c5333e4ba50ccdd0d2946e9f1cf6dcfe213cc5d15eb01f5",
+   "fetchedAt": "2026-12-24T09:54:23+0800",
+   "crs": "GCJ-02 (DataV GeoAtlas, raw bytes preserved untouched)",
+   "featureCount": 1,
+   "names": [
+    "贵州省"
+   ]
+  },
+  "provinceFull": {
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/520000_full.json",
+   "path": "data/raw/guizhou_520000_full.json",
+   "bytes": 130185,
+   "sha256": "3336ddee76a8d33a5841f928c764ec4e4bb33988ec59d08efc75000251af1cf6",
+   "fetchedAt": "2026-12-24T09:54:23+0800",
+   "crs": "GCJ-02 (DataV GeoAtlas, raw bytes preserved untouched)",
+   "featureCount": 9,
+   "names": [
+    "贵阳市",
+    "六盘水市",
+    "遵义市",
+    "安顺市",
+    "毕节市",
+    "铜仁市",
+    "黔西南布依族苗族自治州",
+    "黔东南苗族侗族自治州",
+    "黔南布依族苗族自治州"
+   ]
+  }
+ },
+ "province": {
+  "name": "贵州省",
+  "adcode": 520000,
+  "type": "MultiPolygon",
+  "polygons": 3,
+  "holes": 1,
+  "rings": 4,
+  "vertices": 2239,
+  "minRingPoints": 4,
+  "degenerateOrShortRings": [],
+  "valid": true,
+  "areaKm2": 175621.18,
+  "boundsWgs84": [
+   103.599577,
+   24.621195,
+   109.592029,
+   29.222492
+  ]
+ },
+ "cities": [
+  {
+   "name": "贵阳市",
+   "adcode": 520100,
+   "type": "Polygon",
+   "polygons": 1,
+   "holes": 0,
+   "rings": 1,
+   "vertices": 309,
+   "minRingPoints": 309,
+   "degenerateOrShortRings": [],
+   "valid": true,
+   "areaKm2": 8024.19,
+   "boundsWgs84": [
+    106.121307,
+    26.186862,
+    107.274991,
+    27.359887
+   ]
+  },
+  {
+   "name": "六盘水市",
+   "adcode": 520200,
+   "type": "MultiPolygon",
+   "polygons": 2,
+   "holes": 0,
+   "rings": 2,
+   "vertices": 392,
+   "minRingPoints": 23,
+   "degenerateOrShortRings": [],
+   "valid": true,
+   "areaKm2": 9879.39,
+   "boundsWgs84": [
+    104.306279,
+    25.331558,
+    105.719406,
+    26.9212
+   ]
+  },
+  {
+   "name": "遵义市",
+   "adcode": 520300,
+   "type": "MultiPolygon",
+   "polygons": 2,
+   "holes": 0,
+   "rings": 2,
+   "vertices": 920,
+   "minRingPoints": 9,
+   "degenerateOrShortRings": [],
+   "valid": true,
+   "areaKm2": 30673.57,
+   "boundsWgs84": [
+    105.606019,
+    27.145117,
+    108.209372,
+    29.222492
+   ]
+  },
+  {
+   "name": "安顺市",
+   "adcode": 520400,
+   "type": "Polygon",
+   "polygons": 1,
+   "holes": 1,
+   "rings": 2,
+   "vertices": 372,
+   "minRingPoints": 5,
+   "degenerateOrShortRings": [],
+   "valid": true,
+   "areaKm2": 9230.04,
+   "boundsWgs84": [
+    105.245489,
+    25.357015,
+    106.55946,
+    26.627813
+   ]
+  },
+  {
+   "name": "毕节市",
+   "adcode": 520500,
+   "type": "Polygon",
+   "polygons": 1,
+   "holes": 1,
+   "rings": 2,
+   "vertices": 649,
+   "minRingPoints": 23,
+   "degenerateOrShortRings": [],
+   "valid": true,
+   "areaKm2": 26773.73,
+   "boundsWgs84": [
+    103.599577,
+    26.363228,
+    106.717167,
+    27.778555
+   ]
+  },
+  {
+   "name": "铜仁市",
+   "adcode": 520600,
+   "type": "Polygon",
+   "polygons": 1,
+   "holes": 0,
+   "rings": 1,
+   "vertices": 644,
+   "minRingPoints": 644,
+   "degenerateOrShortRings": [],
+   "valid": true,
+   "areaKm2": 17966.68,
+   "boundsWgs84": [
+    107.750883,
+    27.124777,
+    109.465703,
+    29.093854
+   ]
+  },
+  {
+   "name": "黔西南布依族苗族自治州",
+   "adcode": 522300,
+   "type": "MultiPolygon",
+   "polygons": 2,
+   "holes": 0,
+   "rings": 2,
+   "vertices": 451,
+   "minRingPoints": 5,
+   "degenerateOrShortRings": [],
+   "valid": true,
+   "areaKm2": 16776.94,
+   "boundsWgs84": [
+    104.526457,
+    24.621195,
+    106.527561,
+    26.177796
+   ]
+  },
+  {
+   "name": "黔东南苗族侗族自治州",
+   "adcode": 522600,
+   "type": "MultiPolygon",
+   "polygons": 2,
+   "holes": 2,
+   "rings": 4,
+   "vertices": 894,
+   "minRingPoints": 4,
+   "degenerateOrShortRings": [],
+   "valid": true,
+   "areaKm2": 30182.14,
+   "boundsWgs84": [
+    107.297699,
+    25.311183,
+    109.592029,
+    27.525148
+   ]
+  },
+  {
+   "name": "黔南布依族苗族自治州",
+   "adcode": 522700,
+   "type": "MultiPolygon",
+   "polygons": 2,
+   "holes": 0,
+   "rings": 2,
+   "vertices": 840,
+   "minRingPoints": 5,
+   "degenerateOrShortRings": [],
+   "valid": true,
+   "areaKm2": 26091.22,
+   "boundsWgs84": [
+    106.208309,
+    25.062827,
+    108.301314,
+    27.482282
+   ]
+  }
+ ],
+ "union": {
+  "info": {
+   "name": "prefectures_union",
+   "adcode": null,
+   "type": "MultiPolygon",
+   "polygons": 3,
+   "holes": 1,
+   "rings": 4,
+   "vertices": 2239,
+   "minRingPoints": 4,
+   "degenerateOrShortRings": [],
+   "valid": true,
+   "areaKm2": 175621.18,
+   "boundsWgs84": [
+    103.599577,
+    24.621195,
+    109.592029,
+    29.222492
+   ]
+  },
+  "provinceAreaKm2": 175621.18,
+  "unionAreaKm2": 175621.18,
+  "intersectionAreaKm2": 175621.18,
+  "symmetricDiffAreaKm2": 0.0,
+  "absoluteAreaDiffPct": 0.0,
+  "symmetricDiffPct": 0.0,
+  "citiesOutsideProvince2e-5Buffer": []
+ },
+ "checks": {
+  "provinceValid": true,
+  "provinceHasNoDegenerateRings": true,
+  "allCitiesValid": true,
+  "allCitiesNoDegenerateRings": true,
+  "unionValid": true,
+  "cityCount": 9,
+  "unionCoverageOk": true
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "sichuan-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "node scripts/build.mjs", "verify": "node scripts/verify.mjs"},
+  "dependencies": {"esbuild": "^0.28.2", "playwright-core": "^1.66.1", "puppeteer-core": "^26.3.0", "sharp": "^0.35.6", "three": "^0.170.0"}
+}

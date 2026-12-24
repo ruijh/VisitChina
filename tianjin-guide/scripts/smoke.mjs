@@ -1,0 +1,15 @@
+import puppeteer from 'puppeteer-core';
+import fs from 'node:fs/promises';
+import dirnameNode from 'node:module';
+const file='file:///E:/3D%E5%9C%B0%E5%9B%BE/tianjin-guide/dist/tianjin-3d-travel-map.html';
+await fs.mkdir('E:/3D地图/tianjin-guide/verify',{recursive:true});
+const browser=await puppeteer.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,timeout:60000,args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--enable-webgl','--ignore-gpu-blocklist']});
+const p=await browser.newPage();await p.setViewport({width:1360,height:960});await p.setDefaultTimeout(45000);await p.emulateMediaFeatures([{name:'prefers-reduced-motion',value:'reduce'}]);
+for(const type of ['pageerror','console'])p.on(type,e=>console.log(type,type==='console'?e.text():e.message));
+p.on('request',r=>{if(/^https?:/.test(r.url()))console.log('NETWORK',r.url())});
+await p.goto(file,{waitUntil:'domcontentloaded',timeout:90000});
+await new Promise(resolve=>setTimeout(resolve,5000));
+const result=await p.evaluate(()=>({title:document.title,hasApp:!!window.__tianjinMap,ready:window.__tianjinMap?.ready,count:window.__tianjinMap?.stops?.length,stop:window.__tianjinMap?.stops?.[0],photo:window.__tianjinMap?.photo(),state:window.__tianjinMap?.state(),toast:document.querySelector('#toast').textContent,province:window.__TIANJIN_DATA__.provinceName,ofm:window.__TIANJIN_DATA__.geographySources.ofm.decodedCount}));
+await p.screenshot({path:'E:/3D地图/tianjin-guide/verify/smoke.png'});
+await fs.writeFile('E:/3D地图/tianjin-guide/verify/smoke.json',JSON.stringify(result,null,2));
+console.log(JSON.stringify(result,null,2));await browser.close();

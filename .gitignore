@@ -1,0 +1,49 @@
+# 依赖和可再生环境
+node_modules/
+**/vendor/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 密钥和本地配置（请勿提交真实凭据）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# 构建、验证与研究缓存
+**/build/
+**/dist/
+**/verify/
+**/shots/
+**/research/
+**/*failed-history/
+**/.cache/
+logs/
+*.log
+
+# 体积较大的原始素材与下载数据
+**/photos/candidates/
+**/photos/rejected/
+**/photos/temp_inspect/
+**/photos/candidates*
+**/data/osm/
+**/data/geo/osm/
+**/data/geo/continued/
+**/data/geo/osm*.json
+**/data/geo/raw-extract.json
+assets/raw/
+hb-osm-work/
+databasejiangxi-guide/
+national-map-batch/
+
+# 临时文件与系统文件
+.tmp/
+tmp-*.marker
+.DS_Store
+Thumbs.db
+~$*

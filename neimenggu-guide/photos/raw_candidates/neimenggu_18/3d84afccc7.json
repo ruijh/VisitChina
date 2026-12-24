@@ -1,0 +1,22 @@
+{
+  "id": "neimenggu_18",
+  "file": "photos/raw_candidates/neimenggu_18/3d84afccc7.jpg",
+  "title": "File:草原风景.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%8D%89%E5%8E%9F%E9%A3%8E%E6%99%AF.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/%E8%8D%89%E5%8E%9F%E9%A3%8E%E6%99%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/%E8%8D%89%E5%8E%9F%E9%A3%8E%E6%99%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "artist": "악준동",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "cameraCoordsWgs84": null,
+  "notes": "​锡林郭勒草原风景",
+  "decoded_size": [
+    1440,
+    1080
+  ],
+  "sha256": "56d8a71b7e6380803988d74ce5cf2fe53a01d00d8919b45f84eb9fc0e41332a5",
+  "format": "JPEG",
+  "bytes": 262447,
+  "sourceMetadata": "research/raw/selected-exact-neimenggu_18-3d84afccc7.json",
+  "checked": false
+}

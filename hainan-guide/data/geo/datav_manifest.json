@@ -1,0 +1,30 @@
+{
+ "source": "https://geo.datav.aliyun.com/areas_v3/bound/",
+ "items": [
+  {
+   "file": "raw/460000.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/460000.json",
+   "bytes": 16148,
+   "sha256": "32f9c261fcb0ba006d0fd4eda89ab70564ddecbb0a290bbcb16424bda6009e77",
+   "fetchedAt": "2026-12-24T01:39:07+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  },
+  {
+   "file": "raw/460000_full.json",
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+   "bytes": 34123,
+   "sha256": "ae44b392cf32ff7f7df5466ca16fa7f1b70b9fb9c36f00f54d6f142d011c65e4",
+   "fetchedAt": "2026-12-24T01:39:07+0800",
+   "via": "download",
+   "coordSys": "GCJ-02 raw bytes untouched"
+  }
+ ],
+ "bbox": {
+  "lng0": 108.55,
+  "lng1": 111.2,
+  "lat0": 18.1,
+  "lat1": 20.25
+ },
+ "fetchedAt": "2026-12-24T01:39:07+0800"
+}

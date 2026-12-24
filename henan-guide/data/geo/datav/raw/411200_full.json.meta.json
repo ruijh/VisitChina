@@ -1,0 +1,13 @@
+{
+  "name": "411200_full.json",
+  "url": "https://geo.datav.aliyun.com/areas_v3/bound/411200_full.json",
+  "finalUrl": "https://geo.datav.aliyun.com/areas_v3/bound/411200_full.json",
+  "httpStatus": 200,
+  "contentType": "application/json",
+  "bytes": 50834,
+  "sha256": "8d2a883a54e0838bf044bd7c85ab1888ab7e6fe69e5c15efa30f497df04c85a5",
+  "downloadedAt": "2026-12-23T06:37:55.004045+00:00",
+  "attempts": 1,
+  "crsNote": "raw DataV GCJ-02 bytes preserved untouched",
+  "features": 6
+}

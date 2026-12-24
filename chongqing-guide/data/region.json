@@ -1,0 +1,15 @@
+{
+  "province": "重庆市",
+  "adcode": "500000",
+  "bbox": [
+    105.28,
+    28.16,
+    110.2,
+    32.21
+  ],
+  "center": [
+    107.87,
+    30.06
+  ],
+  "note": "Chongqing municipality admin extent bbox (lon/lat WGS84)"
+}

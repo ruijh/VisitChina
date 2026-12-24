@@ -1,0 +1,16 @@
+{
+  "province": "北京市",
+  "provinceId": "beijing",
+  "adcode": 110000,
+  "bbox": [
+    115.3,
+    39.3,
+    117.6,
+    41.2
+  ],
+  "centerLat": 40.2,
+  "scale": 16,
+  "elevMax": 2303,
+  "ofmZoom": 10,
+  "terrainZoom": 9
+}

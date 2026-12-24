@@ -1,0 +1,29 @@
+{
+ "image_info": [
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/0f0eb6e5-a102-42e7-ae8d-d135e93a1c87.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是金佛山（重庆南川区喀斯特台原景区）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/c87be8bf-082d-4ed5-8bed-64d47b98ac23.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是巫山小三峡（重庆巫山县大宁河龙门峡、巴雾峡、滴翠峡）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/9bd1846d-fe03-4aae-9e47-b6ec039c77b3.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是白帝城·瞿塘峡（重庆奉节县白帝城与夔门瞿塘峡）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/24351656-5a33-4a8d-bb12-bdc074aacad1.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是丰都鬼城（重庆丰都县名山景区鬼门关等祠庙建筑）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/d6ed56f2-8aec-46ca-a6ec-e4eabe3693bf.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是酉阳桃花源（重庆酉阳县大酉洞等桃花源实景景区）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+  "attractions": [
+    {
+      "id": "hebei_01",
+      "name": "承德避暑山庄",
+      "city": "承德市双桥区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_02",
+      "name": "金山岭长城",
+      "city": "承德市滦平县",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_03",
+      "name": "山海关老龙头",
+      "city": "秦皇岛市山海关区",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_04",
+      "name": "北戴河鸽子窝公园",
+      "city": "秦皇岛市北戴河区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_05",
+      "name": "白洋淀景区",
+      "city": "雄安新区安新县",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_06",
+      "name": "西柏坡纪念馆",
+      "city": "石家庄市平山县",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_07",
+      "name": "正定隆兴寺",
+      "city": "石家庄市正定县",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_08",
+      "name": "赵州桥",
+      "city": "石家庄市赵县",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_09",
+      "name": "清东陵",
+      "city": "唐山市遵化市",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_10",
+      "name": "清西陵",
+      "city": "保定市易县",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_11",
+      "name": "野三坡百里峡",
+      "city": "保定市涞水县",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_12",
+      "name": "白石山",
+      "city": "保定市涞源县",
+      "tier": "S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_13",
+      "name": "嶂石岩",
+      "city": "石家庄市赞皇县",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_14",
+      "name": "苍岩山桥楼殿",
+      "city": "石家庄市井陉县",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_15",
+      "name": "广府古城",
+      "city": "邯郸市永年区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_16",
+      "name": "娲皇宫",
+      "city": "邯郸市涉县",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_17",
+      "name": "响堂山石窟",
+      "city": "邯郸市峰峰矿区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_18",
+      "name": "崆山白云洞",
+      "city": "邢台市临城县",
+      "tier": "B",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_19",
+      "name": "沧州铁狮子",
+      "city": "沧州市沧县",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebei_20",
+      "name": "崇礼太舞滑雪小镇",
+      "city": "张家口市崇礼区",
+      "tier": "A",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "order": [
+    "hebei_01",
+    "hebei_02",
+    "hebei_03",
+    "hebei_04",
+    "hebei_05",
+    "hebei_06",
+    "hebei_07",
+    "hebei_08",
+    "hebei_09",
+    "hebei_10",
+    "hebei_11",
+    "hebei_12",
+    "hebei_13",
+    "hebei_14",
+    "hebei_15",
+    "hebei_16",
+    "hebei_17",
+    "hebei_18",
+    "hebei_19",
+    "hebei_20"
+  ],
+  "tiers": {
+    "S": {
+      "name": "必游地标",
+      "color": "#ffc24b"
+    },
+    "A": {
+      "name": "深度推荐",
+      "color": "#35e0c2"
+    },
+    "B": {
+      "name": "城市漫游",
+      "color": "#b28dff"
+    }
+  }
+}

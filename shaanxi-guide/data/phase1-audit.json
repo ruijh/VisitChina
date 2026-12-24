@@ -1,0 +1,134 @@
+{
+ "generatedAt": "2026-12-24T10:58:34.196755",
+ "phase": 1,
+ "status": "basemap-complete",
+ "files": {
+  "data/raw/boundary/datav-610000.json": {
+   "bytes": 28895,
+   "sha256": "85aafe012ff394de7d2607dd0dbdac11d94a99edee349d3b952e549b489abcb9"
+  },
+  "data/raw/boundary/datav-610000-full.json": {
+   "bytes": 71735,
+   "sha256": "969ca94cc865bf3a37c22e30d7c0125196fd22175f7c212953185f7c67921682"
+  },
+  "data/boundary/shaanxi-province-wgs84.geojson": {
+   "bytes": 51226,
+   "sha256": "dd2e9093fb832de9c4f1001b5c06acafbda93fd070af3960e5c29f6b5a9c94ba"
+  },
+  "data/boundary/shaanxi-cities-wgs84.geojson": {
+   "bytes": 125164,
+   "sha256": "536d67beb5256b19fe2d82d0d5e0d1d25feca8e17d84bb097c38846b448e32e4"
+  },
+  "data/boundary/boundary-report.json": {
+   "bytes": 6106,
+   "sha256": "3977e37037bba06f329b79ae9eccb4f3916ed8c418f747102e8db84a4bf90b9a"
+  },
+  "data/dem/dem-manifest.json": {
+   "bytes": 170076,
+   "sha256": "1a6ee651ed73c5ece94345791912bc42fb28aa72b1fac39c4a0973e381e75ba7"
+  },
+  "data/osm/osm-download-manifest.json": {
+   "bytes": 151215,
+   "sha256": "11bf97aa133769d6176652bf52e193e06fce2cdc4e30239070679c6f2847f1cc"
+  },
+  "data/osm/osm-layers.json": {
+   "bytes": 3403119,
+   "sha256": "9e8590e5e9bc13f46388f593285f9f24e34f6f0e13a4e00c804877433f070772"
+  },
+  "data/osm/osm-report.json": {
+   "bytes": 4163,
+   "sha256": "62de276976c7630b36f71ef13169278492c03191dd545d2d88411a63c3ed186c"
+  }
+ },
+ "samples": {
+  "peaksTop": [
+   [
+    "拔仙台",
+    3767
+   ],
+   [
+    "三官殿峰",
+    3715
+   ],
+   [
+    "大爷海西峰",
+    3700
+   ],
+   [
+    "三爷海东北峰",
+    3689
+   ],
+   [
+    "文公庙梁",
+    3666
+   ],
+   [
+    "太白梁",
+    3524
+   ]
+  ],
+  "parksNamed": [
+   [
+    "大熊猫国家公园",
+    "national_park"
+   ],
+   [
+    "关山草原旅游风景区",
+    "nature_reserve"
+   ],
+   [
+    "关山莲花台风景名胜区",
+    "nature_reserve"
+   ],
+   [
+    "关山草原旅游风景区",
+    "nature_reserve"
+   ],
+   [
+    "灵官峡景区",
+    "nature_reserve"
+   ],
+   [
+    "关山莲花台风景名胜区",
+    "nature_reserve"
+   ],
+   [
+    "龙门洞—景福山旅游风景区",
+    "nature_reserve"
+   ],
+   [
+    "关山草原旅游风景区",
+    "nature_reserve"
+   ]
+  ],
+  "waterNamed": [],
+  "waterwayNamed": [
+   "Qingyou He",
+   "㠇峪河",
+   "七星河",
+   "七里川",
+   "三川河",
+   "三水河",
+   "三道河",
+   "东川"
+  ],
+  "cityExact": {
+   "西安": 0,
+   "延安": 0,
+   "榆林": 0,
+   "汉中": 0,
+   "宝鸡": 0,
+   "咸阳": 0,
+   "渭南": 0,
+   "铜川": 0,
+   "安康": 0,
+   "商洛": 0
+  },
+  "placeClasses": {
+   "town": 1107,
+   "village": 2311,
+   "city": 117,
+   "state": 1
+  }
+ }
+}

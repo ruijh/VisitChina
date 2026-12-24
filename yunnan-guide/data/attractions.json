@@ -1,0 +1,2735 @@
+{
+ "schemaVersion": 1,
+ "province": "云南省",
+ "provinceId": "yunnan",
+ "generatedAt": "2026-12-24T14:35:16+0800",
+ "stationCount": 20,
+ "coordinateCrs": "WGS-84 (EPSG:4326)",
+ "defaultLicenceWarning": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+ "photoPolicy": "20张真实JPEG终审通过。usageConfirmed:true 表示已验证开放许可元数据；checked:true 仅表示画面/地点/元数据核验，不等于分发授权。公开再利用须保留署名、清晰标注相应许可及满足CC BY/CC BY-SA条款。",
+ "practicalPolicy": "ticket/booking/hours 均为动态参考信息，以官方当日公告为准；不构成价格或开放承诺。",
+ "stations": [
+  {
+   "id": "shilin",
+   "name": "石林风景区",
+   "prefecture": "昆明市",
+   "county": "石林彝族自治县",
+   "objectKind": "喀斯特石林（大范围自然景区）",
+   "objectKindGroup": "自然地质景观",
+   "largeArea": true,
+   "themes": [
+    "世界自然遗产",
+    "喀斯特",
+    "彝族撒尼文化"
+   ],
+   "tagline": "2.7亿年喀斯特演化留下的剑状石峰森林，撒尼文化与地质奇观同框。",
+   "summary": "位于昆明市石林彝族自治县，是“中国南方喀斯特”世界自然遗产核心区。大石林、小石林、乃古石林等片区以剑状、柱状、塔状石灰岩峰林著称，阿诗玛石峰与彝族撒尼叙事在此交汇。景区范围大，点位为片区代表点，非检票口。",
+   "highlights": [
+    {
+     "title": "大石林剑状峰林",
+     "detail": "密集石峰如军阵，穿行“石林胜境”“千钧一发”等狭缝石径，最能感受喀斯特垂直溶蚀的尺度。"
+    },
+    {
+     "title": "小石林与阿诗玛",
+     "detail": "小石林草甸与石峰相间，以形似撒尼少女的阿诗玛石峰闻名，是彝族撒尼文化叙事的核心地标。"
+    },
+    {
+     "title": "乃古石林黑色石峰",
+     "detail": "远离主游人流的乃古石林以深灰色白云岩峰林和更原始的石芽地貌见长，适合安静徒步与地质观察。"
+    },
+    {
+     "title": "石林湖与大叠水",
+     "detail": "湖水倒映石峰，大叠水瀑布在断层崖上跌落，水景与岩溶地貌形成鲜明反差。"
+    },
+    {
+     "title": "撒尼文化与火把节",
+     "detail": "彝族撒尼人的刺绣、大三弦舞和火把节传说赋予石林人文层次，景区周边可了解非遗技艺。"
+    },
+    {
+     "title": "喀斯特地质剖面",
+     "detail": "区域保存从二叠纪碳酸盐岩沉积到抬升溶蚀的长期记录，被称为“喀斯特地貌天然博物馆”。"
+    }
+   ],
+   "tips": [
+    "景区面积大、步行多，建议穿防滑鞋并预留3–5小时；先游大石林、再乘观光车到小石林更省体力。",
+    "上午旅行团较集中，想拍清静石径可尽早入园或先走乃古石林，午后回主片区。",
+    "石径狭窄且部分路段湿滑，雨天注意脚下；无人机和攀爬石峰须遵守景区规定。",
+    "门票、观光车和优惠人群政策为动态信息，以官方当日公告为准。"
+   ],
+   "practical": {
+    "ticket": "参考：景区门票约130元/人，观光车等另计；票价与优惠以官方当日公告为准",
+    "booking": "参考：建议通过景区官方微信公众号/小程序或正规在线平台实名购票；节假日限流与预约要求以官方当日公告为准",
+    "hours": "参考：约07:30–18:00（季节与片区略有差异），以官方当日公告为准",
+    "transport": "参考：昆明南站/昆明站乘动车至石林西站，转公交或打车至景区约30–40分钟；也可从昆明东部客运站乘班车至石林县城换乘景区公交",
+    "bestSeason": "全年可游；11月至次年4月干季晴天多、路况好，5–10月雨季石径湿滑但草木更绿",
+    "duration": "建议3–5小时（含大石林、小石林；加乃古石林需半天以上）"
+   },
+   "sources": [
+    {
+     "title": "云南石林世界地质公园：自然与人文景观交相辉映",
+     "publisher": "云南省文化和旅游厅",
+     "url": "https://dct.yn.gov.cn/xwzx/zsdt/202601/t20260108_3222909.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "让“有一种叫云南的生活”在昆明找到注脚",
+     "publisher": "昆明市人民政府",
+     "url": "http://km.gov.cn/c/2026-02-25/5059179.shtml",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/relation/21669396",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E7%9F%B3%E6%9E%97%E9%A3%8E%E6%99%AF%E5%8C%BA+%E4%BA%91%E5%8D%97&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:Shilin Yunnan China Shilin-Stone-Forest-02.jpg",
+     "publisher": "Wikimedia Commons / CEphoto, Uwe Aranas",
+     "url": "https://commons.wikimedia.org/wiki/File:Shilin_Yunnan_China_Shilin-Stone-Forest-02.jpg",
+     "type": "photo",
+     "author": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "checked": true,
+     "sha256": "f861839579fde06070ab860d89255eca1a92127c6c6820f6228ed8cc6f37193c"
+    }
+   ],
+   "lat": 24.815699,
+   "lon": 103.324581,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E7%9F%B3%E6%9E%97%E9%A3%8E%E6%99%AF%E5%8C%BA+%E4%BA%91%E5%8D%97&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/relation/21669396",
+   "coordSourceDisplayName": "石林风景区, 阿诗玛北路, 石林彝族自治县, 昆明市, 云南省, 652200, 中国",
+   "osmType": "relation",
+   "osmId": "21669396",
+   "representativePointType": "景点面/保护区代表点",
+   "precisionNote": "OSM 面要素代表点，约 50–300 m；用于片区定位，不是检票口或导航终点",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/shilin.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "昆明市",
+    "county": "石林彝族自治县"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/shilin.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Shilin_Yunnan_China_Shilin-Stone-Forest-02.jpg/1920px-Shilin_Yunnan_China_Shilin-Stone-Forest-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shilin_Yunnan_China_Shilin-Stone-Forest-02.jpg",
+    "sha256": "f861839579fde06070ab860d89255eca1a92127c6c6820f6228ed8cc6f37193c",
+    "width": 1920,
+    "height": 1280,
+    "bytes": 1184961,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "俯瞰石林景区内密集的剑状喀斯特岩群，石峰缝隙间掩映着游步道与绿植。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-0-5.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "dianchi",
+   "name": "滇池",
+   "prefecture": "昆明市",
+   "county": "西山区（湖体跨西山、官渡、呈贡、晋宁等）",
+   "objectKind": "高原断陷湖泊（大范围水体）",
+   "objectKindGroup": "湖泊湿地",
+   "largeArea": true,
+   "themes": [
+    "高原湖泊",
+    "红嘴鸥",
+    "城市湿地"
+   ],
+   "tagline": "昆明坝子的高原断陷湖，冬季红嘴鸥与西山天际线构成春城标志画面。",
+   "summary": "滇池位于昆明主城西南，是云南面积最大的高原淡水湖之一，湖面南北狭长，西岸紧贴西山、东岸为城市与湿地。海埂大坝、海埂公园、斗南湿地和环湖绿道是主要观景带。点位为 OSM 湖体中心代表点，不是入口或导航终点。",
+   "highlights": [
+    {
+     "title": "海埂大坝观鸥",
+     "detail": "每年冬季红嘴鸥迁来越冬，上午湖风较小时成群盘旋，是昆明最具辨识度的季节性画面（鸥群数量随年份和天气变化）。"
+    },
+    {
+     "title": "西山倒影与湖岸天际线",
+     "detail": "从东岸或海埂向西北望，西山“睡美人”轮廓与湖面、城市天际线叠合，傍晚光线最佳。"
+    },
+    {
+     "title": "海埂公园与滇池绿道",
+     "detail": "湖滨步道和骑行道串联湿地与观景平台，适合慢行看湖、观鸟和看日落。"
+    },
+    {
+     "title": "斗南湿地与捞渔河湿地",
+     "detail": "湖东岸人工湿地与芦苇、栈道结合，既能观鸟，也能了解滇池水质治理与入湖河口净化。"
+    },
+    {
+     "title": "云南民族村周边民族文化",
+     "detail": "湖东南岸的云南民族村集中展示多民族村落建筑与歌舞，可与湖滨行程组合（门票与演出另计）。"
+    }
+   ],
+   "tips": [
+    "喂鸥只可使用景区认可的鸥粮，不要投喂面包、辣条等人类食品，也不要追逐抓握。",
+    "湖面风大、紫外线强，冬季清晨体感偏冷，建议带防风外套、帽子和防晒用品。",
+    "海埂大坝节假日车流大，优先公共交通；观鸥高峰多在上午，下午鸥群常减少。",
+    "湖体中心点仅作湖面示意，实际游览请导航至海埂大坝、海埂公园或具体湿地入口。"
+   ],
+   "practical": {
+    "ticket": "参考：滇池湖滨公共区域免费开放；海埂公园内部分项目、游船、索道等单独收费，以官方当日公告为准",
+    "booking": "参考：开放式湖滨一般无需门票预约；收费项目与团队活动以官方当日公告为准",
+    "hours": "参考：湖滨开放区域全天可进入；海埂公园及收费点约08:00–18:00，以官方当日公告为准",
+    "transport": "参考：昆明市区乘地铁5号线至兴体路/滇池国际会展中心一带，换乘公交或打车至海埂大坝、海埂公园",
+    "bestSeason": "11月至次年3月观红嘴鸥最佳；全年适合湖滨骑行，冬季清晨与傍晚光线最好",
+    "duration": "建议2–4小时（海埂大坝+海埂公园）；串联民族村、西山需一整天"
+   },
+   "sources": [
+    {
+     "title": "乐享云南美景·滇池",
+     "publisher": "云南省文化和旅游厅",
+     "url": "https://dct.yn.gov.cn/ztzl/2022n/lxyn/mj/202309/t20230901_1809905.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "“湖滨春城、山水花都”气质彰显",
+     "publisher": "云南省文化和旅游厅",
+     "url": "https://dct.yn.gov.cn/xwzx/zsdt/202605/t20260513_3222241.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/relation/254775",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E6%BB%87%E6%B1%A0+%E6%98%86%E6%98%8E&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:20260222 Kunming Dianchi Lake 05.jpg",
+     "publisher": "Wikimedia Commons / Ngguls",
+     "url": "https://commons.wikimedia.org/wiki/File:20260222_Kunming_Dianchi_Lake_05.jpg",
+     "type": "photo",
+     "author": "Ngguls",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "checked": true,
+     "sha256": "7940ed74c1c639935b10f176c1a8130713e007167956890ad468cd3bd7a965a4"
+    }
+   ],
+   "lat": 24.846615,
+   "lon": 102.719038,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E6%BB%87%E6%B1%A0+%E6%98%86%E6%98%8E&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/relation/254775",
+   "coordSourceDisplayName": "滇池, 昆明市, 云南省, 中国",
+   "osmType": "relation",
+   "osmId": "254775",
+   "representativePointType": "湖泊中心代表点",
+   "precisionNote": "OSM 湖体面中心，约 1–3 km；仅代表湖体位置，不是岸上入口、码头或导航点",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/dianchi.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "昆明市",
+    "county": "西山区（湖体跨西山、官渡、呈贡、晋宁等）"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/dianchi.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20260222_Kunming_Dianchi_Lake_05.jpg/1920px-20260222_Kunming_Dianchi_Lake_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Ngguls",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:20260222_Kunming_Dianchi_Lake_05.jpg",
+    "sha256": "7940ed74c1c639935b10f176c1a8130713e007167956890ad468cd3bd7a965a4",
+    "width": 1920,
+    "height": 1440,
+    "bytes": 500688,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "滇池水面上的曝气增氧装置激起层层白色水花，远景为绵延耸立的西山山脉与晴朗蓝天。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-0-5.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "xishan-longmen",
+   "name": "西山龙门",
+   "prefecture": "昆明市",
+   "county": "西山区",
+   "objectKind": "石窟道观建筑群（山崖景点）",
+   "objectKindGroup": "建筑/石窟",
+   "largeArea": false,
+   "themes": [
+    "石窟道观",
+    "悬崖栈道",
+    "俯瞰滇池"
+   ],
+   "tagline": "凿于西山悬崖上的石窟道观，俯瞰滇池与昆明城的最佳山崖视角。",
+   "summary": "西山龙门位于昆明西山区西山（碧鸡山）临滇池一侧的悬崖，清代匠人开凿的石隧道、石窟与道观依崖而建，三清阁、龙门牌坊和慈云洞等构成著名游线。点位为 OSM 景点点，入口与索道/大巴换乘以现场为准。",
+   "highlights": [
+    {
+     "title": "龙门石窟与“一登龙门”",
+     "detail": "清代匠人在绝壁上凿出的石隧道与石窟，尽头龙门牌坊紧贴崖壁，是西山最具象征性的打卡点。"
+    },
+    {
+     "title": "三清阁道教建筑群",
+     "detail": "沿崖叠建的三清阁、灵官殿等道观与石阶相连，建筑与岩壁、滇池背景融为一体。"
+    },
+    {
+     "title": "悬崖俯瞰滇池",
+     "detail": "从龙门栈道向东南俯瞰，滇池水面、海埂与昆明城区尽收眼底，晴天能见度高时层次最丰富。"
+    },
+    {
+     "title": "聂耳墓与升庵祠",
+     "detail": "西山山腰的聂耳墓、升庵祠等纪念建筑让自然山岳叠加近现代音乐与明代文人记忆（部分点位需另行步行）。"
+    },
+    {
+     "title": "太华寺古刹与山林",
+     "detail": "太华寺古银杏与寺院院落藏于西山密林，适合与龙门串联成半日徒步。"
+    }
+   ],
+   "tips": [
+    "龙门石阶陡窄且单向通行路段多，旺季建议早到；恐高或腿脚不便者量力而行。",
+    "景区大门至龙门有观光大巴、索道等换乘，票务与运营受天气影响，出行前查看官方公告。",
+    "山顶与崖边风大、日晒强，带水与防晒；雨后石阶湿滑注意慢行。",
+    "龙门属山崖景区，导航请定位“西山龙门景区”具体入口，不要以滇池湖心点为终点。"
+   ],
+   "practical": {
+    "ticket": "参考：龙门景区门票与索道、环保车等分项收费；票价和优惠政策以官方当日公告为准",
+    "booking": "参考：可通过景区官方渠道或正规平台购票，节假日与优惠免票活动以官方当日公告为准",
+    "hours": "参考：约08:00–17:30（索道/大巴末班随季节调整），以官方当日公告为准",
+    "transport": "参考：昆明地铁3号线至西山公园站，换乘景区交通或步行；也可从海埂方向乘索道前往（运营以官方当日公告为准）",
+    "bestSeason": "全年可游；10月至次年4月干季晴天多、俯瞰滇池能见度高；冬季可兼看红嘴鸥",
+    "duration": "建议3–4小时（含景区交通）；串联太华寺、聂耳墓需半天以上"
+   },
+   "sources": [
+    {
+     "title": "中高考学子暑期可免票畅游西山龙门",
+     "publisher": "昆明市人民政府",
+     "url": "http://km.gov.cn/c/2025-06-24/4992304.shtml",
+     "type": "official/reference"
+    },
+    {
+     "title": "让“有一种叫云南的生活”在昆明找到注脚",
+     "publisher": "昆明市人民政府",
+     "url": "http://km.gov.cn/c/2026-02-25/5059179.shtml",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/way/1058258528",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E6%98%86%E6%98%8E%E8%A5%BF%E5%B1%B1%E9%BE%99%E9%97%A8%E6%99%AF%E5%8C%BA&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:2026.04.08.122930 Stairs View Longmen Kunming Yunnan China.jpg",
+     "publisher": "Wikimedia Commons / Hermann Luyken",
+     "url": "https://commons.wikimedia.org/wiki/File:2026.04.08.122930_Stairs_View_Longmen_Kunming_Yunnan_China.jpg",
+     "type": "photo",
+     "author": "Hermann Luyken",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "checked": true,
+     "sha256": "972e54c1420608aa2452c899c064a5bb84c04846387958130f07ed99162ee93b"
+    }
+   ],
+   "lat": 24.954693,
+   "lon": 102.635751,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E6%98%86%E6%98%8E%E8%A5%BF%E5%B1%B1%E9%BE%99%E9%97%A8%E6%99%AF%E5%8C%BA&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/way/1058258528",
+   "coordSourceDisplayName": "西山龙门景区, 高海辅道, 碧鸡街道, 西山区, 昆明市, 云南省, 650228, 中国",
+   "osmType": "way",
+   "osmId": "1058258528",
+   "representativePointType": "景点点",
+   "precisionNote": "OSM 景点点，约 10–50 m；景区入口与游线以现场为准",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/xishan_b.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "昆明市",
+    "county": "西山区"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 景点/建筑群点位，不宣称米级测绘精度；入口以现场为准。",
+   "photo": {
+    "file": "photos/final/xishan-longmen.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2026.04.08.122930_Stairs_View_Longmen_Kunming_Yunnan_China.jpg/1920px-2026.04.08.122930_Stairs_View_Longmen_Kunming_Yunnan_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Hermann Luyken",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2026.04.08.122930_Stairs_View_Longmen_Kunming_Yunnan_China.jpg",
+    "sha256": "972e54c1420608aa2452c899c064a5bb84c04846387958130f07ed99162ee93b",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 611981,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "游人沿西山绝壁上的石阶栈道前行，外侧可远眺开阔的滇池湖面与湖岸风光。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-0-5.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "dali-ancient-city",
+   "name": "大理古城",
+   "prefecture": "大理白族自治州",
+   "county": "大理市",
+   "objectKind": "古城（历史文化街区）",
+   "objectKindGroup": "古城古镇",
+   "largeArea": true,
+   "themes": [
+    "南诏大理国",
+    "白族民居",
+    "茶马古道"
+   ],
+   "tagline": "苍山洱海之间的南诏大理国故地，棋盘街巷与白族院落仍在日常运转。",
+   "summary": "大理古城位于大理市大理镇，背靠苍山、东临洱海，明代筑城格局保存至今，复兴路、人民路、五华楼、洋人街和红龙井等街巷是主要游线。古城为开放街区，代表点为片区中心，不是单一城门。",
+   "highlights": [
+    {
+     "title": "复兴路与五华楼",
+     "detail": "南北中轴复兴路串联文献楼、五华楼等城楼地标，晚上灯火与苍山剪影同框。"
+    },
+    {
+     "title": "人民路与洋人街",
+     "detail": "人民路的手作店、咖啡馆与小酒馆，和洋人街的餐饮街景共同构成古城慢生活氛围。"
+    },
+    {
+     "title": "红龙井水街",
+     "detail": "引自苍山溪水的红龙井穿街过巷，石桥、水渠与白族民居形成古城里最清凉的漫步段。"
+    },
+    {
+     "title": "白族民居“三坊一照壁”",
+     "detail": "古城及周边民居常见三坊一照壁、四合五天井格局，照壁题字与彩绘门楼值得细看。"
+    },
+    {
+     "title": "多元信仰建筑",
+     "detail": "以白族传统建筑手法建造的天主教堂，与文庙、清真寺等并存，折射茶马古道与近代商旅带来的多元文化。"
+    },
+    {
+     "title": "苍山洱海晨昏",
+     "detail": "从古城东侧看洱海日出、从西侧看苍山晚霞，是无需远行的自然景观。"
+    }
+   ],
+   "tips": [
+    "古城内机动车管控较严，自驾建议停在外围停车场后步行或乘电瓶车。",
+    "购买银器、玉石、茶叶先比价并索要凭证，谨慎参加低价“一日游”与拉客包车。",
+    "古城海拔约2000米，昼夜温差大、紫外线强，即使夏季也建议带薄外套与防晒。",
+    "古城为开放式街区，街区免费但部分院落、城楼景点单独收费，以官方当日公告为准。"
+   ],
+   "practical": {
+    "ticket": "参考：古城开放式街区免费；五华楼、部分院落与展馆单独收费，以官方当日公告为准",
+    "booking": "参考：街区游览一般无需预约；收费景点、客栈与旅拍服务以官方当日公告为准",
+    "hours": "参考：古城街区全天开放；收费景点约08:00–18:00，以官方当日公告为准",
+    "transport": "参考：大理站（下关）乘8路等公交至大理古城，或打车约40分钟；大理机场乘机场大巴或打车约50–70分钟",
+    "bestSeason": "3–5月春暖花开、9–11月秋高气爽最佳；7–8月雨季多阵雨，冬季早晚较冷",
+    "duration": "建议半天至1天；串联崇圣寺三塔、才村码头可安排1–2天"
+   },
+   "sources": [
+    {
+     "title": "大理攻略：一张递给外国朋友的大理名片",
+     "publisher": "云南省文化和旅游厅",
+     "url": "https://dct.yn.gov.cn/xwzx/zsdt/201912/t20191212_1796761.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "去大理，忘记现实中还有另外一个世界",
+     "publisher": "云南省文化和旅游厅",
+     "url": "https://dct.yn.gov.cn/ztzl/2020n/yshxqcyn/ddxlyhx/202008/t20200806_1803681.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/way/767449039",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E7%90%86%E5%8F%A4%E5%9F%8E&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:20260223 Dali Old Town 04.jpg",
+     "publisher": "Wikimedia Commons / Ngguls",
+     "url": "https://commons.wikimedia.org/wiki/File:20260223_Dali_Old_Town_04.jpg",
+     "type": "photo",
+     "author": "Ngguls",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "checked": true,
+     "sha256": "08164a9e7d0f7ececb143f2356c7b97ef054ed31cefcdd1d4bb7aa57fcde3cc4"
+    }
+   ],
+   "lat": 25.698269,
+   "lon": 100.162485,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E7%90%86%E5%8F%A4%E5%9F%8E&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/way/767449039",
+   "coordSourceDisplayName": "大理古城, 复兴路, 一塔小区, 五华社区, 大纸坊, 大理镇, 大理市, 大理白族自治州, 云南省, 671003, 中国",
+   "osmType": "way",
+   "osmId": "767449039",
+   "representativePointType": "古城片区代表点",
+   "precisionNote": "OSM 古城片区/主题区中心，约 50–200 m；代表古城范围，不是某一城门",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/dali_city.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "大理白族自治州",
+    "county": "大理市"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/dali-ancient-city.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/20260223_Dali_Old_Town_04.jpg/1920px-20260223_Dali_Old_Town_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Ngguls",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:20260223_Dali_Old_Town_04.jpg",
+    "sha256": "08164a9e7d0f7ececb143f2356c7b97ef054ed31cefcdd1d4bb7aa57fcde3cc4",
+    "width": 1920,
+    "height": 1440,
+    "bytes": 830028,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "大理古城南门城楼与石砌城墙全景，门洞上方题有大理字样，前广场游人如织。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-0-5.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "three-pagodas",
+   "name": "崇圣寺三塔",
+   "prefecture": "大理白族自治州",
+   "county": "大理市",
+   "objectKind": "寺院古塔建筑群",
+   "objectKindGroup": "寺院/古建筑",
+   "largeArea": false,
+   "themes": [
+    "南诏大理国",
+    "古塔建筑",
+    "佛教文化"
+   ],
+   "tagline": "苍山应乐峰下的大理国皇家寺院遗存，千寻塔与两座小塔构成苍洱地标。",
+   "summary": "位于大理市大理镇苍山应乐峰下、洱海西岸，始建于南诏、大理国时期，现存千寻塔（高约69米）与南北两座小塔，呈三塔鼎立。崇圣寺为2000年代恢复重建的大型寺院建筑群，三塔为全国重点文物保护单位。点位为 OSM 景点点，代表三塔建筑群。",
+   "highlights": [
+    {
+     "title": "千寻塔",
+     "detail": "方形密檐式砖塔，约16级、高约69米，建于南诏时期，是云南现存最高古塔之一，塔身收分与密檐节奏值得细看。"
+    },
+    {
+     "title": "南北小塔",
+     "detail": "两座八角十级砖塔位于千寻塔南北，形制对称、略向主塔倾斜，与大塔构成稳定而灵动的三角构图。"
+    },
+    {
+     "title": "崇圣寺建筑群",
+     "detail": "恢复重建的山门、天王殿、大雄宝殿与观音阁沿中轴线依山而上，体量宏大，展现大理国皇家寺院气象。"
+    },
+    {
+     "title": "三塔倒影公园",
+     "detail": "位于三塔南侧，水面正对三塔，是拍摄全景倒影的经典机位（是否开放及是否含在票内以现场为准）。"
+    },
+    {
+     "title": "建极大钟与雨铜观音",
+     "detail": "南诏建极大钟、雨铜观音殿等文化符号讲述大理国佛教与冶铸传统。"
+    },
+    {
+     "title": "苍山洱海借景",
+     "detail": "背靠苍山雪线、前望洱海平坝，寺院轴线把山、塔、水组织在同一视线中。"
+    }
+   ],
+   "tips": [
+    "三塔为砖塔文物，禁止攀爬、刻画和无人机贴近飞行，拍照时勿越护栏。",
+    "上午顺光适合拍三塔正面，下午可拍苍山云影；想拍倒影可提前确认倒影公园开放情况。",
+    "寺院建筑群台阶级数多，带老人小孩可预留电瓶车或放慢节奏。",
+    "宗教场所内衣着得体、殿内勿大声喧哗；门票与联票政策以官方当日公告为准。"
+   ],
+   "practical": {
+    "ticket": "参考：景区门票约75元/人，倒影公园、电瓶车等联票或另行收费情况以官方当日公告为准",
+    "booking": "参考：可通过崇圣寺三塔景区官网/官方公众号或正规平台购票，联票与优惠以官方当日公告为准",
+    "hours": "参考：约08:00–18:00（停止入场时间提前），以官方当日公告为准",
+    "transport": "参考：大理古城北门步行或打车约10分钟（约2公里）；大理站乘公交或打车约30–40分钟",
+    "bestSeason": "全年可游；11月至次年4月晴天多，苍山雪线明显时背景最佳；7–8月雨后云雾多",
+    "duration": "建议2–3小时（三塔+崇圣寺）；含倒影公园与慢拍约半天"
+   },
+   "sources": [
+    {
+     "title": "大理三塔-崇圣寺三塔景区官网",
+     "publisher": "崇圣寺三塔景区官网",
+     "url": "https://dalisanta.com/content/index.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "云南省文化和旅游厅门户网站",
+     "publisher": "云南省文化和旅游厅",
+     "url": "https://dct.yn.gov.cn/",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/node/7651326585",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E5%B4%87%E5%9C%A3%E5%AF%BA%E4%B8%89%E5%A1%94+%E5%A4%A7%E7%90%86&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:20260223 Three Pagodas of Chongsheng Temple, Dali, Yunnan.jpg",
+     "publisher": "Wikimedia Commons / Ngguls",
+     "url": "https://commons.wikimedia.org/wiki/File:20260223_Three_Pagodas_of_Chongsheng_Temple,_Dali,_Yunnan.jpg",
+     "type": "photo",
+     "author": "Ngguls",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "checked": true,
+     "sha256": "f720bb0cd26d9a2cb452001816dabe0b25cb000c7aac951caa33948199ccd221"
+    }
+   ],
+   "lat": 25.708641,
+   "lon": 100.146564,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E5%B4%87%E5%9C%A3%E5%AF%BA%E4%B8%89%E5%A1%94+%E5%A4%A7%E7%90%86&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/node/7651326585",
+   "coordSourceDisplayName": "崇圣寺三塔, 文笔路, 大理镇, 大理市, 大理白族自治州, 云南省, 671003, 中国",
+   "osmType": "node",
+   "osmId": "7651326585",
+   "representativePointType": "景点/建筑群点",
+   "precisionNote": "OSM 景点点，约 10–50 m；代表三塔建筑群，不宣称米级测绘精度",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/three_pagodas.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "大理白族自治州",
+    "county": "大理市"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 景点/建筑群点位，不宣称米级测绘精度；入口以现场为准。",
+   "photo": {
+    "file": "photos/final/three-pagodas.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/20260223_Three_Pagodas_of_Chongsheng_Temple%2C_Dali%2C_Yunnan.jpg/1920px-20260223_Three_Pagodas_of_Chongsheng_Temple%2C_Dali%2C_Yunnan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Ngguls",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:20260223_Three_Pagodas_of_Chongsheng_Temple,_Dali,_Yunnan.jpg",
+    "sha256": "f720bb0cd26d9a2cb452001816dabe0b25cb000c7aac951caa33948199ccd221",
+    "width": 1920,
+    "height": 1442,
+    "bytes": 651856,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "大理崇圣寺三塔远景，千寻塔与南北双塔耸立于茂密林木后，前方为景区游览广场。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-0-5.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "erhai",
+   "name": "洱海",
+   "prefecture": "大理白族自治州",
+   "county": "大理市及环湖各县市",
+   "objectKind": "高原湖泊（大范围水体）",
+   "objectKindGroup": "湖泊湿地",
+   "largeArea": true,
+   "themes": [
+    "高原湖泊",
+    "生态廊道",
+    "白族村落"
+   ],
+   "tagline": "苍山脚下的高原湖泊，生态廊道、白族村落与“玉洱银苍”同框。",
+   "summary": "洱海位于大理白族自治州，湖形如耳，西岸为苍山及大理古城、喜洲，东岸为海东山地与双廊。环湖生态廊道、古生村落、湿地与码头构成慢行系统。点位为 OSM 湖体中心代表点，不是码头、入口或导航终点。",
+   "highlights": [
+    {
+     "title": "洱海生态廊道骑行",
+     "detail": "西岸生态廊道沿湖穿村，骑行或步行可串联才村、龙龛、磻溪S弯等路段，近距离看湖与苍山。"
+    },
+    {
+     "title": "双廊与伙山观景",
+     "detail": "东岸双廊依山临水，临湖露台与玉几岛提供对望苍山、看日落映湖的视角。"
+    },
+    {
+     "title": "喜洲古镇与白族村落",
+     "detail": "喜洲保存成片的白族民居建筑群，稻田、扎染与喜洲粑粑让环湖行程有烟火气。"
+    },
+    {
+     "title": "小普陀与海东岸线",
+     "detail": "湖中小岛小普陀、海东崖壁与环海东路，构成与西岸田园不同的“山—海”景观。"
+    },
+    {
+     "title": "龙龛码头日出",
+     "detail": "清晨从龙龛码头或才村看苍山十九峰与朝霞倒映湖面，是洱海经典日出机位。"
+    },
+    {
+     "title": "洱海保护与湿地",
+     "detail": "环湖湿地、入湖溪流生态修复展示高原湖泊保护样本，也提醒游客减少一次性用品与湖岸污染。"
+    }
+   ],
+   "tips": [
+    "环湖一圈约120公里，不建议一天赶完全程；按西岸田园或东岸山海选一段深度游。",
+    "洱海风大、紫外线强，骑行需防晒并注意横风；雨季路面湿滑，控制车速。",
+    "生态廊道部分路段仅限步行和自行车，机动车请停在外围停车场，不驶入湖滨步道。",
+    "湖心点为湖体示意，导航请选定才村码头、龙龛码头、双廊等具体岸上点。"
+   ],
+   "practical": {
+    "ticket": "参考：环湖公共道路与生态廊道免费；游船、停车、部分景点单独收费，以官方当日公告为准",
+    "booking": "参考：公共湖滨一般无需预约；游船、客栈与自行车租赁以官方当日公告为准",
+    "hours": "参考：环湖开放区域全天；游船与收费点约08:30–17:30，以官方当日公告为准",
+    "transport": "参考：大理站/下关乘公交或打车至龙龛码头、才村码头；环湖可自驾、包车或在廊道租自行车分段骑行",
+    "bestSeason": "3–5月花季与9–11月秋高气爽最佳；11月至次年3月可见红嘴鸥；雨季注意阵雨",
+    "duration": "建议半天至1天（选西岸一段或东岸双廊）；环湖深度游需2天"
+   },
+   "sources": [
+    {
+     "title": "大理：洱海扬清波 发展涌新潮",
+     "publisher": "云南省文化和旅游厅",
+     "url": "https://dct.yn.gov.cn/xwzx/zsdt/202501/t20250109_1828878.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "云南省文化和旅游厅门户网站",
+     "publisher": "云南省文化和旅游厅",
+     "url": "https://dct.yn.gov.cn/",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/relation/254433",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E6%B4%B1%E6%B5%B7+%E5%A4%A7%E7%90%86&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:20260223 Erhai Park in Dali, Yunnan NW.jpg",
+     "publisher": "Wikimedia Commons / Ngguls",
+     "url": "https://commons.wikimedia.org/wiki/File:20260223_Erhai_Park_in_Dali,_Yunnan_NW.jpg",
+     "type": "photo",
+     "author": "Ngguls",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "checked": true,
+     "sha256": "cd36cd86f006a68a7c8e192f7c732eab5bea3534ecca5d09e6c92ef557134ba2"
+    }
+   ],
+   "lat": 25.783083,
+   "lon": 100.181115,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E6%B4%B1%E6%B5%B7+%E5%A4%A7%E7%90%86&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/relation/254433",
+   "coordSourceDisplayName": "洱海, 大理市, 大理白族自治州, 云南省, 中国",
+   "osmType": "relation",
+   "osmId": "254433",
+   "representativePointType": "湖泊中心代表点",
+   "precisionNote": "OSM 湖体面中心，约 1–5 km；仅示意湖体，不是码头、入口或导航终点",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/erhai.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "大理白族自治州",
+    "county": "大理市及环湖各县市"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/erhai.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/20260223_Erhai_Park_in_Dali%2C_Yunnan_NW.jpg/1920px-20260223_Erhai_Park_in_Dali%2C_Yunnan_NW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Ngguls",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:20260223_Erhai_Park_in_Dali,_Yunnan_NW.jpg",
+    "sha256": "cd36cd86f006a68a7c8e192f7c732eab5bea3534ecca5d09e6c92ef557134ba2",
+    "width": 1920,
+    "height": 1440,
+    "bytes": 509753,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "傍晚在湖畔栈道远眺水面与群鸟，对岸展现沿湖城市建筑与连绵的苍山剪影。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-5-10.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "lijiang-ancient-city",
+   "name": "丽江古城",
+   "prefecture": "丽江市",
+   "county": "古城区",
+   "objectKind": "古城（世界文化遗产片区）",
+   "objectKindGroup": "古城古镇",
+   "largeArea": true,
+   "themes": [
+    "世界文化遗产",
+    "纳西族",
+    "茶马古道"
+   ],
+   "tagline": "纳西族与茶马古道共同塑造的高原古城，水系穿街、木府踞中。",
+   "summary": "丽江古城位于丽江市古城区，包含大研古城及周边历史街区，1997年列入世界文化遗产。纳西族院落、三坊一照壁、水系与四方街构成活态古城。代表性点位为古城区 OSM 片区中心，不是单一入口。",
+   "highlights": [
+    {
+     "title": "四方街与茶马古道",
+     "detail": "四方街是古城商贸与马帮文化的中心广场，清晨安静、入夜灯火热闹，街巷格局仍可读。"
+    },
+    {
+     "title": "木府",
+     "detail": "明代纳西土司府邸，依狮子山而建，殿堂、回廊与园林展现纳西木氏“知诗书、好礼守义”的政治文化。"
+    },
+    {
+     "title": "狮子山万古楼",
+     "detail": "登万古楼俯瞰大研古城灰瓦屋顶与玉龙雪山同框，是古城最经典的全景机位。"
+    },
+    {
+     "title": "黑龙潭与玉泉分水",
+     "detail": "黑龙潭泉水经玉河穿城，三眼井、水巷与石桥体现纳西人分质用水的传统秩序。"
+    },
+    {
+     "title": "纳西古乐与东巴文化",
+     "detail": "纳西古乐会、东巴文字与手工纸坊等展示纳西文化，演出与体验以现场为准。"
+    },
+    {
+     "title": "大研花巷与夜游",
+     "detail": "夜间灯光映在五花石路面与水渠上，适合慢走感受古城夜色；酒吧街音量较大，可绕行。"
+    }
+   ],
+   "tips": [
+    "古城为居住社区，清晨和深夜请降低音量，不闯入私人院落。",
+    "石板路拉行李箱较费力，住宿尽量选可接驳车辆停靠点附近的客栈。",
+    "古城维护费、木府和万古楼等景点票务政策会调整，以官方当日公告为准；警惕低价“一日游”。",
+    "丽江海拔约2400米，初到避免剧烈运动和饮酒，注意补水与防晒。"
+   ],
+   "practical": {
+    "ticket": "参考：古城街区开放，木府、狮子山万古楼等收费景点单独购票；古城维护费及联票以官方当日公告为准",
+    "booking": "参考：街区游览一般无需预约；木府等景点与演出建议官方渠道预约，以官方当日公告为准",
+    "hours": "参考：古城街区全天开放；木府等景点约08:30–18:00，以官方当日公告为准",
+    "transport": "参考：丽江站乘公交或打车约20分钟至古城口；丽江三义机场乘机场大巴至市区后换乘或打车约40分钟",
+    "bestSeason": "全年可游；3–5月与9–11月气候温和，冬季晴天多可望玉龙雪山；7–8月为雨季",
+    "duration": "建议半天至1天；含木府、万古楼与黑龙潭可安排1天"
+   },
+   "sources": [
+    {
+     "title": "丽江古城智慧小镇构建“数智生态圈”",
+     "publisher": "丽江市人民政府",
+     "url": "https://lijiang.gov.cn/ljsrmzf/c101874/202509/6ae433c1bf2e44bab6ce01c3fcc3ebeb.shtml",
+     "type": "official/reference"
+    },
+    {
+     "title": "保护与发展并进 绽放丽江文化遗产之花",
+     "publisher": "国家文物局",
+     "url": "http://www.ncha.gov.cn/art/2025/4/1/art_722_195054.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/way/995072106",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%BD%E6%B1%9F%E5%8F%A4%E5%9F%8E&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:Lijiang Yunnan Old-town-02.jpg",
+     "publisher": "Wikimedia Commons / CEphoto, Uwe Aranas",
+     "url": "https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_Old-town-02.jpg",
+     "type": "photo",
+     "author": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "checked": true,
+     "sha256": "eecfb7d74d12c74cedd705bf6273a654e6becc4deea762a795b29d57447b489b"
+    }
+   ],
+   "lat": 26.873904,
+   "lon": 100.235281,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E4%B8%BD%E6%B1%9F%E5%8F%A4%E5%9F%8E&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/way/995072106",
+   "coordSourceDisplayName": "丽江古城, 古城区, 丽江市, 云南省, 中国",
+   "osmType": "way",
+   "osmId": "995072106",
+   "representativePointType": "古城片区代表点",
+   "precisionNote": "OSM 古城片区中心，约 100–300 m；代表古城范围，不是单一入口",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/lijiang_city.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "丽江市",
+    "county": "古城区"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/lijiang-ancient-city.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Lijiang_Yunnan_Old-town-02.jpg/1920px-Lijiang_Yunnan_Old-town-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_Old-town-02.jpg",
+    "sha256": "eecfb7d74d12c74cedd705bf6273a654e6becc4deea762a795b29d57447b489b",
+    "width": 1920,
+    "height": 1280,
+    "bytes": 863964,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "丽江古城入口玉河广场的双水车景观，旁侧为刻有世界文化遗产题词的白墙照壁。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-5-10.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "jade-dragon-snow-mountain",
+   "name": "玉龙雪山",
+   "prefecture": "丽江市",
+   "county": "玉龙纳西族自治县",
+   "objectKind": "雪山山岳（大范围景区）",
+   "objectKindGroup": "山岳雪山",
+   "largeArea": true,
+   "themes": [
+    "雪山冰川",
+    "纳西族神山",
+    "高山草甸"
+   ],
+   "tagline": "北半球最南的现代海洋性冰川分布区，纳西族三朵神山与蓝月谷同在这里。",
+   "summary": "玉龙雪山位于丽江市玉龙纳西族自治县，主峰扇子陡海拔约5596米，是纳西族心中的保护神“三朵”化身。景区由甘海子、白水河/蓝月谷、云杉坪、牦牛坪和冰川公园大索道等组成。点位为 OSM 主峰峰顶，非游客中心或索道站。",
+   "highlights": [
+    {
+     "title": "冰川公园大索道",
+     "detail": "从甘海子附近上升至约4506米观景平台，可近观扇子陡与现代冰川，需实名分时预约且受天气影响。"
+    },
+    {
+     "title": "蓝月谷与白水河",
+     "detail": "雪山融水形成的梯级湖潭呈蓝绿色，晴天色彩最浓，栈道可近观白水河钙化滩。"
+    },
+    {
+     "title": "云杉坪原始云杉林",
+     "detail": "云杉坪索道穿过原始云杉林至高原草甸，草甸、经幡与雪山构成经典画面，海拔约3240米。"
+    },
+    {
+     "title": "牦牛坪高山牧场",
+     "detail": "牦牛坪草甸开阔，视野正对玉龙十三峰，游客相对较少，适合高山风光与摄影。"
+    },
+    {
+     "title": "甘海子与《印象丽江》",
+     "detail": "甘海子草甸是雪山脚下开阔观景带，大型实景演出《印象丽江》以雪山为背景（演出与票务以官方为准）。"
+    },
+    {
+     "title": "纳西东巴与三朵神信仰",
+     "detail": "雪山是纳西族三朵神信仰核心，周边东巴文化仪轨与自然崇拜让山岳不只以风景被理解。"
+    }
+   ],
+   "tips": [
+    "大索道票紧俏，通常需提前通过官方渠道实名预约，旺季更要尽早；天气不佳会停运，行程留缓冲。",
+    "高海拔区域避免奔跑、跳跃和饮酒，可备便携氧气与保暖衣物；有严重心肺疾病者先咨询医生。",
+    "山上一日内可经历晴、风、雨雪，带防风防水外套与墨镜；雪地反射强，注意防晒。",
+    "景区范围大，导航分别定位“玉龙雪山游客中心（甘海子）”“蓝月谷”等具体点，勿以主峰峰顶为行车终点。"
+   ],
+   "practical": {
+    "ticket": "参考：进山门票约100元/人，大索道、云杉坪/牦牛坪索道与环保车分项收费；票价与预约以官方当日公告为准",
+    "booking": "参考：大索道通常需通过景区官方小程序实名分时预约，进山票与演出票以官方当日公告为准",
+    "hours": "参考：景区约07:00–17:00，索道运营时间与停运随天气调整，以官方当日公告为准",
+    "transport": "参考：丽江古城/束河乘景区专线或包车至甘海子游客中心约40分钟，再换乘环保车和索道；自驾停外围停车场换乘",
+    "bestSeason": "11月至次年4月晴天多、雪山能见度高；3–5月与9–11月体感舒适；7–8月雨季云雾多但蓝月谷水量足",
+    "duration": "建议1天（冰川公园+蓝月谷）；仅蓝月谷与甘海子约半天"
+   },
+   "sources": [
+    {
+     "title": "玉龙雪山景区：有序推进绿美景区建设",
+     "publisher": "丽江市人民政府",
+     "url": "https://lijiang.gov.cn/ljsrmzf/c102060/202305/fe8b919021be425caca1fdefff7c9d63.shtml",
+     "type": "official/reference"
+    },
+    {
+     "title": "云南省文化和旅游厅门户网站",
+     "publisher": "云南省文化和旅游厅",
+     "url": "https://dct.yn.gov.cn/",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/node/298460509",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:1 yulong xueshan 2012.jpg",
+     "publisher": "Wikimedia Commons / chensiyuan",
+     "url": "https://commons.wikimedia.org/wiki/File:1_yulong_xueshan_2012.jpg",
+     "type": "photo",
+     "author": "chensiyuan",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "checked": true,
+     "sha256": "fb0bfdca8d32bff2153d0c1887aa7d0556fc5e218b0a9ddb274d61abc3bc1a4b"
+    }
+   ],
+   "lat": 27.098414,
+   "lon": 100.176703,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/node/298460509",
+   "coordSourceDisplayName": "玉龙雪山, 丽江市, 云南省, 中国",
+   "osmType": "node",
+   "osmId": "298460509",
+   "representativePointType": "山峰峰顶代表点",
+   "precisionNote": "OSM 山峰点（主峰），约 20–100 m；代表山体而非游客中心/索道站",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/yulong.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "丽江市",
+    "county": "玉龙纳西族自治县"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/jade-dragon-snow-mountain.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/1_yulong_xueshan_2012.jpg/1920px-1_yulong_xueshan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:1_yulong_xueshan_2012.jpg",
+    "sha256": "fb0bfdca8d32bff2153d0c1887aa7d0556fc5e218b0a9ddb274d61abc3bc1a4b",
+    "width": 1920,
+    "height": 1296,
+    "bytes": 742217,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "玉龙雪山冰川公园栈道与白水一号冰川景观，陡峭岩壁与冰川冰舌相互映衬。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-5-10.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "shuhe-ancient-town",
+   "name": "束河古镇",
+   "prefecture": "丽江市",
+   "county": "古城区",
+   "objectKind": "古镇（茶马古道聚落）",
+   "objectKindGroup": "古城古镇",
+   "largeArea": true,
+   "themes": [
+    "茶马古道",
+    "纳西族",
+    "皮匠文化"
+   ],
+   "tagline": "茶马古道上的纳西古村落，青龙桥、九鼎龙潭与皮匠村记忆比大研更安静。",
+   "summary": "束河古镇位于丽江市古城区束河街道，是纳西族先民在丽江坝子较早的聚居地之一，也是茶马古道驿站。青龙河穿镇而过，青龙桥、九鼎龙潭、四方听音广场与皮匠街构成核心游线。点位为 OSM 景点点，代表古镇核心区，不是单一入口。",
+   "highlights": [
+    {
+     "title": "青龙桥",
+     "detail": "建于明代的石拱桥横跨青龙河，桥面石板被马蹄磨得光滑，是束河最具历史感的取景地。"
+    },
+    {
+     "title": "九鼎龙潭",
+     "detail": "潭水清冽、倒映雪山与古树，潭边三圣宫与绿树构成束河最安静的水景。"
+    },
+    {
+     "title": "茶马古道与皮匠村",
+     "detail": "束河曾是皮革加工与马帮集散地，皮匠街与老院落留下马帮时代的生计记忆。"
+    },
+    {
+     "title": "纳西院落与三眼井",
+     "detail": "沿青龙河分布的纳西民居、客栈与水渠，三眼井分质用水体现传统生态智慧。"
+    },
+    {
+     "title": "四方听音广场与夜间打跳",
+     "detail": "广场常有纳西族打跳与民谣演出，游客可围观或加入，氛围比大研古城松弛。"
+    },
+    {
+     "title": "束河—白沙骑行线",
+     "detail": "从束河向白沙古镇骑行，途中田园、村落与玉龙雪山远景连续展开，适合半日慢行。"
+    }
+   ],
+   "tips": [
+    "束河街巷较窄且多为石板路，自驾停古镇外围停车场，步行进入更从容。",
+    "古镇内客栈、咖啡馆密集，旺季晚间酒吧音量较大，偏好安静可选靠青龙河上游或外围住宿。",
+    "购买皮具、银饰与茶叶先比价并索要凭证，谨慎参加路边低价包车。",
+    "古镇片区票务与部分院落开放政策会调整，以官方当日公告为准。"
+   ],
+   "practical": {
+    "ticket": "参考：古镇开放式游览为主，部分院落、博物馆或演出单独收费；是否收取景区维护类费用以官方当日公告为准",
+    "booking": "参考：街区与客栈一般无需景区门票预约；收费院落与演出以官方当日公告为准",
+    "hours": "参考：古镇街区全天可进入；收费院落约08:00–18:00，以官方当日公告为准",
+    "transport": "参考：丽江古城打车约15–20分钟，丽江站打车约25–30分钟；也可乘公交至束河附近站点后步行",
+    "bestSeason": "全年可游；3–5月与9–11月最舒适，冬季晴天多可见玉龙雪山，雨季备雨具",
+    "duration": "建议2–3小时；串联白沙古镇骑行需半天"
+   },
+   "sources": [
+    {
+     "title": "遇见束河，遇见柔软时光的慢生活",
+     "publisher": "云南省文化和旅游厅",
+     "url": "https://dct.yn.gov.cn/ztzl/2022n/zayn/202211/t20221122_1825735.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "束河古镇概况",
+     "publisher": "丽江市古城区人民政府网",
+     "url": "http://www.ljgucheng.gov.cn/xljgcq/c101200/202212/19a548fd7f7146fab24823356e50f400.shtml",
+     "type": "official/reference"
+    },
+    {
+     "title": "丽江6个景区拟减免门票",
+     "publisher": "丽江市人民政府",
+     "url": "https://lijiang.gov.cn/ljsrmzf/c102060/202205/fb0c4da1fbbb49dda51e5ac7780f46ec.shtml",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/way/995077673",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:丽江束河古镇.JPG",
+     "publisher": "Wikimedia Commons / Gisling",
+     "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%BD%E6%B1%9F%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87.JPG",
+     "type": "photo",
+     "author": "Gisling",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "checked": true,
+     "sha256": "4ebcc4e8375a70f309f0a9e43c3ce9388fe4d30e36fac57a88dd234ccd816e50"
+    }
+   ],
+   "lat": 26.923474,
+   "lon": 100.20359,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/way/995077673",
+   "coordSourceDisplayName": "束河古镇, 巨津街, 神拖阔, 束河街道, 古城区, 丽江市, 云南省, 674100, 中国",
+   "osmType": "way",
+   "osmId": "995077673",
+   "representativePointType": "古镇景点点",
+   "precisionNote": "OSM 景点点，约 10–50 m；代表古镇核心区",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/shuhe.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "丽江市",
+    "county": "古城区"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/shuhe-ancient-town.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%E4%B8%BD%E6%B1%9F%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87.JPG/1920px-%E4%B8%BD%E6%B1%9F%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Gisling",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E4%B8%BD%E6%B1%9F%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87.JPG",
+    "sha256": "4ebcc4e8375a70f309f0a9e43c3ce9388fe4d30e36fac57a88dd234ccd816e50",
+    "width": 1920,
+    "height": 1440,
+    "bytes": 792867,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "云南丽江束河古镇入口处的传统建筑牌楼，匾额上题有“束河古镇”字样。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-5-10.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "tiger-leaping-gorge",
+   "name": "虎跳峡",
+   "prefecture": "丽江市 / 迪庆藏族自治州",
+   "county": "玉龙县 / 香格里拉市交界",
+   "objectKind": "峡谷（跨州大范围景区）",
+   "objectKindGroup": "峡谷地貌",
+   "largeArea": true,
+   "themes": [
+    "金沙江",
+    "高路徒步",
+    "雪山峡谷"
+   ],
+   "tagline": "金沙江在玉龙与哈巴雪山之间切出的深峡，上虎跳的惊涛与高路徒步的崖壁同样震撼。",
+   "summary": "虎跳峡位于丽江市玉龙县与迪庆州香格里拉市交界，金沙江在玉龙雪山与哈巴雪山之间下切形成峡谷，江面与两侧雪山高差巨大。常规游览分上虎跳、中虎跳、下虎跳及高路徒步线，分属不同管理侧。点位为 OSM 景点点（香格里拉侧），不是全峡谷几何中心。",
+   "highlights": [
+    {
+     "title": "上虎跳江心巨石",
+     "detail": "上虎跳江面最窄处巨石屹立，金沙江激流撞击巨石轰鸣，是虎跳峡最具冲击力的观景台。"
+    },
+    {
+     "title": "中虎跳一线天与天梯",
+     "detail": "中虎跳需沿崖壁小径下到江边，经一线天、天梯近看“满天星”险滩，体力与胆量要求较高。"
+    },
+    {
+     "title": "高路徒步线",
+     "detail": "从桥头/纳西雅阁经二十八道拐、茶马客栈到中途客栈，沿哈巴雪山一侧俯瞰峡谷，是经典两日徒步线。"
+    },
+    {
+     "title": "玉龙与哈巴雪山对望",
+     "detail": "峡谷两侧分别是玉龙雪山与哈巴雪山，晨昏光线把崖壁与雪峰染成冷暖两层。"
+    },
+    {
+     "title": "纳西、藏族村落与茶马古道",
+     "detail": "核桃园、本地湾等村落保留马帮古道与多民族杂居风貌，高路沿途可体验客栈文化。"
+    },
+    {
+     "title": "金沙江水文奇观",
+     "detail": "枯水期江水呈青绿色，汛期则浊浪翻滚，同一峡谷在不同季节呈现完全不同的力量感。"
+    }
+   ],
+   "tips": [
+    "上虎跳适合大众观景；中虎跳下江小径陡峭湿滑，雨季与落石期不要强行下峡，务必穿防滑鞋。",
+    "高路徒步建议分两天、结伴而行，提前确认客栈营业与天气，带足水、头灯和防风外套。",
+    "峡谷两侧分属丽江与香格里拉，门票、停车与入口不通用；导航请明确“上虎跳（香格里拉侧/丽江侧）”等具体点。",
+    "山区道路弯多且偶有落石，雨季与夜间谨慎自驾，优先正规班车或包车。"
+   ],
+   "practical": {
+    "ticket": "参考：虎跳峡分上虎跳、中虎跳等不同管理段收费，高路徒步与过路/停车费用另计；以官方当日公告为准",
+    "booking": "参考：常规观景段现场或官方渠道购票，高路徒步一般无需统一预约但客栈与包车建议提前确认；以官方当日公告为准",
+    "hours": "参考：常规观景段约08:00–17:30，雨季与特殊天气临时关闭；以官方当日公告为准",
+    "transport": "参考：丽江或香格里拉客运站乘班车至虎跳峡镇（桥头），再包车或拼车至上虎跳、徒步起点；自驾走G214及东环线",
+    "bestSeason": "10月至次年5月干季水量较清、路况较稳；6–9月雨季江水暴涨、落石风险高；冬季早晚寒冷",
+    "duration": "上虎跳观景约2–3小时；高路徒步建议2天1晚；中虎跳往返约3–4小时"
+   },
+   "sources": [
+    {
+     "title": "看虎跳峡惊涛骇浪，感受雄浑苍茫的长江之水",
+     "publisher": "云南省文化和旅游厅",
+     "url": "https://dct.yn.gov.cn/ztzl/2022n/zayn/202203/t20220313_1819419.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "疫情过后，带你去虎跳峡探险",
+     "publisher": "云南省文化和旅游厅",
+     "url": "https://dct.yn.gov.cn/ztzl/2020n/yqfkykfwwmzxd/202003/t20200310_1801909.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/node/774523525",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E8%99%8E%E8%B7%B3%E5%B3%A1&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:Yunnan China Tiger-Leaping-Gorge-04.jpg",
+     "publisher": "Wikimedia Commons / CEphoto, Uwe Aranas",
+     "url": "https://commons.wikimedia.org/wiki/File:Yunnan_China_Tiger-Leaping-Gorge-04.jpg",
+     "type": "photo",
+     "author": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "checked": true,
+     "sha256": "6679e6c0a8808b07f363495752a3a875d37b51a7ed92c277c8f303657ad4ad3f"
+    }
+   ],
+   "lat": 27.204402,
+   "lon": 100.120645,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E8%99%8E%E8%B7%B3%E5%B3%A1&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/node/774523525",
+   "coordSourceDisplayName": "虎跳峡, 东环线, 坟坪子, 永胜, 虎跳峡镇, 香格里拉市, 迪庆藏族自治州, 云南省, 中国",
+   "osmType": "node",
+   "osmId": "774523525",
+   "representativePointType": "峡谷景点点",
+   "precisionNote": "OSM 景点点（香格里拉侧），约 20–100 m；峡谷跨丽江/香格里拉，入口与游线分段以官方为准",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/tiger.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "丽江市 / 迪庆藏族自治州",
+    "county": "玉龙县 / 香格里拉市交界"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/tiger-leaping-gorge.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Yunnan_China_Tiger-Leaping-Gorge-04.jpg/1920px-Yunnan_China_Tiger-Leaping-Gorge-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yunnan_China_Tiger-Leaping-Gorge-04.jpg",
+    "sha256": "6679e6c0a8808b07f363495752a3a875d37b51a7ed92c277c8f303657ad4ad3f",
+    "width": 1920,
+    "height": 1280,
+    "bytes": 811388,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "陡峭险峻的高山峡谷间奔流着湍急江水，沿崖壁修筑有层层观光栈道与步道。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-5-10.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "lugu-lake",
+   "name": "泸沽湖",
+   "prefecture": "丽江市",
+   "county": "宁蒗彝族自治县（跨四川省盐源县）",
+   "objectKind": "高原湖泊（跨省大范围水体）",
+   "objectKindGroup": "湖泊湿地",
+   "largeArea": true,
+   "themes": [
+    "高原深水湖",
+    "摩梭文化",
+    "猪槽船"
+   ],
+   "tagline": "川滇交界的高原深水湖，摩梭人母系文化与猪槽船、走婚桥共同构成湖畔日常。",
+   "summary": "泸沽湖位于云南宁蒗县与四川盐源县交界，湖面海拔约2690米，是云南最深的高原湖泊之一。云南侧的大洛水、里格半岛、小洛水与四川侧草海、走婚桥共同组成环湖游线。点位为大洛水码头（云南侧），仅代表集散地，不是湖心或精确入口。",
+   "highlights": [
+    {
+     "title": "大洛水码头与猪槽船",
+     "detail": "大洛水是云南侧主要集散地，清晨乘猪槽船看湖面晨雾与格姆女神山，是泸沽湖经典体验。"
+    },
+    {
+     "title": "里格半岛",
+     "detail": "半岛伸入湖中，环岛步道与观景台可拍“心形”湖湾，清晨与傍晚光线最柔和。"
+    },
+    {
+     "title": "格姆女神山",
+     "detail": "格姆女神山是摩梭人重要神山，索道与山顶观景台可俯瞰全湖，运营情况以现场为准。"
+    },
+    {
+     "title": "草海与走婚桥",
+     "detail": "四川侧草海芦苇成片，木栈道与走婚桥横穿湿地，展现摩梭“走婚”习俗的地理舞台。"
+    },
+    {
+     "title": "摩梭博物馆与祖母屋",
+     "detail": "大洛水附近摩梭博物馆及传统祖母屋展示母系家庭、达巴信仰与走婚文化，参观时请尊重当地习俗。"
+    },
+    {
+     "title": "环湖公路与情人滩",
+     "detail": "环湖约70公里，云南侧情人滩、小洛水与四川侧洛洼码头各有不同湖湾角度，适合分两天慢游。"
+    }
+   ],
+   "tips": [
+    "泸沽湖跨云南、四川两省，门票与环湖管理分段执行，保留票根并确认是否多次进出，以官方当日公告为准。",
+    "海拔约2690米，昼夜温差大、紫外线强，初到避免剧烈运动，带保暖外套与防晒。",
+    "尊重摩梭人家庭隐私与习俗，进入祖母屋和拍摄人物前先征得同意，不追逐“走婚”猎奇叙事。",
+    "湖边道路弯多，雨季有落石和塌方风险；不自驾可拼车或包车环湖，乘猪槽船穿救生衣。"
+   ],
+   "practical": {
+    "ticket": "参考：云南侧进入泸沽湖景区通常收取门票（约70元/人，以现场为准），四川侧另有管理；以官方当日公告为准",
+    "booking": "参考：门票现场或官方渠道购买，猪槽船、索道与住宿建议提前确认；以官方当日公告为准",
+    "hours": "参考：景区与码头约08:00–18:00，环湖公路全天；猪槽船与索道受天气影响，以官方当日公告为准",
+    "transport": "参考：丽江客运站乘班车至宁蒗或泸沽湖大洛水约4–5小时；自驾经丽宁公路；宁蒗泸沽湖机场有航班及机场巴士（以实际运营为准）",
+    "bestSeason": "3–5月与9–11月晴天多、湖水通透；6–8月雨季云雾多；冬季清晨易见晨雾但气温低",
+    "duration": "建议2天1晚（云南侧大洛水、里格+四川侧草海）；深度环湖3天"
+   },
+   "sources": [
+    {
+     "title": "泸沽湖管理局",
+     "publisher": "丽江市人民政府",
+     "url": "https://lijiang.gov.cn/ljsrmzf/c102432/szf_jgzn.shtml",
+     "type": "official/reference"
+    },
+    {
+     "title": "关于政协丽江市五届二次会议第120号建议的答复",
+     "publisher": "丽江市人民政府",
+     "url": "https://lijiang.gov.cn/ljsrmzf/2023nd/202311/8fdd0cae3ad9410b80c9f471881779cb.shtml",
+     "type": "official/reference"
+    },
+    {
+     "title": "云南省文化和旅游厅门户网站",
+     "publisher": "云南省文化和旅游厅",
+     "url": "https://dct.yn.gov.cn/",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/node/265330761",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E8%90%BD%E6%B0%B4+%E5%AE%81%E8%92%97&format=jsonv2&limit=5&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:1 luguhu ligedao 2018.jpg",
+     "publisher": "Wikimedia Commons / Chensiyuan",
+     "url": "https://commons.wikimedia.org/wiki/File:1_luguhu_ligedao_2018.jpg",
+     "type": "photo",
+     "author": "Chensiyuan",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "checked": true,
+     "sha256": "005475b9d1034770b003075c60595deaa7446914024d118e56e504a238edc4cd"
+    }
+   ],
+   "lat": 27.682113,
+   "lon": 100.773132,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E8%90%BD%E6%B0%B4+%E5%AE%81%E8%92%97&format=jsonv2&limit=5&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/node/265330761",
+   "coordSourceDisplayName": "大洛水码头, S219, 大渔坝, 宁蒗彝族自治县, 丽江市, 云南省, 674309, 中国",
+   "osmType": "node",
+   "osmId": "265330761",
+   "representativePointType": "云南侧码头代表点",
+   "precisionNote": "OSM 码头点（大洛水码头，宁蒗县），约 10–50 m；泸沽湖跨云南四川，本点仅代表云南侧集散地",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/lugu_daluoshui2.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "丽江市",
+    "county": "宁蒗彝族自治县（跨四川省盐源县）"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/lugu-lake.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/1_luguhu_ligedao_2018.jpg/1920px-1_luguhu_ligedao_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:1_luguhu_ligedao_2018.jpg",
+    "sha256": "005475b9d1034770b003075c60595deaa7446914024d118e56e504a238edc4cd",
+    "width": 1920,
+    "height": 1280,
+    "bytes": 545989,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "俯瞰泸沽湖里格半岛，岛上坐落着传统木构建筑群，四周环绕清澈湖水与远山云雾。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-10-15.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "songzanlin-monastery",
+   "name": "噶丹·松赞林寺",
+   "prefecture": "迪庆藏族自治州",
+   "county": "香格里拉市",
+   "objectKind": "藏传佛教寺院建筑群",
+   "objectKindGroup": "寺院/古建筑",
+   "largeArea": false,
+   "themes": [
+    "藏传佛教",
+    "格鲁派",
+    "藏族建筑"
+   ],
+   "tagline": "云南规模最大的藏传佛教寺院，依山层叠的金顶与拉姆央措湖倒影构成“小布达拉宫”景观。",
+   "summary": "噶丹·松赞林寺位于香格里拉市建塘镇，始建于清康熙年间，是格鲁派在云南的重要寺院。寺院沿山坡层叠而建，扎仓、吉康两大主殿与僧舍构成宏大建筑群，山脚拉姆央措湖可拍倒影。点位为 OSM 宗教场所点，代表寺院建筑群。",
+   "highlights": [
+    {
+     "title": "扎仓与吉康主殿",
+     "detail": "两座主殿金顶与赭红墙体依山而立，殿内壁画、唐卡与佛像陈设展现藏传佛教艺术，入殿按参观路线。"
+    },
+    {
+     "title": "层叠僧舍与“小布达拉宫”",
+     "detail": "僧舍沿山坡层层展开，从对面拉姆央措湖或观景台远望，建筑轮廓与拉萨布达拉宫形成视觉呼应。"
+    },
+    {
+     "title": "拉姆央措湖倒影",
+     "detail": "山脚湿地的拉姆央措湖倒映寺院金顶，清晨无风时倒影最完整，也是环湖转经道的一部分。"
+    },
+    {
+     "title": "松赞林寺转经道",
+     "detail": "沿寺院外围与湖边的转经路可见经幡、玛尼堆和转经筒，清晨有信众转经，氛围庄严。"
+    },
+    {
+     "title": "格鲁派宗教仪轨",
+     "detail": "寺院保留辩经、法会等宗教活动，若遇法会请保持安静、不阻挡通道，拍照先确认是否允许。"
+    },
+    {
+     "title": "香格里拉坝子与牧场",
+     "detail": "寺院前眺望建塘坝子与牧场，远处雪山、青稞架与藏房构成典型高原藏区景观。"
+    }
+   ],
+   "tips": [
+    "寺院海拔约3300米，上台阶放慢速度，避免剧烈运动；早晚寒冷，带保暖外套。",
+    "入殿脱帽、不穿短裙短裤、不触摸佛像法器，殿内通常禁止拍照，遵从现场标识与僧侣指引。",
+    "转经与绕行请顺时针，不踩踏经幡玛尼堆，不随意给僧人及儿童拍照。",
+    "门票、观光车与讲解服务以官方当日公告为准，旺季建议提前确认开放与法会安排。"
+   ],
+   "practical": {
+    "ticket": "参考：寺院景区门票与观光车分项收费，优惠及法会期间开放调整以官方当日公告为准",
+    "booking": "参考：建议通过景区官方渠道购票并确认讲解、观光车安排，以官方当日公告为准",
+    "hours": "参考：约08:00–17:30（法会与季节调整），以官方当日公告为准",
+    "transport": "参考：香格里拉市区乘3路公交或打车约15–20分钟；香格里拉站/机场打车前往约20–30分钟",
+    "bestSeason": "5–10月气候较暖、草甸青绿；11月至次年4月晴天多但寒冷，清晨倒影与雪景更清透",
+    "duration": "建议2–3小时（含拉姆央措湖）；与独克宗古城串联约半天"
+   },
+   "sources": [
+    {
+     "title": "噶丹·松赞林寺深入学习贯彻党的二十届四中全会精神暨教育活动培训会召开",
+     "publisher": "香格里拉市人民政府",
+     "url": "https://xianggelila.gov.cn/artview/456/19579.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "香格里拉市松赞林寺管理局2025年预算",
+     "publisher": "香格里拉市人民政府",
+     "url": "https://xianggelila.gov.cn/zfxxgk_xglls_szlsglj/artview/77/59681.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/way/472325512",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%BE%E8%B5%9E%E6%9E%97%E5%AF%BA&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:China (4037391811).jpg",
+     "publisher": "Wikimedia Commons / M M  from Switzerland",
+     "url": "https://commons.wikimedia.org/wiki/File:China_(4037391811).jpg",
+     "type": "photo",
+     "author": "M M  from Switzerland",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "checked": true,
+     "sha256": "bcd8195222979f3c04c6eb06a5e16edb81faf31c8c14a0d1d94e964e35b3188e"
+    }
+   ],
+   "lat": 27.863593,
+   "lon": 99.704216,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E6%9D%BE%E8%B5%9E%E6%9E%97%E5%AF%BA&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/way/472325512",
+   "coordSourceDisplayName": "松赞林寺, 尼旺路, 香格里拉市, 建塘镇, 香格里拉市, 迪庆藏族自治州, 云南省, 674400, 中国",
+   "osmType": "way",
+   "osmId": "472325512",
+   "representativePointType": "寺院点",
+   "precisionNote": "OSM 宗教场所点，约 10–50 m；代表寺院建筑群",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/songzanlin.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "迪庆藏族自治州",
+    "county": "香格里拉市"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 景点/建筑群点位，不宣称米级测绘精度；入口以现场为准。",
+   "photo": {
+    "file": "photos/final/songzanlin-monastery.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/China_%284037391811%29.jpg/1920px-China_%284037391811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "M M  from Switzerland",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:China_(4037391811).jpg",
+    "sha256": "bcd8195222979f3c04c6eb06a5e16edb81faf31c8c14a0d1d94e964e35b3188e",
+    "width": 1920,
+    "height": 1275,
+    "bytes": 659820,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "远眺云南香格里拉噶丹·松赞林寺依山而建的藏传佛教寺院建筑群及金顶大殿。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-10-15.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "meili-snow-mountain",
+   "name": "梅里雪山",
+   "prefecture": "迪庆藏族自治州",
+   "county": "德钦县",
+   "objectKind": "雪山山岳（大范围保护区）",
+   "objectKindGroup": "山岳雪山",
+   "largeArea": true,
+   "themes": [
+    "神山信仰",
+    "雪山冰川",
+    "高路徒步"
+   ],
+   "tagline": "藏地八大神山之首卡瓦格博所在，飞来寺看“日照金山”是滇西北最庄严的清晨。",
+   "summary": "梅里雪山位于迪庆州德钦县，属横断山脉怒山段，主峰卡瓦格博海拔约6740米，是云南最高峰，也是藏传佛教八大神山之一。雪山南北绵延，飞来寺、雾浓顶为经典观景台，雨崩村位于雪山腹地。点位为 OSM 卡瓦格博峰峰顶，代表山体，不是观景台或入口。",
+   "highlights": [
+    {
+     "title": "卡瓦格博峰",
+     "detail": "海拔约6740米的云南最高峰，至今无人登顶，藏语“卡瓦格博”意为雪山之神，山体呈尖锥状。"
+    },
+    {
+     "title": "飞来寺日照金山",
+     "detail": "清晨第一缕阳光先把卡瓦格博峰顶染成金色，再沿山脊向下铺开，秋冬晴天概率较高。"
+    },
+    {
+     "title": "雾浓顶十三白塔",
+     "detail": "雾浓顶观景台的十三座白塔与梅里十三峰形成对应，经幡、白塔与雪山同框，适合拍全景。"
+    },
+    {
+     "title": "雨崩村徒步",
+     "detail": "雨崩上村、下村藏在梅里东坡，经西当或尼农徒步进入，可近观神瀑、冰湖与原始森林，体力要求高。"
+    },
+    {
+     "title": "明永冰川",
+     "detail": "明永冰川从卡瓦格博东坡向下延伸至森林带，是低纬度低海拔冰川景观，开放与索道情况以现场为准。"
+    },
+    {
+     "title": "藏族神山信仰与转山",
+     "detail": "梅里是藏民转山圣地，卡瓦格博外转、内转线路与禁忌体现神山崇拜，观景时尊重当地信仰。"
+    }
+   ],
+   "tips": [
+    "看日照金山需在飞来寺或雾浓顶住一晚，秋冬晴天概率高；夏季云雾多，预留至少两个清晨更稳妥。",
+    "德钦与飞来寺海拔约3400米，注意高原反应，避免剧烈运动与饮酒。",
+    "梅里雪山从未被登顶且禁止攀登，不要轻信“登顶”或进入未开放冰川的向导。",
+    "雨崩徒步线路长、补给有限，需评估体力并关注天气与塌方信息；导航定位飞来寺或西当村，不把峰顶当终点。"
+   ],
+   "practical": {
+    "ticket": "参考：飞来寺、雾浓顶等观景台及雨崩、明永冰川线路分项收费或按当地规定执行，以官方当日公告为准",
+    "booking": "参考：观景台一般现场购票，雨崩住宿、马帮与向导建议提前确认，以官方当日公告为准",
+    "hours": "参考：观景台全天或日出前开放，雨崩、明永等景区约08:00–17:00，天气影响大，以官方当日公告为准",
+    "transport": "参考：香格里拉乘班车或包车至德钦、飞来寺约3.5–4.5小时；自驾G214；雨崩需至西当、尼农后徒步或换乘当地车辆",
+    "bestSeason": "10月至次年5月干季晴天多，10–11月与3–4月看到日照金山概率较高；6–9月雨季云雾多、塌方风险高",
+    "duration": "飞来寺、雾浓顶观景2–3天（含往返与清晨守候）；雨崩徒步需4–5天"
+   },
+   "sources": [
+    {
+     "title": "“彩云之巅 吉祥德钦”德钦县亮相《300秒看家乡》",
+     "publisher": "迪庆藏族自治州人民政府",
+     "url": "https://diqing.gov.cn/artview/310/16024.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "“现在好时节”云南省德钦县：雪山为魂文脉长 秘境深处见桃源",
+     "publisher": "迪庆藏族自治州人民政府",
+     "url": "https://diqing.gov.cn/artview/310/16973.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/node/3213727594",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:Kawagebo 卡瓦格博, Meili Snow Mountains 梅里雪山, Yunnan, 2009.jpg",
+     "publisher": "Wikimedia Commons / Cogburn CC",
+     "url": "https://commons.wikimedia.org/wiki/File:Kawagebo_%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A,_Meili_Snow_Mountains_%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1,_Yunnan,_2009.jpg",
+     "type": "photo",
+     "author": "Cogburn CC",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "checked": true,
+     "sha256": "20c0c2c36154d751bae3b5ee7d050750dab27629973775e28639e9e235cb9cc1"
+    }
+   ],
+   "lat": 28.439403,
+   "lon": 98.684378,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/node/3213727594",
+   "coordSourceDisplayName": "卡瓦格博峰, 德钦县, 迪庆藏族自治州, 云南省, 中国",
+   "osmType": "node",
+   "osmId": "3213727594",
+   "representativePointType": "山峰峰顶代表点",
+   "precisionNote": "OSM 山峰点（卡瓦格博峰），约 20–100 m；代表山体而非飞来寺观景台或入口",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/meili.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "迪庆藏族自治州",
+    "county": "德钦县"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/meili-snow-mountain.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Kawagebo_%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A%2C_Meili_Snow_Mountains_%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1%2C_Yunnan%2C_2009.jpg/1920px-Kawagebo_%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A%2C_Meili_Snow_Mountains_%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1%2C_Yunnan%2C_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Cogburn CC",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawagebo_%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A,_Meili_Snow_Mountains_%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1,_Yunnan,_2009.jpg",
+    "sha256": "20c0c2c36154d751bae3b5ee7d050750dab27629973775e28639e9e235cb9cc1",
+    "width": 1920,
+    "height": 1285,
+    "bytes": 382651,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "晨曦光线映照下的梅里雪山主峰卡瓦格博及连绵雪峰，山谷间可见冰川向下延伸。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-10-15.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "yuanyang-rice-terraces",
+   "name": "元阳哈尼梯田",
+   "prefecture": "红河哈尼族彝族自治州",
+   "county": "元阳县",
+   "objectKind": "梯田文化景观（大范围遗产区）",
+   "objectKindGroup": "梯田/文化景观",
+   "largeArea": true,
+   "themes": [
+    "世界文化遗产",
+    "哈尼族",
+    "梯田云海"
+   ],
+   "tagline": "哈尼族千余年雕刻在山脊上的水田，冬季灌水期云海、蓝梯田与蘑菇房村落叠成大地版画。",
+   "summary": "元阳哈尼梯田位于红河州元阳县，是“红河哈尼梯田文化景观”世界遗产核心区。哈尼族依山就势开垦梯田，形成森林—村寨—梯田—水系垂直系统。多依树、坝达、老虎嘴、箐口为经典片区。点位为 OSM 多依树梯田观景台，代表核心片区，不是整个遗产区几何中心。",
+   "highlights": [
+    {
+     "title": "多依树日出",
+     "detail": "多依树梯田面向东方，清晨云海漫过山谷，日出光线把灌水田面染成金红与银蓝，是元阳最著名机位。"
+    },
+    {
+     "title": "坝达梯田日落",
+     "detail": "坝达梯田连片规模大、落差大，傍晚侧逆光下层层水面像镜面阶梯，适合拍日落与剪影。"
+    },
+    {
+     "title": "老虎嘴梯田",
+     "detail": "老虎嘴梯田以陡峭山谷中的密集曲线著称，线条如虎口纹理，是观察梯田立体感的好位置（开放情况以现场为准）。"
+    },
+    {
+     "title": "箐口哈尼民俗村",
+     "detail": "箐口村保留蘑菇房、寨神林与水碾等哈尼村落要素，可理解梯田背后的村寨与森林水源关系。"
+    },
+    {
+     "title": "哈尼四素同构",
+     "detail": "山顶森林蓄水、村寨居中、梯田在下、河谷水系循环，构成哈尼族长期适应的垂直生态智慧。"
+    },
+    {
+     "title": "阿者科村",
+     "detail": "阿者科保留较完整的哈尼蘑菇房聚落，村集体旅游分红模式是传统村落保护与旅游结合的案例（参观请尊重村民生活）。"
+    }
+   ],
+   "tips": [
+    "最佳季节为11月至次年3月灌水期，1–2月水面反光最强；日出前到多依树占位，日落到坝达需预留车程。",
+    "山区早晚温差大、晨雾重，带防风保暖衣物；观景台栈道湿滑注意脚下。",
+    "元阳各梯田观景台分散且山路弯多，包车或自驾更灵活；门票联票与各点查验以官方当日公告为准。",
+    "进入村寨拍摄人物先征得同意，不踩踏田埂、不进入耕作水田，尊重哈尼族祭寨神等习俗。"
+   ],
+   "practical": {
+    "ticket": "参考：元阳梯田多景点联票（多依树、坝达、老虎嘴等）分淡旺季收费，以官方当日公告为准",
+    "booking": "参考：可现场或官方渠道购票，观景台无需单独预约；包车、住宿旺季建议提前确认，以官方当日公告为准",
+    "hours": "参考：观景台日出前至日落开放（约06:00–19:00），各村寨全天；以官方当日公告为准",
+    "transport": "参考：昆明或建水乘动车、班车至南沙或元阳新县城，换乘乡村客运或包车至多依树、坝达；山路弯多，建议包车或自驾",
+    "bestSeason": "11月至次年3月灌水期最佳（12–2月水面镜面效果强）；4–9月插秧后绿色梯田与云海亦美但多雨",
+    "duration": "建议2天1晚（多依树日出+坝达日落+箐口、阿者科）；深度摄影3天"
+   },
+   "sources": [
+    {
+     "title": "红河州“高质量完成‘十四五’规划”系列主题新闻发布会·元阳县专场",
+     "publisher": "红河哈尼族彝族自治州人民政府",
+     "url": "https://www.hh.gov.cn/info/127191/1232252.htm",
+     "type": "official/reference"
+    },
+    {
+     "title": "红河州文化和旅游局对政协红河州十三届四次会议第151号提案的答复",
+     "publisher": "红河哈尼族彝族自治州人民政府",
+     "url": "https://www.hh.gov.cn/info/203442/1208782.htm",
+     "type": "official/reference"
+    },
+    {
+     "title": "守望千年农耕文明——哈尼梯田",
+     "publisher": "中国长安网",
+     "url": "https://chinapeace.gov.cn/chinapeace/c100061/2024-09/18/content_12745920.shtml",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/way/1002369397",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%9A%E4%BE%9D%E6%A0%91%E6%A2%AF%E7%94%B0+%E5%85%83%E9%98%B3&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:China, Yunnan.JPG",
+     "publisher": "Wikimedia Commons / GIAHS Initiative, FAO",
+     "url": "https://commons.wikimedia.org/wiki/File:China,_Yunnan.JPG",
+     "type": "photo",
+     "author": "GIAHS Initiative, FAO",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "checked": true,
+     "sha256": "bb83a8412c918426fee36a40e9b03a34f0e786ce3f94257510416f96a87bcd3a"
+    }
+   ],
+   "lat": 23.092222,
+   "lon": 102.794748,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E5%A4%9A%E4%BE%9D%E6%A0%91%E6%A2%AF%E7%94%B0+%E5%85%83%E9%98%B3&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/way/1002369397",
+   "coordSourceDisplayName": "多依树梯田, 哈单普观景台, 岩子头, 联办厂, 元阳县, 红河哈尼族彝族自治州, 云南省, 中国",
+   "osmType": "way",
+   "osmId": "1002369397",
+   "representativePointType": "观景台代表点",
+   "precisionNote": "OSM 景点点（多依树梯田），约 20–100 m；代表核心片区，非整个遗产区几何中心",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/yuanyang_duoyishu.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "红河哈尼族彝族自治州",
+    "county": "元阳县"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/yuanyang-rice-terraces.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/China%2C_Yunnan.JPG/1920px-China%2C_Yunnan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "GIAHS Initiative, FAO",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:China,_Yunnan.JPG",
+    "sha256": "bb83a8412c918426fee36a40e9b03a34f0e786ce3f94257510416f96a87bcd3a",
+    "width": 1920,
+    "height": 1280,
+    "bytes": 887247,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "俯瞰冬春注水时期的元阳哈尼梯田，层层梯田宛如明镜，依山势向山谷连绵延伸。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-10-15.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "jianshui-ancient-city",
+   "name": "建水古城",
+   "prefecture": "红河哈尼族彝族自治州",
+   "county": "建水县",
+   "objectKind": "古城（历史文化名城）",
+   "objectKindGroup": "古城古镇",
+   "largeArea": true,
+   "themes": [
+    "历史文化名城",
+    "儒家文化",
+    "紫陶"
+   ],
+   "tagline": "滇南儒家文化重镇，朝阳楼、朱家花园与文庙串联起“临半榜”的书香与市井。",
+   "summary": "建水古城位于红河州建水县临安镇，自元代起为滇南政治文化中心，现存朝阳楼、建水文庙、朱家花园、学政考棚等古建筑群，被誉为“古建筑博物馆”。古城街区与紫陶、烧豆腐等市井生活并存。点位为 OSM 古城片区中心，不是朝阳楼单点。",
+   "highlights": [
+    {
+     "title": "朝阳楼",
+     "detail": "建水东门城楼，始建于明洪武年间，三重檐歇山顶形制雄浑，被称为“小天安门”，夜景灯光值得一看。"
+    },
+    {
+     "title": "建水文庙",
+     "detail": "全国规模较大的地方文庙之一，泮池、棂星门、大成殿沿中轴展开，体现滇南崇文传统。"
+    },
+    {
+     "title": "朱家花园",
+     "detail": "清末富商朱氏兄弟所建大型民居建筑群，院落、祠堂、戏台与水上戏台精巧，是建水民居代表。"
+    },
+    {
+     "title": "学政考棚",
+     "detail": "明清时期临安府科举考试场所，可了解滇南科举制度与考试号舍布局。"
+    },
+    {
+     "title": "建水紫陶",
+     "detail": "五色陶土经拉坯、雕刻填泥、无釉磨光制成紫陶，紫陶街与作坊可看制陶并体验（体验以现场为准）。"
+    },
+    {
+     "title": "临安街巷与烧豆腐",
+     "detail": "古城小巷、古井与烤豆腐摊构成建水日常，围坐炭火吃烧豆腐是当地标志性饮食体验。"
+    }
+   ],
+   "tips": [
+    "古城街区步行游览为主，朝阳楼至文庙、朱家花园可串成半日线，购买联票前确认包含景点。",
+    "文庙、朱家花园等为木构文物，殿内禁止吸烟与触摸，拍照遵守现场标识。",
+    "建水夏季日照强、雨季多阵雨；古城内石板路雨后湿滑，穿舒适防滑鞋。",
+    "紫陶购买认准正规作坊与店铺并索要凭证，刻字定制需预留制作时间。"
+   ],
+   "practical": {
+    "ticket": "参考：古城街区免费开放；朝阳楼、文庙、朱家花园、学政考棚等单点或联票收费，以官方当日公告为准",
+    "booking": "参考：街区无需预约；收费景点、紫陶体验与古城客栈以官方当日公告为准",
+    "hours": "参考：古城街区全天；收费景点约08:00–18:00，以官方当日公告为准",
+    "transport": "参考：昆明南站乘动车至建水站约1.5–2小时，转公交或打车约20分钟到古城；自驾走高速至建水",
+    "bestSeason": "全年可游；11月至次年4月干季气候温和；6–8月雨季多阵雨但紫陶与街巷别有湿润气息",
+    "duration": "建议半天至1天（朝阳楼+文庙+朱家花园）；加团山民居或燕子洞需1.5天"
+   },
+   "sources": [
+    {
+     "title": "桥边唱起建水调，千年古城迎客来",
+     "publisher": "云南网（来源：人民网云南频道）",
+     "url": "https://society.yunnan.cn/system/2026/12/03/034208967.shtml",
+     "type": "official/reference"
+    },
+    {
+     "title": "红河州“云上梯田·品味乡愁”之旅",
+     "publisher": "文化和旅游部专题",
+     "url": "https://zhuanti.mct.gov.cn/dhxlsfn2022/yunnan/detail/2506.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/way/1569958914",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E5%BB%BA%E6%B0%B4%E5%8F%A4%E5%9F%8E&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:2025-02-06 Yinghui Gate, Jianshui 建水迎暉門 01.jpg",
+     "publisher": "Wikimedia Commons / 源義信",
+     "url": "https://commons.wikimedia.org/wiki/File:2025-02-06_Yinghui_Gate,_Jianshui_%E5%BB%BA%E6%B0%B4%E8%BF%8E%E6%9A%89%E9%96%80_01.jpg",
+     "type": "photo",
+     "author": "源義信",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "checked": true,
+     "sha256": "ace7eb2eb3f0d2f8addc66d26aa50f98c99e80b67146cb6c04d8c5c9db2aed47"
+    }
+   ],
+   "lat": 23.61645,
+   "lon": 102.82414,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E5%BB%BA%E6%B0%B4%E5%8F%A4%E5%9F%8E&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/way/1569958914",
+   "coordSourceDisplayName": "建水古城, 书院街, 红庙社区, 临安镇, 建水县, 红河哈尼族彝族自治州, 云南省, 654399, 中国",
+   "osmType": "way",
+   "osmId": "1569958914",
+   "representativePointType": "古城片区代表点",
+   "precisionNote": "OSM 古城片区中心，约 50–200 m；代表古城范围，不是朝阳楼单点",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/jianshui.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "红河哈尼族彝族自治州",
+    "county": "建水县"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/jianshui-ancient-city.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/2025-02-06_Yinghui_Gate%2C_Jianshui_%E5%BB%BA%E6%B0%B4%E8%BF%8E%E6%9A%89%E9%96%80_01.jpg/1920px-2025-02-06_Yinghui_Gate%2C_Jianshui_%E5%BB%BA%E6%B0%B4%E8%BF%8E%E6%9A%89%E9%96%80_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "源義信",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2025-02-06_Yinghui_Gate,_Jianshui_%E5%BB%BA%E6%B0%B4%E8%BF%8E%E6%9A%89%E9%96%80_01.jpg",
+    "sha256": "ace7eb2eb3f0d2f8addc66d26aa50f98c99e80b67146cb6c04d8c5c9db2aed47",
+    "width": 1920,
+    "height": 1440,
+    "bytes": 580816,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "夜色下灯火通明的建水古城朝阳楼，城楼上方悬挂着草书“飞阁流丹”匾额。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-10-15.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "puzhehei",
+   "name": "普者黑",
+   "prefecture": "文山壮族苗族自治州",
+   "county": "丘北县",
+   "objectKind": "喀斯特湖群湿地（大范围景区）",
+   "objectKindGroup": "自然地质景观",
+   "largeArea": true,
+   "themes": [
+    "喀斯特峰林",
+    "荷花湿地",
+    "彝族撒尼文化"
+   ],
+   "tagline": "丘北喀斯特峰丛与湖群交织的高原水乡，夏季荷花开满湖面，泛舟穿行峰林水洞之间。",
+   "summary": "普者黑位于文山州丘北县，是喀斯特峰丛、湖泊群、湿地与彝族撒尼村落组合的景区，以“水上田园、湖泊峰林、彝家水乡”著称。核心村落普者黑村、仙人洞、青龙山、天鹅湖与荷花湖构成主要游线。点位为 OSM 普者黑村，代表核心村落，不是游客中心或码头。",
+   "highlights": [
+    {
+     "title": "普者黑湖泛舟",
+     "detail": "乘柳叶小舟穿行峰丛湖面，水道两岸是荷塘与村落，夏季打水仗是当地特色体验。"
+    },
+    {
+     "title": "青龙山俯瞰",
+     "detail": "登青龙山观景台俯瞰普者黑村、湖群与喀斯特峰林，清晨或傍晚光线层次最佳。"
+    },
+    {
+     "title": "仙人洞与溶洞群",
+     "detail": "仙人洞、观音洞等喀斯特溶洞内钟乳石发育，与湖群峰林共同构成地上地下喀斯特景观。"
+    },
+    {
+     "title": "天鹅湖湿地",
+     "detail": "湿地与候鸟栖息地，栈道穿行芦苇与湖面，可观察水鸟与荷花（鸟类活动随季节变化）。"
+    },
+    {
+     "title": "彝族撒尼村落与花脸节",
+     "detail": "普者黑周边撒尼村落保留传统民居与民俗，农历花脸节以抹花脸表达祝福（节庆时间以当地公告为准）。"
+    },
+    {
+     "title": "万亩荷塘",
+     "detail": "夏季荷花连片盛开，荷叶、孤峰与水面构成“接天莲叶”式水乡画面，是普者黑最具季节性的景观。"
+    }
+   ],
+   "tips": [
+    "6–8月荷花季与暑期游客最多，泛舟、住宿需提前预订；冬季相对清静但荷花凋谢。",
+    "打水仗会全身湿透，手机和相机务必装防水袋，贵重物品寄存；不向未参与的游客泼水。",
+    "湖面日晒强、蚊虫多，带防晒、驱蚊和换洗衣物；乘船穿救生衣，听从船工安排。",
+    "景区由多个村落与码头组成，导航请定位普者黑村、青龙山或具体码头，不要以“普者黑站”火车站为终点。"
+   ],
+   "practical": {
+    "ticket": "参考：景区门票、船票、观光车与部分景点组合收费（船票为游览核心支出），以官方当日公告为准",
+    "booking": "参考：船票、住宿与荷花季行程建议通过官方渠道或正规平台提前预订，以官方当日公告为准",
+    "hours": "参考：景区约08:00–18:00，游船运营受水位与天气影响，以官方当日公告为准",
+    "transport": "参考：昆明南站乘动车至普者黑站约1–1.5小时，转景区公交或打车至普者黑村；丘北县城乘公交或打车约20–30分钟",
+    "bestSeason": "6–8月荷花盛开、水量充足最热闹；3–5月与9–11月气候舒适、游客较少；冬季湿地观鸟较安静",
+    "duration": "建议1天（游船+青龙山+仙人洞）；深度慢游2天1晚"
+   },
+   "sources": [
+    {
+     "title": "深1 普者黑的山水，如何让鸟“用脚投票”？",
+     "publisher": "云南省文化和旅游厅",
+     "url": "https://dct.yn.gov.cn/xwzx/zsdt/202611/t20261127_4394741.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "药香漫文山 旅居入桃源",
+     "publisher": "云南省文化和旅游厅",
+     "url": "https://dct.yn.gov.cn/xwzx/zsdt/202504/t20250429_1829436.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "文山州人民政府门户网站",
+     "publisher": "文山州人民政府",
+     "url": "https://www.ynws.gov.cn/",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/node/822471220",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E6%99%AE%E8%80%85%E9%BB%91+%E4%B8%98%E5%8C%97&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:Puzhehei Lake in Qiubei County (3974315868).jpg",
+     "publisher": "Wikimedia Commons / SuSanA Secretariat",
+     "url": "https://commons.wikimedia.org/wiki/File:Puzhehei_Lake_in_Qiubei_County_(3974315868).jpg",
+     "type": "photo",
+     "author": "SuSanA Secretariat",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "checked": true,
+     "sha256": "fbffcac39a134d51c5b7f001b824946d1c9a3c84ab756b978c5d9867aac403c3"
+    }
+   ],
+   "lat": 24.138165,
+   "lon": 104.119029,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E6%99%AE%E8%80%85%E9%BB%91+%E4%B8%98%E5%8C%97&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/node/822471220",
+   "coordSourceDisplayName": "普者黑, 丘北县, 文山壮族苗族自治州, 云南省, 中国",
+   "osmType": "node",
+   "osmId": "822471220",
+   "representativePointType": "景区核心村落代表点",
+   "precisionNote": "OSM 村落点（普者黑村），约 50–200 m；代表景区核心村落，不是游客中心或码头",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/puzhehei.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "文山壮族苗族自治州",
+    "county": "丘北县"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/puzhehei.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Puzhehei_Lake_in_Qiubei_County_%283974315868%29.jpg/1920px-Puzhehei_Lake_in_Qiubei_County_%283974315868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "SuSanA Secretariat",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Puzhehei_Lake_in_Qiubei_County_(3974315868).jpg",
+    "sha256": "fbffcac39a134d51c5b7f001b824946d1c9a3c84ab756b978c5d9867aac403c3",
+    "width": 1920,
+    "height": 1440,
+    "bytes": 539463,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "俯瞰云南普者黑景区的喀斯特峰林、湖泊湿地、农田与错落分布的村落景观。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-15-20.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "tengchong-rehai",
+   "name": "腾冲热海",
+   "prefecture": "保山市",
+   "county": "腾冲市",
+   "objectKind": "地热温泉景区（大范围景区）",
+   "objectKindGroup": "地热地质景观",
+   "largeArea": true,
+   "themes": [
+    "火山地热",
+    "大滚锅",
+    "温泉"
+   ],
+   "tagline": "火山热海相伴的滇西地热奇观，大滚锅沸水翻滚、蒸汽弥漫，是腾冲“温泉之乡”的名片。",
+   "summary": "腾冲热海位于保山市腾冲市清水镇，地处腾冲火山地热国家地质公园，景区内有大小滚锅、珍珠泉、怀胎井、蛤蟆嘴等高温地热泉，出水温度高、蒸汽量大。热海浴谷提供温泉体验。点位为 OSM 景区面代表点，不是检票口。",
+   "highlights": [
+    {
+     "title": "大滚锅",
+     "detail": "直径数米的沸水池，水温接近沸点、终年翻滚冒汽，是热海最具辨识度的地热奇观。"
+    },
+    {
+     "title": "珍珠泉与姊妹泉",
+     "detail": "泉底不断冒出串串气泡如珍珠，泉眼密集，水色因矿物呈浅蓝或乳白。"
+    },
+    {
+     "title": "怀胎井",
+     "detail": "当地传说与井水矿物质相关的“怀胎井”，体现腾越人对温泉的民俗想象；不建议随意饮用泉水，遵从现场提示。"
+    },
+    {
+     "title": "蛤蟆嘴与鼓鸣泉",
+     "detail": "高温汽泉从岩缝喷出、声响如鼓，蛤蟆嘴泉口形似蛤蟆吐水，蒸汽在冷空气中形成白雾。"
+    },
+    {
+     "title": "热海浴谷温泉",
+     "detail": "景区内温泉池依山而建，可体验重碳酸钠型温泉；泡汤时间与人群限制以现场为准。"
+    },
+    {
+     "title": "火山地热地质展示",
+     "detail": "热海与腾冲火山群同属一个地热系统，沿途地质解说可理解岩浆余热与地下水循环。"
+    }
+   ],
+   "tips": [
+    "地热泉区蒸汽温度高，沿栈道行走不跨越护栏、不伸手试水温，防止烫伤。",
+    "泡温泉每次不宜过久（约15–20分钟为宜），前后补水，空腹、酒后与心血管疾病人群谨慎。",
+    "大滚锅附近蒸汽大、镜头易起雾，注意保护相机和手机；穿防滑鞋避免湿滑。",
+    "景区门票、温泉套票与观光车分项收费，价格与营业时间以官方当日公告为准。"
+   ],
+   "practical": {
+    "ticket": "参考：热海景区门票与温泉泡池、套票分项收费，优惠票种以官方当日公告为准",
+    "booking": "参考：可通过景区官方渠道或正规平台购票，节假日温泉与住宿建议提前预约，以官方当日公告为准",
+    "hours": "参考：景区约08:00–18:00，温泉营业时段可能延长，以官方当日公告为准",
+    "transport": "参考：腾冲市区、和顺乘热海专线公交或打车约20–30分钟；腾冲机场打车约30–40分钟；自驾有景区停车场",
+    "bestSeason": "全年可游；10月至次年4月干季气候温和，泡温泉体感最舒适；雨季游客较少但备雨具",
+    "duration": "建议3–4小时（景区+温泉体验）；加浴谷泡汤约半天"
+   },
+   "sources": [
+    {
+     "title": "腾冲热海",
+     "publisher": "腾冲市人民政府",
+     "url": "https://tengchong.gov.cn/info/1732/15079.htm",
+     "type": "official/reference"
+    },
+    {
+     "title": "关于对腾冲市人大第三届四次会议第63号建议的答复",
+     "publisher": "腾冲市人民政府",
+     "url": "https://tengchong.gov.cn/info/25671/5672063.htm",
+     "type": "official/reference"
+    },
+    {
+     "title": "保山市人民政府门户网站",
+     "publisher": "保山市人民政府",
+     "url": "https://www.baoshan.gov.cn/",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/way/1006150629",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E8%85%BE%E5%86%B2%E7%83%AD%E6%B5%B7&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:Rehai 16.jpg",
+     "publisher": "Wikimedia Commons / STW932",
+     "url": "https://commons.wikimedia.org/wiki/File:Rehai_16.jpg",
+     "type": "photo",
+     "author": "STW932",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "checked": true,
+     "sha256": "a335baf7fec1c3a46193e32994e766cc9881823d87c61308b8459dc081ade608"
+    }
+   ],
+   "lat": 24.950728,
+   "lon": 98.437731,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E8%85%BE%E5%86%B2%E7%83%AD%E6%B5%B7&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/way/1006150629",
+   "coordSourceDisplayName": "腾冲热海景区, 腾冲市, 保山市, 云南省, 中国",
+   "osmType": "way",
+   "osmId": "1006150629",
+   "representativePointType": "景区面代表点",
+   "precisionNote": "OSM 景区面中心，约 100–300 m；代表景区范围，不是检票口",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/rehai.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "保山市",
+    "county": "腾冲市"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/tengchong-rehai.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Rehai_16.jpg/1920px-Rehai_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "STW932",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Rehai_16.jpg",
+    "sha256": "a335baf7fec1c3a46193e32994e766cc9881823d87c61308b8459dc081ade608",
+    "width": 1920,
+    "height": 1081,
+    "bytes": 764536,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "腾冲热海景区内的一处地热温泉泉眼，浅色泉水翻滚冒泡并伴有蒸汽，岸边布满砂石与矿化物。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-15-20.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "xishuangbanna-tropical-botanical-garden",
+   "name": "中国科学院西双版纳热带植物园",
+   "prefecture": "西双版纳傣族自治州",
+   "county": "勐腊县勐仑镇",
+   "objectKind": "植物园/科研科普园区（大范围园区）",
+   "objectKindGroup": "植物园/科普",
+   "largeArea": true,
+   "themes": [
+    "热带雨林",
+    "植物科普",
+    "澜沧江—湄公河"
+   ],
+   "tagline": "澜沧江—湄公河流域热带植物的诺亚方舟，西区专类园与东区热带雨林呈现两种完全不同的雨林体验。",
+   "summary": "中国科学院西双版纳热带植物园位于西双版纳州勐腊县勐仑镇，坐落在澜沧江支流罗梭江环绕的葫芦岛半岛上，是我国面积最大、收集物种最丰富的热带植物园之一。园区分西区专类园与东区热带雨林。点位为 OSM 园区面中心，不代表具体入口。",
+   "highlights": [
+    {
+     "title": "西区百竹园与棕榈园",
+     "detail": "西区集中展示竹类、棕榈、榕树等专类园，步道平缓、植物标牌完善，适合亲子与科普。"
+    },
+    {
+     "title": "奇花异卉园",
+     "detail": "会跳舞的跳舞草、会下雨的雨树、神秘果等奇特植物集中展示，是理解植物适应机制的窗口。"
+    },
+    {
+     "title": "大王莲与水生植物区",
+     "detail": "巨大王莲叶片浮于水面，夏季水生花卉盛开，是植物园标志景观；观赏为主，不随意踩踏。"
+    },
+    {
+     "title": "东区绿石林",
+     "detail": "东区石灰岩山地雨林中树木扎根石缝，形成“石上森林”奇观，徒步强度高于西区。"
+    },
+    {
+     "title": "热带沟谷雨林",
+     "detail": "东区沟谷雨林有板根、绞杀榕、附生植物等典型雨林结构，需乘观光车并步行徒步游览。"
+    },
+    {
+     "title": "科研与夜观活动",
+     "detail": "植物园兼具科研、物种保存与科普教育功能，季节性夜观昆虫、观鸟活动以园区公告为准。"
+    }
+   ],
+   "tips": [
+    "西区步行约3–4小时、东区徒步更久，园区大，建议购买观光车票并优先安排西区。",
+    "西双版纳紫外线强、湿热多雨，带防晒、驱蚊、雨具和替换衣物；雨林步道湿滑穿防滑鞋。",
+    "不采摘花果、不捕捉昆虫、不投喂野生动物，遵守科研园区管理规定。",
+    "园区有西门、吊桥门等入口，导航请明确入口；开放时间、门票价格与预约方式以官方当日公告为准。"
+   ],
+   "practical": {
+    "ticket": "参考：景区门票约80元/人，西区、东区观光车另计；票价与优惠以官方当日公告为准",
+    "booking": "参考：门票及讲解、夜观等活动可通过植物园官方小程序或官方渠道查询预订，以官方当日公告为准",
+    "hours": "参考：西门约08:00–18:00，吊桥入口约07:30–18:30，东门为工作通道；以官方当日公告为准",
+    "transport": "参考：景洪市区乘至勐仑班车在植物园站下车，或自驾、包车约1–1.5小时；中老铁路勐腊站转车约40–60分钟（以实际班次为准）",
+    "bestSeason": "11月至次年4月干季较凉爽、蚊虫相对少；5–10月雨季植物最茂盛、雨林水量足但闷热多雨",
+    "duration": "建议1天（西区半天+东区半天）；仅西区约3–4小时"
+   },
+   "sources": [
+    {
+     "title": "中国科学院西双版纳热带植物园·入园须知",
+     "publisher": "中国科学院西双版纳热带植物园",
+     "url": "https://xtbg.ac.cn/2022/ykfw/ryxz",
+     "type": "official/reference"
+    },
+    {
+     "title": "中国科学院西双版纳热带植物园·园区介绍",
+     "publisher": "中国科学院西双版纳热带植物园",
+     "url": "https://xtbg.ac.cn/2022/xyjj/yqjs/",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/way/1137753406",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E8%A5%BF%E5%8F%8C%E7%89%88%E7%BA%B3%E7%83%AD%E5%B8%A6%E6%A4%8D%E7%89%A9%E5%9B%AD&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:20251225 Banyan in the Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences.jpg",
+     "publisher": "Wikimedia Commons / Yumeto",
+     "url": "https://commons.wikimedia.org/wiki/File:20251225_Banyan_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg",
+     "type": "photo",
+     "author": "Yumeto",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "checked": true,
+     "sha256": "92d464a59c1a6df6ab232531e7e0a509a52628946e94518c7443aa29567d0f7e"
+    }
+   ],
+   "lat": 21.917363,
+   "lon": 101.272758,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E8%A5%BF%E5%8F%8C%E7%89%88%E7%BA%B3%E7%83%AD%E5%B8%A6%E6%A4%8D%E7%89%A9%E5%9B%AD&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/way/1137753406",
+   "coordSourceDisplayName": "中国科学院西双版纳热带植物园, 勐仑镇, 勐腊县, 西双版纳傣族自治州, 云南省, 666303, 中国",
+   "osmType": "way",
+   "osmId": "1137753406",
+   "representativePointType": "园区面代表点",
+   "precisionNote": "OSM 园区面中心，约 100–500 m；园区范围大，不代表西门/东门或具体专类园",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/botanical.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "西双版纳傣族自治州",
+    "county": "勐腊县勐仑镇"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/xishuangbanna-tropical-botanical-garden.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/20251225_Banyan_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg/1920px-20251225_Banyan_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Yumeto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:20251225_Banyan_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg",
+    "sha256": "92d464a59c1a6df6ab232531e7e0a509a52628946e94518c7443aa29567d0f7e",
+    "width": 1920,
+    "height": 1440,
+    "bytes": 1571038,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "云南西双版纳热带植物园内的巨大榕树，展示了典型的热带雨林绞杀植物与气生根景观。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-15-20.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "fuxian-lake",
+   "name": "抚仙湖",
+   "prefecture": "玉溪市",
+   "county": "澄江市（跨江川区、华宁县）",
+   "objectKind": "高原深水湖泊（大范围水体）",
+   "objectKindGroup": "湖泊湿地",
+   "largeArea": true,
+   "themes": [
+    "高原深水湖",
+    "I类水质",
+    "环湖度假"
+   ],
+   "tagline": "云南最深的断陷湖，I类水质透明度高，禄充、孤山与环湖公路串起清澈的蓝。",
+   "summary": "抚仙湖位于玉溪市澄江市、江川区、华宁县之间，是云南最深的湖泊，最大水深约150余米，以水体清澈、I类水质著称。禄充、孤山、月亮湾、太阳山与环湖公路是主要游览点。点位为 OSM 湖体中心代表点，仅示意湖体，不是岸上入口或导航点。",
+   "highlights": [
+    {
+     "title": "禄充与笔架山",
+     "detail": "禄充村临湖背山，笔架山可登高俯瞰抚仙湖，湖岸古榕树与沙滩构成老牌度假区。"
+    },
+    {
+     "title": "孤山岛",
+     "detail": "湖中孤山岛有明清建筑遗存与环岛步道，乘船上岛可看抚仙湖开阔水面（船班以现场为准）。"
+    },
+    {
+     "title": "月亮湾湿地",
+     "detail": "湖滨湿地与浅滩水质清澈，栈道、草坪与湖景适合轻松散步和亲子游。"
+    },
+    {
+     "title": "环湖公路自驾与骑行",
+     "detail": "环湖公路约100公里，沿途村落、湖湾与观景台串联，东岸看日出、西岸看日落。"
+    },
+    {
+     "title": "水下古城传说与考古",
+     "detail": "抚仙湖水下遗址传说与考古调查为湖泊增添神秘感，参观博物馆与展陈可了解科学版本。"
+    },
+    {
+     "title": "铜锅鱼与澄江化石地",
+     "detail": "抚仙湖铜锅鱼是当地饮食名片；附近澄江化石地世界自然遗产展示寒武纪生命大爆发（需另行安排）。"
+    }
+   ],
+   "tips": [
+    "抚仙湖是重要饮用水源地，禁止在湖中洗涤、污染水体及乱扔垃圾，遵守生态保护规定。",
+    "湖体中心点仅作示意，导航请定位禄充、孤山码头、月亮湾等具体岸上点。",
+    "湖边紫外线强、风大，夏季注意防晒和雷雨，冬季早晚较冷；乘船穿救生衣。",
+    "禄充、孤山等景点和游船收费与开放情况会调整，以官方当日公告为准。"
+   ],
+   "practical": {
+    "ticket": "参考：湖岸公共区域免费；禄充、孤山、游船及部分沙滩景点单独收费，以官方当日公告为准",
+    "booking": "参考：公共湖滨无需预约；游船、孤山船班与湖景住宿以官方当日公告为准",
+    "hours": "参考：湖岸公共区域全天；收费景点与游船约08:00–18:00，以官方当日公告为准",
+    "transport": "参考：昆明南部客运站或玉溪乘班车至澄江，换乘环湖公交或打车至禄充、孤山；自驾经呈澄高速至澄江",
+    "bestSeason": "全年可游；3–5月与9–11月气候舒适、湖水通透；11月至次年3月晴天多但风大较冷；雨季注意雷雨",
+    "duration": "建议半天至1天（禄充+笔架山或孤山）；环湖自驾深度游2天"
+   },
+   "sources": [
+    {
+     "title": "云南省抚仙湖保护条例",
+     "publisher": "玉溪市人民政府",
+     "url": "https://www.yuxi.gov.cn/yxszfxxgk/fzxczl/20240122/1508603.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "抚仙湖生态保护核心区开展科研、考古、影视拍摄和大型水上体育等活动许可审批办事指南",
+     "publisher": "玉溪市人民政府",
+     "url": "https://www.yuxi.gov.cn/yxszfxxgk/xzcfxxgkyxsfxhglj/20250917/1623183.html",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/relation/13499",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E6%8A%9A%E4%BB%99%E6%B9%96&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:1 fuxian lake luchongcun aerial panorama 2018.jpg",
+     "publisher": "Wikimedia Commons / Chensiyuan",
+     "url": "https://commons.wikimedia.org/wiki/File:1_fuxian_lake_luchongcun_aerial_panorama_2018.jpg",
+     "type": "photo",
+     "author": "Chensiyuan",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "checked": true,
+     "sha256": "be9cc5868faded286e4d92866886cd0be77420c5ba61fe0e654a2eadbc2e5f33"
+    }
+   ],
+   "lat": 24.493736,
+   "lon": 102.887232,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E6%8A%9A%E4%BB%99%E6%B9%96&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/relation/13499",
+   "coordSourceDisplayName": "抚仙湖, 玉溪市, 云南省, 中国",
+   "osmType": "relation",
+   "osmId": "13499",
+   "representativePointType": "湖泊中心代表点",
+   "precisionNote": "OSM 湖体面中心，约 1–5 km；仅示意湖体，不是岸上入口、沙滩或导航点",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/fuxian.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "玉溪市",
+    "county": "澄江市（跨江川区、华宁县）"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/fuxian-lake.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/1_fuxian_lake_luchongcun_aerial_panorama_2018.jpg/1920px-1_fuxian_lake_luchongcun_aerial_panorama_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:1_fuxian_lake_luchongcun_aerial_panorama_2018.jpg",
+    "sha256": "be9cc5868faded286e4d92866886cd0be77420c5ba61fe0e654a2eadbc2e5f33",
+    "width": 1920,
+    "height": 878,
+    "bytes": 534317,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "鸟瞰云南抚仙湖禄充风景区湖岸风光，依山傍水的小镇、沿湖沙滩及湖面停靠的游船清晰可见。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-15-20.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  },
+  {
+   "id": "yuanmou-earth-forest",
+   "name": "元谋土林",
+   "prefecture": "楚雄彝族自治州",
+   "county": "元谋县",
+   "objectKind": "土林地质景观（大范围景区）",
+   "objectKindGroup": "自然地质景观",
+   "largeArea": true,
+   "themes": [
+    "土林地貌",
+    "干热河谷",
+    "元谋人文化"
+   ],
+   "tagline": "流水与风化把元谋盆地红色沙砾岩雕成土柱森林，日落时土林像燃起的金色城堡。",
+   "summary": "元谋土林位于楚雄州元谋县，以物茂土林、浪巴铺土林等片区为代表，是新生代河湖相沉积地层经抬升、流水侵蚀与风化形成的土柱群。土柱高矮错落、沟壑纵横，元谋盆地同时以古人类化石闻名。点位为 OSM 元谋土林风景区（物茂片区），景区含多片区，以官方入口为准。",
+   "highlights": [
+    {
+     "title": "物茂土林主景区",
+     "detail": "物茂片区土柱密集、造型多样，栈道穿行于土林峡谷之间，是元谋土林最成熟的游览区。"
+    },
+    {
+     "title": "浪巴铺土林",
+     "detail": "浪巴铺片区规模大、原始感强，土柱呈城堡、锥塔与屏风状，适合摄影与深度徒步（交通与开放以现场为准）。"
+    },
+    {
+     "title": "土林地质剖面",
+     "detail": "红色沙砾岩层理清晰，记录元谋盆地古河湖沉积与地壳抬升，是理解土林成因的天然剖面。"
+    },
+    {
+     "title": "日落金色土林",
+     "detail": "傍晚低角度阳光把土柱染成橙红与金黄，阴影拉长，是土林最出片的时段。"
+    },
+    {
+     "title": "元谋人文化",
+     "detail": "元谋盆地发现距今约170万年的元谋人牙齿化石，土林行程可与元谋人博物馆串联了解古人类历史。"
+    },
+    {
+     "title": "金沙江干热河谷植被",
+     "detail": "周边干热河谷稀树灌草丛与土林共生，展示滇中北部干旱少雨的生态面貌。"
+    }
+   ],
+   "tips": [
+    "土林土质疏松，严禁攀爬土柱或离开栈道，雨后土体湿滑易坍塌，暴雨天不要进沟谷。",
+    "元谋气候干热、紫外线强，带足饮水、防晒和遮阳帽；傍晚日落后降温快，带薄外套。",
+    "物茂与浪巴铺片区相距较远、交通不便，需预留车程或包车，不把两个片区当作步行可达。",
+    "景区门票、观光车与各片区开放情况会调整，以官方当日公告为准。"
+   ],
+   "practical": {
+    "ticket": "参考：元谋土林风景区门票约70元/人（以现场为准），观光车等另计；不同片区票务与优惠以官方当日公告为准",
+    "booking": "参考：可通过景区官方渠道或现场购票，摄影团与包车建议提前确认，以官方当日公告为准",
+    "hours": "参考：约08:00–18:00（日落时段可能延长），以官方当日公告为准",
+    "transport": "参考：元谋县城乘至物茂、土林班车或包车约40–60分钟；昆明自驾经京昆高速至元谋出口；浪巴铺片区需另行包车",
+    "bestSeason": "10月至次年5月干季晴天多、日落色温佳；6–9月雨季土林湿润、偶有塌方和道路泥泞",
+    "duration": "物茂土林约2–3小时；物茂+浪巴铺需1天；加元谋人博物馆约1.5天"
+   },
+   "sources": [
+    {
+     "title": "元谋土林",
+     "publisher": "楚雄彝族自治州人民政府",
+     "url": "https://cxz.gov.cn/info/1225/9695.htm",
+     "type": "official/reference"
+    },
+    {
+     "title": "楚雄彝族自治州元谋土林保护管理条例",
+     "publisher": "楚雄彝族自治州人民政府",
+     "url": "https://cxz.gov.cn/info/1970/119714.htm",
+     "type": "official/reference"
+    },
+    {
+     "title": "OpenStreetMap 对象页（坐标代表点）",
+     "publisher": "OpenStreetMap contributors (ODbL)",
+     "url": "https://www.openstreetmap.org/way/45015631",
+     "type": "coordinate"
+    },
+    {
+     "title": "Nominatim 坐标查询记录",
+     "publisher": "OpenStreetMap Nominatim",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E5%85%83%E8%B0%8B%E5%9C%9F%E6%9E%97%E9%A3%8E%E6%99%AF%E5%8C%BA&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+     "type": "coordinate-query"
+    },
+    {
+     "title": "Wikimedia Commons：File:Earth forest2.jpg",
+     "publisher": "Wikimedia Commons / Lph4444",
+     "url": "https://commons.wikimedia.org/wiki/File:Earth_forest2.jpg",
+     "type": "photo",
+     "author": "Lph4444",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "checked": true,
+     "sha256": "8f66bccf20011a057261e967a738ba9b7796fd904b599e0800be51a6069c5226"
+    }
+   ],
+   "lat": 25.848675,
+   "lon": 101.757641,
+   "coordSource": "OpenStreetMap via Nominatim (WGS-84 / EPSG:4326, ODbL)",
+   "coordSourceUrl": "https://nominatim.openstreetmap.org/search?q=%E5%85%83%E8%B0%8B%E5%9C%9F%E6%9E%97%E9%A3%8E%E6%99%AF%E5%8C%BA&format=jsonv2&limit=4&countrycodes=cn&accept-language=zh-CN&addressdetails=1",
+   "coordSourcePage": "https://www.openstreetmap.org/way/45015631",
+   "coordSourceDisplayName": "元谋土林风景区, 京昆高速, 物茂乡, 元谋县, 楚雄彝族自治州, 云南省, 中国",
+   "osmType": "way",
+   "osmId": "45015631",
+   "representativePointType": "景点点",
+   "precisionNote": "OSM 景点点（元谋土林风景区/物茂片区），约 20–100 m；景区含多片区，以官方入口为准",
+   "coordRetrievedAt": "2026-12-24",
+   "coordRawResponseFile": "research/nominatim/tulin_scenic.json",
+   "region": {
+    "country": "中国",
+    "province": "云南省",
+    "prefecture": "楚雄彝族自治州",
+    "county": "元谋县"
+   },
+   "exactEntrance": false,
+   "entranceNote": "代表点为 OSM 片区/设施/峰顶等代表点，不是精确检票口；不用于米级导航。",
+   "photo": {
+    "file": "photos/final/yuanmou-earth-forest.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Earth_forest2.jpg/1920px-Earth_forest2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Lph4444",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Earth_forest2.jpg",
+    "sha256": "8f66bccf20011a057261e967a738ba9b7796fd904b599e0800be51a6069c5226",
+    "width": 1920,
+    "height": 1440,
+    "bytes": 601952,
+    "usageConfirmed": true,
+    "checked": true,
+    "checkedScope": "画面/准确地点/文件SHA/尺寸/作者与Commons许可元数据已核验；checked不等于分发授权，公开再利用须遵守许可条件。",
+    "caption": "多云天气下耸立的黄色土林柱状地质景观，下部生长着绿色灌木与草丛。",
+    "licenseWarning": null,
+    "licenseNote": "开放许可证据来自Wikimedia Commons extmetadata；许可页已请求可访问。CC BY/CC BY-SA使用时保留作者/来源/许可署名并遵循对应条款；CC0为其声明。",
+    "visualEvidence": "research/visual-final-15-20.json",
+    "metadataEvidence": "research/photo-final-preflight.json",
+    "note": "已实际查看单张终图；真实JPEG，最小边>=400，文件SHA与候选来源记录一致。"
+   },
+   "licenceWarning": null
+  }
+ ]
+}

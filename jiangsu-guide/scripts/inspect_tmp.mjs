@@ -1,0 +1,18 @@
+import fs from 'node:fs';
+const R = 'E:/3D地图/jiangsu-guide/';
+const J = p => JSON.parse(fs.readFileSync(R + p, 'utf8'));
+const sel = J('photos/selected.json');
+console.log('selected type', Array.isArray(sel.selected), typeof sel.selected, Object.keys(sel.selected).slice(0, 25));
+const sv = Array.isArray(sel.selected) ? sel.selected : Object.values(sel.selected);
+console.log('selected len', sv.length, 'first keys', Object.keys(sv[0] || {}));
+console.log('sel first', JSON.stringify(sv[0]).slice(0, 800));
+const q = sv.find(x => (x.id || x.stationId || x.station) === 'qinhu'); console.log('sel qinhu', JSON.stringify(q).slice(0, 800));
+console.log('candidates', Array.isArray(sel.candidates) ? sel.candidates.length : typeof sel.candidates, JSON.stringify(sel.candidates && (Array.isArray(sel.candidates) ? sel.candidates[0] : sel.candidates)).slice(0, 300));
+const br = J('data/geo/boundary-report.json'); console.log('br keys', Object.keys(br)); console.log(JSON.stringify(br).slice(0, 1200));
+const bw = J('data/geo/boundary_wgs84.json'); console.log('bw keys', Object.keys(bw), 'cities', bw.cities.length, 'prov geom', bw.province.geometry.type, 'coords rings', bw.province.geometry.coordinates.length);
+const dm = J('data/dem/tiles.json'); console.log('dem keys', Object.keys(dm), 'zoom', dm.zoom, 'xr', dm.xRange, 'yr', dm.yRange, 'tiles', dm.tiles.length, 'ok', dm.tiles.filter(t => t.ok).length, 'tile0', JSON.stringify(dm.tiles[0]));
+const ot = J('data/geo/osm/tiles.json'); console.log('osm tiles type', Array.isArray(ot), Array.isArray(ot) ? ot.length : Object.keys(ot), JSON.stringify(Array.isArray(ot) ? ot[0] : ot).slice(0, 400));
+const ds = J('data/geo/osm/decode-summary.json'); console.log('decode-summary', JSON.stringify(ds).slice(0, 600));
+const cr = J('data/geo/osm/clip-report.json'); console.log('clip-report keys', Object.keys(cr), JSON.stringify(cr).slice(0, 900));
+const tj = J('data/geo/osm/tilejson.json'); console.log('tilejson tiles', JSON.stringify(tj.tiles));
+const dl = J('data/geo/datav/download-manifest.json'); console.log('datav manifest', JSON.stringify(dl).slice(0, 500));

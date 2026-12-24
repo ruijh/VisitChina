@@ -1,0 +1,240 @@
+{
+  "tiers": {
+    "S": {
+      "color": "#ffca57",
+      "name": "名景途览"
+    },
+    "A": {
+      "color": "#66d1c5",
+      "name": "山水佳境"
+    },
+    "B": {
+      "color": "#8dbcf0",
+      "name": "人文风物"
+    }
+  },
+  "attractions": [
+    {
+      "id": "west_lake",
+      "name": "杭州西湖（苏堤—花港观鱼代表点）",
+      "tier": "S",
+      "city": "杭州市西湖区",
+      "lng": 120.135962,
+      "lat": 30.238121,
+      "coordSource": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E_%E8%A5%BF%E6%B9%96_%E8%8B%8F%E5%A0%A4%EF%BC%88%E8%83%8C%E6%99%AF%EF%BC%9A%E9%9B%B7%E5%B3%B0%E5%A1%94%EF%BC%89_-_panoramio.jpg",
+      "coordNotes": "原始照片WGS84相机位置；苏堤南段临湖步道/观景代表点，非六桥中点、更不是导航入口。"
+    },
+    {
+      "id": "lingyin",
+      "name": "灵隐飞来峰景区（灵隐寺）",
+      "tier": "A",
+      "city": "杭州市西湖区",
+      "lng": 120.100206,
+      "lat": 30.241825,
+      "coordSource": "https://commons.wikimedia.org/wiki/File:%E6%B5%99%E6%B1%9F%E7%9C%81%E6%9D%AD%E5%B7%9E%E5%B8%82%E7%81%B5%E9%9A%90%E5%AF%BA%E7%9F%B3%E7%AA%9F%E5%8D%A2%E8%88%80%E5%A1%9B%E4%BC%9A%E6%B5%AE%E9%9B%95.jpg",
+      "coordNotes": "飞来峰卢舍那佛会浮雕的WGS84拍摄位置，代表造像本体附近；不同于OSM飞来峰主峰30.2388764,120.0964157及检票口。"
+    },
+    {
+      "id": "xixi",
+      "name": "杭州西溪国家湿地公园",
+      "tier": "A",
+      "city": "杭州市西湖区、余杭区",
+      "lng": 120.0632592,
+      "lat": 30.2673045,
+      "coordSource": "https://www.openstreetmap.org/way/783223294",
+      "coordNotes": "自然保护地区域中心；西溪整体湿地代表点，不等于周家村、洪园任何入口或深潭口精确位置。"
+    },
+    {
+      "id": "liangzhu",
+      "name": "良渚博物院",
+      "tier": "B",
+      "city": "杭州市余杭区",
+      "lng": 120.02333333,
+      "lat": 30.37944444,
+      "coordSource": "https://www.wikidata.org/wiki/Q11978829#P625",
+      "coordNotes": "良渚博物院本体WGS84声明，建筑代表位置；非古城遗址公园或停车场。"
+    },
+    {
+      "id": "songcheng",
+      "name": "杭州宋城",
+      "tier": "B",
+      "city": "杭州市西湖区",
+      "lng": 120.094449829,
+      "lat": 30.172135287,
+      "coordSource": "https://www.wikidata.org/wiki/Q11102470#P625",
+      "coordNotes": "杭州转塘宋城主题公园Wikidata声明位置，是园区代表坐标；不宣称大门精确闸机。"
+    },
+    {
+      "id": "tonglu",
+      "name": "瑶琳仙境",
+      "tier": "B",
+      "city": "杭州市桐庐县",
+      "lng": 119.5652,
+      "lat": 29.8897,
+      "coordSource": "https://www.openstreetmap.org/search?query=%E7%91%B6%E7%90%B3%E4%BB%99%E5%A2%83",
+      "coordNotes": "OSM名称检索未得可靠原始洞点；经杭州文广旅游局地址、人民图片瑶琳洞实景及周边地形核对后的WGS84约点29.8897,119.5652，不能作导航、洞门或米级位置，现场须用官方点。"
+    },
+    {
+      "id": "qiandao",
+      "name": "千岛湖中心湖区（梅峰岛观景代表点）",
+      "tier": "S",
+      "city": "杭州市淳安县",
+      "lng": 118.8025,
+      "lat": 29.5466,
+      "coordSource": "https://www.openstreetmap.org/search?query=%E6%A2%85%E5%B3%B0%E5%B2%9B%20%E5%8D%83%E5%B2%9B%E6%B9%96",
+      "coordNotes": "OSM与Wikidata均未得确定性原始梅峰点；中心湖区梅峰岛观景区域的旅游资料与实地照片交叉核对后的WGS84约点29.5466,118.8025，非导航码头、非主峰精确点，需以官方游船与地图复核。"
+    },
+    {
+      "id": "wuzhen",
+      "name": "乌镇西栅",
+      "tier": "S",
+      "city": "嘉兴市桐乡市",
+      "lng": 120.4791279,
+      "lat": 30.756966,
+      "coordSource": "https://www.openstreetmap.org/way/973491034",
+      "coordNotes": "乌镇西栅景区面中心；西栅古镇水上街区代表点，不可当西栅游客中心或东栅点位。"
+    },
+    {
+      "id": "nanxun",
+      "name": "南浔古镇",
+      "tier": "A",
+      "city": "湖州市南浔区",
+      "lng": 120.42169,
+      "lat": 30.871482,
+      "coordSource": "https://www.wikidata.org/wiki/Q10960400#P625",
+      "coordNotes": "小莲庄古建筑/园林本体WGS84声明；与邻近嘉业堂建筑中心略异，不作景区总入口。"
+    },
+    {
+      "id": "putuo",
+      "name": "普陀山普济寺",
+      "tier": "S",
+      "city": "舟山市普陀区",
+      "lng": 122.3824314,
+      "lat": 29.9877688,
+      "coordSource": "https://www.openstreetmap.org/node/4519392716",
+      "coordNotes": "普济寺宗教场所精确节点；不同于寺庙建筑中心、海印池和普陀山码头。"
+    },
+    {
+      "id": "moganshan",
+      "name": "莫干山（剑池—芦花荡山上代表点）",
+      "tier": "A",
+      "city": "湖州市德清县",
+      "lng": 119.8674714,
+      "lat": 30.6074168,
+      "coordSource": "https://www.openstreetmap.org/way/751464092",
+      "coordNotes": "剑池池塘本体OSM面中心，山上景观代表点；不是莫干山主峰、芦花荡中心或庾村换乘区。"
+    },
+    {
+      "id": "luzhi",
+      "name": "鲁迅故里",
+      "tier": "A",
+      "city": "绍兴市越城区",
+      "lng": 120.5808933,
+      "lat": 29.9948175,
+      "coordSource": "https://www.openstreetmap.org/node/4784653517",
+      "coordNotes": "鲁迅故里内周家新台门节点，街区内具体参观本体；非街区游客中心、鲁迅纪念馆或沈园。"
+    },
+    {
+      "id": "jiangnan",
+      "name": "宁波市天一阁博物院",
+      "tier": "B",
+      "city": "宁波市海曙区",
+      "lng": 121.536097,
+      "lat": 29.873641,
+      "coordSource": "https://www.openstreetmap.org/way/329986705",
+      "coordNotes": "天一阁博物馆景区面中心；园区本体参考，不替代天一街10号西大门。"
+    },
+    {
+      "id": "yandang",
+      "name": "雁荡山灵峰景区",
+      "tier": "S",
+      "city": "温州市乐清市",
+      "lng": 121.0391667,
+      "lat": 28.3702778,
+      "coordSource": "https://commons.wikimedia.org/wiki/File:Lingfeng.JPG",
+      "coordNotes": "灵峰合掌峰照片的WGS84相机位置，用为山体风景代表点；不是雁荡山主峰或灵峰检票口。"
+    },
+    {
+      "id": "shenxianju",
+      "name": "神仙居（如意桥）",
+      "tier": "S",
+      "city": "台州市仙居县",
+      "lng": 120.60472222,
+      "lat": 28.68555556,
+      "coordSource": "https://www.wikidata.org/wiki/Q105755244#P625",
+      "coordNotes": "仙居神仙居如意桥实体坐标；非神仙居南/北门、索道下站。"
+    },
+    {
+      "id": "taizhou",
+      "name": "台州府城墙（江南长城）",
+      "tier": "B",
+      "city": "台州市临海市",
+      "lng": 121.112892,
+      "lat": 28.84123,
+      "coordSource": "https://www.wikidata.org/wiki/Q10914513#P625",
+      "coordNotes": "台州府城墙实体Wikidata坐标，城墙本体代表点；不等同揽胜门检票点或紫阳街。"
+    },
+    {
+      "id": "jianglang",
+      "name": "江郎山",
+      "tier": "A",
+      "city": "衢州市江山市",
+      "lng": 118.565744,
+      "lat": 28.5294794,
+      "coordSource": "https://www.openstreetmap.org/node/4555897313",
+      "coordNotes": "江郎山主峰节点；与三爿石远观点、一线天及游客中心不同。"
+    },
+    {
+      "id": "gongchen",
+      "name": "金华双龙洞",
+      "tier": "B",
+      "city": "金华市婺城区",
+      "lng": 119.6203696,
+      "lat": 29.2042945,
+      "coordSource": "https://www.openstreetmap.org/node/370303616",
+      "coordNotes": "金华双龙洞洞穴入口OSM节点；是洞内游览起始地实体，不冒充景区总检票中心。"
+    },
+    {
+      "id": "yunhe",
+      "name": "云和梯田",
+      "tier": "A",
+      "city": "丽水市云和县",
+      "lng": 119.46756363888889,
+      "lat": 28.043349305555555,
+      "coordSource": "https://www.wikidata.org/wiki/Q138795322#P625",
+      "coordNotes": "云和梯田景区Wikidata的原始WGS84声明，是景区级代表点；并非所摄九曲云环精确相机位、索道站或游客入口，不误称测绘定位。"
+    },
+    {
+      "id": "gulang",
+      "name": "古堰画乡（堰头村通济堰）",
+      "tier": "A",
+      "city": "丽水市莲都区",
+      "lng": 119.72416687,
+      "lat": 28.30694389,
+      "coordSource": "https://www.wikidata.org/wiki/Q15954403#P625",
+      "coordNotes": "莲都堰头村通济堰本体坐标，不是画乡大港头码头或古樟树群精确位置。"
+    }
+  ],
+  "order": [
+    "west_lake",
+    "lingyin",
+    "xixi",
+    "liangzhu",
+    "songcheng",
+    "tonglu",
+    "qiandao",
+    "moganshan",
+    "wuzhen",
+    "nanxun",
+    "luzhi",
+    "jiangnan",
+    "taizhou",
+    "jianglang",
+    "gongchen",
+    "yandang",
+    "shenxianju",
+    "yunhe",
+    "gulang",
+    "putuo"
+  ]
+}

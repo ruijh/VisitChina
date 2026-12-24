@@ -1,0 +1,20 @@
+{
+  "name": "tianjin-offline-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:data": "python scripts/build_data.py",
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.0",
+    "playwright": "^1.56.1",
+    "pngjs": "^7.0.0",
+    "puppeteer-core": "^26.3.0"
+  },
+  "dependencies": {
+    "three": "^0.182.0"
+  }
+}

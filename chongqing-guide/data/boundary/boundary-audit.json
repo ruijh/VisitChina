@@ -1,0 +1,111 @@
+{
+ "source": {
+  "province": "https://geo.datav.aliyun.com/areas_v3/bound/500000.json",
+  "full": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json"
+ },
+ "raw": {
+  "province": {
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/500000.json",
+   "bytes": 44184,
+   "sha256": "95c2581a56c994bb1a6ae6669ada5f9e994f76bf6c3a18949b6708c4da3014b2"
+  },
+  "full": {
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+   "bytes": 162145,
+   "sha256": "ab7c6769ee2c8941054b71d82261eae5385e237354aea1887e00c416872c457d"
+  }
+ },
+ "province": {
+  "type": "Polygon",
+  "valid": true,
+  "area_deg2": 7.70790765,
+  "polygons": 1,
+  "rings": 2,
+  "holes": 1,
+  "min_ring_pts": 4,
+  "all_rings_ge4": true,
+  "bounds": [
+   105.286418,
+   28.164788,
+   110.193861,
+   32.203429
+  ]
+ },
+ "districts": {
+  "count": 38,
+  "names": [
+   "万州区",
+   "涪陵区",
+   "渝中区",
+   "大渡口区",
+   "江北区",
+   "沙坪坝区",
+   "九龙坡区",
+   "南岸区",
+   "北碚区",
+   "綦江区",
+   "大足区",
+   "渝北区",
+   "巴南区",
+   "黔江区",
+   "长寿区",
+   "江津区",
+   "合川区",
+   "永川区",
+   "南川区",
+   "璧山区",
+   "铜梁区",
+   "潼南区",
+   "荣昌区",
+   "开州区",
+   "梁平区",
+   "武隆区",
+   "城口县",
+   "丰都县",
+   "垫江县",
+   "忠县",
+   "云阳县",
+   "奉节县",
+   "巫山县",
+   "巫溪县",
+   "石柱土家族自治县",
+   "秀山土家族苗族自治县",
+   "酉阳土家族苗族自治县",
+   "彭水苗族土家族自治县"
+  ],
+  "union": {
+   "type": "Polygon",
+   "valid": true,
+   "area_deg2": 7.70790765,
+   "polygons": 1,
+   "rings": 2,
+   "holes": 1,
+   "min_ring_pts": 4,
+   "all_rings_ge4": true,
+   "bounds": [
+    105.286418,
+    28.164788,
+    110.193861,
+    32.203429
+   ]
+  }
+ },
+ "checks": {
+  "province_valid": true,
+  "all_districts_valid_area": true,
+  "district_count": 38,
+  "province_area_deg2": 7.70790765,
+  "districts_union_area_deg2": 7.70790765,
+  "intersection_area_deg2": 7.70790765,
+  "symmetric_diff_area_deg2": 0.0,
+  "union_coverage_ratio": 1.0,
+  "symmetric_diff_ratio": 0.0,
+  "province_bounds_wgs84": [
+   105.286418,
+   28.164788,
+   110.193861,
+   32.203429
+  ],
+  "all_rings_ge4": true
+ }
+}

@@ -1,0 +1,220 @@
+[
+ {
+  "id": "hongyadong",
+  "name": "洪崖洞",
+  "wiki": [
+   "洪崖洞",
+   "洪崖洞民俗风貌区"
+  ],
+  "nominatim": [
+   "洪崖洞 重庆"
+  ]
+ },
+ {
+  "id": "jiefangbei",
+  "name": "解放碑",
+  "wiki": [
+   "解放碑",
+   "人民解放纪念碑 (重庆)",
+   "解放碑 (重庆)"
+  ],
+  "nominatim": [
+   "解放碑 重庆"
+  ]
+ },
+ {
+  "id": "ciqikou",
+  "name": "磁器口古镇",
+  "wiki": [
+   "磁器口街道",
+   "磁器口古镇"
+  ],
+  "nominatim": [
+   "磁器口古镇 重庆"
+  ]
+ },
+ {
+  "id": "liziba",
+  "name": "李子坝轻轨穿楼观景平台",
+  "wiki": [
+   "李子坝站",
+   "李子坝"
+  ],
+  "nominatim": [
+   "李子坝站 重庆",
+   "李子坝轻轨穿楼"
+  ]
+ },
+ {
+  "id": "changjiangsuodao",
+  "name": "长江索道",
+  "wiki": [
+   "重庆长江索道",
+   "长江索道"
+  ],
+  "nominatim": [
+   "长江索道 重庆"
+  ]
+ },
+ {
+  "id": "nanshanyikeshu",
+  "name": "南山一棵树",
+  "wiki": [
+   "南山 (重庆)",
+   "一棵树观景台"
+  ],
+  "nominatim": [
+   "一棵树观景台 重庆"
+  ]
+ },
+ {
+  "id": "chaotianmen",
+  "name": "朝天门/来福士",
+  "wiki": [
+   "朝天门",
+   "重庆来福士广场"
+  ],
+  "nominatim": [
+   "朝天门广场 重庆",
+   "重庆来福士"
+  ]
+ },
+ {
+  "id": "sanxiamuseum",
+  "name": "重庆中国三峡博物馆",
+  "wiki": [
+   "重庆中国三峡博物馆"
+  ],
+  "nominatim": [
+   "重庆中国三峡博物馆"
+  ]
+ },
+ {
+  "id": "renmindalitang",
+  "name": "重庆市人民大礼堂",
+  "wiki": [
+   "重庆市人民大礼堂"
+  ],
+  "nominatim": [
+   "重庆市人民大礼堂"
+  ]
+ },
+ {
+  "id": "huguangguiguan",
+  "name": "湖广会馆",
+  "wiki": [
+   "湖广会馆 (重庆)",
+   "重庆湖广会馆"
+  ],
+  "nominatim": [
+   "湖广会馆 重庆"
+  ]
+ },
+ {
+  "id": "baigongguan",
+  "name": "白公馆",
+  "wiki": [
+   "白公馆"
+  ],
+  "nominatim": [
+   "白公馆 重庆"
+  ]
+ },
+ {
+  "id": "zhazidong",
+  "name": "渣滓洞",
+  "wiki": [
+   "渣滓洞"
+  ],
+  "nominatim": [
+   "渣滓洞 重庆"
+  ]
+ },
+ {
+  "id": "dazushike",
+  "name": "大足石刻",
+  "wiki": [
+   "大足石刻",
+   "宝顶山摩崖造像"
+  ],
+  "nominatim": [
+   "大足石刻 宝顶山"
+  ]
+ },
+ {
+  "id": "wulongtianshengsanqiao",
+  "name": "武隆天生三桥",
+  "wiki": [
+   "天生三桥",
+   "武隆喀斯特"
+  ],
+  "nominatim": [
+   "天生三桥 武隆"
+  ]
+ },
+ {
+  "id": "xiannvshan",
+  "name": "仙女山",
+  "wiki": [
+   "仙女山 (重庆)",
+   "仙女山国家森林公园"
+  ],
+  "nominatim": [
+   "仙女山 武隆"
+  ]
+ },
+ {
+  "id": "jinfoshan",
+  "name": "金佛山",
+  "wiki": [
+   "金佛山"
+  ],
+  "nominatim": [
+   "金佛山 南川"
+  ]
+ },
+ {
+  "id": "wushanxiaosanxia",
+  "name": "巫山小三峡",
+  "wiki": [
+   "小三峡 (巫山)",
+   "巫山小三峡"
+  ],
+  "nominatim": [
+   "小三峡 巫山"
+  ]
+ },
+ {
+  "id": "baidicheng",
+  "name": "白帝城·瞿塘峡",
+  "wiki": [
+   "白帝城",
+   "瞿塘峡"
+  ],
+  "nominatim": [
+   "白帝城 奉节"
+  ]
+ },
+ {
+  "id": "fengduguicheng",
+  "name": "丰都鬼城",
+  "wiki": [
+   "丰都名山",
+   "丰都鬼城"
+  ],
+  "nominatim": [
+   "丰都鬼城",
+   "名山 丰都"
+  ]
+ },
+ {
+  "id": "youyangtaohuayuan",
+  "name": "酉阳桃花源",
+  "wiki": [
+   "酉阳桃花源"
+  ],
+  "nominatim": [
+   "桃花源 酉阳"
+  ]
+ }
+]

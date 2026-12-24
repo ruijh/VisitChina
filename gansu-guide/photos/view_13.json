@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "yellow_stone",
+    "name": "景泰黄河石林",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\yellow_stone\\_.jpg",
+    "source_title": "File:黄河石林国家地质公园.jpg",
+    "source_desc": "Yellow River Stone Forest National Geopark in Jingtai County, Baiyin City, Gansu Province, China",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%BB%84%E6%B2%B3%E7%9F%B3%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%9C%B0%E8%B4%A8%E5%85%AC%E5%9B%AD.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\yellow_stone\\\\_.jpg\",\n  \"filename\": \"_.jpg\",\n  \"bytes\": 835200,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/0c7bb6dc-d0d4-4c66-b32c-38bbc61a6940.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:10864) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于图像的实际可见内容及源数据，进行以下客观描述与证据评估：\\n\\n### 1. 可见主体与地形地貌\\n* **主体景观**：画面展现了典型的大规模干旱/半干旱重力崩塌与流水侵蚀地貌（石林、砂砾岩峰丛）。画面中央及远景由密集的垂直裂隙发育、陡峭直立的峰柱、峰丛和悬崖峭壁组成，呈灰黄与红褐色调，表面有明显的垂直水侵蚀沟槽与风蚀纹理。\\n* **前景与远景**：\\n  * **前景**：位于较高处的一处土石悬崖边缘，地表覆盖极稀疏的耐旱低矮灌草。\\n  * **远景**：后方为平缓延伸的高原边缘或长条状断崖山脊，上方天空呈浅淡云层分布。\\n* **光影与色调**：光线由侧上方照射，山岩阴阳面光影反差强烈，突显了峰丛错落的层次与沟壑深度。\\n\\n### 2. 可见人工设施与文字\\n* **建筑与道路**：位于画面右下角沟谷底部平地上，可见建有硬化路面、盘山公路以及包含数排带有蓝灰色顶棚的长条形遮阳棚/停车场设施，属于典型的景区内部交通站点或服务集散区域。\\n* **文字/水印**：画面右下角边缘隐约有一行红色的摄影师个人水印字迹，其他自然景观和设施区域均未见可辨识的景区标牌或文字。\\n\\n---\\n\\n### 3. 地点相符性评估与证据区分\\n\\n#### A. 画面直接可见的支撑证据\\n* **地貌特征吻合**：画面中呈现的厚层新生代砂砾岩（或红层砾岩）经断裂抬升与侵蚀形成的峰柱群、峡谷深切与大面积“石林”景观，与景泰黄河石林国家地质公园最具标志性的基岩峰丛峡谷地貌高度一致。\\n* **景区布局特征**：右下角深陷于峡谷底部的平坦交通道路及长条形换乘/停车顶棚，与景泰黄河石林沟谷游览起点（如二十二道弯下方或饮马大峡谷周边服务集散区）的实际基础设施形态相符。\\n\\n#### B. 需依赖文件语境（源数据）确认的内容\\n* **行政归属与官方名称**：画面中没有任何直接可见的标识牌或路碑显示“景泰”、“黄河”或“国家地质公园”字样；确定其具体位于“甘肃省白银市景泰县”以及确切定名为“黄河石林国家地质公园”，必须依赖源文件标题（`File:黄河石林国家地质公园.jpg`）及页面描述语境。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:59596) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

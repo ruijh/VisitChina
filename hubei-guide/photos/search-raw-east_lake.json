@@ -1,0 +1,6 @@
+(node:2040) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)
+error: connector_tool_error: 调用结果不可用 (latency_ms=0)
+
+
+Command exited with code 1

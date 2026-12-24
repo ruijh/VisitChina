@@ -1,0 +1,42 @@
+{
+  "complete": true,
+  "zoom": 10,
+  "source_features": 324702,
+  "outputs": {
+    "osm_place.json": {
+      "features": 252143,
+      "complete": true,
+      "sha256": "f9479ed7254b5508264e0cad78d27899f4af3dbc09d3e7ef22c60442a9c6834b"
+    },
+    "osm_water.json": {
+      "features": 8853,
+      "complete": true,
+      "sha256": "b056c4bc844d6534800d372816af6dd3c9a5a997bbad98c5dc4222a90f5046a7"
+    },
+    "osm_waterway.json": {
+      "features": 4364,
+      "complete": true,
+      "sha256": "4e5b043bade774fb36b2da0259e443a2db75dcd5b5ea1283622aa5d3c1102123"
+    },
+    "osm_water_name.json": {
+      "features": 713,
+      "complete": true,
+      "sha256": "0f8754bbe7aaa754887085f9568b90f3731033d2b6e9b3ee8020cf7f1ba0be32"
+    },
+    "osm_mountain_peak.json": {
+      "features": 10596,
+      "complete": true,
+      "sha256": "9f5625d5f0df5357f0b66abde0a636cbaadc6082e63148a5b24c7d020ce123cf"
+    },
+    "osm_park.json": {
+      "features": 1648,
+      "complete": true,
+      "sha256": "171d4d8f300a142eaa830518f2cd95a76c4b7f05523253478a7c809b82df738c"
+    }
+  },
+  "errors": [],
+  "covers_required_tiles": true,
+  "retains_source_ids_and_all_tile_properties": true,
+  "decoder": "mapbox-vector-tile 2.3.0 installed ./tools/vendor",
+  "geometry_note": "WGS84 un-clipped per tile, includes buffer. MVT IDs local; no fabricated OSM ids; duplicate clipped fragments intentionally retained."
+}

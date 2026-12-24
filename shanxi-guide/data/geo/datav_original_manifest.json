@@ -1,0 +1,106 @@
+{
+  "adcode": 140000,
+  "datum": "GCJ-02 (unmodified originals)",
+  "features": [
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140100_full.json",
+      "bytes": 63198,
+      "sha256": "805882eee96aa527a2b6e18af2ea6050d6625dc4615e3a8ff84aa60d06ad936e",
+      "adcode": 140100,
+      "name": "太原市",
+      "feature_count": 10
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140200_full.json",
+      "bytes": 46564,
+      "sha256": "cf8e9cd2dc9f42c00779df700a0fb97577af4975637ff8dc805c1b6eae02814c",
+      "adcode": 140200,
+      "name": "大同市",
+      "feature_count": 10
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140300_full.json",
+      "bytes": 29036,
+      "sha256": "4da833f8187ff96c105adba8e6be321376a5edb7a8fd5a6cb77957eb6ac69ab2",
+      "adcode": 140300,
+      "name": "阳泉市",
+      "feature_count": 5
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140400_full.json",
+      "bytes": 67464,
+      "sha256": "8e83ab9976bd85aeee37b828ca2b1149517bb87cd0b1009f003e8335dbf4149e",
+      "adcode": 140400,
+      "name": "长治市",
+      "feature_count": 12
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140500_full.json",
+      "bytes": 43418,
+      "sha256": "124c7e950979f76e390999b8259cddbea51fd8a738fb166aad13bf7ddd9a41a8",
+      "adcode": 140500,
+      "name": "晋城市",
+      "feature_count": 6
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140600_full.json",
+      "bytes": 44130,
+      "sha256": "0c4dce9d473594cfb9c22428faf19e43f7de088c99aaf22cbe365e57c4b51f44",
+      "adcode": 140600,
+      "name": "朔州市",
+      "feature_count": 6
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140700_full.json",
+      "bytes": 72158,
+      "sha256": "3c35cd60fff8723fab73335ce757b21073c5774791186cd18c7e3ef262605a49",
+      "adcode": 140700,
+      "name": "晋中市",
+      "feature_count": 11
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140800_full.json",
+      "bytes": 94336,
+      "sha256": "7d751564ce9c6263c9e4417fb031150867d8b74a07fb4fc457fad8b7dc68c520",
+      "adcode": 140800,
+      "name": "运城市",
+      "feature_count": 13
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140900_full.json",
+      "bytes": 69906,
+      "sha256": "89703a4890b0a7d14438cb818648128eeac35be2309f060f0e2103abef7e7965",
+      "adcode": 140900,
+      "name": "忻州市",
+      "feature_count": 14
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141000_full.json",
+      "bytes": 91031,
+      "sha256": "eab420a3764f876ddcd5023b08ff317e13a13fe8e3b19ad5bf68932379d3a19d",
+      "adcode": 141000,
+      "name": "临汾市",
+      "feature_count": 17
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141100_full.json",
+      "bytes": 69701,
+      "sha256": "ab99967d4b45088afbe6de0ce60621afa32a7d4dbe6510bdaa8f83730e1a3574",
+      "adcode": 141100,
+      "name": "吕梁市",
+      "feature_count": 13
+    }
+  ],
+  "shanxi_full.json": {
+    "url": "https://geo.datav.aliyun.com/areas_v3/bound/140000_full.json",
+    "bytes": 60906,
+    "sha256": "5da8144cc2d3a6ab6be40a63fd2ed099a33f1deae8e727214542e73f410ff607",
+    "feature_count": 11
+  },
+  "shanxi_outline.json": {
+    "url": "https://geo.datav.aliyun.com/areas_v3/bound/140000.json",
+    "bytes": 18344,
+    "sha256": "9fdf738dc6a3e8fd7a7797f18658f605aee828da2f46c274b4d7dfca6bc0b1d7",
+    "feature_count": 1
+  }
+}

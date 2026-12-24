@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "maiji",
+    "name": "麦积山石窟",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\maiji\\Majishan_entire_hill_20090226.jpg",
+    "source_title": "File:Majishan entire hill 20090226.jpg",
+    "source_desc": "View of the entire Maji hill, with all its grottoes, sculptures and stairs.",
+    "page": "https://commons.wikimedia.org/wiki/File:Majishan_entire_hill_20090226.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\maiji\\\\Majishan_entire_hill_20090226.jpg\",\n  \"filename\": \"Majishan_entire_hill_20090226.jpg\",\n  \"bytes\": 788209,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/c7798833-cb06-4ef8-8eb1-5c788b6f616c.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:27900) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于提供的图像及相关文件信息，对该实景照片的客观描述与地点核验如下：\\n\\n### 1. 图像可见主体、地貌与建筑特征描述\\n* **地质与地貌**：\\n  * 主体为一座高耸、近乎垂直的孤峰崖壁，岩体呈红褐色砾岩/砂砾岩质感，表面布满垂直水侵蚀痕迹与微凹的天然及人工小洞穴。\\n  * 崖顶覆盖着茂密的树林，树梢与枝叶覆有一层白雪。\\n  * 下方与前景为交错的树木（冬季脱叶乔木与少量常绿松柏），树枝与地面同样覆盖着明显积雪。\\n* **建筑与栈道工程**：\\n  * 崖壁中部及中下部开凿并悬空架设了多层、密集交错的“之”字形悬空木质/混凝土栈道、台阶与红色护栏，自下而上贯穿多层崖面。\\n  * 栈道沿线分布着大量人工开凿的石窟门洞（石窟洞口）与窗孔，内设木质门窗结构。\\n  * 崖壁高处横向延伸出长条状檐顶走廊栈道，右上方局部可见装有防护板或棚架的结构。\\n* **石刻造像**：\\n  * 崖壁中层偏左侧的栈道交汇处，清晰可见一组大型摩崖浮雕佛教造像：中央为一尊高大的立姿主佛，两侧各立有一尊体型稍小的大型菩萨/胁侍像。\\n* **文字标识**：\\n  * 画面中无任何清晰可见或可辨读的题刻、标牌及文字。\\n\\n---\\n\\n### 2. 与地点（麦积山石窟，ID=maiji）相符性评估\\n* **高度相符的视觉证据**：\\n  * **独特的悬崖栈道系统**：麦积山石窟以“绝壁凿穴、层叠凌空栈道”闻名，画面中贴附于垂直峭壁之上的多层凌空栈道与网状踏步完全符合该遗址的标准外观特征。\\n  * **标志性摩崖大佛**：左侧崖壁上的巨型露天一佛二胁侍贴壁造像（即麦积山西崖大佛/第98窟外壁造像）位置、比例与造型与麦积山石窟完全一致。\\n  * **红褐色麦垛状砾岩崖体**：典型的新近纪红层砂砾岩地貌与平顶圆峰构造，与天水麦积山独特的地形地貌完全吻合。\\n\\n---\\n\\n### 3. 需依赖文件页语境/外部元数据确定的信息\\n* **确切地名与行政归属**：图像中未见任何地名标识牌，无法仅通过画面字面确认其为“甘肃天水麦积山石窟”，需依赖文件标题与描述确认。\\n* **拍摄时间**：文件名中的日期 `20090226`（2009年2月26日）及降雪的具体历史天气记录，属于外部EXIF或上传者元数据，不可仅凭画面视觉内容独立推导。\\n* **造像与洞窟具体编号**：例如左侧浮雕大佛对应的具体洞窟编号（如第98窟等）、各层栈道通往的洞窟具体年代（北朝至隋唐等），属于文保专业背景知识，画面中无文字说明。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:13420) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

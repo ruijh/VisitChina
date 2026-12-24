@@ -1,0 +1,29 @@
+{
+ "image_info": [
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/63cc8db8-015b-47d1-862d-967a21dc9c0b.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是南山一棵树（重庆南岸区南山半山俯瞰渝中半岛的观景地标）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/cb552185-5870-4418-9d91-6a2671756dff.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是朝天门·来福士（重庆渝中区两江交汇朝天门与来福士广场）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/1ebf4815-f9d0-4237-89a0-6dcf9ba51e54.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是重庆中国三峡博物馆（重庆渝中区）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/e46fff70-d6da-421f-99f6-d9c0ab82f334.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是重庆市人民大礼堂（重庆渝中区）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-24/c80ddedf-b927-4199-a576-dd468cd98699.jpg",
+   "mime_type": "image/jpeg",
+   "prompt": "这是重庆湖广会馆（重庆渝中区清代禹王宫等会馆建筑群）的站点终图。请真实观察后简洁回答：(1)实际画面内容（主体、环境、昼夜）；(2)是否为该地点真实现场照片（是/否+理由）；(3)有无水印文字；(4)一句20-35字中文图注（仅写实际可见内容）。"
+  }
+ ]
+}

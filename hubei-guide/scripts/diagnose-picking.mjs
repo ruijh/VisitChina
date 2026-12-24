@@ -1,0 +1,36 @@
+import puppeteer from 'puppeteer-core';
+import path from 'node:path';
+import fs from 'node:fs/promises';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const browser=await puppeteer.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+try {
+ const page=await browser.newPage();
+ await page.setViewport({width:1080,height:760,deviceScaleFactor:1});
+ await page.emulateMediaFeatures([{name:'prefers-reduced-motion',value:'reduce'}]);
+ const errors=[]; page.on('pageerror',e=>{errors.push(e.message);console.log('RUNTIME_ERROR',e.message)});
+ await page.setDefaultTimeout(90000);
+ page.on('console', m => console.log('BROWSER', m.text()));
+ await page.evaluateOnNewDocument(() => { window.__debugPicking = true; });
+ await page.goto(pathToFileURL(path.join(root,'dist/hubei-3d-travel-map.html')).href,{waitUntil:'domcontentloaded'});
+ await page.waitForFunction(()=>window.__hubeiMap?.ready,{timeout:3000});
+ await page.evaluate(()=>window.__hubeiMap.select('mingxianling'));
+ await page.waitForFunction(()=>window.__hubeiMap?.ready,{timeout:90000});
+ await page.evaluate(()=>{const g=window.__hubeiMap;g.setAnim(false);g.setCamera({target:{x:0,y:.6,z:2},dist:120,theta:-.3,phi:.9});});
+ await page.waitForFunction(()=>window.__hubeiMap.state().settled,{timeout:90000});
+ await page.click('#btn-close');
+ await page.mouse.move(460,410);await page.mouse.down();await page.mouse.move(610,465,{steps:8});await page.mouse.up();
+ await page.mouse.wheel({deltaY:-500});
+ await page.mouse.move(550,420);await page.mouse.down({button:'right'});await page.mouse.move(670,475,{steps:8});await page.mouse.up({button:'right'});
+ await page.waitForFunction(()=>window.__hubeiMap.state().settled,{timeout:90000});
+ const capture=await page.evaluate(()=>({state:window.__hubeiMap.state(),stops:window.__hubeiMap.stops.map(s=>({id:s.id,pin:window.__hubeiMap.pin(s.id)})).filter(s=>s.pin.screen&&s.pin.baseScreen)}));
+ console.log('候选可见站点', JSON.stringify(capture.stops.map(s=>({id:s.id,screen:s.pin.screen,base:s.pin.baseScreen}))));
+ const s=capture.stops.find(s=>s.id==='yellow_crane');
+ const x=s.pin.screen.x,y=(s.pin.screen.y+s.pin.baseScreen.y)/2;
+ const point=await page.evaluate(({x,y})=>({element:document.elementFromPoint(x,y)?.outerHTML?.slice(0,180),x,y}),{x,y});
+ await page.mouse.click(x,y);
+ const after=await page.evaluate(()=>({state:window.__hubeiMap.state(),stops:window.__hubeiMap.stops.map(s=>({id:s.id,pin:window.__hubeiMap.pin(s.id)})).filter(s=>s.pin.screen&&s.pin.baseScreen)}));
+ console.log('运行时异常',JSON.stringify(errors));
+ console.log(JSON.stringify({point,before:capture.state,after:after.state,nearby:capture.stops.filter(s=>Math.hypot(s.pin.screen.x-x,s.pin.screen.y-y)<130)},null,2));
+ await fs.writeFile(path.join(root,'verify','picking-diagnostic.json'),JSON.stringify({point,capture,after},null,2));
+} catch(e) {console.log(e.stack)} finally {await browser.close()}

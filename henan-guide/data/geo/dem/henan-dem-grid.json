@@ -1,0 +1,15 @@
+{
+ "z": 10,
+ "gridWidth": 448,
+ "gridHeight": 432,
+ "bbox": [
+  110.0390625,
+  31.35363694150098,
+  116.71875,
+  36.5978891330702
+ ],
+ "gridMaskCoverage": 0.460906498015873,
+ "elevationUnit": "metre (int16, rounded)",
+ "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png",
+ "decodedWith": "elev = R*256 + G + B/256 - 32768"
+}

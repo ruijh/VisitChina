@@ -1,0 +1,275 @@
+{
+ "generatedAt": "2026-12-24T10:54:47.520242",
+ "source": "DataV areas_v3 (GCJ-02 raw preserved)",
+ "files": {
+  "province": {
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/610000.json",
+   "path": "data/raw/boundary/datav-610000.json",
+   "sha256": "85aafe012ff394de7d2607dd0dbdac11d94a99edee349d3b952e549b489abcb9"
+  },
+  "cities": {
+   "url": "https://geo.datav.aliyun.com/areas_v3/bound/610000_full.json",
+   "path": "data/raw/boundary/datav-610000-full.json",
+   "sha256": "969ca94cc865bf3a37c22e30d7c0125196fd22175f7c212953185f7c67921682",
+   "fetch": "cached"
+  }
+ },
+ "cities": [
+  {
+   "adcode": 610100,
+   "name": "西安市",
+   "wgs84": {
+    "polygons": 2,
+    "rings": 2,
+    "holes": 0,
+    "min_ring_points": 5,
+    "min_ring_area": 0.00025093219331627113,
+    "valid": true,
+    "area_deg2": 0.9859199724274051,
+    "bounds": [
+     107.661199,
+     33.695819,
+     109.817086,
+     34.744024
+    ]
+   },
+   "max_residual_deg": 0.0
+  },
+  {
+   "adcode": 610200,
+   "name": "铜川市",
+   "wgs84": {
+    "polygons": 1,
+    "rings": 1,
+    "holes": 0,
+    "min_ring_points": 119,
+    "min_ring_area": 0.38601546024321143,
+    "valid": true,
+    "area_deg2": 0.38601546024321143,
+    "bounds": [
+     108.579019,
+     34.805997,
+     109.490362,
+     35.580968
+    ]
+   },
+   "max_residual_deg": 7.105427357601002e-15
+  },
+  {
+   "adcode": 610300,
+   "name": "宝鸡市",
+   "wgs84": {
+    "polygons": 1,
+    "rings": 1,
+    "holes": 0,
+    "min_ring_points": 275,
+    "min_ring_area": 1.7734847807828278,
+    "valid": true,
+    "area_deg2": 1.7734847807828278,
+    "bounds": [
+     106.309865,
+     33.581238,
+     108.048226,
+     35.106398
+    ]
+   },
+   "max_residual_deg": 0.0
+  },
+  {
+   "adcode": 610400,
+   "name": "咸阳市",
+   "wgs84": {
+    "polygons": 1,
+    "rings": 1,
+    "holes": 0,
+    "min_ring_points": 210,
+    "min_ring_area": 1.018235194015247,
+    "valid": true,
+    "area_deg2": 1.018235194015247,
+    "bounds": [
+     107.647237,
+     34.197314,
+     109.16804,
+     35.541278
+    ]
+   },
+   "max_residual_deg": 0.0
+  },
+  {
+   "adcode": 610500,
+   "name": "渭南市",
+   "wgs84": {
+    "polygons": 1,
+    "rings": 1,
+    "holes": 0,
+    "min_ring_points": 234,
+    "min_ring_area": 1.2795429911263745,
+    "valid": true,
+    "area_deg2": 1.2795429911263745,
+    "bounds": [
+     108.962574,
+     34.2113,
+     110.604084,
+     35.854338
+    ]
+   },
+   "max_residual_deg": 2.1316282072803006e-14
+  },
+  {
+   "adcode": 610600,
+   "name": "延安市",
+   "wgs84": {
+    "polygons": 1,
+    "rings": 1,
+    "holes": 0,
+    "min_ring_points": 450,
+    "min_ring_area": 3.7210460421067215,
+    "valid": true,
+    "area_deg2": 3.7210460421067215,
+    "bounds": [
+     107.655066,
+     35.345279,
+     110.545888,
+     37.497817
+    ]
+   },
+   "max_residual_deg": 0.0
+  },
+  {
+   "adcode": 610700,
+   "name": "汉中市",
+   "wgs84": {
+    "polygons": 1,
+    "rings": 1,
+    "holes": 0,
+    "min_ring_points": 357,
+    "min_ring_area": 2.613531901483931,
+    "valid": true,
+    "area_deg2": 2.613531901483931,
+    "bounds": [
+     105.489771,
+     32.148321,
+     108.274616,
+     33.876098
+    ]
+   },
+   "max_residual_deg": 0.0
+  },
+  {
+   "adcode": 610800,
+   "name": "榆林市",
+   "wgs84": {
+    "polygons": 1,
+    "rings": 1,
+    "holes": 0,
+    "min_ring_points": 572,
+    "min_ring_area": 4.4059089995879255,
+    "valid": true,
+    "area_deg2": 4.4059089995879255,
+    "bounds": [
+     107.252987,
+     36.818497,
+     111.240997,
+     39.585785
+    ]
+   },
+   "max_residual_deg": 1.4210854715202004e-14
+  },
+  {
+   "adcode": 610900,
+   "name": "安康市",
+   "wgs84": {
+    "polygons": 1,
+    "rings": 1,
+    "holes": 0,
+    "min_ring_points": 301,
+    "min_ring_area": 2.263087542701185,
+    "valid": true,
+    "area_deg2": 2.263087542701185,
+    "bounds": [
+     108.017141,
+     31.707159,
+     110.201297,
+     33.843243
+    ]
+   },
+   "max_residual_deg": 3.552713678800501e-15
+  },
+  {
+   "adcode": 611000,
+   "name": "商洛市",
+   "wgs84": {
+    "polygons": 1,
+    "rings": 2,
+    "holes": 1,
+    "min_ring_points": 5,
+    "min_ring_area": 0.00025093219331627113,
+    "valid": true,
+    "area_deg2": 1.9016066923006565,
+    "bounds": [
+     108.565497,
+     33.099044,
+     111.021062,
+     34.433367
+    ]
+   },
+   "max_residual_deg": 1.4210854715202004e-14
+  }
+ ],
+ "province": {
+  "wgs84": {
+   "polygons": 1,
+   "rings": 1,
+   "holes": 0,
+   "min_ring_points": 1240,
+   "min_ring_area": 20.348379576775475,
+   "valid": true,
+   "area_deg2": 20.348379576775475,
+   "bounds": [
+    105.489771,
+    31.707159,
+    111.240997,
+    39.585785
+   ]
+  },
+  "max_residual_deg": 1.7763568394002505e-14
+ },
+ "province_source": "areas_v3/bound/610000.json (province feature)",
+ "city_union": {
+  "polygons": 1,
+  "rings": 1,
+  "holes": 0,
+  "min_ring_points": 1240,
+  "min_ring_area": 20.348379576775482,
+  "valid": true,
+  "area_deg2": 20.348379576775482,
+  "bounds": [
+   105.489771,
+   31.707159,
+   111.240997,
+   39.585785
+  ]
+ },
+ "union_check": {
+  "symmetric_diff_area_deg2": 0.0,
+  "province_area_deg2": 20.348379576775475,
+  "symdiff_ratio": 0.0,
+  "city_area_sum_deg2": 20.348379576775486,
+  "city_overlap_check": "pairwise overlaps measured below",
+  "pairwise_overlap_area_deg2": 0.0,
+  "passed": true,
+  "note": "province outline from DataV 610000.json vs union of 10 prefecture cities from 610000_full.json; both transformed independently GCJ-02 -> WGS-84 (12 fixed-point iterations)"
+ },
+ "outputs": {
+  "province": {
+   "path": "data/boundary/shaanxi-province-wgs84.geojson",
+   "sha256": "dd2e9093fb832de9c4f1001b5c06acafbda93fd070af3960e5c29f6b5a9c94ba",
+   "bytes": 51226
+  },
+  "cities": {
+   "path": "data/boundary/shaanxi-cities-wgs84.geojson",
+   "sha256": "536d67beb5256b19fe2d82d0d5e0d1d25feca8e17d84bb097c38846b448e32e4",
+   "bytes": 125164
+  }
+ }
+}

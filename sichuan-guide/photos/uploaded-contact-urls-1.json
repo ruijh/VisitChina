@@ -1,0 +1,74 @@
+{
+  "qingcheng": {
+    "file": "E:\\3D地图\\sichuan-guide\\photos\\contact-qingcheng.jpg",
+    "filename": "contact-qingcheng.jpg",
+    "bytes": 229267,
+    "mime_type": "image/jpeg",
+    "temp_url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/da327f6a-8b29-4e90-8b2f-0d829080ef6b.jpg",
+    "expires_in_seconds": 86400
+  },
+  "emei": {
+    "file": "E:\\3D地图\\sichuan-guide\\photos\\contact-emei.jpg",
+    "filename": "contact-emei.jpg",
+    "bytes": 105978,
+    "mime_type": "image/jpeg",
+    "temp_url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/efd119ab-3e77-4be2-973e-a854c5a0e23c.jpg",
+    "expires_in_seconds": 86400
+  },
+  "leshan": {
+    "file": "E:\\3D地图\\sichuan-guide\\photos\\contact-leshan.jpg",
+    "filename": "contact-leshan.jpg",
+    "bytes": 226662,
+    "mime_type": "image/jpeg",
+    "temp_url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/e040e4fb-b005-412d-93da-f56e96d0cfe6.jpg",
+    "expires_in_seconds": 86400
+  },
+  "jiuzhai": {
+    "file": "E:\\3D地图\\sichuan-guide\\photos\\contact-jiuzhai.jpg",
+    "filename": "contact-jiuzhai.jpg",
+    "bytes": 226190,
+    "mime_type": "image/jpeg",
+    "temp_url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/12be28f0-bf8e-4f83-889f-dd6a4fae26db.jpg",
+    "expires_in_seconds": 86400
+  },
+  "huanglong": {
+    "file": "E:\\3D地图\\sichuan-guide\\photos\\contact-huanglong.jpg",
+    "filename": "contact-huanglong.jpg",
+    "bytes": 298465,
+    "mime_type": "image/jpeg",
+    "temp_url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/09050dad-1c08-44fb-ab9b-87828f0a7536.jpg",
+    "expires_in_seconds": 86400
+  },
+  "sanxingdui": {
+    "file": "E:\\3D地图\\sichuan-guide\\photos\\contact-sanxingdui.jpg",
+    "filename": "contact-sanxingdui.jpg",
+    "bytes": 225672,
+    "mime_type": "image/jpeg",
+    "temp_url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/0e6c5914-48f1-458c-a721-8304de9290cb.jpg",
+    "expires_in_seconds": 86400
+  },
+  "panda": {
+    "file": "E:\\3D地图\\sichuan-guide\\photos\\contact-panda.jpg",
+    "filename": "contact-panda.jpg",
+    "bytes": 215367,
+    "mime_type": "image/jpeg",
+    "temp_url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/bd946b7a-2d97-40cc-98a0-24013a295819.jpg",
+    "expires_in_seconds": 86400
+  },
+  "wuhou": {
+    "file": "E:\\3D地图\\sichuan-guide\\photos\\contact-wuhou.jpg",
+    "filename": "contact-wuhou.jpg",
+    "bytes": 338946,
+    "mime_type": "image/jpeg",
+    "temp_url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/e2478956-080d-4e76-814f-e2df20b3c1cf.jpg",
+    "expires_in_seconds": 86400
+  },
+  "kuanzhai": {
+    "file": "E:\\3D地图\\sichuan-guide\\photos\\contact-kuanzhai.jpg",
+    "filename": "contact-kuanzhai.jpg",
+    "bytes": 367720,
+    "mime_type": "image/jpeg",
+    "temp_url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/c9d3cffe-c275-4a7d-9cc3-84974f9e5bcb.jpg",
+    "expires_in_seconds": 86400
+  }
+}

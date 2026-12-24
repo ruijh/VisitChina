@@ -1,0 +1,23 @@
+{
+  "name": "jiangsu-guide",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "audit": "node scripts/audit_data.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@mapbox/vector-tile": "^3.0.0",
+    "esbuild": "^0.28.2",
+    "pbf": "^5.2.1",
+    "puppeteer-core": "^26.3.0",
+    "sharp": "^0.35.6",
+    "three": "^0.188.0"
+  }
+}

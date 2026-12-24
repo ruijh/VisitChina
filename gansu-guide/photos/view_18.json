@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "guan_egou",
+    "name": "宕昌官鹅沟",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\guan_egou\\official.jpg",
+    "source_title": "Winter wonderland: The enchanting beauty of Guan'egou",
+    "source_desc": "Winter in Guan’egou Scenic Area, Longnan, Gansu; [Photo provided to gogansu.com]",
+    "page": "https://www.gogansu.com/2024-12/10/c_1052022.htm"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\guan_egou\\\\official.jpg\",\n  \"filename\": \"official.jpg\",\n  \"bytes\": 366853,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/eec6c215-fc78-4c82-ab53-b3642a9f858d.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:47928) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于对本张实景照片的观察，视觉内容及地点证据评估如下：\\n\\n### 1. 画面可见主体、地形与建筑描述\\n* **前景**：大量被白雪覆盖的树枝与灌木丛交错分布在镜头前，部分细枝上残留有带雪的褐色枯叶，形成天然取景框。\\n* **中景（核心景观）**：\\n  * 一处水质清澈、带有倒影的高山湖面/静水潭。\\n  * 湖对岸为一道横向展开的岩石叠水瀑布群，水流自多处断崖跌落汇入下方水体。\\n  * 瀑布上方沿线隐约可见人工修筑的堤坝、拦水沿或带有平直护栏的栈道/路面。\\n  * 瀑布带周边及石滩上的植被均覆盖着厚重的新雪。\\n* **远景（地形与建筑）**：\\n  * 谷底延伸方向为陡峭的高山峡谷山体，两侧山坡覆盖着被积雪封冻的密林。\\n  * 山谷深处沿岸隐约可见少量建筑群（疑似民居或景区设施）的白色/浅色屋顶轮廓。\\n  * 天空呈冬日雾霾或阴雪天气特有的灰白色调。\\n* **文字**：画面中**无任何可见文字、标牌或文字石刻**。\\n\\n---\\n\\n### 2. 与地点（宕昌官鹅沟）相符的证据评估\\n\\n* **照片内可见的吻合特征**：\\n  * **自然地形与水文特征**：画面展现的高山深谷、多级跌水瀑布、阶梯状湖泊（海子）与峡谷原始冷温带森林，高度吻合甘肃陇南宕昌官鹅沟国家森林公园/地质公园典型的喀斯特及峡谷叠水地貌风格。\\n  * **气候与季相**：深冬降雪后的山林与未完全封冻的流动瀑布景观，与陇南秦巴山地、岷山余脉高海拔峡谷的冬景一致。\\n\\n* **必须依赖文件页语境确认的信息**：\\n  * 照片中并未出现带有“官鹅沟”字样的景区标牌、标志性独立雕塑或无可替代的地标性构筑物。\\n  * 西南与西北交界地带（如川西北、陇南等高山峡谷区域）存在大量地形与植被相似的喀斯特跌水海子景观。\\n  * 因此，**确认该画面拍摄于“甘肃省陇南市宕昌县官鹅沟景区”的确凿归属，完全依赖于源文件标题**（*Winter wonderland: The enchanting beauty of Guan'egou*）**及网页发布说明**（*gogansu.com*）。照片本身仅能作为符合该地理生境特征的佐证。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:50788) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

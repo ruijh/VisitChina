@@ -1,0 +1,646 @@
+{
+  "province": "北京市",
+  "generatedFrom": [
+    "research/photo-metadata.json",
+    "research/vision/report-01-20.json",
+    "photos/decode-check.json"
+  ],
+  "items": [
+    {
+      "id": "beijing_01",
+      "name": "故宫午门",
+      "file": "photos/final/beijing_01.jpg",
+      "title": "Meridian Gate (Forbidden City) 2015 August.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Meridian_Gate_(Forbidden_City)_2015_August.jpg",
+      "artist": "Author Morio",
+      "license": "CC BY-SA 4.0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "CC-BY-SA-4.0",
+        "Self-published work",
+        "Photos taken by Morio/Forbidden City",
+        "Meridian Gate (Forbidden City)"
+      ],
+      "visualEvidence": "画面中的建筑是**北京故宫（紫禁城）的午门**。\n\n对您提出的核验点逐一确认如下：\n\n1. **凹字形红色城台**：**完全可见**。午门平面呈典型的“凹”字形，正楼所在城台与向前伸出的两侧翼楼（雁翅楼）构筑了高大厚重的红色城墙，环抱形成前方的方场，特征极其明显。\n2. **重檐城楼与门洞**：**清晰可见**。正中城台上座落着重檐庑殿顶的巍峨城楼，角楼与廊庑相连；城台下方可清楚辨识入宫的城门洞（以及现代设置的检票闸机通道）。\n3. **确认是北京故宫午门（排除越南顺化午门）**：**完全支持**。\n   * **建筑形制**：顺化皇城的午门上盖为越南阮朝风格的敞开式“五凤楼”（木结构色彩、屋顶样式与尺度迥异）；而图中是典型中国明清官式皇家建筑（黄琉璃瓦重檐庑殿顶、红色城台、汉白玉栏杆）。\n   * **环境细节**：前方铺设大块整齐的条石地面，立有现代故宫博物院的中文导流标识牌及检票闸机设施。\n\n**结论**：该照片准确无误，核验结果为**北京故宫午门**。",
+      "visualConclusion": "角楼与廊庑相连；城台下方可清楚辨识入宫的城门洞（以及现代设置的检票闸机通道）。\n3. **确认是北京故宫午门（排除越南顺化午门）**：**完全支持**。\n   * **建筑形制**：顺化皇城的午门上盖为越南阮朝风格的敞开式“五凤楼”（木结构色彩、屋顶样式与尺度迥异）；而图中是典型中国明清官式皇家建筑（黄琉璃瓦重檐庑殿顶、红色城台、汉白玉栏杆）。\n   * **环境细节**：前方铺设大块整齐的条石地面，立有现代故宫博物院的中文导流标识牌及检票闸机设施。\n\n**结论**：该照片准确无误，核验结果为**北京故宫午门**。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        640
+      ],
+      "bytes": 160795,
+      "sha256": "44c0823b7be3495309fb7db45c6deb1e2e44ec261b56395b21adce4db9e083db",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_02",
+      "name": "八达岭长城",
+      "file": "photos/final/beijing_02.jpg",
+      "title": "Badaling China Great-Wall-of-China-01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Badaling_China_Great-Wall-of-China-01.jpg",
+      "artist": "Author CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "China photographs taken on 2009-06-03",
+        "Information field template with formatting",
+        "Files with coordinates missing SDC location of creation",
+        "Featured pictures on Wikimedia Commons",
+        "Quality images",
+        "Pictures of the day (2020)",
+        "Featured pictures on Wikipedia, Bengali",
+        "CC-BY-SA-3.0",
+        "Self-published work",
+        "Images by Cccefalon",
+        "Images of China by User:Cccefalon",
+        "Quality images by Cccefalon",
+        "Quality images of China by User:Cccefalon",
+        "Quality images of China",
+        "Featured pictures by Cccefalon",
+        "Featured pictures of China",
+        "2009 at the Great Wall of China in Badaling",
+        "Trees of Asia"
+      ],
+      "visualEvidence": "基于图像内容，核验结果如下：\n\n1. **画面景观**：\n   画面呈现的是壮丽的**长城（八达岭段）与崇山峻岭**景观，蓝天下连绵起伏的山脉覆盖着茂密的植被，长城主体顺着险峻的山势起伏延展。\n\n2. **核心特征核验（城墙、敌楼与垛口）**：\n   * **清晰可见**。画面近景至远景中，高耸的砖石城墙完整沿着山脊线蜿蜒延伸。\n   * 沿途各处节点建有方正坚固的**敌楼（敌台、烽火台）**，其上的箭窗与平台构造清晰可辨。\n   * 城墙两侧边缘整齐排列着用于防御射击的**垛口（女墙）**，步道上游人如织。\n\n3. **结论**：\n   图中的建筑风貌、山形地貌及游览步道设施均与北京延庆**八达岭长城**完全相符，**完全支持将其核验为“北京八达岭长城”**。",
+      "visualConclusion": "密的植被，长城主体顺着险峻的山势起伏延展。\n\n2. **核心特征核验（城墙、敌楼与垛口）**：\n   * **清晰可见**。画面近景至远景中，高耸的砖石城墙完整沿着山脊线蜿蜒延伸。\n   * 沿途各处节点建有方正坚固的**敌楼（敌台、烽火台）**，其上的箭窗与平台构造清晰可辨。\n   * 城墙两侧边缘整齐排列着用于防御射击的**垛口（女墙）**，步道上游人如织。\n\n3. **结论**：\n   图中的建筑风貌、山形地貌及游览步道设施均与北京延庆**八达岭长城**完全相符，**完全支持将其核验为“北京八达岭长城”**。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        615
+      ],
+      "bytes": 295332,
+      "sha256": "d6fb52172302437b3f64b2c2d61b6cdaa53e85d81ce2768c37f1ce6abcdd8e3e",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_03",
+      "name": "慕田峪长城",
+      "file": "photos/final/beijing_03.jpg",
+      "title": "Mutianyu Great Wall (6222519140).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mutianyu_Great_Wall_(6222519140).jpg",
+      "artist": "Author Arian Zwegers",
+      "license": "CC BY 2.0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "Files with coordinates missing SDC location of creation",
+        "CC-BY-2.0",
+        "Flickr images reviewed by File Upload Bot (Magnus Manske)",
+        "Photographs by Arian Zwegers",
+        "Great Wall of China at Mutianyu"
+      ],
+      "visualEvidence": "基于画面内容的核验分析如下：\n\n1. **画面景观**：\n   * 画面展现的是典型的**万里长城**雄伟景观，包括由石条和城砖砌筑的宽阔台阶、带有垛口与射孔的城墙、伫立在险要位置的空心敌台（敌楼），以及沿山脊走向无限延伸的砖石防线和几名游览的游客。\n\n2. **核心要素核验**：\n   * **山脊上的长城城墙与敌楼**：清晰可见。近处是一座坚固的双层长城敌楼及宽阔步道，中景和远景中城墙顺着刀削斧劈般的山脊起伏蜿蜒，沿线分布着多座敌楼与烽燧，极具层次感。\n   * **茂密山林**：清晰可见。整条长城穿行于连绵起伏、植被极为茂盛葱郁的崇山峻岭之中，山体绿意浓密。\n\n3. **核验结论**：\n   * **完全支持**该照片为**北京慕田峪长城**。慕田峪长城以极高的植被覆盖率（享有“万里长城，慕田峪独秀”之美誉）、花岗岩与青砖结合的坚固形制及密集相望的敌楼而著称，图中的地貌特征、植被风貌和建筑风格与北京慕田峪长城段高度吻合。",
+      "visualConclusion": "楼**：清晰可见。近处是一座坚固的双层长城敌楼及宽阔步道，中景和远景中城墙顺着刀削斧劈般的山脊起伏蜿蜒，沿线分布着多座敌楼与烽燧，极具层次感。\n   * **茂密山林**：清晰可见。整条长城穿行于连绵起伏、植被极为茂盛葱郁的崇山峻岭之中，山体绿意浓密。\n\n3. **核验结论**：\n   * **完全支持**该照片为**北京慕田峪长城**。慕田峪长城以极高的植被覆盖率（享有“万里长城，慕田峪独秀”之美誉）、花岗岩与青砖结合的坚固形制及密集相望的敌楼而著称，图中的地貌特征、植被风貌和建筑风格与北京慕田峪长城段高度吻合。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        640
+      ],
+      "bytes": 238164,
+      "sha256": "16de635052542883fd9ae4a40f947e05b022384c769fd3a131a43bdda088f539",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_04",
+      "name": "颐和园佛香阁",
+      "file": "photos/final/beijing_04.jpg",
+      "title": "2014.08.27.135520 Paiyun Dian Foxiang Ge Summer Palace Beijing.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2014.08.27.135520_Paiyun_Dian_Foxiang_Ge_Summer_Palace_Beijing.jpg",
+      "artist": "Author Hermann Luyken",
+      "license": "CC0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "Files with coordinates missing SDC location of creation",
+        "CC-Zero",
+        "Self-published work",
+        "China photographs taken on 2014-08-27",
+        "Hall of Dispelling Clouds",
+        "Tower of Buddhist Incense",
+        "August 2014 in Beijing"
+      ],
+      "visualEvidence": "图像核验分析如下：\n\n1. **画面中的建筑**：\n   * 背景高处矗立的是北京颐和园标志性主体建筑——**佛香阁**，其坐落在万寿山前山的方形高石台基之上。\n   * 前景与中景为依山层叠分布的**排云殿建筑群**（包括配殿、连廊、歇山顶殿宇及汉白玉石阶围栏等清代皇家宫殿建筑构件）。\n\n2. **核心景观可见性**：\n   * **明确可见**：画面中央高耸的八角三层四重檐楼阁式建筑即为万寿山上的**佛香阁**，其前方中下部错落有致的黄琉璃瓦歇山顶宫殿建筑群即为**排云殿景区建筑**。\n\n3. **核验结论**：\n   * **完全支持**该照片为北京颐和园佛香阁（及排云殿建筑群）。",
+      "visualConclusion": "的是北京颐和园标志性主体建筑——**佛香阁**，其坐落在万寿山前山的方形高石台基之上。\n   * 前景与中景为依山层叠分布的**排云殿建筑群**（包括配殿、连廊、歇山顶殿宇及汉白玉石阶围栏等清代皇家宫殿建筑构件）。\n\n2. **核心景观可见性**：\n   * **明确可见**：画面中央高耸的八角三层四重檐楼阁式建筑即为万寿山上的**佛香阁**，其前方中下部错落有致的黄琉璃瓦歇山顶宫殿建筑群即为**排云殿景区建筑**。\n\n3. **核验结论**：\n   * **完全支持**该照片为北京颐和园佛香阁（及排云殿建筑群）。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        720
+      ],
+      "bytes": 264547,
+      "sha256": "93da30b15e0f873717cd216a8961af60a813d478e0757aabec094bd733bbc6df",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_05",
+      "name": "天坛祈年殿",
+      "file": "photos/final/beijing_05.jpg",
+      "title": "1 Temple of Heaven.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:1_Temple_of_Heaven.jpg",
+      "artist": "Author star5112",
+      "license": "CC BY-SA 2.0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "CC-BY-SA-2.0",
+        "Flickr images reviewed by FlickreviewR",
+        "Hall of Prayer for Good Harvests"
+      ],
+      "visualEvidence": "照片核验结论如下：\n\n1. **画面中的建筑**：\n   画面中的建筑是**北京天坛祈年殿**（建筑上方的蓝底金边竖匾清晰题有汉满双文“**祈年殿**”字样）。\n\n2. **建筑特征核验**：\n   * **圆形三重檐蓝瓦大殿**：**完全可见**。建筑呈圆形圆攒尖顶，具有标志性的三重檐、深蓝色琉璃瓦屋面以及顶部的鎏金宝顶。\n   * **汉白玉台基**：**可见部分台基及石阶**。殿宇底部环绕着石质台阶与石铺地面（即三层汉白玉台基的最上层平台），因仰角较近拍摄，主要展现了大殿主体和殿前基台石阶。\n\n3. **结论支持**：\n   **完全支持确认为北京天坛祈年殿**。它既不是露天的圜丘坛（无殿宇建筑），也不是天坛公园的大门或祈年门，主体特征完全吻合。",
+      "visualConclusion": "祈年殿**”字样）。\n\n2. **建筑特征核验**：\n   * **圆形三重檐蓝瓦大殿**：**完全可见**。建筑呈圆形圆攒尖顶，具有标志性的三重檐、深蓝色琉璃瓦屋面以及顶部的鎏金宝顶。\n   * **汉白玉台基**：**可见部分台基及石阶**。殿宇底部环绕着石质台阶与石铺地面（即三层汉白玉台基的最上层平台），因仰角较近拍摄，主要展现了大殿主体和殿前基台石阶。\n\n3. **结论支持**：\n   **完全支持确认为北京天坛祈年殿**。它既不是露天的圜丘坛（无殿宇建筑），也不是天坛公园的大门或祈年门，主体特征完全吻合。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        1280
+      ],
+      "bytes": 415797,
+      "sha256": "8d72fad0e2e86b8ddbf85bc57652772d38d2c92b93faf808dd343e8b5e51f215",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_06",
+      "name": "天安门广场",
+      "file": "photos/final/beijing_06.jpg",
+      "title": "Tian'anmen from the square (20200825114150).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tian'anmen_from_the_square_(20200825114150).jpg",
+      "artist": "Author N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "Files with coordinates missing SDC location of creation",
+        "CC-BY-SA-4.0",
+        "Self-published work",
+        "FoP-China",
+        "De minimis",
+        "Beijing photographs taken on 2020-08-25",
+        "Views of the Tiananmen from Tiananmen Square",
+        "August 2020 in Beijing",
+        "Photographs of the national flag of the People's Republic of China in Tiananmen Square"
+      ],
+      "visualEvidence": "针对该照片的核验结果如下：\n\n1. **画面场景**：\n   画面呈现的是从天安门广场开阔区域向北仰望拍摄的**天安门城楼及周边景观**，近景为天安门广场的石板铺装地面，中远景有往来参观的游客以及长安街沿线的交通与护栏。\n\n2. **标志性要素确认**：\n   * **天安门城楼**：清晰可见。红墙黄瓦重檐庑殿顶、正中悬挂的毛主席巨幅画像、城台两侧的大型标语（“中华人民共和国万岁”、“世界人民大团结万岁”）以及城楼前的汉白玉华表均清晰可辨。\n   * **广场空间**：前景展现了大面积平整宽阔的天安门广场开阔地面。\n   * **国旗/旗杆**：画面左侧清晰可见高耸的国旗杆及飘扬的中华人民共和国国旗。\n   * **人民英雄纪念碑**：不可见（拍摄视角为面朝北方拍摄天安门城楼，人民英雄纪念碑位于拍摄者身后的广场南部，因此未入镜）。\n\n3. **核验结论**：\n   **完全支持**。画面中的核心地标与地理特征明确、特征极其独特，可以确认为**北京天安门/天安门广场**。",
+      "visualConclusion": "“中华人民共和国万岁”、“世界人民大团结万岁”）以及城楼前的汉白玉华表均清晰可辨。\n   * **广场空间**：前景展现了大面积平整宽阔的天安门广场开阔地面。\n   * **国旗/旗杆**：画面左侧清晰可见高耸的国旗杆及飘扬的中华人民共和国国旗。\n   * **人民英雄纪念碑**：不可见（拍摄视角为面朝北方拍摄天安门城楼，人民英雄纪念碑位于拍摄者身后的广场南部，因此未入镜）。\n\n3. **核验结论**：\n   **完全支持**。画面中的核心地标与地理特征明确、特征极其独特，可以确认为**北京天安门/天安门广场**。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        640
+      ],
+      "bytes": 160182,
+      "sha256": "d22894ca5667d4ceb69494222a2fe5592dde41716af1051ab906b6d582815bc8",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_07",
+      "name": "景山公园万春亭",
+      "file": "photos/final/beijing_07.jpg",
+      "title": "Jingshan (Coal Hill) Wanchun Pavilion & Qiwang Tower (9869087934).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jingshan_(Coal_Hill)_Wanchun_Pavilion_&_Qiwang_Tower_(9869087934).jpg",
+      "artist": "Author Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "Files with coordinates missing SDC location of creation",
+        "CC-Zero",
+        "Flickr images reviewed by FlickreviewR 2",
+        "Files uploaded by Orizan",
+        "Photographs by Gary Lee Todd",
+        "Buildings in Jingshan Park"
+      ],
+      "visualEvidence": "对该照片的核验结果如下：\n\n1. **画面中的景观**：\n   照片拍摄于**北京景山公园南门内主广场**，向北仰视景山主峰：\n   * **前景/中景建筑**：为依山而建的**绮望楼**（清代供奉孔子牌位的两层殿阁，黄琉璃瓦顶、汉白玉雕花围栏台基）。\n   * **背景自然景观**：为景山五座山峰构成的连绵山体与苍翠古柏林。\n\n2. **是否可见万春亭及山坡亭子**：\n   * **可见**。在绮望楼正上方、景山最高峰的顶部，清晰可见**三重檐四角攒尖顶的万春亭**（北京中轴线制高点）。\n   * 同时在山脊两侧，也可隐约看见山坡上的其他景观亭（左侧山脊为观妙亭/周赏亭，右侧山脊可见辑芳亭/富览亭），构成了经典的景山“五亭”格局。\n\n3. **核验结论**：\n   **完全支持**。该照片是北京景山公园南入口中轴线仰望万春亭的标准全景构图，地理特征明确，完全符合“北京景山公园 / 景山万春亭”的核验要求。",
+      "visualConclusion": "峰构成的连绵山体与苍翠古柏林。\n\n2. **是否可见万春亭及山坡亭子**：\n   * **可见**。在绮望楼正上方、景山最高峰的顶部，清晰可见**三重檐四角攒尖顶的万春亭**（北京中轴线制高点）。\n   * 同时在山脊两侧，也可隐约看见山坡上的其他景观亭（左侧山脊为观妙亭/周赏亭，右侧山脊可见辑芳亭/富览亭），构成了经典的景山“五亭”格局。\n\n3. **核验结论**：\n   **完全支持**。该照片是北京景山公园南入口中轴线仰望万春亭的标准全景构图，地理特征明确，完全符合“北京景山公园 / 景山万春亭”的核验要求。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        640
+      ],
+      "bytes": 137011,
+      "sha256": "e37953346933115fa138508e8e89757927bcea391417d5afbdfc5043aab1764c",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_08",
+      "name": "北海公园白塔",
+      "file": "photos/final/beijing_08.jpg",
+      "title": "White Pagoda in Beihai Park.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:White_Pagoda_in_Beihai_Park.JPG",
+      "artist": "Author Tojan76",
+      "license": "CC BY-SA 3.0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "CC-BY-SA-3.0",
+        "Self-published work",
+        "Taken with Canon Digital IXUS 100 IS",
+        "White Pagoda of Beihai Park",
+        "Ranjana inscriptions"
+      ],
+      "visualEvidence": "经核验，分析如下：\n\n1. **画面中的建筑**：\n   画面中心主体为**藏式覆钵式佛塔（白塔）**，塔身正面设有饰有华丽卷草云纹边框的“眼光门”（佛龛），门内镌刻金色的梵文“十相自在”图案；塔正前方掩映在绿树丛中的是覆有黄色琉璃瓦宝顶的**善因殿**。\n\n2. **建筑辨识（与妙应寺白塔的区别）**：\n   * **是琼华岛白塔**，而非妙应寺白塔。\n   * **区别特征**：妙应寺（白塔寺）白塔为元代建筑，体量更加庞大，塔身没有这种带“十相自在”梵字图符的华丽眼光门，且四周为平地院落；而北海白塔（清顺治年间建）坐落于琼华岛山顶，塔身正面特有此眼光门，且塔前紧邻小巧精致的善因殿。\n\n3. **核验结论**：\n   **完全支持**。照片内容确为**北京北海公园琼华岛白塔**。",
+      "visualConclusion": "的梵文“十相自在”图案；塔正前方掩映在绿树丛中的是覆有黄色琉璃瓦宝顶的**善因殿**。\n\n2. **建筑辨识（与妙应寺白塔的区别）**：\n   * **是琼华岛白塔**，而非妙应寺白塔。\n   * **区别特征**：妙应寺（白塔寺）白塔为元代建筑，体量更加庞大，塔身没有这种带“十相自在”梵字图符的华丽眼光门，且四周为平地院落；而北海白塔（清顺治年间建）坐落于琼华岛山顶，塔身正面特有此眼光门，且塔前紧邻小巧精致的善因殿。\n\n3. **核验结论**：\n   **完全支持**。照片内容确为**北京北海公园琼华岛白塔**。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        720
+      ],
+      "bytes": 206096,
+      "sha256": "207d292b18079dde4921b7b211e8b6728fa65e733688d415435dda1095b3fd39",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_09",
+      "name": "恭王府",
+      "file": "photos/final/beijing_09.jpg",
+      "title": "2014.08.17.155256 Prince Gong%E2%80%99s Mansion Beijing.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2014.08.17.155256_Prince_Gong%E2%80%99s_Mansion_Beijing.jpg",
+      "artist": "Author Hermann Luyken",
+      "license": "CC0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "Files with coordinates missing SDC location of creation",
+        "CC-Zero",
+        "Self-published work",
+        "Taken with Sony DSLR-A100",
+        "Prince Gong Mansion"
+      ],
+      "visualEvidence": "基于图像内容核验如下：\n\n1. **画面建筑与场景**：画面为北京**恭王府入口前的广场及检票排队区域**。左侧为典型的清代王府外围传统中式古建（灰瓦、彩绘大梁），广场上设有安检/排队护栏，游人络绎不绝。\n2. **文字与建筑特征**：画面左侧树立的大型景观石上，清晰刻有红色的**“恭王府”**题字，且建筑风格与布局完全符合恭王府门区规制。\n3. **核验结论**：**完全支持并确认为北京恭王府**，可用于该景点的照片核验与收录。",
+      "visualConclusion": "基于图像内容核验如下：\n\n1. **画面建筑与场景**：画面为北京**恭王府入口前的广场及检票排队区域**。左侧为典型的清代王府外围传统中式古建（灰瓦、彩绘大梁），广场上设有安检/排队护栏，游人络绎不绝。\n2. **文字与建筑特征**：画面左侧树立的大型景观石上，清晰刻有红色的**“恭王府”**题字，且建筑风格与布局完全符合恭王府门区规制。\n3. **核验结论**：**完全支持并确认为北京恭王府**，可用于该景点的照片核验与收录。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        640
+      ],
+      "bytes": 227051,
+      "sha256": "835153da4106cd534e387ca98fd21187c4d36a47a39617cfd9b2167c12cab5e8",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_10",
+      "name": "雍和宫",
+      "file": "photos/final/beijing_10.jpg",
+      "title": "2015-01-14 Yonghe Temple.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2015-01-14_Yonghe_Temple.jpg",
+      "artist": "Jan Bockaert",
+      "license": "CC BY-SA 2.0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "CC-BY-SA-2.0",
+        "Flickr images reviewed by FlickreviewR 2",
+        "Yonghe Temple"
+      ],
+      "visualEvidence": "画面核验分析如下：\n\n1. **建筑描述**：\n   * 画面中展现了一座宏伟的清代皇家藏传佛教风格大型殿宇建筑。\n   * 建筑拥有典型的**黄琉璃瓦重檐屋顶**，脊顶饰有藏传佛教风格的金顶与宝刹；檐下饰有规整华丽的多彩和玺彩画与斗拱；立面为**朱红色的墙体、红漆木棂门窗**，搭配汉白玉及青石台基，展现出皇家寺院的高规格与庄严气势。\n   * 殿前庭院铺有青石地面，植有苍劲古松，院内设有香炉供香客信众敬香参拜。\n\n2. **是否可见红墙黄瓦等实景建筑**：\n   * **是**，画面清晰可见红墙、黄琉璃瓦顶的藏传佛教寺院殿宇实景建筑。\n\n3. **结论**：\n   * 画面内容为真实的实景拍摄（非导览图、平面图或铭牌），完全符合**北京雍和宫**（藏传佛教皇家寺院）的核心建筑景观特征，**支持核验为北京雍和宫**。",
+      "visualConclusion": "有规整华丽的多彩和玺彩画与斗拱；立面为**朱红色的墙体、红漆木棂门窗**，搭配汉白玉及青石台基，展现出皇家寺院的高规格与庄严气势。\n   * 殿前庭院铺有青石地面，植有苍劲古松，院内设有香炉供香客信众敬香参拜。\n\n2. **是否可见红墙黄瓦等实景建筑**：\n   * **是**，画面清晰可见红墙、黄琉璃瓦顶的藏传佛教寺院殿宇实景建筑。\n\n3. **结论**：\n   * 画面内容为真实的实景拍摄（非导览图、平面图或铭牌），完全符合**北京雍和宫**（藏传佛教皇家寺院）的核心建筑景观特征，**支持核验为北京雍和宫**。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        1280,
+        853
+      ],
+      "bytes": 291539,
+      "sha256": "e93a74cf94150c18372e1d31efc300f2a2fd0d50f9fcfc9a202c12159751cfb2",
+      "note": "画面与元数据已核验 · 授权以来源页为准",
+      "replacedFrom": {
+        "reason": "old beijing_10 was a temple guide-map plaque (not real scenery)",
+        "archived": "E:\\3D地图\\beijing-guide\\photos\\rejected\\beijing_10-old-guide-plaque.jpg"
+      }
+    },
+    {
+      "id": "beijing_11",
+      "name": "中国国家博物馆",
+      "file": "photos/final/beijing_11.jpg",
+      "title": "20200110 National Museum of China-1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20200110_National_Museum_of_China-1.jpg",
+      "artist": "Photographer Balon Greyjoy",
+      "license": "CC0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "FoP-China",
+        "Files with coordinates missing SDC location of creation",
+        "CC-Zero",
+        "Self-published work",
+        "Beijing photographs taken on 2020-01-10",
+        "Uploaded with pattypan",
+        "National Museum of China"
+      ],
+      "visualEvidence": "画面核验分析如下：\n\n1. **画面建筑**：图中的建筑是位于北京天安门广场东侧的**中国国家博物馆**（面向天安门广场的西门主立面）。\n2. **可见内容**：画面清晰展示了中国国家博物馆标志性的建筑外观，包括其宏伟的高大方形柱廊、具有民族传统风格的檐部雕花与饰件，以及顶部的红绸、五星金色麦穗徽章装饰构件。\n3. **核验结论**：**支持**作为“中国国家博物馆”的地点代表性照片。",
+      "visualConclusion": "画面核验分析如下：\n\n1. **画面建筑**：图中的建筑是位于北京天安门广场东侧的**中国国家博物馆**（面向天安门广场的西门主立面）。\n2. **可见内容**：画面清晰展示了中国国家博物馆标志性的建筑外观，包括其宏伟的高大方形柱廊、具有民族传统风格的檐部雕花与饰件，以及顶部的红绸、五星金色麦穗徽章装饰构件。\n3. **核验结论**：**支持**作为“中国国家博物馆”的地点代表性照片。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        640
+      ],
+      "bytes": 196119,
+      "sha256": "f92eb282cccbbb72ad4d805156f50c9d99bead2477f7cc0c228bb9b9a383453f",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_12",
+      "name": "首都博物馆",
+      "file": "photos/final/beijing_12.jpg",
+      "title": "2008 Capital Museum, Beijing 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2008_Capital_Museum,_Beijing_01.jpg",
+      "artist": "Gary Lee Todd, Ph.D.",
+      "license": "CC0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "CC-Zero",
+        "Capital Museum",
+        "Flickr images reviewed by FlickreviewR 2"
+      ],
+      "visualEvidence": "这是一张**首都博物馆（西城区复兴门外大街本馆）**的外立面实景照片。针对您的核验要点，详细分析如下：\n\n### 1. 建筑外观描述\n* **屋顶与整体造型**：画面中展现了该建筑标志性的巨大悬挑深色平屋顶（象征中国传统建筑的大挑檐），屋顶下为通透的高大玻璃幕墙。\n* **墙体材质**：中央主体为大面积灰色质感石材墙面（隐喻北京古城墙的砌砖肌理），东侧（画面右侧）为暖色调（木纹/陶板质感）的长方体展厅体量。\n* **标识与细节**：地面立柱导向牌上清晰写有“**北门入口 (North Entrance)**”及中英文指引；停放车辆悬挂北京车牌（京牌），整体环境与复兴门外大街北侧入口广场完全吻合。\n\n### 2. 是否可见标志性的“斜挑青铜圆筒与方形展厅组合外观”？\n* **完全可见，特征极为显著**：\n  * **青铜圆筒（圆锥体）**：位于建筑正面偏左位置，可见一个深绿色、青铜材质的巨大倒锥形斜圆筒体穿透玻璃幕墙“破墙而出”，向下延伸（内部实为椭圆形的青铜器等专题展厅及多功能厅）。\n  * **方形展厅**：位于建筑右侧，为方形暖色实体展厅块体，与左侧的青铜圆锥斜筒形成经典而鲜明的“方与圆、直与斜、现代玻璃与传统材质”的对比。\n\n### 3. 是否支持判定为首都博物馆本馆？\n* **完全支持**。\n  * **排除北京大运河博物馆（首博东馆）**：通州东馆设计概念为“三帆水上行”（三个白色不规则船帆状斜屋顶），与本馆的平顶、长城灰砖墙、青铜斜筒完全不同。\n  * **排除成都金沙遗址博物馆**：金沙博物馆主馆为斜向起坡的覆土斜面多边形现代建筑，无此类大挑檐与青铜穿墙斜圆锥体。\n  * **结论**：本照片确系**西城区复兴门外大街的首都博物馆本馆（主建筑北外立面）**，可准确收录入北京离线地图。",
+      "visualConclusion": "与圆、直与斜、现代玻璃与传统材质”的对比。\n\n### 3. 是否支持判定为首都博物馆本馆？\n* **完全支持**。\n  * **排除北京大运河博物馆（首博东馆）**：通州东馆设计概念为“三帆水上行”（三个白色不规则船帆状斜屋顶），与本馆的平顶、长城灰砖墙、青铜斜筒完全不同。\n  * **排除成都金沙遗址博物馆**：金沙博物馆主馆为斜向起坡的覆土斜面多边形现代建筑，无此类大挑檐与青铜穿墙斜圆锥体。\n  * **结论**：本照片确系**西城区复兴门外大街的首都博物馆本馆（主建筑北外立面）**，可准确收录入北京离线地图。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        1280,
+        853
+      ],
+      "bytes": 234949,
+      "sha256": "f3d7cd54bc477bcf185b9a78329e4a169f650e0f5b9d8c49bf7fdcb183c7cd5c",
+      "note": "画面与元数据已核验 · 授权以来源页为准",
+      "replacedFrom": {
+        "reason": "old beijing_12 showed Jinsha Site Museum in Chengdu, not Capital Museum",
+        "archived": "E:\\3D地图\\beijing-guide\\photos\\rejected\\beijing_12-old-jinsha-mismatch.jpg"
+      }
+    },
+    {
+      "id": "beijing_13",
+      "name": "圆明园大水法遗址",
+      "file": "photos/final/beijing_13.jpg",
+      "title": "Dashuifa 1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dashuifa_1.jpg",
+      "artist": "Author 钉钉",
+      "license": "CC BY-SA 4.0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "CC-BY-SA-4.0",
+        "Self-published work",
+        "China photographs taken on 2021-02-17",
+        "Dashuifa and Yuanyingguan",
+        "February 2021 in Beijing"
+      ],
+      "visualEvidence": "核验结果如下：\n\n1. **画面中的遗址：**  \n   画面所展示的是中国北京**圆明园西洋楼景区**最具代表性的**大水法遗址**（背景上方残存的高大石柱为**远瀛观遗址**的柱石基座）。\n\n2. **是否可见西洋楼石构拱券残迹：**  \n   **可见。** 画面中央清晰可见典型的欧式巴洛克风格汉白玉石构拱门（石拱券）残迹，两侧连带有精美的西洋卷草纹、番花浮雕与弧形石构件，前方则是层叠分布的水池与阶梯石构残迹。\n\n3. **结论：**  \n   **完全支持**核验为“圆明园大水法遗址”。其特征与现场真实地貌及文物现状高度吻合。",
+      "visualConclusion": ". **画面中的遗址：**  \n   画面所展示的是中国北京**圆明园西洋楼景区**最具代表性的**大水法遗址**（背景上方残存的高大石柱为**远瀛观遗址**的柱石基座）。\n\n2. **是否可见西洋楼石构拱券残迹：**  \n   **可见。** 画面中央清晰可见典型的欧式巴洛克风格汉白玉石构拱门（石拱券）残迹，两侧连带有精美的西洋卷草纹、番花浮雕与弧形石构件，前方则是层叠分布的水池与阶梯石构残迹。\n\n3. **结论：**  \n   **完全支持**核验为“圆明园大水法遗址”。其特征与现场真实地貌及文物现状高度吻合。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        720
+      ],
+      "bytes": 205270,
+      "sha256": "1ef6330754a2e3325dd417488ae6c0c857465c6d3e8df94e6c31834dc7b7d91a",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_14",
+      "name": "香山公园香炉峰",
+      "file": "photos/final/beijing_14.jpg",
+      "title": "20210504 Xianglu Feng.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20210504_Xianglu_Feng.jpg",
+      "artist": "Author Yumeto",
+      "license": "CC BY-SA 4.0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "Files with coordinates missing SDC location of creation",
+        "CC-BY-SA-4.0",
+        "Self-published work",
+        "Taken with Huawei Nova 5i",
+        "User:Yumeto",
+        "Beijing photographs taken on 2021-05-04",
+        "Fragrant Hills"
+      ],
+      "visualEvidence": "根据照片内容，核验结果如下：\n\n1. **画面景观**：\n   画面中心为北京香山公园最高峰——**香炉峰山顶的标志性石碑**，石碑矗立在山顶观景平台的石板地面上，背景为松柏、灌木植被及金属安全护栏，天气晴朗。\n\n2. **要素可见性核验**：\n   * **香炉峰标志**：**十分清晰可见**。石碑正中镌刻红色大字“**香爐峯**”，右侧刻有“**【海拔五百七十五米】**”，左侧带有题跋落款。\n   * **山顶观景处**：**可见**。石碑底部为山顶铺砌的观景地面及外围防护栏杆。\n   * **山峦与城市远景**：**基本不可见**。背景视线被茂密的松树和灌木遮挡，仅在左侧缝隙中露出少许远山轮廓，未展现开阔的城市俯瞰远景。\n\n3. **结论**：\n   画面主体与文字明确无误，**完全支持并确认该地点为北京香山公园香炉峰（山顶）**。",
+      "visualConclusion": "可见性核验**：\n   * **香炉峰标志**：**十分清晰可见**。石碑正中镌刻红色大字“**香爐峯**”，右侧刻有“**【海拔五百七十五米】**”，左侧带有题跋落款。\n   * **山顶观景处**：**可见**。石碑底部为山顶铺砌的观景地面及外围防护栏杆。\n   * **山峦与城市远景**：**基本不可见**。背景视线被茂密的松树和灌木遮挡，仅在左侧缝隙中露出少许远山轮廓，未展现开阔的城市俯瞰远景。\n\n3. **结论**：\n   画面主体与文字明确无误，**完全支持并确认该地点为北京香山公园香炉峰（山顶）**。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        1280
+      ],
+      "bytes": 470212,
+      "sha256": "5fa8e281b9b234234e469c07d470645e2e7e92a5a359246ef0b61f8e2246bcad",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_15",
+      "name": "北京奥林匹克公园",
+      "file": "photos/final/beijing_15.jpg",
+      "title": "Beijing China Beijing-National-Stadium-01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beijing_China_Beijing-National-Stadium-01.jpg",
+      "artist": "Author CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "Information field template with formatting",
+        "Files with coordinates missing SDC location of creation",
+        "Quality images",
+        "CC-BY-SA-3.0",
+        "Self-published work",
+        "Images by Cccefalon",
+        "Images of China by User:Cccefalon",
+        "Quality images by Cccefalon",
+        "Quality images of Beijing",
+        "Quality images of China by User:Cccefalon",
+        "China photographs taken on 2009-06-02",
+        "Taken with Sony DSLR-A700",
+        "Exterior of Beijing National Stadium"
+      ],
+      "visualEvidence": "经核验，分析如下：\n\n1. **画面中的建筑**：是位于中国北京奥林匹克公园的**国家体育场（俗称“鸟巢”）**。\n2. **是否可见鸟巢钢结构外观**：**是，非常清晰**。画面完整呈现了其标志性的巨大、交错纵横的钢网架编织结构，其间露出的红色看台碗状结构也清晰可见。\n3. **是否支持北京奥林匹克公园鸟巢**：**支持**。该照片完全符合北京奥林匹克公园国家体育场（鸟巢）的外观与地理实景特征。",
+      "visualConclusion": "经核验，分析如下：\n\n1. **画面中的建筑**：是位于中国北京奥林匹克公园的**国家体育场（俗称“鸟巢”）**。\n2. **是否可见鸟巢钢结构外观**：**是，非常清晰**。画面完整呈现了其标志性的巨大、交错纵横的钢网架编织结构，其间露出的红色看台碗状结构也清晰可见。\n3. **是否支持北京奥林匹克公园鸟巢**：**支持**。该照片完全符合北京奥林匹克公园国家体育场（鸟巢）的外观与地理实景特征。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        434
+      ],
+      "bytes": 164533,
+      "sha256": "b605ec6a38470d9f62d4250c9d5fc93892c677f469fa6ce7cd7e0de7d57405a0",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_16",
+      "name": "明十三陵定陵",
+      "file": "photos/final/beijing_16.jpg",
+      "title": "Dingling China Dingling-Tomb-03.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dingling_China_Dingling-Tomb-03.jpg",
+      "artist": "Author CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "Information field template with formatting",
+        "Files with coordinates missing SDC location of creation",
+        "Quality images",
+        "Quality images missing SDC depicts",
+        "CC-BY-SA-3.0",
+        "Self-published work",
+        "Images by Cccefalon",
+        "Images of China by User:Cccefalon",
+        "Quality images by Cccefalon",
+        "Quality images of China",
+        "Quality images of China by User:Cccefalon",
+        "China photographs taken on 2009-06-03",
+        "Taken with Sony DSLR-A700",
+        "Underground palace of Dingling tomb"
+      ],
+      "visualEvidence": "画面核验结果如下：\n\n1. **画面建筑/景观**：\n   * 画面展示的是**明十三陵定陵地下宫殿（地宫）内部**的巨型石券门及通道结构。\n   * 右侧展牌标题明确标注为**“前室石门”**（Stone Gate of the Front Hall），穿过拱券门可望向中室及后方的宝座、五供等展陈区域。\n\n2. **是否可见地宫入口/明楼/陵园建筑**：\n   * **不可见**地面的明楼、宝顶、方城或地宫外部入口等地面陵园建筑；画面完全处于定陵地宫封闭的地下建筑内部。\n\n3. **结论**：\n   * **完全支持**归类为**明十三陵定陵**（定陵是明十三陵中唯一被发掘并向公众开放地宫的帝王陵寝，此场景即为其标志性的地宫内部石拱门构造）。",
+      "visualConclusion": "道结构。\n   * 右侧展牌标题明确标注为**“前室石门”**（Stone Gate of the Front Hall），穿过拱券门可望向中室及后方的宝座、五供等展陈区域。\n\n2. **是否可见地宫入口/明楼/陵园建筑**：\n   * **不可见**地面的明楼、宝顶、方城或地宫外部入口等地面陵园建筑；画面完全处于定陵地宫封闭的地下建筑内部。\n\n3. **结论**：\n   * **完全支持**归类为**明十三陵定陵**（定陵是明十三陵中唯一被发掘并向公众开放地宫的帝王陵寝，此场景即为其标志性的地宫内部石拱门构造）。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        640
+      ],
+      "bytes": 158625,
+      "sha256": "b6ddb71bbd120973e024278d91212e04dcad2252beb2f32e2eba05aead6ce829",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_17",
+      "name": "居庸关长城",
+      "file": "photos/final/beijing_17.jpg",
+      "title": "2016-05-16 Great Wall of China at Juyongguan anagoria 01.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:2016-05-16_Great_Wall_of_China_at_Juyongguan_anagoria_01.JPG",
+      "artist": "Author Anagoria",
+      "license": "GFDL",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "Files by User:anagoria",
+        "License migration redundant",
+        "GFDL",
+        "CC-BY-3.0",
+        "Self-published work",
+        "Taken with Panasonic Lumix DMC-G7",
+        "Great Wall of China at Juyongguan"
+      ],
+      "visualEvidence": "基于画面特征核验，结果如下：\n\n### 1. 画面建筑与景观\n画面拍摄的是修建在险峻陡峭山体上的**明长城城墙、阶梯通道、敌楼（烽火台/敌台）以及山巅高处的歇山顶式楼阁建筑**。整段长城依山势蜿蜒攀升，两侧为典型的军都山峡谷植被与陡峭岩壁。\n\n### 2. 是否可见关城 / 云台 / 山脊长城\n* **山脊长城**：**清晰可见**。画面主体正是依山脊绝壁修筑的高坡度长城及多个敌台。\n* **关城 / 云台**：**未在画面中出现**。画面角度为仰拍陡峭山岭上的长城延伸段，谷底的居庸关主关城城楼以及著名的“云台”（元代过街塔基座）均未入镜。\n\n### 3. 核验结论\n**支持**该照片拍摄于**北京昌平居庸关长城**。画面中极其陡峭的“好汉坡”式阶梯、险峻的山势及山顶特有的规制楼阁，完全符合居庸关段长城（如东山/西山段）的典型景观特征。",
+      "visualConclusion": "被与陡峭岩壁。\n\n### 2. 是否可见关城 / 云台 / 山脊长城\n* **山脊长城**：**清晰可见**。画面主体正是依山脊绝壁修筑的高坡度长城及多个敌台。\n* **关城 / 云台**：**未在画面中出现**。画面角度为仰拍陡峭山岭上的长城延伸段，谷底的居庸关主关城城楼以及著名的“云台”（元代过街塔基座）均未入镜。\n\n### 3. 核验结论\n**支持**该照片拍摄于**北京昌平居庸关长城**。画面中极其陡峭的“好汉坡”式阶梯、险峻的山势及山顶特有的规制楼阁，完全符合居庸关段长城（如东山/西山段）的典型景观特征。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        1279
+      ],
+      "bytes": 475740,
+      "sha256": "999fd5f22a91a3f65b90ef04d9e497abe1ce12f7d9317cc9483394718c24e2d1",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_18",
+      "name": "周口店遗址博物馆",
+      "file": "photos/final/beijing_18.jpg",
+      "title": "Beijing man and Shandingdong man statues in the Zhoukoudian Site Museum.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beijing_man_and_Shandingdong_man_statues_in_the_Zhoukoudian_Site_Museum.jpg",
+      "artist": "Author Yumeto",
+      "license": "CC BY-SA 4.0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "Files with coordinates missing SDC location of creation",
+        "CC-BY-SA-4.0",
+        "Self-published work",
+        "User:Yumeto",
+        "Taken with Huawei Nova 5i",
+        "Beijing photographs taken on 2022-01-04",
+        "Peking Man",
+        "Statues in Beijing",
+        "Homo erectus in art",
+        "Statues of primates in China",
+        "Shandingdong man"
+      ],
+      "visualEvidence": "画面核验结果如下：\n\n1. **画面内容**：\n   画面展示的是博物馆室内的三座古人类生活场景复原青铜雕像：\n   * **正中**：肩扛猎物的“北京人”男子雕像（底座标有红字“北京人”）；\n   * **左侧**：手持投掷工具/长矛的“山顶洞人”男子捕猎雕像（底座标有红字“山顶洞人”）；\n   * **右侧**：坐在岩石上缝纫/处理兽皮的“山顶洞人”女性雕像（底座同样标有红字“山顶洞人”）。\n\n2. **是否可见相关展陈**：\n   **可见**。雕塑底座清晰可见“北京人”和“山顶洞人”的红色铭文标识，正是周口店北京人遗址博物馆新馆大厅的核心主题雕塑与展陈。\n\n3. **结论**：\n   **支持**该照片为周口店遗址博物馆（周口店北京人遗址博物馆）。",
+      "visualConclusion": "的“北京人”男子雕像（底座标有红字“北京人”）；\n   * **左侧**：手持投掷工具/长矛的“山顶洞人”男子捕猎雕像（底座标有红字“山顶洞人”）；\n   * **右侧**：坐在岩石上缝纫/处理兽皮的“山顶洞人”女性雕像（底座同样标有红字“山顶洞人”）。\n\n2. **是否可见相关展陈**：\n   **可见**。雕塑底座清晰可见“北京人”和“山顶洞人”的红色铭文标识，正是周口店北京人遗址博物馆新馆大厅的核心主题雕塑与展陈。\n\n3. **结论**：\n   **支持**该照片为周口店遗址博物馆（周口店北京人遗址博物馆）。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        720
+      ],
+      "bytes": 229648,
+      "sha256": "d309b56a0d4f0bb839ee690c18e096ca2c2afd12f102c03100e6808526bd2f8b",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_19",
+      "name": "古北水镇",
+      "file": "photos/final/beijing_19.jpg",
+      "title": "Beijing WTown 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beijing_WTown_01.jpg",
+      "artist": "Author Renek78",
+      "license": "CC0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "Files with coordinates missing SDC location of creation",
+        "CC-Zero",
+        "Self-published work",
+        "Gubei Water Town"
+      ],
+      "visualEvidence": "这是一张关于**北京密云·古北水镇（司马台长城脚下）**的典型实景照片。核验分析如下：\n\n1. **画面中的景观：**\n   * **中式北方水乡建筑：** 画面两侧为典型的青砖、石基、灰瓦顶的中式北方传统民居风貌建筑，错落有致，沿河而建，辅以垂柳和攀援绿植。\n   * **水系河道：** 中央为贯穿水镇的人工/自然河道，水面平缓，水中倒映着两岸古建筑，远处依稀可见游船。\n   * **山峦与长城背景：** 左后方雄伟险峻的喀斯特/花岗岩山体正是司马台长城所在的燕山山脉支脉，山脊上隐约可见长城烽火台及墙体走势轮廓。\n\n2. **结论：**\n   * 画面中**完全可见**中式水乡古镇建筑、穿镇而过的河道以及远处的山脊与司马台长城背景。\n   * **完全支持并确认**该照片拍摄于**北京市密云区古北水镇国际休闲旅游度假区**，非常适合用作该景点的核验与离线地图配图。",
+      "visualConclusion": "植。\n   * **水系河道：** 中央为贯穿水镇的人工/自然河道，水面平缓，水中倒映着两岸古建筑，远处依稀可见游船。\n   * **山峦与长城背景：** 左后方雄伟险峻的喀斯特/花岗岩山体正是司马台长城所在的燕山山脉支脉，山脊上隐约可见长城烽火台及墙体走势轮廓。\n\n2. **结论：**\n   * 画面中**完全可见**中式水乡古镇建筑、穿镇而过的河道以及远处的山脊与司马台长城背景。\n   * **完全支持并确认**该照片拍摄于**北京市密云区古北水镇国际休闲旅游度假区**，非常适合用作该景点的核验与离线地图配图。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        540
+      ],
+      "bytes": 224740,
+      "sha256": "bcc8c87d78e7dd7f698e7567974193ff93b4df5fe33d6041703c7a27f8c80c1b",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    },
+    {
+      "id": "beijing_20",
+      "name": "北京大运河博物馆",
+      "file": "photos/final/beijing_20.jpg",
+      "title": "The Grand Canal Museum of Beijing.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Grand_Canal_Museum_of_Beijing.jpg",
+      "artist": "Author E2568",
+      "license": "CC0",
+      "licenseStatus": "open",
+      "licenseNote": "开放许可（以来源页为准，非另行商业授权）",
+      "wikiCategories": [
+        "CC-Zero",
+        "Self-published work",
+        "China photographs taken on 2024-05-02",
+        "The Grand Canal Museum of Beijing",
+        "May 2024 in Beijing"
+      ],
+      "visualEvidence": "画面核验分析如下：\n\n1. **画面中的建筑**：\n   画面中展示的是位于北京城市副中心城市绿心森林公园内的**北京大运河博物馆**（即首都博物馆东馆）。\n\n2. **建筑外观核验**：\n   * **可见大运河博物馆典型的现代建筑外观**。建筑设计融合了“舟、帆、水”的运河意向，具有起伏如波浪和轻舟的弧形屋顶、象征“船桅杆”的倾斜支撑结构以及通透的现代大面积玻璃幕墙。\n   * **明显区别于首都博物馆本馆**（位于西城区复兴门外大街的方正重檐、青铜巨筒斜挑造型），完全符合东馆（大运河博物馆）特征。\n\n3. **结论**：\n   **支持**将该照片核验并作为“北京大运河博物馆”的点位照片。",
+      "visualConclusion": "市副中心城市绿心森林公园内的**北京大运河博物馆**（即首都博物馆东馆）。\n\n2. **建筑外观核验**：\n   * **可见大运河博物馆典型的现代建筑外观**。建筑设计融合了“舟、帆、水”的运河意向，具有起伏如波浪和轻舟的弧形屋顶、象征“船桅杆”的倾斜支撑结构以及通透的现代大面积玻璃幕墙。\n   * **明显区别于首都博物馆本馆**（位于西城区复兴门外大街的方正重檐、青铜巨筒斜挑造型），完全符合东馆（大运河博物馆）特征。\n\n3. **结论**：\n   **支持**将该照片核验并作为“北京大运河博物馆”的点位照片。",
+      "checked": true,
+      "checkedScope": "画面/地点/作者/来源/许可元数据核验；checked 不等于另行商业授权",
+      "decoded_size": [
+        960,
+        633
+      ],
+      "bytes": 169673,
+      "sha256": "3cb9ef54f29fb0ef5a099d6e93760ae1e75c2936aa560270cc4b64a30edc509f",
+      "note": "画面与元数据已核验 · 授权以来源页为准"
+    }
+  ],
+  "summary": {
+    "total": 20,
+    "checked": 20,
+    "openLicense": 20,
+    "unconfirmedLicense": 0,
+    "unchecked": 0
+  }
+}

@@ -1,0 +1,6 @@
+import fs from 'fs';
+const p='E:/3D地图/guizhou-guide/research/stations_17_20.json';const arr=JSON.parse(fs.readFileSync(p,'utf8'));const s=arr.find(x=>x.id==='dajiucaiping');if(!s) throw new Error('missing');
+s.summary=s.summary.replace('注意它与六盘水小韭菜坪（约2900米）是不同山峰。','注意：小韭菜坪（海拔2900.6米）位于赫章县珠市乡，与大韭菜坪不是同一山峰，两者常被混淆。').replace('构成贵州屋脊景观','构成乌蒙山巅的高山花海景观');
+s.sources.push({title:'赫章——藏着十万亩紫色花海世界级奇观！',publisher:'赫章县人民政府网',url:'https://www.gzhezhang.gov.cn/xzjd/xfx/gzdt_5773201/202510/t20251017_88704600.html',type:'government'});
+s.sources.push({title:'天眼影像｜赫章县韭菜坪：云端花海迎客来',publisher:'贵州省人民政府',url:'https://www.guizhou.gov.cn/ztzl/lgzscs/tj/202608/t20260825_90776882.html',type:'government'});
+fs.writeFileSync(p,JSON.stringify(arr,null,1));console.log('dajiucaiping patched');

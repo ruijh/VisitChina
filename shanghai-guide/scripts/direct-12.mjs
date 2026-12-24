@@ -1,0 +1,8 @@
+import { chromium } from 'playwright';
+import path from 'node:path';process.chdir(path.resolve(import.meta.dirname));
+const b=await chromium.launch({channel:'chrome',headless:true,args:['--ignore-gpu-blocklist']});const p=await b.newPage({viewport:{width:1440,height:900},deviceScaleFactor:1});p.on('pageerror',e=>console.log('ERR',e.message,e.stack));
+await p.goto('file:///E:/3D地图/shanghai-guide/dist/shanghai-3d-guide.html?i=12',{waitUntil:'domcontentloaded',timeout:120000});await p.waitForFunction(()=>window.__guide&&document.querySelector('#loading.done'),null,{timeout:120000});
+console.log('initial',await p.evaluate(()=>{const g=window.__guide,i=g.info();return{id:i.selected,phase:g.tour.phase,playing:g.tour.playing,flight:i.flight,enabled:g.map.controls.enabled,cam:i.camera,active:g.map.state.activeId,view:g.state.view}}));
+await p.evaluate(()=>{const g=window.__guide;window.events=[];const origStep=g.map.controls.update.bind(g.map.controls);g.map.controls.update=(t)=>{if(window.events.length<4)window.events.push({update:t,target:g.map.controls.target.toArray(),sph:[g.map.controls.getAzimuthalAngle(),g.map.controls.getPolarAngle()],enabled:g.map.controls.enabled,damping:g.map.controls.enableDamping});return origStep(t)};g.goto(12);});
+for(let i=0;i<4;i++){await p.waitForTimeout(1200);console.log(i,await p.evaluate(()=>({info:window.__guide.info(),tour:window.__guide.tour,events:window.events,enabled:window.__guide.map.controls.enabled,active:window.__guide.map.state.activeId,detail:document.querySelector('.dt-title')?.textContent})));}
+await p.screenshot({path:'shots/direct-12.png'});await b.close();

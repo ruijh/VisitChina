@@ -1,0 +1,240 @@
+{
+  "tiers": {
+    "S": {
+      "color": "#ffca57",
+      "name": "核心导览"
+    },
+    "A": {
+      "color": "#53d6c0",
+      "name": "重点推荐"
+    },
+    "B": {
+      "color": "#96b9ec",
+      "name": "风物补充"
+    }
+  },
+  "attractions": [
+    {
+      "id": "yuelu",
+      "name": "岳麓书院",
+      "tier": "A",
+      "city": "长沙市岳麓区",
+      "lat": 28.1839094,
+      "lng": 112.9351255,
+      "coordSource": "https://www.openstreetmap.org/way/272516791",
+      "coordNotes": "OSM way/272516791 tourism=attraction 真实院落 bbox 28.1824649..28.1853812,112.9338605..112.9364781 的中心；WGS84。主体院落代表点，不是任一社会车辆入口；不可导航。"
+    },
+    {
+      "id": "hengshan",
+      "name": "南岳衡山祝融峰",
+      "tier": "S",
+      "city": "衡阳市南岳区",
+      "lat": 27.294046,
+      "lng": 112.694334,
+      "coordSource": "https://www.hengyang.gov.cn/hyly/hyly/ts/wzhy/20200111/i58253.html",
+      "coordNotes": "官方度分秒换算 WGS84 用法代表点，秒级取值有1秒误差且政府页未明确测量基准；Commons 祝融殿机位为27.297155,112.689560（说明页标注WGS-84），不能用机位替代峰点。山体代表点，不可导航；不是山门/索道站。"
+    },
+    {
+      "id": "zhangjiajie",
+      "name": "武陵源袁家界",
+      "tier": "S",
+      "city": "张家界市武陵源区",
+      "lat": 29.361889,
+      "lng": 110.418106,
+      "coordSource": "https://commons.wikimedia.org/wiki/File:Natural_great_wall_02.jpg",
+      "coordNotes": "Commons Natural great wall 02 在袁家界分类，机位 WGS84可证区域；不能当最高峰/景区入口。Area代表点，非百龙天梯上下站或检票口；不可导航。"
+    },
+    {
+      "id": "tianmen",
+      "name": "天门山天门洞",
+      "tier": "S",
+      "city": "张家界市永定区",
+      "lat": 29.0513631,
+      "lng": 110.4827374,
+      "coordSource": "https://www.openstreetmap.org/node/5521705221",
+      "coordNotes": "OSM天门洞 viewpoint WGS84（bbox节点±0.00005°作误差围蔽）；照片机位仅作方位佐证，不能当地貌点。山体/洞口代表点，非索道或入口，不可导航。"
+    },
+    {
+      "id": "fenghuang",
+      "name": "凤凰古城",
+      "tier": "S",
+      "city": "湘西土家族苗族自治州凤凰县",
+      "lat": 27.9508643,
+      "lng": 109.5997834,
+      "coordSource": "https://www.openstreetmap.org/way/1375371709",
+      "coordNotes": "OSM 凤凰古城 place=quarter bbox 27.9458415..27.9559371,109.5936289..109.6117373；WGS84按城镇代表点。不是同名磁浮站位于28.0205093,109.5991902的位置。古城片区不可作入口导航。"
+    },
+    {
+      "id": "shaoshan",
+      "name": "韶山毛泽东同志故居",
+      "tier": "A",
+      "city": "湘潭市韶山市",
+      "lat": 27.9115966,
+      "lng": 112.4894795,
+      "coordSource": "https://www.openstreetmap.org/relation/18699425",
+      "coordNotes": "OSM relation/18699425 tourism=museum bbox 27.9114893..27.9117040,112.4894034..112.4897719 中心；WGS84主体参观点。不是换乘中心；可用于地图标绘，不作车辆导航。"
+    },
+    {
+      "id": "dongting",
+      "name": "岳阳楼",
+      "tier": "S",
+      "city": "岳阳市岳阳楼区",
+      "lat": 29.3846862,
+      "lng": 113.0883327,
+      "coordSource": "https://www.openstreetmap.org/way/230337579",
+      "coordNotes": "岳阳楼主楼 way/230337579 实体 bounds 29.3845876..29.3847848,113.0882384..113.0884271 中心（WGS84），不是洞庭湖面；实际入口请查景区导航。语义指定为岳阳楼而非洞庭湖。"
+    },
+    {
+      "id": "yueyang_museum",
+      "name": "岳阳市博物馆",
+      "tier": "B",
+      "city": "岳阳市岳阳楼区",
+      "lat": 29.3488004,
+      "lng": 113.1149699,
+      "coordSource": "https://www.openstreetmap.org/way/479456892",
+      "coordNotes": "OSM 旧馆具体建筑 way/479456892（龙舟街，南湖）bbox 29.3482755..29.3492181,113.1145472..113.1152204 中心。源坐标 lat 值47929.3488004无效故以bbox重算。Commons同址机位佐证。竣工/迁址另核，不可作游客入口导航。"
+    },
+    {
+      "id": "taohuayuan",
+      "name": "常德桃花源景区",
+      "tier": "A",
+      "city": "常德市桃源县",
+      "lat": 28.77921,
+      "lng": 111.435778,
+      "coordSource": "https://www.openstreetmap.org/search?query=%E5%B8%B8%E5%BE%B7%E6%A1%83%E8%8A%B1%E6%BA%90#map=14/28.7792/111.4358",
+      "coordNotes": "本目录OpenFreeMap z10瓦片 park 有“常德桃花源” nature_reserve 命名区域（非全量原始OSM关系）。从瓦片顶格点取核心辖区几何中心近似28.77921,111.435778，约于原候选东侧4km处。近景区片区点，不代表秦谷、桃花山或检票入口；不能作导航或精确测绘。"
+    },
+    {
+      "id": "langshan",
+      "name": "崀山八角寨",
+      "tier": "A",
+      "city": "邵阳市新宁县",
+      "lat": 26.39214,
+      "lng": 110.73598,
+      "coordSource": "https://commons.wikimedia.org/wiki/Category:Mount_Langshan",
+      "coordNotes": "指定为崀山八角寨，非同省别处狼山或广西桂林。原始检索点在bbox内，OSM八角寨精确点未获得；不得与崀山泛景或山脚游客中心混同。山体片区近似点，不可导航。"
+    },
+    {
+      "id": "yanling",
+      "name": "炎帝陵",
+      "tier": "A",
+      "city": "株洲市炎陵县",
+      "lat": 26.4162733,
+      "lng": 113.6675171,
+      "coordSource": "https://www.openstreetmap.org/way/527139704",
+      "coordNotes": "OSM way/527139704 leisure=park 陵园 bbox 26.4134964..26.4192159,113.6652997..113.6685097 中心；与陵园照片机位 26.419828,113.664872仅佐证。不是陵墓精确中心或县城，不能导航。"
+    },
+    {
+      "id": "mangshan",
+      "name": "莽山五指峰",
+      "tier": "S",
+      "city": "郴州市宜章县",
+      "lat": 24.987,
+      "lng": 112.87373,
+      "coordSource": "https://commons.wikimedia.org/wiki/Category:Mount_Mang_(Hunan)",
+      "coordNotes": "意图是莽山五指峰，不是猛坑石等同景区替代点。原始点位仅bbox校验合格，未找到命名实体；山体代表点，不能代替索道/景区入口。严禁导航不可用/近似点冒充已核准峰位。"
+    },
+    {
+      "id": "wugai",
+      "name": "飞天山国家地质公园",
+      "tier": "A",
+      "city": "郴州市苏仙区",
+      "lat": 25.915668,
+      "lng": 113.117354,
+      "coordSource": "http://www.bigemap.net/city-184894.html",
+      "coordNotes": "原始候选点在bbox内。Commons明确标飞天山、苏仙区的机位为25.915963,113.123907，与其约同一风景片区。代表点在官方规划范围纬25°53′3.28″—25°58′47.51″内，与Commons约500m不同，不是机位、核心峰体或入口；不是测绘/导航点。"
+    },
+    {
+      "id": "jinggang",
+      "name": "橘子洲",
+      "tier": "S",
+      "city": "长沙市岳麓区",
+      "lat": 28.1896845,
+      "lng": 112.9561264,
+      "coordSource": "https://www.openstreetmap.org/relation/16734076",
+      "coordNotes": "ID虽为jinggang，实体为长沙橘子洲，不是井冈山。OSM relation/16734076 洲岛 bbox 28.1683790..28.2113611,112.9538695..112.9607968，采用全岛WGS84中心作为区块代表点；不是雕塑/洲头或落客点，不能导航。"
+    },
+    {
+      "id": "hunan_museum",
+      "name": "湖南博物院",
+      "tier": "A",
+      "city": "长沙市开福区",
+      "lat": 28.21465,
+      "lng": 112.98765,
+      "coordSource": "https://commons.wikimedia.org/wiki/File:New_building_of_Hunan_Museum_2023030101.jpg",
+      "coordNotes": "原候选点湖南bbox内；新馆摄影机位28.215109,112.986389佐证片区但不作建筑中心。OSM名称检索暂未锁定指定多边形。景区/院区代表点，不能用于导航或旧馆地址。"
+    },
+    {
+      "id": "cailun",
+      "name": "蔡伦纪念园",
+      "tier": "B",
+      "city": "衡阳市耒阳市",
+      "lat": 26.4073688,
+      "lng": 112.8526323,
+      "coordSource": "https://www.openstreetmap.org/relation/16741772",
+      "coordNotes": "耒阳蔡伦纪念园 relation/16741772 bbox 26.4056331..26.4091625,112.8507229..112.8536704 中心（WGS84）。园区代表点而非蔡侯祠/蔡伦竹海；不可导航。"
+    },
+    {
+      "id": "zhouxiang",
+      "name": "濂溪故里",
+      "tier": "B",
+      "city": "永州市道县",
+      "lat": 25.595,
+      "lng": 111.58,
+      "coordSource": "https://yzcity.gov.cn/cnyz/jdtj/201210/0ecede6ee0614c689de0242168946a92.shtml",
+      "coordNotes": "来源明确在道县清塘镇楼田村，但此OSM检索没有得到命名实体，原候选仅有bbox校验。截至记录时未获WGS84楼田乡村实点；片区近似，不是九江濂溪区，不可导航。"
+    },
+    {
+      "id": "liuyang",
+      "name": "大围山七星岭",
+      "tier": "A",
+      "city": "长沙市浏阳市",
+      "lat": 28.4395055,
+      "lng": 114.1653823,
+      "coordSource": "https://www.openstreetmap.org/node/4581622112",
+      "coordNotes": "OSM node/4581622112 natural=peak 七星岭，大围山镇WGS84地理点（节点±0.00005°围蔽），不是原近似点。山体最高点代表点，不可导航，亦非四方丘服务中心。"
+    },
+    {
+      "id": "qianyang",
+      "name": "黔阳古城",
+      "tier": "A",
+      "city": "怀化市洪江市",
+      "lat": 27.195387,
+      "lng": 109.814656,
+      "coordSource": "https://www.openstreetmap.org/way/1353408043",
+      "coordNotes": "OSM 实体 way/1353408043 name=黔阳古城 bbox 27.1913736..27.1992832,109.8091579..109.8190271 中心；同地 node/11733125902 attraction=27.1937662,109.8124289 佐证街区而非行政中心。原候选位置错误不在此实体bbox。古城片点不可导航。"
+    },
+    {
+      "id": "biancheng",
+      "name": "边城茶峒",
+      "tier": "A",
+      "city": "湘西土家族苗族自治州花垣县",
+      "lat": 28.5036341,
+      "lng": 109.2724801,
+      "coordSource": "https://www.openstreetmap.org/relation/20270994",
+      "coordNotes": "OSM边城镇（旧茶峒镇）居住片区relation/20270994 bbox 28.4981619..28.5089391,109.2694665..109.2833105的中心；同地node/2167042542=28.5047819,109.2747069佐证。古镇码头片区代表点，非入口或导航终点；不要与重庆洪安或凤凰混淆。"
+    }
+  ],
+  "order": [
+    "hunan_museum",
+    "yuelu",
+    "jinggang",
+    "shaoshan",
+    "hengshan",
+    "cailun",
+    "yanling",
+    "wugai",
+    "mangshan",
+    "langshan",
+    "zhouxiang",
+    "qianyang",
+    "biancheng",
+    "fenghuang",
+    "zhangjiajie",
+    "tianmen",
+    "taohuayuan",
+    "dongting",
+    "yueyang_museum",
+    "liuyang"
+  ]
+}

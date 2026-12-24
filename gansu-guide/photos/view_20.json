@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "guan_egou",
+    "name": "宕昌官鹅沟",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\guan_egou\\official.jpg",
+    "source_title": "Winter wonderland: The enchanting beauty of Guan'egou",
+    "source_desc": "Winter in Guan’egou Scenic Area, Longnan, Gansu; [Photo provided to gogansu.com]",
+    "page": "https://www.gogansu.com/2024-12/10/c_1052022.htm"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\guan_egou\\\\official.jpg\",\n  \"filename\": \"official.jpg\",\n  \"bytes\": 366853,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/ed360560-64f2-4e9b-a33e-1bb5e3ecd75d.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:57448) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"### 画面可见内容描述\\n\\n1. **前景**：\\n   - 画面前景与两侧密布被厚雪覆盖的树木枝权和灌木丛，构成自然的冬景画框。\\n\\n2. **中景（主体）**：\\n   - 中间为一处水质较为清澈、呈蓝绿色的开阔水域（高山湖泊/溪流池塘）。\\n   - 湖水上方设有一道横跨的跌水堤堰/人工或半人工拦水瀑布群，水流呈多股帘状跌落注入下方的水潭中。堤堰上方依稀可见防护栏杆或通道设施。\\n\\n3. **背景与地形**：\\n   - 溪流后方为高耸陡峭的山体与河谷，整座山林、灌木均被白雪覆盖，薄雾弥漫。\\n   - 远处的谷底岸边隐约可见稀疏的低矮房屋/建筑物轮廓。\\n\\n4. **文字**：\\n   - 画面内**无任何可见文字**、标识或地名标牌。\\n\\n---\\n\\n### 与地点（宕昌官鹅沟）相符的证据评估\\n\\n1. **图像自身可见证据**：\\n   - 典型的秦巴山区/陇南高山峡谷地貌特征（深山峡谷、溪瀑相连、阶梯状水库/跌水景观）。\\n   - 植被类型与高山冬季降雪后形成的雾凇、积雪景观与甘肃南部高海拔风景区冬季特征相吻合。\\n\\n2. **仅能依靠文件页语境确认的内容**：\\n   - 图像中无标志性纪念碑、独特铭文或无法替代的专属人工地标，单凭画面本身仅能判断为某处冬季高山峡谷瀑布水景。\\n   - **将该处精确定位为“甘肃陇南宕昌官鹅沟风景区”（Guan'egou Scenic Area）**，完全依赖于源网页的标题（*Winter wonderland: The enchanting beauty of Guan'egou*）以及图注来源信息（gogansu.com）。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:13708) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

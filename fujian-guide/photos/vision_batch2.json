@@ -1,0 +1,24 @@
+{
+ "image_info": [
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/194300fb-8b69-4810-84b8-29ab3d484ae9.jpg",
+   "prompt": "这是福州三坊七巷候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为三坊七巷历史街区实景（白墙黛瓦、马鞍墙、南后街、古厝等），推荐最适合做\"三坊七巷\"代表照的1-2个编号；指出无关图片。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/55628071-0794-42ee-b1bb-2861fdf95d16.jpg",
+   "prompt": "这是泉州清源山候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为清源山实景（老君岩老子石雕、山林、花岗岩山体等），推荐最适合做\"清源山\"代表照的1-2个编号；指出与清源山无关的图片（如其他景区）。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/7b4a9a52-f519-4e18-a445-dc2c11fccb3b.jpg",
+   "prompt": "这是莆田湄洲岛候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为湄洲岛实景（妈祖祖庙、妈祖石像、海岛海岸等），推荐最适合做\"湄洲岛\"代表照的1-2个编号；指出无关图片。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/19a3c917-9d43-4ef1-ac46-e26815763a60.jpg",
+   "prompt": "这是福鼎太姥山候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为太姥山实景（花岗岩峰林、奇石、栈道、寺观等），推荐最适合做\"太姥山\"代表照的1-2个编号；指出无关图片。"
+  },
+  {
+   "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-23/1fa98236-ff5d-41bc-a062-5fc65da15fb5.jpg",
+   "prompt": "这是宁德屏南白水洋候选照片拼图（2列4行，下方有[编号]）。请逐张描述画面，判断是否为白水洋实景（浅水广场/宽谷溪床/鸳鸯溪峡谷等），推荐最适合做\"白水杨·鸳鸯溪\"代表照的1-2个编号；指出无关图片。"
+  }
+ ]
+}

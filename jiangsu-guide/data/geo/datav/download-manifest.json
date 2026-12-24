@@ -1,0 +1,231 @@
+{
+  "datav": [
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320000.json",
+      "file": "data/geo/datav/raw/320000.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 33126,
+      "sha256": "a95468edbfb386607485ba81d50b2ad39fd43f69d7a5a6f2706fb7379d872961",
+      "downloadedAt": "2026-12-23T15:31:55+0800",
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json",
+      "file": "data/geo/datav/raw/320000_full.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 97545,
+      "sha256": "6af17f07a3c83bad7d4d552efdd7f59ba8f7574363d1a686f59bc1d0f91733e7",
+      "downloadedAt": "2026-12-23T15:31:55+0800",
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320100_full.json",
+      "file": "data/geo/datav/raw/320100_full.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 60834,
+      "sha256": "14871d1526fb14cc967a33aa06df20f157ad7b0759b7d9281be377f2e1adac6d",
+      "downloadedAt": "2026-12-23T15:31:56+0800",
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320200_full.json",
+      "file": "data/geo/datav/raw/320200_full.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 35937,
+      "sha256": "e80d4da545916413c6a71a2bf3a24fcacddf13738bddc99403e2c52a6d8c90e7",
+      "downloadedAt": "2026-12-23T15:31:56+0800",
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320300_full.json",
+      "file": "data/geo/datav/raw/320300_full.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 82054,
+      "sha256": "f1c696a1fed93c883a31dc60c6c608ffad6f6c99d1def14667983e8c47356f05",
+      "downloadedAt": "2026-12-23T15:31:56+0800",
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320400_full.json",
+      "file": "data/geo/datav/raw/320400_full.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 39052,
+      "sha256": "2a5952c2469f1cdf93e8b075a822146f771f56cc9a3312a673fcfbff00ed0215",
+      "downloadedAt": "2026-12-23T15:31:56+0800",
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320500_full.json",
+      "file": "data/geo/datav/raw/320500_full.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 57252,
+      "sha256": "37dddced21487e8983b1f3e8ce2ad6fe116dbe4cd938952b4aec02d355939955",
+      "downloadedAt": "2026-12-23T15:31:57+0800",
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320600_full.json",
+      "file": "data/geo/datav/raw/320600_full.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 41072,
+      "sha256": "c2d3d9fc1628d431cb4d0d9d3f36f3677427c93def1d049a7c618e7ddec83920",
+      "downloadedAt": "2026-12-23T15:31:57+0800",
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320700_full.json",
+      "file": "data/geo/datav/raw/320700_full.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 41716,
+      "sha256": "b2943831f48b4e0e17f94b7613499cabf4c56b26a5ffb695c7e067182ed8a1c8",
+      "downloadedAt": "2026-12-23T15:31:57+0800",
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320800_full.json",
+      "file": "data/geo/datav/raw/320800_full.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 44909,
+      "sha256": "586767bb407260bc075530f6a077af5faa653e865b446e73d8cb24d5c2243115",
+      "downloadedAt": "2026-12-23T15:31:57+0800",
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320900_full.json",
+      "file": "data/geo/datav/raw/320900_full.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 43557,
+      "sha256": "088725cb2df16ed12c36a6d340621675e95edee73a9ae5d999ba841edc1f9514",
+      "downloadedAt": "2026-12-23T15:31:57+0800",
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/321000_full.json",
+      "file": "data/geo/datav/raw/321000_full.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 35118,
+      "sha256": "9c53022297baf0ff41560aede394b0d37e738ea81c696b40a73574567d431c67",
+      "downloadedAt": "2026-12-23T15:31:57+0800",
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/321100_full.json",
+      "file": "data/geo/datav/raw/321100_full.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 63788,
+      "sha256": "49584acec7e40ed576f05e4df32613ce34c6f929ba112cba997a4b0ff703db6d",
+      "downloadedAt": "2026-12-23T15:31:57+0800",
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/321200_full.json",
+      "file": "data/geo/datav/raw/321200_full.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 39297,
+      "sha256": "4977e0b19712d91c4d461700c99c920ad7d18345b99fea049cfa31d666c45a3b",
+      "downloadedAt": "2026-12-23T15:31:58+0800",
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/321300_full.json",
+      "file": "data/geo/datav/raw/321300_full.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 37402,
+      "sha256": "e12baf5500b9dcd3716b6cb1b97c65d396c9c3227bfcf0f393cae92362c8b639",
+      "downloadedAt": "2026-12-23T15:31:58+0800",
+      "attempt": 1,
+      "ok": true
+    }
+  ],
+  "cities": [
+    {
+      "adcode": "320100",
+      "name": "南京市"
+    },
+    {
+      "adcode": "320200",
+      "name": "无锡市"
+    },
+    {
+      "adcode": "320300",
+      "name": "徐州市"
+    },
+    {
+      "adcode": "320400",
+      "name": "常州市"
+    },
+    {
+      "adcode": "320500",
+      "name": "苏州市"
+    },
+    {
+      "adcode": "320600",
+      "name": "南通市"
+    },
+    {
+      "adcode": "320700",
+      "name": "连云港市"
+    },
+    {
+      "adcode": "320800",
+      "name": "淮安市"
+    },
+    {
+      "adcode": "320900",
+      "name": "盐城市"
+    },
+    {
+      "adcode": "321000",
+      "name": "扬州市"
+    },
+    {
+      "adcode": "321100",
+      "name": "镇江市"
+    },
+    {
+      "adcode": "321200",
+      "name": "泰州市"
+    },
+    {
+      "adcode": "321300",
+      "name": "宿迁市"
+    }
+  ],
+  "tilejson": {
+    "url": "https://tiles.openfreemap.org/planet",
+    "file": "data/geo/osm/tilejson.json",
+    "tiles": [
+      "https://tiles.openfreemap.org/planet/20261220_080001_pt/{z}/{x}/{y}.pbf"
+    ],
+    "rawSha256": "21c34962f6dbffa57a39e55598ac3c1d640b01f29e469bf343c452e228711d62"
+  }
+}

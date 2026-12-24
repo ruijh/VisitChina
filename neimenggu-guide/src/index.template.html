@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="description" content="内蒙古20站真实高程与WGS84矢量地理数据的独立离线3D旅行地图。">
+<title>内蒙古 · 北疆万里 3D 旅行地图</title>
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<div id="app">
+<canvas id="gl" aria-label="内蒙古自治区20站3D旅行地图" tabindex="0"></canvas>
+<div id="labels" aria-label="地图景点图钉"></div>
+<header id="brand"><div class="eyebrow">INNER MONGOLIA · 20 PLACES</div><h1><span>内蒙古</span>北疆万里</h1><p>从莫尔格勒河曲水，到额济纳胡杨与居延海<br>真实高程 · WGS84 · 独立离线旅行图</p><div id="legend"></div></header>
+<nav id="trip-stats" aria-label="线路统计"><b>20</b>站地理坐标 <i></i>真实地形高程 <i></i>来源可追溯</nav>
+<div id="tools"><button id="btn-zoom-in" aria-label="放大地图">＋</button><button id="btn-zoom-out" aria-label="缩小地图">−</button><button id="btn-reset" aria-label="回到全省总览">⌖</button><button id="bt-anim" aria-label="切换动画与冻结像素" title="动画/冻结像素">❄</button></div>
+<div id="layers" aria-label="图层控制"><button data-layer="borders" class="on">盟市界</button><button data-layer="cities" class="on">城市</button><button data-layer="places" class="on">河湖</button></div>
+<div id="tourbar"><button id="t-prev" aria-label="上一站">‹</button><button id="t-play">▶ 开始导览</button><button id="t-next" aria-label="下一站">›</button><span id="t-st">20站 · 从呼伦贝尔到阿拉善</span><div class="prog"><i id="t-prog"></i></div></div>
+<div id="credits"></div>
+<aside id="panel"><header><div class="tabs"><button data-tab="detail" class="on">行程站卡</button><button data-tab="list">全部 20 站</button></div><button id="btn-close" aria-label="收起侧栏">×</button></header><div class="body"><div id="view-detail" class="view on"></div><div id="view-list" class="view"></div></div></aside>
+<button id="reopen" aria-label="打开行程侧栏">行程<span>20站</span></button>
+<div id="toast" role="status"></div>
+</div>
+<script>
+window.__NEIMENGGU_DATA__=/*__DATA__*/;
+</script>
+<script type="module">
+/*__APP__*/
+</script>
+</body>
+</html>

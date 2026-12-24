@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+
+<html lang="zh">
+
+	<head>
+
+		<meta charset="UTF-8" />
+
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<meta http-equiv="X-UA-Compatible" content="ie=edge" />
+
+		<title>三峡人家</title>
+
+		<link rel="stylesheet" href="/static/index/css/base/jquery.fullPage.css" />
+
+		<link rel="stylesheet" href="/static/index/css/base/header.css?version=6.2" />
+
+		<link rel="stylesheet" href="/static/index/css/base/footer.css?version=2.7" />
+
+		<link rel="stylesheet" href="/static/index/css/base/default.css?version=1.1">
+
+		<link rel="stylesheet" href="/static/index/css/base/bootstrap.min.css?version=1.1">
+
+		<link rel="stylesheet" href="/static/index/css/base/animate.css">
+
+		<link rel="stylesheet" href="/static/index/css/base/slider.css">
+
+		<link rel="stylesheet" href="/static/index/css/base/idangerous.swiper.css">
+		
+		<link rel="stylesheet" href="/static/index/css/base/iconfont_foot.css?version=1.3">
+
+	</head>
+
+	<body bind-root="" bind-Controller="" bind-Method="">
+
+		<!-- 公用顶部导航 -->
+
+		<div class="headerbox">
+
+			<!-- PC端导航 -->
+
+			<header class="header SourceHanSansCN-Regular">
+
+				<div class="container clearfix conflex">
+					<div class="wapLogo"><a href="/index.html"><img src="/uploads/images/20191018/1571384488Cu1Lzq7jHl6653.png"></a></div>
+					<div class="left">
+
+						<a href="/index.html"><img src="/uploads/images/20191018/1571384488Cu1Lzq7jHl6653.png"></a>
+
+					</div>
+
+					<div class="nav">
+						<ul class="navbar_nav" data-in="fadeInDown" data-out="fadeOutUp">
+							<li class="active">
+								<a href="javascript:void(0)" id="indexli">首页</a>
+							</li>
+														<li class="dropdown" id="113" classname="导览">
+								<a href="javascript:void(0)">导览</a>
+								<div class="dropdown_menu">
+																		<a href="/daolan/index?target=daolan_1">售票时间</a>
+									<a href="/daolan/index?target=daolan_2">开放时间</a>
+									<a href="/daolan/index?target=daolan_3">票务预订</a>
+									<a href="/daolan/index?target=daolan_4">行程规划</a>
+									<a href="/daolan/index?target=daolan_5">旅游攻略</a>
+																	</div>
+							</li>
+														<li class="dropdown" id="48" classname="景区介绍">
+								<a href="javascript:void(0)">景区介绍</a>
+								<div class="dropdown_menu">
+																		<a href="/jingqu/index?target=jingqu_1">龙溪神韵</a>
+																		<a href="/jingqu/index?target=jingqu_2">巴人部落</a>
+																		<a href="/jingqu/index?target=jingqu_3">洪荒时代</a>
+																		<a href="/jingqu/index?target=jingqu_4">石牌要塞</a>
+																		<a href="/jingqu/index?target=jingqu_5">三峡观坝</a>
+																		<a href="/jingqu/index?target=jingqu_6">西陵画廊</a>
+																	</div>
+							</li>
+														<li class="dropdown" id="112" classname="智慧旅游">
+								<a href="javascript:void(0)">智慧旅游</a>
+								<div class="dropdown_menu">
+																		<a href="/zhihuilvyou/index?target=zhihuilvyou_1">景区地图</a>
+									<a href="/zhihuilvyou/index?target=zhihuilvyou_2">全景导览</a>
+									<a href="/zhihuilvyou/index?target=zhihuilvyou_3">语音导游</a>
+									<a href="/zhihuilvyou/index?target=zhihuilvyou_4">景区影像</a>
+																	</div>
+							</li>
+														<li class="dropdown" id="100" classname="新闻资讯">
+								<a href="javascript:void(0)">新闻资讯</a>
+								<div class="dropdown_menu">
+																		<a href="/news/index?cid=50">景区公告</a>	
+																		<a href="/news/index?cid=51">景区新闻</a>	
+																		<a href="/news/index?target=news_3">党建文明</a>
+																		<a href="/news/index?target=news_4">安全质量</a>
+																	</div>
+							</li>
+														<li class="dropdown" id="101" classname="景区服务">
+								<a href="javascript:void(0)">景区服务</a>
+								<div class="dropdown_menu">
+																		<a href="/service/index?target=service_1">酒店预订</a>
+																		<a href="/service/index?target=service_2">峡江美食</a>
+																		<a href="/service/index?target=service_3">三峡特产</a>
+																		<a href="/service/index?target=service_4">娱乐休闲</a>
+																		<a href="/service/index?target=service_5">定制服务</a>
+																	</div>
+							</li>
+														<li class="dropdown" id="54" classname="魅力三峡">
+								<a href="javascript:void(0)">魅力三峡</a>
+								<div class="dropdown_menu">
+																		<a href="/meili/index?target=meili_1">作品欣赏</a>
+																		<a href="/meili/index?target=meili_2">民俗表演</a>
+																		<a href="/meili/index?target=meili_3">诗画三峡</a>
+																		<a href="/huodong/index">景区活动</a>	
+																	</div>
+							</li>
+													</ul>
+					</div>
+
+					<div class="smallicons">
+						<div class="iconbox">
+							<div class="icons" id="wxicon"><img src="/static/index/images/icons/wx.png?version=1.0"></div>
+							<div class="icons" id="sinaicon"><img src="/static/index/images/icons/sina.png?version=1.0"></div>
+							<div class="icons" id="dyicon"><img src="/static/index/images/icons/douyin.png?version=1.0"></div>
+							<div class="icons" id="musicicon"><img src="/static/index/images/icons/index_music_icon.png?version=1.0"></div>
+						</div>
+						<div class="qrcode">
+							
+						</div>
+						
+					</div>
+
+					<a href="javascript:void(0)" id="navToggle">
+
+						<span></span>
+
+					</a>
+
+				</div>
+				
+
+				<div class="fullGuide" style="background-image: url(/static/index/images/section6/section6bg.jpg);background-repeat:no-repeat;">
+
+					<div class="guideBox" style="background-image: url(/static/index/images/header/guidebg.jpg);background-repeat: no-repeat;">
+
+						<div class="closeimg" classname="导览"><img src="/static/index/images/header/close.png"></div>
+
+						<img class="headerlogo" src="/uploads/images/20191105/1572926720Kvlv4RFo3H6265.png" class="img-responsive" />
+
+						<div class="navsbox">
+														<div class="navsitem">
+								<div class="navname">导览</div>
+																	<a href="/daolan/index?target=daolan_1">售票时间</a>
+									<a href="/daolan/index?target=daolan_2">开放时间</a>
+									<a href="/daolan/index?target=daolan_3">票务预订</a>
+									<a href="/daolan/index?target=daolan_4">行程规划</a>
+									<a href="/daolan/index?target=daolan_5">旅游攻略</a>
+																</div>
+														<div class="navsitem">
+								<div class="navname">景区介绍</div>
+																	<a href="/jingqu/index?target=jingqu_1">龙溪神韵</a>
+																		<a href="/jingqu/index?target=jingqu_2">巴人部落</a>
+																		<a href="/jingqu/index?target=jingqu_3">洪荒时代</a>
+																		<a href="/jingqu/index?target=jingqu_4">石牌要塞</a>
+																		<a href="/jingqu/index?target=jingqu_5">三峡观坝</a>
+																		<a href="/jingqu/index?target=jingqu_6">西陵画廊</a>
+																</div>
+														<div class="navsitem">
+								<div class="navname">智慧旅游</div>
+																	<a href="/zhihuilvyou/index?target=zhihuilvyou_1">景区地图</a>
+									<a href="/zhihuilvyou/index?target=zhihuilvyou_2">全景导览</a>
+									<a href="/zhihuilvyou/index?target=zhihuilvyou_3">语音导游</a>
+									<a href="/zhihuilvyou/index?target=zhihuilvyou_4">景区影像</a>
+																</div>
+														<div class="navsitem">
+								<div class="navname">新闻资讯</div>
+																	<a href="/news/index?cid=50">景区公告</a>	
+																		<a href="/news/index?cid=51">景区新闻</a>	
+																		<a href="/news/index?target=news_3">党建文明</a>
+																		<a href="/news/index?target=news_4">安全质量</a>
+																</div>
+														<div class="navsitem">
+								<div class="navname">景区服务</div>
+																	<a href="/service/index?target=service_1">酒店预订</a>
+																		<a href="/service/index?target=service_2">峡江美食</a>
+																		<a href="/service/index?target=service_3">三峡特产</a>
+																		<a href="/service/index?target=service_4">娱乐休闲</a>
+																		<a href="/service/index?target=service_5">定制服务</a>
+																</div>
+														<div class="navsitem">
+								<div class="navname">魅力三峡</div>
+																	<a href="/meili/index?target=meili_1">作品欣赏</a>
+																		<a href="/meili/index?target=meili_2">民俗表演</a>
+																		<a href="/meili/index?target=meili_3">诗画三峡</a>
+																		<a href="/huodong/index">景区活动</a>	
+																</div>
+													</div>
+
+					</div>
+
+				</div>
+
+			</header>
+			<!-- 移动端导航 -->
+
+			<div class="m_nav">
+				<div class="top clearfix">
+					<img src="/static/index/images/closed.png" alt="" class="closed" />
+				</div>
+				<div class="logo">
+					<a href="/../index"><img src="/uploads/images/20191105/1572926720Kvlv4RFo3H6265.png" alt="" /></a>
+				</div>
+				<ul class="ul" data-in="fadeInDown" data-out="fadeOutUp">
+					<li class="active">
+						<a href="/../index">首页</a>
+					</li>
+										<li class="dropdown">
+												<a href="javascript:void(0)">导览</a>
+						<div class="dropdown_menu">
+																	<a href="/daolan/index?target=daolan_1">售票时间</a>
+										<a href="/daolan/index?target=daolan_2">开放时间</a>
+										<a href="/daolan/index?target=daolan_3">票务预订</a>
+										<a href="/daolan/index?target=daolan_4">行程规划</a>
+										<a href="/daolan/index?target=daolan_5">旅游攻略</a>
+															</div>
+											</li>
+										<li class="dropdown">
+												<a href="javascript:void(0)">景区介绍</a>
+						<div class="dropdown_menu">
+																<a href="/jingqu/index?target=jingqu_1">龙溪神韵</a>
+																	<a href="/jingqu/index?target=jingqu_2">巴人部落</a>
+																	<a href="/jingqu/index?target=jingqu_3">洪荒时代</a>
+																	<a href="/jingqu/index?target=jingqu_4">石牌要塞</a>
+																	<a href="/jingqu/index?target=jingqu_5">三峡观坝</a>
+																	<a href="/jingqu/index?target=jingqu_6">西陵画廊</a>
+														</div>
+											</li>
+										<li class="dropdown">
+												<a href="javascript:void(0)">智慧旅游</a>
+						<div class="dropdown_menu">
+																	<a href="/zhihuilvyou/index?target=zhihuilvyou_1">景区地图</a>
+										<a href="/zhihuilvyou/index?target=zhihuilvyou_2">全景导览</a>
+										<a href="/zhihuilvyou/index?target=zhihuilvyou_3">语音导游</a>
+										<a href="/zhihuilvyou/index?target=zhihuilvyou_4">景区影像</a>
+															</div>
+											</li>
+										<li class="dropdown">
+												<a href="javascript:void(0)">新闻资讯</a>
+						<div class="dropdown_menu">
+																<a href="/news/index?target=news_1">景区公告</a>
+																	<a href="/news/index?target=news_2">景区新闻</a>
+																	<a href="/news/index?target=news_3">党建文明</a>
+																	<a href="/news/index?target=news_4">安全质量</a>
+														</div>
+											</li>
+										<li class="dropdown">
+												<a href="javascript:void(0)">景区服务</a>
+						<div class="dropdown_menu">
+																<a href="/service/index?target=service_1">酒店预订</a>
+																	<a href="/service/index?target=service_2">峡江美食</a>
+																	<a href="/service/index?target=service_3">三峡特产</a>
+																	<a href="/service/index?target=service_4">娱乐休闲</a>
+																	<a href="/service/index?target=service_5">定制服务</a>
+														</div>
+											</li>
+										<li class="dropdown">
+												<a href="javascript:void(0)">魅力三峡</a>
+						<div class="dropdown_menu">
+																<a href="/meili/index?target=meili_1">作品欣赏</a>
+																	<a href="/meili/index?target=meili_2">民俗表演</a>
+																	<a href="/meili/index?target=meili_3">诗画三峡</a>
+																	<a href="/huodong/index">景区活动</a>	
+															</div>
+											</li>
+									</ul>
+
+			</div>
+
+		</div>
+
+		<!--返回首页-->
+
+		<div class="gotop"><img src="/static/index/images/icons/up.png"></div>
+
+		<!--公用文章或图片弹窗-->
+
+		<div class="popupWindow" style="display: none;">
+
+			<div class="popupContainer">
+
+				<img class="popimg1" src="/static/index/images/icons/popup_meihua1.png" />
+
+				<img class="popimg2" src="/static/index/images/icons/popup_meihua2.png" />
+
+				<img class="popimg3" src="/static/index/images/icons/popup_meihua3.png" />
+
+				<img class="popimg4" src="/static/index/images/icons/popup_meihua4.png" />
+
+				<img class="popupClose" src="/static/index/images/icons/window_close.png" />
+
+				<div class="popupCxt"></div>
+
+			</div>
+
+		</div>
+
+		<!--视频播放弹窗-->
+
+		<div class="videoWindow" style="display: none;">
+
+			<div class="videoContainer">
+
+				<img class="videoClose" src="/static/index/images/icons/window_close.png" />
+
+				<div class="videoCxt" id="mapuse"></div>
+
+			</div>
+
+		</div>
+		
+		<!--画集大图弹窗-->
+		<div class="pictureWindow" style="display: none;">
+			<div class="picturebox"></div>
+		</div>
+
+		
+<link rel="stylesheet" href="/static/index/css/meili.css?version=3.2">
+
+		<!--路径栏-->
+		<div class="path">
+			<div class="container path_container">
+				<a href="/index/index">首页</a>
+				 > 
+				<a href="">魅力三峡</a>
+			</div>
+		</div>
+
+		<!--魅力三峡作品欣赏-->
+		<div class="meili_img_list" id="meili_1">
+			<div class="swiper_container imgbox_swiper">
+				<div class="swiper-wrapper imgbox_wrapper">
+					<!--此处jQuery动态写入轮播作品-->
+				</div>
+				<img class="zp_left" src="/static/index/images/icons/leftarrow.png" />
+				<img class="zp_right" src="/static/index/images/icons/rightarrow.png" />
+			</div>
+			<div class="zuopin_info">
+				<!--此处jQuery动态写入作品信息-->
+			</div>
+		</div>
+
+		<!--视频作品-->
+		<div class="videoContainer" id="meili_video">
+			<div class="vidoeBox container">
+								<div class="video_item" vpath="/uploads/files/20191022/1571732282rHNMGPr7978845.mp4">
+					<div class="videoimg" style="background:url(/uploads/images/20191021/1571647792xBA2WdY6ee7995.jpg) no-repeat;background-size: cover;">
+						<img src="/static/index/images/icons/meili_play.png" />
+					</div>
+					<div class="videoname">我在龙津溪等你</div>
+				</div>
+								<div class="video_item" vpath="/uploads/files/20191022/15717323564IGXUI4GlR7353.mp4">
+					<div class="videoimg" style="background:url(/uploads/images/20191021/1571647918RuFunWPLOy2881.jpg) no-repeat;background-size: cover;">
+						<img src="/static/index/images/icons/meili_play.png" />
+					</div>
+					<div class="videoname">浪漫三峡</div>
+				</div>
+								<div class="video_item" vpath="/uploads/files/20191022/1571732445W2iZIU7RcA7191.mp4">
+					<div class="videoimg" style="background:url(/uploads/images/20191021/1571649322LkxC3WjZSS3282.jpg) no-repeat;background-size: cover;">
+						<img src="/static/index/images/icons/meili_play.png" />
+					</div>
+					<div class="videoname">峡江俏新娘</div>
+				</div>
+								<div class="video_item" vpath="/uploads/files/20191022/15717325079cvXyeBgNL5022.mp4">
+					<div class="videoimg" style="background:url(/uploads/images/20191021/1571649400zYDylcoSCV6454.jpg) no-repeat;background-size: cover;">
+						<img src="/static/index/images/icons/meili_play.png" />
+					</div>
+					<div class="videoname">尘世之外</div>
+				</div>
+								<div class="video_item" vpath="/uploads/files/20191022/1571732579fXUAH3AaHT8604.mp4">
+					<div class="videoimg" style="background:url(/uploads/images/20190927/156955258882rv06cvnD9910.jpg) no-repeat;background-size: cover;">
+						<img src="/static/index/images/icons/meili_play.png" />
+					</div>
+					<div class="videoname">三峡人家</div>
+				</div>
+								<div class="video_item" vpath="/uploads/files/20191022/1571732639dcg1aRMGjL5934.mp4">
+					<div class="videoimg" style="background:url(/uploads/images/20191021/1571649681g33yfauMZU6451.jpg) no-repeat;background-size: cover;">
+						<img src="/static/index/images/icons/meili_play.png" />
+					</div>
+					<div class="videoname">三峡人家</div>
+				</div>
+							</div>
+			<div class="pagebox"></div>
+		</div>
+
+		<!--名俗表演-->
+		<div class="act_container" id="meili_2">
+			<div class="actbox container">
+				<div class="left" style="background-image: url(/uploads/images/20190925/1569405734SeepITBZBJ8373.jpg);background-repeat: no-repeat;"></div>
+				<div class="right">
+					<div class="swiper-container act_swiper">
+						<div class="swiper-wrapper act_wrapper">
+														
+							<div class="swiper-slide act_slide" id="75">
+								<div class="act_img"><img src="/uploads/images/20220818/1660808877U5KesmCp8q3504.jpg" /></div>
+								<div class="slide_info">
+									<div class="info_title">女书表演</div>
+									<div class="info_desc">女书是世界上发现的唯一一种神秘而奇特的女性文字，书写在布面、扇面、纸片上，作品绝大部分为七字韵文......</div>
+									<div class="info_more" id="75"><img src="/static/index/images/icons/add.png"/></div>
+								</div>
+							</div>
+														
+							<div class="swiper-slide act_slide" id="78">
+								<div class="act_img"><img src="/uploads/images/20220818/1660808796uvQrgdotdq3105.jpg" /></div>
+								<div class="slide_info">
+									<div class="info_title">巴族巫傩</div>
+									<div class="info_desc">巫傩文化历史悠久，已有几千年的传承，我们的祖先信奉鬼神，相信万物有灵，能禳灾祈福。巴王寨巫傩表演......</div>
+									<div class="info_more" id="78"><img src="/static/index/images/icons/add.png"/></div>
+								</div>
+							</div>
+														
+							<div class="swiper-slide act_slide" id="79">
+								<div class="act_img"><img src="/uploads/images/20220818/1660808691nU5ZKL8K1y7395.jpg" /></div>
+								<div class="slide_info">
+									<div class="info_title">土家歌舞</div>
+									<div class="info_desc">巴王寨土家歌舞是由三峡人家艺术团倾情打造的一台大型山水实景表演，节目包含土家族古老而原始的舞蹈“茅......</div>
+									<div class="info_more" id="79"><img src="/static/index/images/icons/add.png"/></div>
+								</div>
+							</div>
+														
+							<div class="swiper-slide act_slide" id="81">
+								<div class="act_img"><img src="/uploads/images/20220818/16608086176UD7qCtNXU5314.jpg" /></div>
+								<div class="slide_info">
+									<div class="info_title">峡江号子</div>
+									<div class="info_desc">峡江号子在长江流域流传广泛、影响深远，被载入第二批国家级非物质文化遗产名录，它可分为上水、下水号......</div>
+									<div class="info_more" id="81"><img src="/static/index/images/icons/add.png"/></div>
+								</div>
+							</div>
+														
+							<div class="swiper-slide act_slide" id="85">
+								<div class="act_img"><img src="/uploads/images/20220818/1660808329sjUDKAuE9h5784.jpg" /></div>
+								<div class="slide_info">
+									<div class="info_title">高腔</div>
+									<div class="info_desc">三峡高腔表演质朴、曲词通俗、唱腔高亢激越，在流传的过程中，运用徒歌加众和的演唱形式，和当地的民间......</div>
+									<div class="info_more" id="85"><img src="/static/index/images/icons/add.png"/></div>
+								</div>
+							</div>
+														
+							<div class="swiper-slide act_slide" id="86">
+								<div class="act_img"><img src="/uploads/images/20220818/1660808275RUuNntCOvK4972.jpg" /></div>
+								<div class="slide_info">
+									<div class="info_title">南曲</div>
+									<div class="info_desc">“南曲”是湖北省地方小曲中一个较为古老的曲种，俗称“丝弦”，约有近两百年的历史，演唱形式为坐唱，以三......</div>
+									<div class="info_more" id="86"><img src="/static/index/images/icons/add.png"/></div>
+								</div>
+							</div>
+														
+							<div class="swiper-slide act_slide" id="87">
+								<div class="act_img"><img src="/uploads/images/20220818/1660808146d6Ps0RdEur8423.jpg" /></div>
+								<div class="slide_info">
+									<div class="info_title">楠管</div>
+									<div class="info_desc">楠管是湖北的地方传统戏曲剧种之一，始于清朝末年。楠管表演的基础是说和唱，它承袭了渔鼓以唱为主，唱......</div>
+									<div class="info_more" id="87"><img src="/static/index/images/icons/add.png"/></div>
+								</div>
+							</div>
+														
+							<div class="swiper-slide act_slide" id="88">
+								<div class="act_img"><img src="/uploads/images/20220818/1660808076GLQDTsrqPf2865.jpg" /></div>
+								<div class="slide_info">
+									<div class="info_title">皮影戏</div>
+									<div class="info_desc">皮影戏又称灯影戏，是一种以兽皮或纸板做成的人物剪影以表演故事的民间戏剧。表演时，艺人们在白色幕布......</div>
+									<div class="info_more" id="88"><img src="/static/index/images/icons/add.png"/></div>
+								</div>
+							</div>
+														
+							<div class="swiper-slide act_slide" id="89">
+								<div class="act_img"><img src="/uploads/images/20220818/1660807841LMSpavW19a7828.jpg" /></div>
+								<div class="slide_info">
+									<div class="info_title">三棒鼓</div>
+									<div class="info_desc">三棒鼓，唐代称三仗鼓，约于明代传入本境，并逐渐成为群众喜闻乐见的民间艺术，曾经广为流行，是以抛三......</div>
+									<div class="info_more" id="89"><img src="/static/index/images/icons/add.png"/></div>
+								</div>
+							</div>
+														
+							<div class="swiper-slide act_slide" id="90">
+								<div class="act_img"><img src="/uploads/images/20220818/1660807774zzPJ1SwAja9117.jpg" /></div>
+								<div class="slide_info">
+									<div class="info_title">三音歌</div>
+									<div class="info_desc">三音歌是兴山民歌，已有900多年历史，被国务院列为第一批非物质文化遗产保护名录，主要载体是薅草锣鼓等......</div>
+									<div class="info_more" id="90"><img src="/static/index/images/icons/add.png"/></div>
+								</div>
+							</div>
+														
+							<div class="swiper-slide act_slide" id="91">
+								<div class="act_img"><img src="/uploads/images/20220818/1660807609jMPgKodTHX1821.jpg" /></div>
+								<div class="slide_info">
+									<div class="info_title">土家婚嫁</div>
+									<div class="info_desc">按土家风俗，幺妹出嫁前一般要“哭嫁”，以表达对骨肉分离的眷念。新郎在“娶亲”时，由媒人领着迎亲队伍，......</div>
+									<div class="info_more" id="91"><img src="/static/index/images/icons/add.png"/></div>
+								</div>
+							</div>
+													</div>
+						<img class="leftarrow" src="/static/index/images/icons/leftarrow.png" />
+						<img class="rightarrow" src="/static/index/images/icons/rightarrow.png" />
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!--诗画三峡-->
+		<div class="poemBox" id="meili_3">
+			<div class="poem_container container">
+				<div class="poembox_title">
+					<img src="/static/index/images/icons/sanjiao2.png" />
+					<div>诗画三峡</div>
+					<img src="/static/index/images/icons/sanjiao3.png" />
+				</div>
+				<div class="poembox_cxt">
+					<div class="poem_showimg">
+						<img src="/static/index/images/meili/poemshow.jpg" />
+					</div>
+					<div class="swiper-container poemlist_swiper">
+						<div class="swiper-wrapper poemlist_wrapper">
+							<!--动态载入诗词-->
+						</div>
+						<img class="greenleft" src="/static/index/images/icons/greenleft.png" />
+						<img class="greenright" src="/static/index/images/icons/greenright.png" />
+					</div>
+				</div>
+				<div class="arts_swiper">
+										<div class="arts_slide" id="74">
+						<img src="/uploads/images/20191030/1572396320gWkTta2tuQ3116.jpg" />
+						<div class="art_info">
+							<div class="title"><p>[清] 虚谷《梅鹤图》</p></div>
+							<div class="desc"><p style="white-space: normal;">虚谷(1823-1896)&nbsp;&nbsp;俗姓朱，名怀仁<br/></p><p><br/></p></div>
+						</div>
+					</div>
+										<div class="arts_slide" id="75">
+						<img src="/uploads/images/20191030/1572396387JTjPAALQWC3408.jpg" />
+						<div class="art_info">
+							<div class="title"><p>[清] 虚谷《梅鹤图》</p></div>
+							<div class="desc"><p>虚谷(1823-1896)&nbsp;&nbsp;俗姓朱，名怀仁</p></div>
+						</div>
+					</div>
+										<div class="arts_slide" id="73">
+						<img src="/uploads/images/20191030/1572396912537aePNOhG4729.jpg" />
+						<div class="art_info">
+							<div class="title"><p>[清] 虚谷《梅鹤图》</p></div>
+							<div class="desc"><p>虚谷(1823-1896)，俗姓朱，名怀仁</p></div>
+						</div>
+					</div>
+										<div class="arts_slide" id="72">
+						<img src="/uploads/images/20191030/1572396924oBaqNy8n0f3032.jpg" />
+						<div class="art_info">
+							<div class="title"><p>[清] 虚谷《梅鹤图》</p></div>
+							<div class="desc"><p>虚谷(1823-1896)，俗姓朱，名怀仁</p></div>
+						</div>
+					</div>
+										<div class="arts_slide" id="71">
+						<img src="/uploads/images/20191030/1572396936DXLTQPaj4w8077.jpg" />
+						<div class="art_info">
+							<div class="title"><p>[清] 虚谷《梅鹤图》</p></div>
+							<div class="desc"><p>虚谷(1823-1896)，俗姓朱，名怀仁</p></div>
+						</div>
+					</div>
+										
+				</div>
+			</div>
+		</div>
+		
+		<!--景区活动-->
+		<div class="activityBox" id="meili_4">
+			<div class="activity_container container">
+				<div class="activitybox_title">
+					<img src="/static/index/images/icons/sanjiao2.png" />
+					<div>景区活动</div>
+					<img src="/static/index/images/icons/sanjiao3.png" />
+				</div>
+				<div class="swiper-container activity_swiper">
+					<div class="swiper-wrapper activity_wrapper">
+												<div class="swiper-slide activity_slide" id="60">
+							<div class="activity_img"><img src="/uploads/images/20191025/1571993451dTQuJzc9Ty8566.jpg"></div>
+							<div class="activity_name">“三峡人家杯”LIVE FUN天使旅行家选拔赛赛程</div>
+						</div>
+												<div class="swiper-slide activity_slide" id="61">
+							<div class="activity_img"><img src="/uploads/images/20220901/1662010167gxN4GrXPaT3158.jpg"></div>
+							<div class="activity_name">消逝的巴族与濒危的语言</div>
+						</div>
+												<div class="swiper-slide activity_slide" id="92">
+							<div class="activity_img"><img src="/uploads/images/20191025/15719930830V5Esznm148167.jpg"></div>
+							<div class="activity_name">“诗词中的新三峡”有奖征稿获奖作品公示</div>
+						</div>
+												<div class="swiper-slide activity_slide" id="119">
+							<div class="activity_img"><img src="/uploads/images/20220901/1662012483xkXXKes3qP5075.jpg"></div>
+							<div class="activity_name">写意长江——湖北省国画院画家采风团走进三峡人家</div>
+						</div>
+												<div class="swiper-slide activity_slide" id="451">
+							<div class="activity_img"><img src="/uploads/images/20220901/1661999719i4hwfC6KGR4899.jpg"></div>
+							<div class="activity_name">“歌游中国”唱响宝岛 “三峡人家”惊艳台北</div>
+						</div>
+												<div class="swiper-slide activity_slide" id="452">
+							<div class="activity_img"><img src="/uploads/images/20220901/1662008529TIVUv1L3oR6820.jpg"></div>
+							<div class="activity_name">"三峡 两岸秋日诗歌行"启动 洛夫《出三峡记》诗碑揭幕</div>
+						</div>
+												<div class="swiper-slide activity_slide" id="453">
+							<div class="activity_img"><img src="/uploads/images/20220901/1662009104zmhD8Gi3NY5472.jpg"></div>
+							<div class="activity_name">诗画音影新三峡 ——文艺家三峡采风记</div>
+						</div>
+												<div class="swiper-slide activity_slide" id="454">
+							<div class="activity_img"><img src="/uploads/images/20220901/1662010293cE4Q8sbdi11753.jpg"></div>
+							<div class="activity_name">宜昌首届旗袍文化旅游节在三峡人家闭幕</div>
+						</div>
+												<div class="swiper-slide activity_slide" id="455">
+							<div class="activity_img"><img src="/uploads/images/20220901/1662010726Lhy4buMdMi1642.jpg"></div>
+							<div class="activity_name">“长江万里情”大型美术创作项目采风团走进三峡人家</div>
+						</div>
+												<div class="swiper-slide activity_slide" id="456">
+							<div class="activity_img"><img src="/uploads/images/20220901/1662011012w43K5VdCrX1153.jpg"></div>
+							<div class="activity_name">宜昌知名诗人作家走进三峡人家采风</div>
+						</div>
+												<div class="swiper-slide activity_slide" id="457">
+							<div class="activity_img"><img src="/uploads/images/20220901/16620119659eQKGnGQ9v1644.jpg"></div>
+							<div class="activity_name">湖北文艺名家，情动三峡人家！</div>
+						</div>
+											</div>
+					<img class="activity_greenleft" src="/static/index/images/icons/greenleft.png" />
+					<img class="activity_greenright" src="/static/index/images/icons/greenright.png" />
+				</div>
+			</div>
+		</div>
+
+<!--公用底部-->
+
+<div class="footer">
+	<div class="footercontainer">
+		<div class="footer_bottom">
+			<div class="btop">
+				<div class="iconsbox">
+					<div class="iconitem">
+						<a href="/daolan/index?target=daolan_6"><span class="iconfont icon-tijianxuzhi"></span></a>
+						<div>游客须知</div>
+					</div>
+					<div class="iconitem">
+						<a href="/zhihuilvyou/index?target=zhihuilvyou_1"><span class="iconfont icon-jingquditu"></span></a>
+						<div>景区地图</div>
+					</div>
+					<div class="iconitem">
+						<a href="https://720yun.com/t/c402eqzucl6?scene_id=971256" target="_blank"><span class="iconfont icon-duquanjing-
+"></span></a>
+						<div>全景导览</div>
+					</div>
+				</div>
+			</div>
+			<div class="bbottom">
+				<div class="b_left"><div class="fullguide" id="inner">网站地图 &nbsp;|&nbsp;</div><div class="aboutus" id="inner">关于我们 | </div><div class="contactus" id="inner">&nbsp;&nbsp;联系我们 |</div><div class="copyright" id="inner">&nbsp;&nbsp;版权声明&nbsp;&nbsp;</div></div>
+				<div>Copyright © 2019 三峡人家 All Rights Reserved. 鄂ICP备18018170号 技术支持：<a href="https://www.hbdrwh.cn/" target="_blank">湖北道睿科技有限公司</a></div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+ 
+
+		<script src="/static/index/js/base/jquery.min.js"></script>
+		
+		<script src="/static/index/js/base/jquery.cookie.js?version=1.0"></script>
+
+		<script src="/static/index/js/common.js"></script>
+
+		<script src="/static/index/js/base/jquery.fullPage.min.js"></script>
+
+		<script src="/static/index/js/base/slider.js"></script>
+
+		<script src="/static/index/js/header.js?version=3.9"></script>
+
+		<script src="/static/index/js/base/idangerous.swiper.js"></script>
+
+		
+<script src="/static/index/js/meili.js?version=2.3"></script>
+
+
+	</body>
+
+</html>

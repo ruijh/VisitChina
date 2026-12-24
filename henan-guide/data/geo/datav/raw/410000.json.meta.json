@@ -1,0 +1,13 @@
+{
+  "name": "410000.json",
+  "url": "https://geo.datav.aliyun.com/areas_v3/bound/410000.json",
+  "finalUrl": "https://geo.datav.aliyun.com/areas_v3/bound/410000.json",
+  "httpStatus": 200,
+  "contentType": "application/json",
+  "bytes": 47440,
+  "sha256": "cbcf2abc10ae108a53676b69889b36d26626c0c938a4b984b3487e59e05e31cf",
+  "downloadedAt": "2026-12-23T06:37:53.163046+00:00",
+  "attempts": 1,
+  "crsNote": "raw DataV GCJ-02 bytes preserved untouched",
+  "features": 1
+}

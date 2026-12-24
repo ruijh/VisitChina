@@ -1,0 +1,2265 @@
+{
+  "meta": {
+    "province": "贵州省",
+    "provinceId": "guizhou",
+    "title": "贵州省 20 站中文交互式 3D 旅行地图 — 景点资料",
+    "schemaVersion": 1,
+    "stationCount": 20,
+    "generatedAt": "2026-12-24T11:07:52+0800",
+    "crs": "WGS-84 (EPSG:4326)",
+    "coordinatePolicy": "坐标为真实地点或景区代表点的 WGS-84 经纬度；大范围景区与部分村寨/古镇为范围或核心区代表点，不宣称精确入口或米级导航；具体入口、停车场、检票口以官方导航和现场标识为准。",
+    "dynamicInfoNotice": "门票、开放时间、预约规则与交通均为动态信息；资料中的价格与时段仅为参考，出行前必须以景区官方当日公告和官方购票平台为准。",
+    "photoLicenseWarning": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+    "photoPolicy": "photo.checked/checkedScope 仅用于将来的画面、地点与元数据核验；未确认开放许可前 usageConfirmed 必须保持 false，页面与报告必须显示许可警示；checked:true 不代表分发授权。",
+    "photoStatus": "阶段 2 仅预留 photo 字段；尚未下载照片。所有站点 usageConfirmed=false, checked=false, checkedScope=null。",
+    "priceReference": {
+      "name": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+      "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+      "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+      "localFile": "research/gov_price_list_2025_rows.json",
+      "note": "仅覆盖政府定价景区且为2025年版；市场调节价、特许经营项目、淡旺季与优惠以官方当日公告为准。"
+    },
+    "coverageByPrefecture": {
+      "贵阳": 2,
+      "安顺": 2,
+      "黔西南": 2,
+      "黔南": 1,
+      "黔东南": 4,
+      "铜仁": 1,
+      "遵义": 3,
+      "毕节": 4,
+      "六盘水": 1
+    },
+    "objectKindCounts": {
+      "ancient_town": 2,
+      "large_scenic_area": 6,
+      "waterfall": 2,
+      "cave": 2,
+      "gorge": 1,
+      "village": 2,
+      "mountain": 2,
+      "historic_building": 1,
+      "mountain_pass": 1,
+      "lake_wetland": 1
+    },
+    "sourceCounts": {
+      "totalSourceEntries": 70,
+      "uniqueUrls": 53
+    },
+    "researchEvidence": [
+      "research/stations_01_04.json",
+      "research/stations_05_08.json",
+      "research/stations_09_12.json",
+      "research/stations_13_16.json",
+      "research/stations_17_20.json",
+      "research/coords_wikipedia_candidates.json",
+      "research/coords_nominatim.json",
+      "research/coords_nominatim_extra.json",
+      "research/coords_wikidata.json",
+      "research/web_evidence_batch2.json",
+      "research/web_evidence_batch3.json",
+      "research/web_evidence_batch4.json",
+      "research/web_evidence_batch5.json",
+      "research/web_evidence_batch6.json",
+      "research/official_excerpts_batch1.json",
+      "research/gov_price_list_2025.xlsx",
+      "research/gov_price_list_2025_rows.json"
+    ]
+  },
+  "attractions": [
+    {
+      "id": "qingyan-ancient-town",
+      "order": 1,
+      "name": "青岩古镇",
+      "city": "贵阳市",
+      "county": "花溪区",
+      "objectKind": "ancient_town",
+      "objectKindLabel": "古镇/古城",
+      "objectSubtype": "明代屯堡山地古镇",
+      "level": "5A",
+      "coordinates": {
+        "lat": 26.333928,
+        "lon": 106.683347
+      },
+      "coordinateRole": "historic_town_core",
+      "nonExactEntrance": true,
+      "coordinateAccuracy": "古镇核心区代表点（OSM attraction 多边形中心），约百米级；非具体检票口",
+      "coordinateSource": {
+        "name": "OpenStreetMap way 1090073644（Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/way/1090073644",
+        "crossChecks": [
+          "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%A9%E9%95%87"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "始建于明洪武十一年（1378年）的屯堡军事古镇，明清石城格局与青石板街巷保存完整，寺庙、教堂、牌坊与状元故居并存，也是贵阳代表性美食古镇。",
+      "highlights": [
+        {
+          "title": "定广门与古城墙",
+          "detail": "明代屯堡城门遗存，登城墙可俯瞰古镇层层屋脊与远山。"
+        },
+        {
+          "title": "状元府（赵以炯故居）",
+          "detail": "贵州第一位文状元赵以炯故里，了解古镇文脉与科举文化。"
+        },
+        {
+          "title": "南街、北街与背街",
+          "detail": "青石板路与石砌院墙构成古镇骨架，背街幽深安静，适合慢走拍照。"
+        },
+        {
+          "title": "万寿宫、慈云寺与教堂",
+          "detail": "明清会馆、佛寺与近代教堂同处一镇，体现屯堡商贸与多元文化。"
+        },
+        {
+          "title": "青岩味道",
+          "detail": "青岩卤猪脚、玫瑰糖、鸡辣角、米豆腐与糕粑稀饭，适合边逛边吃。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "街区免费、景点另票",
+          "detail": "古镇街区可自由进入，核心景点需购票，按兴趣选联票或单项即可。"
+        },
+        {
+          "title": "避开周末午后",
+          "detail": "节假日和周末人流量大，建议上午早到，先逛核心街巷再用餐。"
+        },
+        {
+          "title": "穿舒适防滑鞋",
+          "detail": "古城石板路多坡坎，雨后湿滑，轻装慢行更省力。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：古镇街区免费开放；核心景点单项约10元/人、套票约60元/人（2025年政府价格清单口径），以官方当日公告为准。",
+        "booking": "参考：街区无需预约，收费景点可现场或官方平台购票，节假日建议提前查询；以官方当日公告为准。",
+        "hours": "参考：古镇街区全天开放，收费景点约08:30-17:30；季节与节假日调整，以官方当日公告为准。",
+        "transport": "贵阳市区乘地铁/公交至花溪转青岩专线，或自驾约1小时；龙洞堡机场自驾约40分钟。",
+        "bestSeason": "春秋最舒适；3-4月周边油菜花，秋季气候凉爽，全年可游。",
+        "duration": "半天至1天（含核心景点与美食）。"
+      },
+      "sources": [
+        {
+          "title": "点击查收秋天的第一份「秋游贵阳攻略」",
+          "publisher": "贵阳市文化和旅游局",
+          "url": "https://wlj.guiyang.gov.cn/wlfw/lycs/202608/t20260818_90741975.html",
+          "type": "government"
+        },
+        {
+          "title": "青岩古镇",
+          "publisher": "百度百科",
+          "url": "https://baike.baidu.com/item/%E9%9D%92%E5%B2%A9%E5%8F%A4%E9%95%87/404936",
+          "type": "encyclopedia"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/qingyan-ancient-town.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Qingyan_Ancient_Town%2C_Guiyang.jpg/1920px-Qingyan_Ancient_Town%2C_Guiyang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "xiquinhosilva",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Qingyan_Ancient_Town,_Guiyang.jpg",
+        "sha256": "1c1093a0346938bfac3999a2cfb416bfb8d93b5bdc668f2bf539482dfb711f67",
+        "naturalWidth": 1920,
+        "naturalHeight": 1316,
+        "bytes": 705807,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "阳光明媚的晴空下，一条由青石板铺就的微斜古街两旁排列着双层木结构白墙青瓦的传统民居店铺。沿街店铺挂有红灯笼，门前陈列着各类玩具、特色食品及摊位，路面上有数名游客在漫步游览。"
+      }
+    },
+    {
+      "id": "tianhetan-scenic-area",
+      "order": 2,
+      "name": "天河潭",
+      "city": "贵阳市",
+      "county": "花溪区石板镇",
+      "objectKind": "large_scenic_area",
+      "objectKindLabel": "大范围景区",
+      "objectSubtype": "喀斯特瀑布—溶洞—天生桥综合景区",
+      "level": "4A",
+      "coordinates": {
+        "lat": 26.440725,
+        "lon": 106.573768
+      },
+      "coordinateRole": "scenic_area_representative_point",
+      "nonExactEntrance": true,
+      "coordinateAccuracy": "景区范围代表点（OSM park 多边形中心），非精确入口/检票口，约数百米级",
+      "coordinateSource": {
+        "name": "OpenStreetMap way 359383997 天河潭（Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/way/359383997",
+        "crossChecks": [
+          "data/osm/layers/park.json"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "贵阳近郊喀斯特综合度假区，集瀑布、水溶洞、旱溶洞、暗河、天生桥与民族风情街于一体，可乘船入洞、沿潭观瀑，被称为“黔中一绝”。",
+      "highlights": [
+        {
+          "title": "天河潭瀑布与卧龙潭",
+          "detail": "丰水期飞瀑注入碧潭，枯水期露出潭底钙华，四季形态不同。"
+        },
+        {
+          "title": "水溶洞乘船",
+          "detail": "乘小船进入地下暗河溶洞，近看钟乳石、石笋与洞顶垂帘。"
+        },
+        {
+          "title": "旱溶洞（银河宫）",
+          "detail": "步行游览洞厅石幔、石柱与地下河遗迹，不受日晒雨淋。"
+        },
+        {
+          "title": "天生桥与湖面倒影",
+          "detail": "喀斯特天生桥横跨潭面，桥上与岸边步道都是取景点。"
+        },
+        {
+          "title": "贵阳故事街与太阳广场",
+          "detail": "民族风格建筑与小吃集市，适合游览后休整用餐。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "先确认游船与溶洞票",
+          "detail": "大门票、观光车、游船和溶洞项目可能分开计价，买票时问清包含内容。"
+        },
+        {
+          "title": "洞内与瀑边防滑",
+          "detail": "洞内台阶和瀑布水雾区地面湿滑，穿防滑鞋，相机注意防水。"
+        },
+        {
+          "title": "亲子游尽量早到",
+          "detail": "周末亲子客流集中，上午入园可减少观光车和游船排队。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：大门票旺季约50元/人、淡季约40元/人，观光车单程约15元/人，游船与溶洞套票另计；以官方当日公告为准。",
+        "booking": "参考：可通过官方公众号或线上平台预约购票，节假日建议提前1天；以官方当日公告为准。",
+        "hours": "参考：约08:30-17:30（16:30左右停止入园，季节调整）；以官方当日公告为准。",
+        "transport": "贵阳地铁S1线至天河潭站后打车/公交约10分钟；自驾市区约40分钟。",
+        "bestSeason": "4-10月丰水期瀑布壮观，夏季洞内凉爽；全年可游。",
+        "duration": "半天至1天。"
+      },
+      "sources": [
+        {
+          "title": "天河潭风景区",
+          "publisher": "百度百科",
+          "url": "https://baike.baidu.com/item/%E5%A4%A9%E6%B2%B3%E6%BD%AD%E9%A3%8E%E6%99%AF%E5%8C%BA",
+          "type": "encyclopedia"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        },
+        {
+          "title": "天河潭（OSM 要素）",
+          "publisher": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/way/359383997",
+          "type": "osm"
+        },
+        {
+          "title": "石头有语，花溪有请！网络达人组团走进天河潭、夜郎谷、青岩古镇",
+          "publisher": "花溪区人民政府",
+          "url": "https://www.huaxi.gov.cn/xwzx/hxyw/202602/t20260211_89496258.html",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/tianhetan-scenic-area.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/%E5%A4%A9%E6%B2%B3%E6%BD%AD_-_panoramio.jpg/1920px-%E5%A4%A9%E6%B2%B3%E6%BD%AD_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "吴长江",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B2%B3%E6%BD%AD_-_panoramio.jpg",
+        "sha256": "7cd42a33b3cf0bff1d625fb5028f356a342fe7dd413f230bc23b670b748b834f",
+        "naturalWidth": 1920,
+        "naturalHeight": 1079,
+        "bytes": 707556,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "自然风光摄影，画面展现了一处多股倾泻的瀑布景观。瀑布依附于长满青草与绿植的深色钙华岩壁倾流而下，水花翻滚飞溅，最终汇入下方清澈碧绿的水潭中，四周环绕着茂密的树林与灌木。"
+      }
+    },
+    {
+      "id": "huangguoshu-waterfall",
+      "order": 3,
+      "name": "黄果树瀑布",
+      "city": "安顺市",
+      "county": "镇宁布依族苗族自治县/关岭布依族苗族自治县",
+      "objectKind": "waterfall",
+      "objectKindLabel": "瀑布",
+      "objectSubtype": "喀斯特峡谷瀑布群",
+      "level": "5A",
+      "coordinates": {
+        "lat": 25.992421,
+        "lon": 105.6662
+      },
+      "coordinateRole": "object_point",
+      "nonExactEntrance": false,
+      "coordinateAccuracy": "大瀑布主体位置（OSM waterfall 单点），约百米级；与维基百科/Wikidata 坐标一致",
+      "coordinateSource": {
+        "name": "OpenStreetMap node 2932278086 黃果树瀑布（Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/node/2932278086",
+        "crossChecks": [
+          "https://www.wikidata.org/wiki/Q38432",
+          "https://zh.wikipedia.org/wiki/%E9%BB%84%E6%9E%9C%E6%A0%91%E7%80%91%E5%B8%83"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "亚洲著名大瀑布之一，主瀑高约77.8米、宽约101米，由大瀑布、陡坡塘、天星桥三大片区组成，是贵州喀斯特瀑布景观的代表。",
+      "highlights": [
+        {
+          "title": "大瀑布主瀑与犀牛潭",
+          "detail": "高约77.8米、宽约101米的白水河巨瀑跌落犀牛潭，水雾中常见彩虹。"
+        },
+        {
+          "title": "水帘洞",
+          "detail": "可从瀑布内侧穿行的天然洞廊，透过水帘看瀑；需另行预约，水量大时可能关闭。"
+        },
+        {
+          "title": "陡坡塘瀑布",
+          "detail": "瀑顶宽阔平缓，是86版《西游记》片尾取景地，与大瀑布风格迥异。"
+        },
+        {
+          "title": "天星桥水上石林",
+          "detail": "石、树、水交织的喀斯特盆景园，分上下半程，银链坠潭瀑布是精华。"
+        },
+        {
+          "title": "盆景园与扶梯观景",
+          "detail": "入口盆景园与观光扶梯连接主瀑，适合体力有限或亲子的游客。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "无预约不旅游",
+          "detail": "景区严格执行实名分时预约，门票与水帘洞均需提前在官方渠道预约。"
+        },
+        {
+          "title": "门票多日有效",
+          "detail": "官方提示门票多日有效，建议安排1-2天分片区游览，避免一日赶场。"
+        },
+        {
+          "title": "雨衣比雨伞实用",
+          "detail": "瀑布水雾大、栈道湿滑，穿防滑鞋并备轻便雨衣；旺季尽量早入园。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：旺季门票约160元/人、淡季约150元/人，观光车全程约50元/人，扶梯单程约30元、往返约50元；以官方当日公告为准。",
+        "booking": "参考：严格执行实名分时预约（官方小程序“安旅通”等），水帘洞需单独预约，建议提前1-15天；以官方当日公告为准。",
+        "hours": "参考：旺季约06:30开园，大瀑布/陡坡塘约18:30闭园，天星桥上下半程分时闭园；以官方当日公告为准。",
+        "transport": "贵阳北/安顺西高铁站转景区直通车或大巴；自驾贵阳约2小时，入园后换乘景区观光车。",
+        "bestSeason": "5-10月丰水期水量最大；冬春水量较小但游客较少。",
+        "duration": "1天可看精华，1.5-2天游完三大片区更从容。"
+      },
+      "sources": [
+        {
+          "title": "无预约不旅游｜黄果树游览须知",
+          "publisher": "黄果树官方旅游网",
+          "url": "https://hgscn.com/hgs/jqgg/202607/20260709_07479175.shtml",
+          "type": "official"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        },
+        {
+          "title": "黄果树瀑布",
+          "publisher": "维基百科",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E6%9E%9C%E6%A0%91%E7%80%91%E5%B8%83",
+          "type": "encyclopedia"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/huangguoshu-waterfall.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Huangguoshu_dapubu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "author": "Mrspaceman at English Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Huangguoshu_dapubu.jpg",
+        "sha256": "885e2879ab3df8e4e19195b06b0c5aa27a78ccda7f108b60ae842ea014cad8cc",
+        "naturalWidth": 1024,
+        "naturalHeight": 768,
+        "bytes": 92138,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "画面展示了一座宏伟的大瀑布从茂密植被覆盖的陡峭岩壁上奔流倾泻而下，水流在下方汇入宽阔碧绿的深潭，前景处有阶梯状跌落的叠水和湍流，左侧绿茵边缘的观景步道上依稀可见游客身影，天空晴朗带薄云。"
+      }
+    },
+    {
+      "id": "longgong-cave",
+      "order": 4,
+      "name": "龙宫",
+      "city": "安顺市",
+      "county": "西秀区/黄果树旅游区",
+      "objectKind": "cave",
+      "objectKindLabel": "洞窟/水溶洞",
+      "objectSubtype": "喀斯特水溶洞与天池景观",
+      "level": "5A",
+      "coordinates": {
+        "lat": 26.110453,
+        "lon": 105.880308
+      },
+      "coordinateRole": "cave_system_representative_point",
+      "nonExactEntrance": true,
+      "coordinateAccuracy": "龙宫风景区/水溶洞群范围代表点（OSM nature_reserve 多边形），非售票入口；洞厅位置以现场为准，约数百米级",
+      "coordinateSource": {
+        "name": "OpenStreetMap way 939404330 龙宫风景区（Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/way/939404330",
+        "crossChecks": [
+          "data/osm/layers/park.json"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "以水溶洞乘船游览为核心的喀斯特景区，天池、洞中瀑布、暗河与洞厅钟乳石相连，兼有观音洞、龙字田等景观。",
+      "highlights": [
+        {
+          "title": "天池与一进龙宫",
+          "detail": "从碧绿天池乘船入洞，水道渐窄，钟乳石和石笋在灯光下倒映水面。"
+        },
+        {
+          "title": "龙门飞瀑",
+          "detail": "洞口附近的洞中瀑布，水流由高处跌入暗河，气势与洞外瀑布不同。"
+        },
+        {
+          "title": "洞厅钟乳石群",
+          "detail": "二进龙宫等洞段可见石幔、石柱、石笋密集发育，水路曲径通幽。"
+        },
+        {
+          "title": "观音洞与宗教题刻",
+          "detail": "洞外崖壁与洞内佛龛、摩崖题刻相映，兼具自然与人文景观。"
+        },
+        {
+          "title": "龙字田",
+          "detail": "春季油菜花与稻田勾画出巨大“龙”字，是季节限定的观景打卡点。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "先确认是否含船票",
+          "detail": "龙宫以乘船游洞为核心，购票时确认票种是否含船票与观光车。"
+        },
+        {
+          "title": "洞内湿凉备外套",
+          "detail": "洞内常年湿凉、地面湿滑，夏季也建议带薄外套并穿防滑鞋。"
+        },
+        {
+          "title": "汛期留意停航公告",
+          "detail": "暗河水位上涨时部分洞段可能停航或关闭，出发前查看官方公告。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：旺季门票约130元/人（含船票约70元），观光车约20元/人，观光电梯上行约35元、下行约20元；以官方当日公告为准。",
+        "booking": "参考：建议通过官方平台实名预约购票，节假日提前1-3天；以官方当日公告为准。",
+        "hours": "参考：3-11月约07:30-17:30，12-2月约08:00-17:30，提前约30-60分钟停售停检；以官方当日公告为准。",
+        "transport": "安顺西站/贵阳乘旅游大巴至龙宫或黄果树；自驾安顺市区约40分钟。",
+        "bestSeason": "4-10月水景佳；3月可看龙字田油菜花。",
+        "duration": "半天至1天。"
+      },
+      "sources": [
+        {
+          "title": "龙宫风景名胜区",
+          "publisher": "安顺市人民政府",
+          "url": "https://anshun.gov.cn/alt/scenicSpotDetails.html?merchantId=57140526192791552",
+          "type": "government"
+        },
+        {
+          "title": "安顺市龙宫景区",
+          "publisher": "百度百科",
+          "url": "https://baike.baidu.com/item/%E9%BE%99%E5%AE%AB%E9%A3%8E%E6%99%AF%E5%8C%BA",
+          "type": "encyclopedia"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/longgong-cave.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Anshun_Longgong_20250815_104409.jpg/1920px-Anshun_Longgong_20250815_104409.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "Zhangzhugang",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Anshun_Longgong_20250815_104409.jpg",
+        "sha256": "ada911e2d27a31471cd7dc0053ce1977195613838e15c33548e84bbbe75f40f4",
+        "naturalWidth": 1920,
+        "naturalHeight": 1440,
+        "bytes": 1125439,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "画面展示了一座喀斯特水溶洞的入口处，灰色与白色相间的石灰岩岩壁上遍布天然钟乳石与溶蚀痕迹，部分岩面附着绿色植被。水面上方的岩壁上题刻有红色的“龍宮”字样（从右至左排列），岩壁边挂有红色救生圈，洞穴深处隐约可见彩色照明灯光，前景为平静的暗河水面。"
+      }
+    },
+    {
+      "id": "wanfenglin-karst-forest",
+      "order": 5,
+      "name": "万峰林",
+      "city": "黔西南布依族苗族自治州",
+      "county": "兴义市",
+      "objectKind": "large_scenic_area",
+      "objectKindLabel": "大范围景区",
+      "objectSubtype": "锥状喀斯特峰林与田园村寨",
+      "level": "5A",
+      "coordinates": {
+        "lat": 24.97487,
+        "lon": 104.92358
+      },
+      "coordinateRole": "scenic_area_representative_point",
+      "nonExactEntrance": true,
+      "coordinateAccuracy": "万峰林景区范围代表点（OSM way 826201206 中心，与本地 OSM park 多边形代表点一致），非精确入口，约数百米级",
+      "coordinateSource": {
+        "name": "OpenStreetMap way 826201206 万峰林景区（Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/way/826201206",
+        "crossChecks": [
+          "https://www.wikidata.org/wiki/Q10865035",
+          "research/coords_nominatim_extra.json"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "中国南方锥状喀斯特峰林的代表，两万余座锥峰与纳灰河谷、八卦田、布依村寨交织成田园峰林画卷，徐霞客曾赞叹“唯有此处峰成林”。",
+      "highlights": [
+        {
+          "title": "八卦田",
+          "detail": "纳灰河畔天然溶蚀洼地开辟成八卦形田块，随季节呈现油菜花、绿稻与金黄稻浪。"
+        },
+        {
+          "title": "纳灰村与布依村寨",
+          "detail": "峰林脚下的布依族村落，田园、古桥、水车与民居同框。"
+        },
+        {
+          "title": "观峰台与凌峰步道",
+          "detail": "登高俯瞰万峰成林的全景，清晨云雾与傍晚侧光层次最好。"
+        },
+        {
+          "title": "峰林骑行与观光小火车",
+          "detail": "沿田园绿道穿行稻田和村寨，近距离感受峰林与农田的尺度对比。"
+        },
+        {
+          "title": "万峰林花海",
+          "detail": "春季油菜花铺满坝子，是黔西南最具代表性的田园摄影题材。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "门票与观光车分开买",
+          "detail": "门票和观光车分别计价，按体力选择环线观光车、骑行或步行。"
+        },
+        {
+          "title": "实名分时预约",
+          "detail": "景区实行提前订票和分时段实名预约，刷身份证入园，旺季早到。"
+        },
+        {
+          "title": "把日落留给观峰台",
+          "detail": "下午先游村寨田园，傍晚到观峰台看峰林日落，提前占位。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：旺季门票约70元/人、淡季约60元/人，观光车全程约50元/人（2025年政府价格清单口径）；以官方当日公告为准。",
+        "booking": "参考：参观须提前订票并实名分时预约，刷身份证入园；以官方当日公告为准。",
+        "hours": "参考：约08:00-17:30（季节调整并提前停止售票）；以官方当日公告为准。",
+        "transport": "兴义万峰林机场约20分钟；兴义站/兴义南站转公交或打车约30-40分钟；自驾兴义市区约20分钟。",
+        "bestSeason": "2-3月油菜花，8-10月稻谷金黄；4-10月气候舒适。",
+        "duration": "半天至1天，骑行或徒步可安排1天。"
+      },
+      "sources": [
+        {
+          "title": "万峰林景区官方网站",
+          "publisher": "万峰林景区",
+          "url": "http://www.wanfenglin.cn/?lg=zh-cn",
+          "type": "official"
+        },
+        {
+          "title": "万峰林（Wikidata Q10865035）",
+          "publisher": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q10865035",
+          "type": "wikidata"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/wanfenglin-karst-forest.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/WanFengLin-ShangNaHui2025-08.jpg/1920px-WanFengLin-ShangNaHui2025-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "名字长的让人受不了",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:WanFengLin-ShangNaHui2025-08.jpg",
+        "sha256": "5d20512f646e7bcc8d7910d6669d406ed3e20c2c76ca773c81a98d25289d6009",
+        "naturalWidth": 1920,
+        "naturalHeight": 1281,
+        "bytes": 588073,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "高处俯瞰典型的喀斯特锥状峰林地貌，连绵起伏的山峰环抱中分布着平坦的山谷盆地。盆地内有黄绿相间的水稻梯田与村落，聚居区房屋多为白墙黛瓦，道路穿行其间，展现出初秋时节喀斯特峰林与田园乡村融为一体的自然风貌。"
+      }
+    },
+    {
+      "id": "malinghe-gorge",
+      "order": 6,
+      "name": "马岭河峡谷",
+      "city": "黔西南布依族苗族自治州",
+      "county": "兴义市",
+      "objectKind": "gorge",
+      "objectKindLabel": "峡谷/地缝",
+      "objectSubtype": "喀斯特瀑布群峡谷",
+      "level": "4A",
+      "coordinates": {
+        "lat": 25.138741,
+        "lon": 104.954258
+      },
+      "coordinateRole": "gorge_scenic_area_representative_point",
+      "nonExactEntrance": true,
+      "coordinateAccuracy": "峡谷景区范围代表点（OSM way 826201205 中心，与本地 OSM park 代表点一致），非精确检票口，约数百米级",
+      "coordinateSource": {
+        "name": "OpenStreetMap way 826201205 马岭河峡谷（Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/way/826201205",
+        "crossChecks": [
+          "https://www.wikidata.org/wiki/Q15940864",
+          "data/osm/layers/park.json"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "兴义城郊的喀斯特地缝峡谷，两岸崖壁陡立、瀑布成群，钙华壁挂与栈道、观瀑台构成核心游览体验，被称为“地球上一道美丽的疤痕”。",
+      "highlights": [
+        {
+          "title": "天星画廊栈道",
+          "detail": "沿崖壁栈道穿行峡谷核心段，近距离看瀑布从头顶崖口跌落。"
+        },
+        {
+          "title": "万马奔腾瀑布",
+          "detail": "宽幅水帘沿钙华崖壁铺开，丰水期声如奔马，是峡谷标志景观。"
+        },
+        {
+          "title": "彩虹瀑布与观瀑台",
+          "detail": "晴天午后水雾折射阳光，常在谷中形成彩虹。"
+        },
+        {
+          "title": "两岸钙华壁挂",
+          "detail": "碳酸钙沉积覆盖崖壁，与蕨类、苔藓共同形成独特微生态。"
+        },
+        {
+          "title": "峡谷漂流",
+          "detail": "景区曾举办国际皮划艇赛，漂流项目按季节和水情运营，另收费。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "穿雨衣而非打伞",
+          "detail": "峡谷瀑布水雾大、栈道湿滑，轻便雨衣加防滑鞋更安全。"
+        },
+        {
+          "title": "午后更容易见彩虹",
+          "detail": "晴天选择午后光线进入峡谷，彩虹出现概率更高，但注意防晒。"
+        },
+        {
+          "title": "与万峰林一日串联",
+          "detail": "两景区同在兴义近郊，可上午峡谷、下午万峰林，市区打车约20分钟。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：旺季门票约70元/人、淡季约60元/人，观光电梯单程约30元、往返约40元（2025年政府价格清单口径）；以官方当日公告为准。",
+        "booking": "参考：景区实行分时段实名预约入园，建议通过官方平台提前购票；以官方当日公告为准。",
+        "hours": "参考：08:30-17:00（约16:00停止入园，季节调整）；以官方当日公告为准。",
+        "transport": "兴义市区打车或公交约15-20分钟；兴义南站/万峰林机场约20-30分钟。",
+        "bestSeason": "5-10月丰水期瀑布最壮观，夏季可漂流；春秋适合徒步。",
+        "duration": "3-5小时；加漂流可安排半天至1天。"
+      },
+      "sources": [
+        {
+          "title": "马岭河峡谷景区官方网站",
+          "publisher": "兴义市马岭河峡谷景区",
+          "url": "https://www.malinghexiagu.com/",
+          "type": "official"
+        },
+        {
+          "title": "马岭河峡谷",
+          "publisher": "百度百科",
+          "url": "https://baike.baidu.com/item/%E9%A9%AC%E5%B2%AD%E6%B2%B3%E5%B3%A1%E8%B0%B7/4663388",
+          "type": "encyclopedia"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        },
+        {
+          "title": "马岭河峡谷（Wikidata Q15940864）",
+          "publisher": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15940864",
+          "type": "wikidata"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/malinghe-gorge.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/%E9%A9%AC%E5%B2%AD%E6%B2%B3%E5%B3%A1%E8%B0%B7%E5%86%85%E9%83%A8_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "author": "Antigng",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%E9%A9%AC%E5%B2%AD%E6%B2%B3%E5%B3%A1%E8%B0%B7%E5%86%85%E9%83%A8_2007.jpg",
+        "sha256": "ba9cf53c8f22b38f79ba29b933ed9e5433ca7ada4d7f4a7ceb8a0f02d35f1c27",
+        "naturalWidth": 1600,
+        "naturalHeight": 1200,
+        "bytes": 789073,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "画面展示了深邃险峻的峡谷内部景观。谷底是水流湍急且浑浊的黄褐色河水，两侧为高耸陡峭的喀斯特悬崖绝壁，覆盖着茂密的绿色植被，岩壁上有多条瀑布垂挂倾泻而下，崖壁下方可见依山修筑的游览步道与护栏。"
+      }
+    },
+    {
+      "id": "libo-xiaoqikong",
+      "order": 7,
+      "name": "荔波小七孔",
+      "city": "黔南布依族苗族自治州",
+      "county": "荔波县",
+      "objectKind": "large_scenic_area",
+      "objectKindLabel": "大范围景区",
+      "objectSubtype": "喀斯特古桥—瀑布—水上森林",
+      "level": "5A",
+      "coordinates": {
+        "lat": 25.26327,
+        "lon": 107.71143
+      },
+      "coordinateRole": "scenic_area_representative_point",
+      "nonExactEntrance": true,
+      "coordinateAccuracy": "小七孔风景区范围代表点（OSM relation 21669398 中心，与本地 OSM park 代表点一致），非精确入口，约数百米至公里级",
+      "coordinateSource": {
+        "name": "OpenStreetMap relation 21669398 小七孔风景区（Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/relation/21669398",
+        "crossChecks": [
+          "data/osm/layers/park.json"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "世界自然遗产“中国南方喀斯特”荔波喀斯特的核心景区，集古桥、瀑布群、水上森林、翠谷、卧龙潭与鸳鸯湖于一线，水色碧绿，被称为“地球腰带上的绿宝石”。",
+      "highlights": [
+        {
+          "title": "小七孔古桥",
+          "detail": "清道光年间七孔石拱桥横跨响水河，桥下碧水与古树是景区名片。"
+        },
+        {
+          "title": "68级跌水瀑布",
+          "detail": "响水河沿峡谷层层跌落，形成密集而富有节奏的瀑布群。"
+        },
+        {
+          "title": "水上森林",
+          "detail": "在清浅溪流与水中石滩间踏石穿行，开放情况随水量调整。"
+        },
+        {
+          "title": "卧龙潭与翠谷瀑布",
+          "detail": "卧龙潭水色蓝绿、潭面平静，翠谷瀑布从山腰林间跌落。"
+        },
+        {
+          "title": "鸳鸯湖泛舟",
+          "detail": "喀斯特湖泊水道纵横，可乘小船穿行水上迷宫（游船另计）。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "选对进出方向",
+          "detail": "景区狭长，建议东门进西门出或反向，乘观光车分段游览减少回头路。"
+        },
+        {
+          "title": "早班入园避团",
+          "detail": "实名分时预约，尽量选08:00-09:30早时段，避开旅行团高峰。"
+        },
+        {
+          "title": "联票两日有效",
+          "detail": "大小七孔联票两日有效，时间充裕可次日加游大七孔。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：旺季门票约120元/人、淡季约100元/人，观光车约40元/人，大小七孔联票两日有效；以官方当日公告为准。",
+        "booking": "参考：实行实名分时预约购票，按预约时段入园；以官方当日公告为准。",
+        "hours": "参考：约08:00开始入园、16:00停止售票、16:30停止入园（季节调整）；以官方当日公告为准。",
+        "transport": "贵南高铁荔波站转景区直通车约30-40分钟；自驾荔波县城约30分钟、贵阳约3.5小时。",
+        "bestSeason": "4-10月丰水期水景最佳，7-8月避暑；冬季水色偏蓝但水量较小。",
+        "duration": "1天游小七孔；大小七孔加茂兰可2-3天。"
+      },
+      "sources": [
+        {
+          "title": "关于小七孔景区恢复正常开放和票务政策的通告",
+          "publisher": "贵州网络广播电视台",
+          "url": "https://gzstv.cn/a/20c4d80385124bd7b8154ad69aef9f08",
+          "type": "official"
+        },
+        {
+          "title": "咨询小七孔门票",
+          "publisher": "贵州省荔波县人民政府门户网站",
+          "url": "https://www.libo.gov.cn/govmsgbox/202508/tGovMsgBox_27677679.html",
+          "type": "government"
+        },
+        {
+          "title": "荔波小七孔泼水季活动报道",
+          "publisher": "贵州省人民政府",
+          "url": "https://www.guizhou.gov.cn/dcgz/rwgz/rmjd/202608/t20260827_90787711.html",
+          "type": "government"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/libo-xiaoqikong.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/%E8%8D%94%E6%B3%A2-%E5%B0%8F%E4%B8%83%E5%AD%94%E6%A1%A5_-_panoramio.jpg/1920px-%E8%8D%94%E6%B3%A2-%E5%B0%8F%E4%B8%83%E5%AD%94%E6%A1%A5_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "Nyx Ning",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%E8%8D%94%E6%B3%A2-%E5%B0%8F%E4%B8%83%E5%AD%94%E6%A1%A5_-_panoramio.jpg",
+        "sha256": "6baa9b19bdc5bc4b5d8654f89d7e8f1902b93d35eb28537fe0ed64fcd233fd9a",
+        "naturalWidth": 1920,
+        "naturalHeight": 1440,
+        "bytes": 1177619,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "画面展示了一座横跨在碧绿清澈水体上的古老多孔石拱桥，桥身表面爬满藤蔓和苔藓。桥下河水呈现深邃的翠绿色，清晰倒映出桥洞的倒影；桥梁两岸环绕着郁郁葱葱的树木与茂密的亚热带森林枝叶。"
+      }
+    },
+    {
+      "id": "xijiang-miao-village",
+      "order": 8,
+      "name": "西江千户苗寨",
+      "city": "黔东南苗族侗族自治州",
+      "county": "雷山县西江镇",
+      "objectKind": "village",
+      "objectKindLabel": "民族村寨",
+      "objectSubtype": "苗族吊脚楼聚居村寨",
+      "level": "4A",
+      "coordinates": {
+        "lat": 26.495548,
+        "lon": 108.170225
+      },
+      "coordinateRole": "village_core_representative_point",
+      "nonExactEntrance": true,
+      "coordinateAccuracy": "寨落核心区代表点（OSM attraction 节点），非具体检票口，约百米级",
+      "coordinateSource": {
+        "name": "OpenStreetMap node 4336516794 西江千户苗寨（Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/node/4336516794",
+        "crossChecks": [
+          "data/osm/layers/place.json"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "世界规模最大的苗族聚居村寨之一，上千户吊脚楼依山层叠、白水河穿寨而过，入夜万家灯火如银河倾泻，苗族博物馆、银饰刺绣与长桌宴集中。",
+      "highlights": [
+        {
+          "title": "观景台看万家灯火",
+          "detail": "俯瞰整片吊脚楼与河谷全景，清晨薄雾和入夜灯火最震撼。"
+        },
+        {
+          "title": "吊脚楼与白水河风雨桥",
+          "detail": "沿河步道看吊脚楼临水而立，风雨桥连接两岸寨巷。"
+        },
+        {
+          "title": "苗族博物馆",
+          "detail": "十余个展厅展示苗族迁徙历史、服饰银饰、农耕与生活习俗。"
+        },
+        {
+          "title": "嘎歌古巷非遗体验",
+          "detail": "银饰锻造、蜡染、刺绣与古歌展演集中，可近距离看手艺人创作。"
+        },
+        {
+          "title": "长桌宴与苗族歌舞",
+          "detail": "酸汤鱼、鼓藏肉、高山流水敬酒与芦笙歌舞，场次以景区当日安排为准。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "下午进寨看日夜两景",
+          "detail": "下午到寨内游览，傍晚登观景台等亮灯，住寨内或观景台附近最省力。"
+        },
+        {
+          "title": "实名分时预约+观光车",
+          "detail": "景区实行实名分时预约，门票与观光车分开购买，轻装换乘入园。"
+        },
+        {
+          "title": "尊重寨民生活",
+          "detail": "寨内坡坎石阶多，拍摄居民和仪式前先征得同意，不闯入私宅。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：门票约90元/人，观光车全程约20元/人（2025年政府价格清单口径）；以官方当日公告为准。",
+        "booking": "参考：实行实名制分时预约购票，旺季建议提前1-3天；以官方当日公告为准。",
+        "hours": "参考：景区全天开放，观光车、博物馆与演艺项目约08:00-22:00分时段运营；以官方当日公告为准。",
+        "transport": "凯里南高铁站转西江专线大巴约1小时；自驾贵阳约3小时、凯里约1小时，换乘观光车入寨。",
+        "bestSeason": "全年可游，3-11月气候舒适；苗年、鼓藏节等节庆最富特色。",
+        "duration": "1天1晚，看夜景最佳。"
+      },
+      "sources": [
+        {
+          "title": "西江千户苗寨景区2025年端午节假期出游温馨提示",
+          "publisher": "西江千户苗寨官方网站",
+          "url": "http://www.xjqhmz.com/news/detail?id=914816047763267585",
+          "type": "official"
+        },
+        {
+          "title": "这个夏天到黔东南！西江千户苗寨深度旅游攻略来了",
+          "publisher": "黔东南州人民政府",
+          "url": "https://www.qdn.gov.cn/zjqdn/qdnlv2026/cyqdn/jdjs/202506/t20250620_88167635.html",
+          "type": "government"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/xijiang-miao-village.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%E8%A5%BF%E6%B1%9F%E5%8D%83%E6%88%B7%E8%8B%97%E5%AF%A8%EF%BC%88China%EF%BC%89.jpg/1920px-%E8%A5%BF%E6%B1%9F%E5%8D%83%E6%88%B7%E8%8B%97%E5%AF%A8%EF%BC%88China%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "sung ming whang",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B1%9F%E5%8D%83%E6%88%B7%E8%8B%97%E5%AF%A8%EF%BC%88China%EF%BC%89.jpg",
+        "sha256": "93941466550de36211ebd6c29e0fd6f76b6b1882af73502490460c1ac5a9a97f",
+        "naturalWidth": 1920,
+        "naturalHeight": 838,
+        "bytes": 256494,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "黑白全景照片展现了依山而建的大规模苗族传统吊脚楼建筑群。层层叠叠的木制民居沿着陡峭的山坡延伸，背景为朦胧连绵的山峦与梯田轮廓。"
+      }
+    },
+    {
+      "id": "zhenyuan-ancient-town",
+      "order": 9,
+      "name": "镇远古城",
+      "city": "黔东南苗族侗族自治州",
+      "county": "镇远县㵲阳镇",
+      "objectKind": "ancient_town",
+      "objectKindLabel": "古城/古镇",
+      "objectSubtype": "山水太极古城",
+      "level": "5A",
+      "coordinates": {
+        "lat": 27.050746,
+        "lon": 108.42794
+      },
+      "coordinateRole": "ancient_town_core",
+      "nonExactEntrance": true,
+      "coordinateAccuracy": "古城核心区代表点（OSM attraction 节点），非具体检票口；与本地 OSM 镇远县点位相距约0.3km，约百米级",
+      "coordinateSource": {
+        "name": "OpenStreetMap node 4546339893 镇远古城（Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/node/4546339893",
+        "crossChecks": [
+          "data/osm/layers/place.json"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "有2200多年建置历史的山水古城，㵲阳河呈“S”形穿城而过，北岸旧府城、南岸旧卫城，远观形似太极，青龙洞古建筑群贴崖而建，夜景尤美。",
+      "highlights": [
+        {
+          "title": "㵲阳河夜游与祝圣桥",
+          "detail": "灯光点亮两岸吊脚楼与古桥，水面倒影构成古城最经典的夜景。"
+        },
+        {
+          "title": "青龙洞古建筑群",
+          "detail": "儒、释、道建筑贴悬崖而建，亭台楼阁层叠，是全国重点文物保护单位。"
+        },
+        {
+          "title": "石屏山古城墙",
+          "detail": "登城墙俯瞰古城“S”形水系与太极格局，是拍全景的最佳位置。"
+        },
+        {
+          "title": "古巷道与“歪门邪道”",
+          "detail": "四方井巷、复兴巷等明清民居巷弄曲折，门向错落，适合慢走探访。"
+        },
+        {
+          "title": "镇远博物馆与和平村旧址",
+          "detail": "了解古城军事、商贸历史与抗战时期和平村的历史记忆。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "住河边看夜景",
+          "detail": "古城免大门票，建议住㵲阳河沿岸，步行即可看夜景和清晨薄雾。"
+        },
+        {
+          "title": "收费景点分开购票",
+          "detail": "青龙洞、石屏山、游船等分别收费，按兴趣选择，不必一次买全。"
+        },
+        {
+          "title": "汛期关注游船",
+          "detail": "夏季涨水时游船可能停航，出发前查看官方公告并注意河边安全。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：古城无大门票；青龙洞约60元/人、石屏山约30元/人、下㵲阳河约40元/人（游船另计约100元/人）；以官方当日公告为准。",
+        "booking": "参考：古城无需预约，青龙洞、石屏山与游船可在官方平台或现场购票，节假日建议提前1天；以官方当日公告为准。",
+        "hours": "参考：古城全天24小时开放，收费景点约08:00-17:30，夜游船约19:00-21:30；以官方当日公告为准。",
+        "transport": "镇远站紧邻古城；三穗站/凯里南站转大巴约1-1.5小时；贵阳方向可高铁至三穗或凯里转乘。",
+        "bestSeason": "春秋最宜，4-10月适合夜游；端午赛龙舟最具地方特色。",
+        "duration": "1天1晚，住古城看夜景。"
+      },
+      "sources": [
+        {
+          "title": "中国历史文化名城——镇远古城景区",
+          "publisher": "黔东南州文体广电旅游局",
+          "url": "https://wtgdlyj.qdn.gov.cn/ywgz/lyfw/jqjd/202101/t20210105_66039666.html",
+          "type": "government"
+        },
+        {
+          "title": "镇远古城",
+          "publisher": "百度百科",
+          "url": "https://baike.baidu.com/item/%E9%95%87%E8%BF%9C%E5%8F%A4%E5%9F%8E",
+          "type": "encyclopedia"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/zhenyuan-ancient-town.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Panoramic_image_of_Zhenyuan_Ancient_Town.jpg/1920px-Panoramic_image_of_Zhenyuan_Ancient_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "杰·影",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Panoramic_image_of_Zhenyuan_Ancient_Town.jpg",
+        "sha256": "6b4a976da53845515aa222a6c2cb7415b84077f57d62ef643d549ba5a4fe8a01",
+        "naturalWidth": 1920,
+        "naturalHeight": 805,
+        "bytes": 485669,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "俯瞰视角的全景画面，展示了蜿蜒的舞阳河在山间穿流并呈太极八卦状环抱古城。河两岸分布着密集的明清风格传统建筑与民居，河面上停泊及行驶着游船。右侧可见横跨河面的古多孔石拱桥（祝圣桥）及桥上的魁星阁楼阁，四周是郁郁葱葱的喀斯特绿色山峰，天空多云。"
+      }
+    },
+    {
+      "id": "zhaoxing-dong-village",
+      "order": 10,
+      "name": "肇兴侗寨",
+      "city": "黔东南苗族侗族自治州",
+      "county": "黎平县肇兴镇",
+      "objectKind": "village",
+      "objectKindLabel": "民族村寨",
+      "objectSubtype": "侗族鼓楼花桥村寨",
+      "level": "4A",
+      "coordinates": {
+        "lat": 25.908877,
+        "lon": 109.178372
+      },
+      "coordinateRole": "village_core_representative_point",
+      "nonExactEntrance": true,
+      "coordinateAccuracy": "寨落范围代表点（OSM village 多边形中心），非具体检票口，约百米级；与维基百科肇兴镇坐标相距约0.35km",
+      "coordinateSource": {
+        "name": "OpenStreetMap way 535298909 肇兴侗寨（Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/way/535298909",
+        "crossChecks": [
+          "https://zh.wikipedia.org/wiki/%E8%82%87%E5%85%B4%E9%95%87_(%E9%BB%8E%E5%B9%B3%E5%8E%BF)"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "全国最大的侗族村寨之一，素有“侗乡第一寨”之称，仁、义、礼、智、信五座鼓楼与花桥、戏台、吊脚楼构成侗族文化景观，侗族大歌为世界非物质文化遗产。",
+      "highlights": [
+        {
+          "title": "仁义礼智信五座鼓楼",
+          "detail": "按五大房族分布，鼓楼与花桥、戏台成组，是侗寨的信仰与公共生活中心。"
+        },
+        {
+          "title": "侗族大歌展演",
+          "detail": "无指挥、无伴奏的多声部合唱，模拟蝉鸣与山泉，场次以景区当日安排为准。"
+        },
+        {
+          "title": "侗族文化展示中心",
+          "detail": "集中展示侗族服饰、银饰、乐器、农耕器具与生活习俗。"
+        },
+        {
+          "title": "肇兴夜景与观景台",
+          "detail": "入夜鼓楼灯光倒映溪水，登观景台可看整座侗寨的灯火与轮廓。"
+        },
+        {
+          "title": "堂安侗寨与梯田",
+          "detail": "寨后山上的堂安生态博物馆与梯田，适合半日徒步或包车延伸。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "住寨内看夜景",
+          "detail": "选寨内吊脚楼民宿，傍晚和清晨游客少，更能感受侗寨生活气息。"
+        },
+        {
+          "title": "提前问清演出时间",
+          "detail": "侗族大歌、长桌宴场次随季节调整，入住后先向民宿或游客中心确认。"
+        },
+        {
+          "title": "高铁串联南部线路",
+          "detail": "从江站离肇兴很近，可与加榜梯田、岜沙苗寨组合2-3日游。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：门票约80元/人，观光车单程约10元/人（2025年政府价格清单口径）；以官方当日公告为准。",
+        "booking": "参考：官方平台或现场实名购票，节假日与侗年期间建议提前1-2天；以官方当日公告为准。",
+        "hours": "参考：景区全天开放，鼓楼、展示中心与演艺约08:00-18:00，夜间灯光与演出分时段；以官方当日公告为准。",
+        "transport": "贵广高铁从江站转景区专线小巴约20-30分钟；自驾贵阳约3.5小时、黎平县城约40分钟。",
+        "bestSeason": "全年可游；侗年（约11-12月）最盛大，夏季适合避暑。",
+        "duration": "1天1晚，加堂安可安排2天。"
+      },
+      "sources": [
+        {
+          "title": "到黔东南过“村”节：2026年黎平侗年最全攻略",
+          "publisher": "贵州省非物质文化遗产保护中心",
+          "url": "https://www.gzfwz.org.cn/xwdt/dfdt/202612/t20261204_91176155.html",
+          "type": "government"
+        },
+        {
+          "title": "肇兴侗寨怎么玩？鼓楼、梯田、非遗体验全指南",
+          "publisher": "澎湃新闻",
+          "url": "https://thepaper.cn/newsDetail_forward_32458535",
+          "type": "media"
+        },
+        {
+          "title": "肇兴侗寨",
+          "publisher": "搜狗百科",
+          "url": "https://baike.sogou.com/v210609.htm",
+          "type": "encyclopedia"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/zhaoxing-dong-village.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Bridge_2_-_Zhaoxing.jpg/1920px-Bridge_2_-_Zhaoxing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "mhblatt2",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Bridge_2_-_Zhaoxing.jpg",
+        "sha256": "ba9e7506d0e0153f7fc6a077404a19fafa05dfcf3c193222333c693d149332a1",
+        "naturalWidth": 1920,
+        "naturalHeight": 1440,
+        "bytes": 815170,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "一座具有典型侗族建筑风格的多塔式木石结构风雨桥（花桥）横跨浅水小溪，桥顶建有多座层层挑檐的歇山顶与攒尖顶木阁。前景有石板步道和石砌护岸，周围环绕着绿色稻田、草地与茂密翠绿的山林，右侧可见当地传统木结构干栏式民居。"
+      }
+    },
+    {
+      "id": "jiabang-terraces",
+      "order": 11,
+      "name": "加榜梯田",
+      "city": "黔东南苗族侗族自治州",
+      "county": "从江县加榜乡",
+      "objectKind": "large_scenic_area",
+      "objectKindLabel": "大范围景区/梯田",
+      "objectSubtype": "山地稻作梯田与苗族村落",
+      "coordinates": {
+        "lat": 25.601093,
+        "lon": 108.591942
+      },
+      "coordinateRole": "scenic_area_representative_point",
+      "nonExactEntrance": true,
+      "coordinateAccuracy": "加榜梯田景区范围代表点（OSM boundary 中心，与本地 OSM 多边形代表点一致），非精确入口，约数百米至公里级",
+      "coordinateSource": {
+        "name": "OpenStreetMap way 792986847 加榜梯田（Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/way/792986847",
+        "crossChecks": [
+          "data/osm/layers/park.json"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "从江县加榜乡连绵山脊上的苗族稻作梯田，依山就势层层叠叠，与吊脚楼、炊烟、云雾相映，5-6月灌水如镜、9-10月稻熟金黄，是摄影与慢游胜地。",
+      "highlights": [
+        {
+          "title": "加车村与党扭村观景台",
+          "detail": "梯田、吊脚楼与炊烟同框，是加榜最经典的取景位置。"
+        },
+        {
+          "title": "五月灌水季",
+          "detail": "梯田灌水插秧，水面倒映天光云影，清晨常伴薄雾。"
+        },
+        {
+          "title": "秋季稻熟金浪",
+          "detail": "9-10月稻谷成熟，层层梯田由绿转金，是丰收摄影高峰。"
+        },
+        {
+          "title": "稻鱼鸭共生农法",
+          "detail": "苗族村民在梯田里养鱼养鸭，形成循环农耕系统，可了解传统生态智慧。"
+        },
+        {
+          "title": "山脊日出与徒步线路",
+          "detail": "沿加页、加车等村寨间的山路徒步，俯瞰整片梯田与峡谷。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "住山里等晨雾",
+          "detail": "看日出晨雾需住加榜乡或加车村民宿，清晨5:30-7:30光线最佳。"
+        },
+        {
+          "title": "山路自驾慢行",
+          "detail": "观景台分散在山脊，自驾或包车最方便，弯多路窄注意会车和落石。"
+        },
+        {
+          "title": "不踩田埂庄稼",
+          "detail": "梯田是村民生计，拍照走步道和观景台，不踩踏田埂、不采摘稻谷。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：门票约80元/人、观光车全程约40元/人（2025年政府价格清单口径）；以官方当日公告为准。",
+        "booking": "参考：官方平台或现场购票，观景民宿旺季需提前预订；以官方当日公告为准。",
+        "hours": "参考：梯田区域全天可达，观光车与观景台服务约07:00-18:30；以官方当日公告为准。",
+        "transport": "从江站/从江县城包车或自驾约2-2.5小时（约80km山路）；肇兴侗寨包车约2小时。",
+        "bestSeason": "5-6月灌水插秧，9-10月稻熟金黄；清晨日出与雨后云海。",
+        "duration": "1天1晚，摄影可安排2天。"
+      },
+      "sources": [
+        {
+          "title": "“养心圣地·神秘从江欢迎您！”旅游景点介绍",
+          "publisher": "从江县人民政府门户网站",
+          "url": "https://www.congjiang.gov.cn/zjcj/cjly/cjjd/202209/t20220928_80455152.html",
+          "type": "government"
+        },
+        {
+          "title": "加榜梯田",
+          "publisher": "搜狗百科",
+          "url": "https://baike.sogou.com/v8661882.htm",
+          "type": "encyclopedia"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "usageConfirmed": false,
+        "checked": false,
+        "checkedScope": null,
+        "licenseWarning": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）"
+      }
+    },
+    {
+      "id": "fanjingshan",
+      "order": 12,
+      "name": "梵净山",
+      "city": "铜仁市",
+      "county": "江口县/印江县/松桃县交界",
+      "objectKind": "mountain",
+      "objectKindLabel": "山岳",
+      "objectSubtype": "花岗岩峰林与佛教名山",
+      "level": "5A",
+      "coordinates": {
+        "lat": 27.919385,
+        "lon": 108.692139
+      },
+      "coordinateRole": "summit_peak_representative_point",
+      "nonExactEntrance": false,
+      "coordinateAccuracy": "核心山体/峰顶位置（OSM natural peak 节点，本地 OSM 标注海拔2494m），非山门或索道站，约百米级",
+      "coordinateSource": {
+        "name": "OpenStreetMap node 699700351 梵净山（Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/node/699700351",
+        "crossChecks": [
+          "data/osm/layers/mountain_peak.json"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "武陵山脉主峰、世界自然遗产与国家级自然保护区，以红云金顶、蘑菇石、老金顶等花岗岩地貌和云海佛光著称，是知名佛教名山。",
+      "highlights": [
+        {
+          "title": "红云金顶",
+          "detail": "孤峰石柱上建有寺庙，台阶陡峭，需入山后现场免费预约叫号攀登。"
+        },
+        {
+          "title": "蘑菇石",
+          "detail": "风化花岗岩标志景观，上大下小立于山脊，是梵净山的名片。"
+        },
+        {
+          "title": "老金顶（月镜山）",
+          "detail": "登顶可俯瞰红云金顶、承恩寺与武陵群峰，视野开阔。"
+        },
+        {
+          "title": "承恩寺与护国寺",
+          "detail": "佛教道场与古建群，香火与山间云雾相映。"
+        },
+        {
+          "title": "云海与万米睡佛",
+          "detail": "特定角度远观山体轮廓如卧佛，雨后初晴常见云海。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "必须提前实名预约",
+          "detail": "每日限流9000人，门票分时投放，旺季务必提前在官方平台抢票。"
+        },
+        {
+          "title": "红云金顶现场叫号",
+          "detail": "入山后需另行免费预约叫号，先看剩余名额再安排登顶顺序。"
+        },
+        {
+          "title": "山顶防滑保暖",
+          "detail": "山顶风大温差大、石阶湿滑，带雨衣、薄羽绒和防滑鞋，体力一般选索道。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：旺季门票约100元/人、淡季约90元/人，东线观光车单程约24元/人，索道单程约70元、往返约140元；以官方当日公告为准。",
+        "booking": "参考：实名分时预约，门票提前7天/3天/当日分批投放，红云金顶入山后现场免费预约叫号；以官方当日公告为准。",
+        "hours": "参考：旺季东线约06:30-15:00入园、西线约06:30-13:00入园，季节调整；以官方当日公告为准。",
+        "transport": "铜仁站/铜仁南站转江口方向旅游大巴约1-1.5小时至东线山门；自驾铜仁市区约1小时。",
+        "bestSeason": "4-10月云海与绿意最佳，7-8月避暑；冬季雪景美但可能临时封山。",
+        "duration": "1天（东线上下）；住江口可安排2天。"
+      },
+      "sources": [
+        {
+          "title": "关于调整梵净山旅游区运营时间及相关事项的公告",
+          "publisher": "梵净山旅游区官方网站",
+          "url": "https://fanjingshan.gz.cn/?p=11554",
+          "type": "official"
+        },
+        {
+          "title": "出游必看！梵净山国庆游玩攻略来了",
+          "publisher": "铜仁市人民政府/铜仁网",
+          "url": "https://www.tongren.gov.cn/2025/0929/339830.shtml",
+          "type": "government"
+        },
+        {
+          "title": "梵净山",
+          "publisher": "百度百科",
+          "url": "https://baike.baidu.com/item/%E6%A2%B5%E5%87%80%E5%B1%B1/121808",
+          "type": "encyclopedia"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/fanjingshan.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bridge_on_Red_Clouds_Golden_Summit%2C_Mount_Fanjing%2C_31_March_2020a.jpg/1920px-Bridge_on_Red_Clouds_Golden_Summit%2C_Mount_Fanjing%2C_31_March_2020a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "Huangdan2060",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Bridge_on_Red_Clouds_Golden_Summit,_Mount_Fanjing,_31_March_2020a.jpg",
+        "sha256": "3bc37ef26b842047b68d0b5b6e8f63301c77acbd1b097a7e86b539cb934c14ee",
+        "naturalWidth": 1920,
+        "naturalHeight": 1440,
+        "bytes": 876983,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "画面展示了一座依山岩而建的单孔石拱桥，桥身带有雕刻荷花卷草纹饰的石质栏杆，桥面有游客通行。桥右侧紧邻石砌仿古建筑墙体（悬挂有红色标识牌），桥下跨越陡峭狭窄的石质裂谷（金刀峡），谷底铺有防坠护栏，整体天气阴沉微雾。"
+      }
+    },
+    {
+      "id": "zunyi-conference-site",
+      "order": 13,
+      "name": "遵义会议会址",
+      "city": "遵义市",
+      "county": "红花岗区老城街道",
+      "objectKind": "historic_building",
+      "objectKindLabel": "历史建筑/革命旧址",
+      "objectSubtype": "遵义会议会址与纪念馆",
+      "coordinates": {
+        "lat": 27.691543,
+        "lon": 106.916122
+      },
+      "coordinateRole": "building_point",
+      "nonExactEntrance": false,
+      "coordinateAccuracy": "会址建筑本体（OSM historic=building 多边形中心），约十至几十米级；与维基百科/Wikidata 坐标一致",
+      "coordinateSource": {
+        "name": "OpenStreetMap way 670711049 遵义会议会址（Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/way/670711049",
+        "crossChecks": [
+          "https://zh.wikipedia.org/wiki/%E9%81%B5%E4%B9%89%E4%BC%9A%E8%AE%AE%E4%BC%9A%E5%9D%80",
+          "https://www.wikidata.org/wiki/Q15931369"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "1935年1月遵义会议召开地，原黔军将领柏辉章私邸，砖木结构中西合璧两层小楼，全国重点文物保护单位，是遵义会议纪念馆的核心。",
+      "highlights": [
+        {
+          "title": "会址主楼原状陈列",
+          "detail": "一楼客厅与会议室按历史原状布置，可见桌椅、挂钟、火盆等陈设。"
+        },
+        {
+          "title": "遵义会议陈列馆",
+          "detail": "通过长征史料、文物与场景复原，系统讲述遵义会议的历史转折。"
+        },
+        {
+          "title": "周边旧址群",
+          "detail": "红军总政治部旧址、毛主席住居等分布于老城，可沿红色线路步行探访。"
+        },
+        {
+          "title": "子尹路老城街区",
+          "detail": "遵义老城历史街巷与红色文化地标交融，适合慢走细看。"
+        },
+        {
+          "title": "红军街与纪念公园",
+          "detail": "串联会址的步行街区，可品尝遵义羊肉粉、豆花面等黔北小吃。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "免费不免票",
+          "detail": "需通过官网、微信公众号或入口扫码预约，凭预约码和身份证入馆。"
+        },
+        {
+          "title": "避开周一闭馆",
+          "detail": "周一闭馆（法定节假日、重要节点、寒暑假周一除外），行前核对公告。"
+        },
+        {
+          "title": "预留陈列馆时间",
+          "detail": "会址主楼参观约40分钟，陈列馆内容多，整体预留2-4小时更从容。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：免费开放、免费不免票；以官方当日公告为准。",
+        "booking": "参考：通过官网/微信公众号线上预约或入口扫码预约，凭预约码和身份证入馆；以官方当日公告为准。",
+        "hours": "参考：08:30-17:00（16:30停止入馆），周一闭馆（法定节假日、重要节点、寒暑假周一正常开放）；以官方当日公告为准。",
+        "transport": "遵义站/遵义南站打车约15-25分钟；市区公交至遵义会议会址站步行可达。",
+        "bestSeason": "全年适宜；春秋气候舒适，7-8月可结合黔北避暑。",
+        "duration": "2-4小时（含陈列馆）。"
+      },
+      "sources": [
+        {
+          "title": "遵义会议会址、遵义会议陈列馆开放时间",
+          "publisher": "遵义会议纪念馆",
+          "url": "https://zunyihy.cn/n167/",
+          "type": "official"
+        },
+        {
+          "title": "遵义会议纪念馆官方网站",
+          "publisher": "遵义会议纪念馆",
+          "url": "https://zunyihy.cn/",
+          "type": "official"
+        },
+        {
+          "title": "遵义会议会址（Wikidata Q15931369）",
+          "publisher": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15931369",
+          "type": "wikidata"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/zunyi-conference-site.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/%E9%81%B5%E4%B9%89%E4%BC%9A%E8%AE%AE%E4%BC%9A%E5%9D%80_-_panoramio.jpg/1920px-%E9%81%B5%E4%B9%89%E4%BC%9A%E8%AE%AE%E4%BC%9A%E5%9D%80_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "涔水影人",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%E9%81%B5%E4%B9%89%E4%BC%9A%E8%AE%AE%E4%BC%9A%E5%9D%80_-_panoramio.jpg",
+        "sha256": "bc2c497acbc653f5bbe0e1aa8bcd28f4af728fcdbac64cf743b3a0841cd4b029",
+        "naturalWidth": 1920,
+        "naturalHeight": 1440,
+        "bytes": 1045163,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "画面展示了一栋中西合璧风格的两层砖木结构建筑，外墙为青灰砖镶白勾缝，正面设有双层拱券回廊，柱头带有西式雕花装饰，二层配有红色木质栏杆与红色木门，屋檐覆盖中式青黑瓦。建筑前方为石板地面，左侧有一株茂密的绿色树木，左下角可见微露的游客手臂。"
+      }
+    },
+    {
+      "id": "loushanguan-pass",
+      "order": 14,
+      "name": "娄山关",
+      "city": "遵义市",
+      "county": "汇川区板桥镇",
+      "objectKind": "mountain_pass",
+      "objectKindLabel": "山岳关隘/战斗遗址",
+      "objectSubtype": "长征战斗遗址与诗词文化",
+      "level": "4A",
+      "coordinates": {
+        "lat": 28.026308,
+        "lon": 106.853582
+      },
+      "coordinateRole": "pass_point",
+      "nonExactEntrance": false,
+      "coordinateAccuracy": "关隘垭口位置（OSM mountain_pass 节点），与本地 OSM 娄山关垭口 saddle 相距约0.3km，约数百米级；非游客中心或检票口",
+      "coordinateSource": {
+        "name": "OpenStreetMap node 3372229315 娄山关（mountain_pass，Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/node/3372229315",
+        "crossChecks": [
+          "data/osm/layers/mountain_peak.json",
+          "research/coords_nominatim.json"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "大娄山脉著名关隘，群峰夹峙、地势险要，扼守川黔古道。1935年红军在此取得娄山关战斗胜利，毛泽东写下《忆秦娥·娄山关》，是红色旅游与山地观景胜地。",
+      "highlights": [
+        {
+          "title": "娄山关战斗遗址",
+          "detail": "大尖山、小尖山一带战壕掩体与纪念设施，了解长征中的关键战斗。"
+        },
+        {
+          "title": "《忆秦娥·娄山关》词碑",
+          "detail": "毛泽东手书词碑立于山间，是娄山关最具辨识度的文化地标。"
+        },
+        {
+          "title": "西风台与雁鸣塔",
+          "detail": "登高俯瞰大娄山群峰与川黔公路，感受“雄关漫道真如铁”的意境。"
+        },
+        {
+          "title": "长空桥与百丈梯",
+          "detail": "依山而建的步道与桥廊，将纪念场馆与山顶观景台串联。"
+        },
+        {
+          "title": "山地云海与晨雾",
+          "detail": "大娄山湿润多雾，清晨或雨后常见云海缭绕的雄关景象。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "免大门票但观光车另计",
+          "detail": "景区免大门票，观光车单程约30元、往返约50元，步行需一定体力。"
+        },
+        {
+          "title": "带外套防山风",
+          "detail": "山顶风大、温差明显，春秋备薄外套，雨天注意石阶湿滑。"
+        },
+        {
+          "title": "团队多尽量早到",
+          "detail": "红色研学团队集中在上午，散客早到或下午错峰游览更从容。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：景区免大门票，观光车单程约30元/人、往返约50元/人（2025年政府价格清单口径）；以官方当日公告为准。",
+        "booking": "参考：观光车、讲解等可现场或官方渠道购买，团队建议提前预约；以官方当日公告为准。",
+        "hours": "参考：约08:30-17:30（季节调整，16:30后停止入园）；以官方当日公告为准。",
+        "transport": "遵义市区自驾或包车约1小时（约50km），兰海高速娄山关站下；遵义站可转班车。",
+        "bestSeason": "4-10月山景苍翠，秋冬云雾与雪景别有氛围。",
+        "duration": "3-5小时。"
+      },
+      "sources": [
+        {
+          "title": "娄山关景区",
+          "publisher": "百度百科",
+          "url": "https://baike.baidu.com/item/%E5%A8%84%E5%B1%B1%E5%85%B3%E6%99%AF%E5%8C%BA/24385934",
+          "type": "encyclopedia"
+        },
+        {
+          "title": "娄山关（OSM mountain_pass）",
+          "publisher": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/node/3372229315",
+          "type": "osm"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        },
+        {
+          "title": "央视关注娄山关：《四渡》出奇兵，胜利娄山关",
+          "publisher": "遵义市汇川区人民政府门户网站",
+          "url": "https://zyhc.gov.cn/hmzc/rwhc/lyjd/202606/t20260612_90518263.html?isMobile=true",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/loushanguan-pass.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/%E5%A8%84%E5%B1%B1%E5%85%B3%E7%BA%A2%E5%86%9B%E6%88%98%E6%96%97%E9%81%97%E5%9D%80_20140809-A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "author": "xue siyang (df45086)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%E5%A8%84%E5%B1%B1%E5%85%B3%E7%BA%A2%E5%86%9B%E6%88%98%E6%96%97%E9%81%97%E5%9D%80_20140809-A.jpg",
+        "sha256": "48ee416b4c3ecfa541f39c75d6dfc99fc36be25fe6daacee4196692587d092f9",
+        "naturalWidth": 1600,
+        "naturalHeight": 1067,
+        "bytes": 606449,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "绿树植被掩映的山壁前，石壁上刻有红色的“娄山关红军战斗遗址”大字。下方石砌护坡基座前设有石阶，并镶嵌有四块黑色标志牌，分别标注为“全国爱国主义教育示范基地”、“全国重点文物保护单位 娄山关红军战斗遗址”、“贵州省文物保护单位 娄山关红军战斗遗址”以及“贵州省全民国防教育基地”。"
+      }
+    },
+    {
+      "id": "chishui-dabao-waterfall",
+      "order": 15,
+      "name": "赤水大瀑布",
+      "city": "遵义市",
+      "county": "赤水市两河口镇",
+      "objectKind": "waterfall",
+      "objectKindLabel": "瀑布",
+      "objectSubtype": "丹霞瀑布（十丈洞）",
+      "level": "5A",
+      "coordinates": {
+        "lat": 28.359691,
+        "lon": 105.740869
+      },
+      "coordinateRole": "object_point",
+      "nonExactEntrance": false,
+      "coordinateAccuracy": "瀑布主体位置（OSM waterfall 单点），约百米级；非景区大门或游客中心",
+      "coordinateSource": {
+        "name": "OpenStreetMap node 7711220917 赤水大瀑布（Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/node/7711220917",
+        "crossChecks": [
+          "research/coords_nominatim.json"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "赤水丹霞世界自然遗产核心景观之一，又称十丈洞瀑布，瀑布高约76米、宽约80米，白色水帘从红色丹霞崖壁倾泻而下，是中国丹霞地貌上罕见的大瀑布。",
+      "highlights": [
+        {
+          "title": "十丈洞主瀑",
+          "detail": "高约76米、宽约80米的瀑布从丹霞绝壁跌落，红岩白水对比强烈。"
+        },
+        {
+          "title": "观瀑栈道与彩虹",
+          "detail": "沿峡谷栈道多角度接近瀑布，晴天水雾中常出现彩虹。"
+        },
+        {
+          "title": "丹霞崖壁与桫椤",
+          "detail": "红色砂岩崖壁与沟谷中的桫椤、竹林共同构成“丹霞+瀑布+桫椤”景观。"
+        },
+        {
+          "title": "中洞瀑布与溪谷",
+          "detail": "沿景区溪谷步道可看多级小瀑与清潭，感受十丈洞峡谷层次。"
+        },
+        {
+          "title": "赤水丹霞联游",
+          "detail": "可与佛光岩、燕子岩、四洞沟等赤水丹霞景区组成2-3日环线（分别购票）。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "雨衣和相机防水",
+          "detail": "瀑布附近水雾大，穿轻便雨衣，拍瀑布备擦镜布或防水袋。"
+        },
+        {
+          "title": "防滑鞋必备",
+          "detail": "峡谷栈道台阶多且潮湿，穿抓地力好的鞋，雨后注意临时管控。"
+        },
+        {
+          "title": "赤水景区分散",
+          "detail": "各景区间车程较远，自驾或包车最方便，提前规划路线和住宿。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：门票约80元/人，观光车单程约10元、往返约20元，电梯单程约20元、往返约40元（2025年政府价格清单口径）；以官方当日公告为准。",
+        "booking": "参考：官方平台或现场实名购票，节假日建议提前1天预约；以官方当日公告为准。",
+        "hours": "参考：约08:00-17:00（16:00左右停止入园，季节调整）；以官方当日公告为准。",
+        "transport": "赤水市客运站乘旅游专线或包车约1小时；自驾赤水市区约45km，泸州/遵义方向经高速转赤水。",
+        "bestSeason": "5-10月丰水期最壮观，夏季适合避暑；春秋水量适中、光线柔和。",
+        "duration": "半天（2-3小时）；赤水丹霞联游2-3天。"
+      },
+      "sources": [
+        {
+          "title": "贵州这座爆冷的“千瀑之城”，几乎全城都是世界自然遗产",
+          "publisher": "腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20260711A03X2200",
+          "type": "media"
+        },
+        {
+          "title": "赤水丹霞旅游区·大瀑布等景区游览报道",
+          "publisher": "贵州网络广播电视台",
+          "url": "https://www.gzstv.com/a/231d5dd2e4c3416d81386be0ba835d52",
+          "type": "official"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "usageConfirmed": false,
+        "checked": false,
+        "checkedScope": null,
+        "licenseWarning": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）"
+      }
+    },
+    {
+      "id": "bailidujuan",
+      "order": 16,
+      "name": "百里杜鹃",
+      "city": "毕节市",
+      "county": "大方县/黔西市（百里杜鹃管理区）",
+      "objectKind": "large_scenic_area",
+      "objectKindLabel": "大范围景区/花海",
+      "objectSubtype": "天然杜鹃林带与高山草甸",
+      "level": "5A",
+      "coordinates": {
+        "lat": 27.23883,
+        "lon": 105.85511
+      },
+      "coordinateRole": "scenic_area_representative_point",
+      "nonExactEntrance": true,
+      "coordinateAccuracy": "旅游区普底片区（主景区）范围代表点（本地 OSM park 多边形 representative_point），非精确入口；旅游区跨大方/黔西，约数百米至公里级",
+      "coordinateSource": {
+        "name": "OpenFreeMap z10 OSM park 图层“百里杜鹃普底景区”多边形代表点",
+        "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/813/431.pbf",
+        "localFile": "data/osm/layers/park.json",
+        "crossChecks": [
+          "金坡景区代表点105.93492,27.18139",
+          "方家坪景区代表点105.88692,27.26035"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "横跨毕节大方、黔西一带的天然杜鹃林带，绵延百余里，有“地球彩带、世界花园”之称；春季漫山杜鹃盛放，夏季高山草甸与森林清凉宜人。",
+      "highlights": [
+        {
+          "title": "普底景区杜鹃花海",
+          "detail": "百里杜鹃核心赏花区，马缨杜鹃、露珠杜鹃等品种连片，游步道完善。"
+        },
+        {
+          "title": "金坡景区",
+          "detail": "花海与彝族、苗族村寨交织，花期可看祭花神等民俗活动。"
+        },
+        {
+          "title": "方家坪景区",
+          "detail": "高山草甸、溶洞与露营基地，夏季避暑、滑草与户外体验丰富。"
+        },
+        {
+          "title": "彝山花谷",
+          "detail": "四季花卉与亲子游乐项目，非杜鹃花期也可游览（另行购票）。"
+        },
+        {
+          "title": "乌蒙山清凉避暑",
+          "detail": "夏季平均气温约19℃，森林与云海环绕，是毕节避暑的代表目的地。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "先查花讯再出发",
+          "detail": "杜鹃花期受气温影响，盛花期通常在3月下旬至4月中旬，行前看官方花讯。"
+        },
+        {
+          "title": "花期早出发避堵",
+          "detail": "盛花周末景区周边易拥堵并实行交通管制，早出发或住景区周边。"
+        },
+        {
+          "title": "不折花枝",
+          "detail": "杜鹃林为天然次生林，禁止采摘折枝和踩踏花丛，走栈道文明赏花。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：旺季门票约130元/人、淡季约50元/人，摆渡车全程约80元/人（2025年政府价格清单口径）；以官方当日公告为准。",
+        "booking": "参考：实名预约购票，花期建议提前3-7天在官方平台预约；以官方当日公告为准。",
+        "hours": "参考：约08:00-18:00（花期延长，季节调整）；以官方当日公告为准。",
+        "transport": "毕节站/大方站/黔西站转景区专线或包车；自驾贵阳约2.5小时，花期换乘摆渡车。",
+        "bestSeason": "3月下旬-4月中旬杜鹃盛花；7-8月避暑游草甸森林。",
+        "duration": "1天（普底+金坡），深度游2天。"
+      },
+      "sources": [
+        {
+          "title": "“春满贵州·一路生花”春游贵州活动在毕节百里杜鹃启幕",
+          "publisher": "贵州省文化和旅游厅",
+          "url": "https://whhly.guizhou.gov.cn/xwzx/wldt/202603/t20260328_89920245.html",
+          "type": "government"
+        },
+        {
+          "title": "“春满贵州·一路生花”春游贵州活动在毕节百里杜鹃启幕",
+          "publisher": "毕节市人民政府门户网站",
+          "url": "https://www.bijie.gov.cn/bm/bjswhgdlyj/dt/bmdt/202603/t20260331_89934085.html",
+          "type": "government"
+        },
+        {
+          "title": "19℃的夏天·百里杜鹃避暑旅游全攻略",
+          "publisher": "毕节市人民政府门户网站",
+          "url": "https://bldj.bijie.gov.cn/zjbldj/xxly/zxdt/202605/t20260526_90211183.html",
+          "type": "government"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "usageConfirmed": false,
+        "checked": false,
+        "checkedScope": null,
+        "licenseWarning": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）"
+      }
+    },
+    {
+      "id": "zhijindong-cave",
+      "order": 17,
+      "name": "织金洞",
+      "city": "毕节市",
+      "county": "织金县官寨苗族乡",
+      "objectKind": "cave",
+      "objectKindLabel": "洞窟/溶洞",
+      "objectSubtype": "石灰岩溶洞与世界地质公园",
+      "level": "5A",
+      "coordinates": {
+        "lat": 26.7583,
+        "lon": 105.931
+      },
+      "coordinateRole": "cave_point",
+      "nonExactEntrance": false,
+      "coordinateAccuracy": "洞穴主体位置（Wikidata/维基百科坐标，与 OSM 世界地质公园范围点相距约3.4km），约数百米级；游客中心、停车场与检票口以官方导航为准",
+      "coordinateSource": {
+        "name": "Wikidata Q3117185 织金洞",
+        "url": "https://www.wikidata.org/wiki/Q3117185",
+        "crossChecks": [
+          "https://zh.wikipedia.org/wiki/%E7%BB%87%E9%87%91%E6%B4%9E",
+          "OSM 世界地质公园 26.7734,105.8974"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "联合国教科文组织世界地质公园、大型石灰岩溶洞，洞厅宏大、钟乳石与石笋密集发育，以霸王盔、银雨树、广寒宫等景观著称，被誉为“中国溶洞之王”。",
+      "highlights": [
+        {
+          "title": "霸王盔",
+          "detail": "盔状石笋与滴水沉积组合，造型独特，是织金洞标志性景观之一。"
+        },
+        {
+          "title": "银雨树",
+          "detail": "细高洁白的石笋/石柱，在灯光下如银雨垂落，是洞内明星景点。"
+        },
+        {
+          "title": "广寒宫与灵霄殿",
+          "detail": "高大洞厅内石幔、石帘与石柱成片分布，空间尺度震撼。"
+        },
+        {
+          "title": "十万大山",
+          "detail": "密集峰丛状石笋群在洞内铺展，宛如地下峰林。"
+        },
+        {
+          "title": "洞外峡谷与世界地质公园",
+          "detail": "洞外喀斯特峡谷、地质博物馆与苗族村寨，构成完整地质科普线路。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "洞内湿凉备外套",
+          "detail": "洞内常年湿凉、步道湿滑，夏季也建议带薄外套并穿防滑鞋。"
+        },
+        {
+          "title": "按预约时段入园",
+          "detail": "景区实行分时预约，按购票时段检票，错过后可能需改签或重购。"
+        },
+        {
+          "title": "保护钟乳石",
+          "detail": "不触摸、不攀爬钟乳石，拍照禁用闪光灯等以现场规定为准。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：旺季门票约110元/人、淡季约100元/人，交通车约20-28元/人（2025年政府清单与官网口径略有差异），安全服务包约10元/人；以官方当日公告为准。",
+        "booking": "参考：实名分时预约，通过官方公众号/平台提前购票，节假日尽早预约；以官方当日公告为准。",
+        "hours": "参考：旺季（3-11月）08:30-17:00，淡季（12-2月）09:00-16:30；以官方当日公告为准。",
+        "transport": "贵阳/毕节高铁转织金县城班车或打车约30-40分钟；自驾贵阳约2小时、织金县城约20km。",
+        "bestSeason": "全年可游，夏季洞内凉爽避暑；5-10月洞外峡谷绿意好。",
+        "duration": "2-3小时（含交通与地质博物馆约半天）。"
+      },
+      "sources": [
+        {
+          "title": "织金洞联合国教科文组织世界地质公园参观须知",
+          "publisher": "织金洞世界地质公园官方网站",
+          "url": "http://www.zjdgeopark.cn/cn/document/show/24.html",
+          "type": "official"
+        },
+        {
+          "title": "织金洞景区2025年10月8日起调整运行时间公示",
+          "publisher": "多彩贵州网",
+          "url": "http://www.gog.cn/zonghe/system/2025/10/08/018772522.shtml",
+          "type": "media"
+        },
+        {
+          "title": "织金洞（Wikidata Q3117185）",
+          "publisher": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3117185",
+          "type": "wikidata"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/zhijindong-cave.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Inside_Zhijin_Cave_2019_01.jpg/1920px-Inside_Zhijin_Cave_2019_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "Esiymbro",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Inside_Zhijin_Cave_2019_01.jpg",
+        "sha256": "728b731cabfec23085e756d64b8839cf539bb481a28041c4982cb62f2ac74cbd",
+        "naturalWidth": 1920,
+        "naturalHeight": 1440,
+        "bytes": 715390,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "巨大的喀斯特溶洞大厅内部景观，画面中矗立着多座巨大的石笋与石柱，岩壁与洞顶呈现出壮观的溶洞岩体结构，洞内配备了黄白色及紫蓝色的景观照明灯光，远处笼罩着一层微薄的雾气。"
+      }
+    },
+    {
+      "id": "dajiucaiping",
+      "order": 18,
+      "name": "阿西里西·大韭菜坪",
+      "city": "毕节市",
+      "county": "赫章县兴发乡/水塘堡乡",
+      "objectKind": "mountain",
+      "objectKindLabel": "山岳/高山花海",
+      "objectSubtype": "高山草甸与野生韭菜花",
+      "level": "4A",
+      "coordinates": {
+        "lat": 26.99689,
+        "lon": 104.75481
+      },
+      "coordinateRole": "summit_peak_point",
+      "nonExactEntrance": false,
+      "coordinateAccuracy": "大韭菜坪山峰点（OSM natural peak，标注海拔2777m），与 OSM 大韭菜坪景区多边形代表点相距约0.3km，约百米级；非检票口",
+      "coordinateSource": {
+        "name": "OpenFreeMap z10 OSM mountain_peak 图层“大韭菜坪”（海拔2777m）",
+        "url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/10/809/432.pbf",
+        "localFile": "data/osm/layers/mountain_peak.json",
+        "crossChecks": [
+          "https://www.openstreetmap.org/way/863491566"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "阿西里西旅游区核心高山花海，主峰海拔约2777米，8-9月野生韭菜花铺满山脊，呈紫蓝色花海，与云海、风车、高山草甸构成乌蒙山巅的壮阔画卷。注意：小韭菜坪（海拔2900.6米）位于赫章县珠市乡，与大韭菜坪不是同一山峰，两者常被混淆。",
+      "highlights": [
+        {
+          "title": "高山韭菜花海",
+          "detail": "每年8-9月野生韭菜花盛放，山脊与草甸染成紫蓝色，花期随气候浮动。"
+        },
+        {
+          "title": "主峰草甸与云海",
+          "detail": "登临约2777米山脊，看云海翻涌、晚霞染红高原草甸。"
+        },
+        {
+          "title": "观光索道与栈道",
+          "detail": "可乘索道或观光车上山，沿木栈道穿行花海，省力且保护草甸。"
+        },
+        {
+          "title": "风车与高原天象",
+          "detail": "山脊风力发电机组与流云、星空同框，是摄影热门题材。"
+        },
+        {
+          "title": "彝族苗族风情",
+          "detail": "周边兴发乡等村寨保留彝族、苗族节庆与山地农牧生活，可与阿西里西大草原联游。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "海拔高注意保暖",
+          "detail": "山顶约2700米，温差大、紫外线强、天气多变，带冲锋衣和雨具。"
+        },
+        {
+          "title": "先查花期",
+          "detail": "韭菜花受气温和降水影响，8月中旬至9月中旬最稳，行前看官方花讯。"
+        },
+        {
+          "title": "盘山路备晕车药",
+          "detail": "上山公路弯多，晕车者提前准备；不踩踏花丛和草甸。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：旺季门票约45元/人、淡季约40元/人，观光车单程约30元、往返约50元，索道单程约70元、往返约120元；以官方当日公告为准。",
+        "booking": "参考：官方平台或现场实名购票，花期建议提前预约；以官方当日公告为准。",
+        "hours": "参考：约08:30-17:30（花期可能延长，恶劣天气临时调整）；以官方当日公告为准。",
+        "transport": "毕节站/赫章县城乘车至兴发乡，赫章县城约1小时；自驾毕节约1.5-2小时。",
+        "bestSeason": "8月中旬-9月中旬韭菜花盛花；7-8月避暑，冬季偶有雾凇。",
+        "duration": "半天至1天。"
+      },
+      "sources": [
+        {
+          "title": "毕节市赫章阿西里西·韭菜坪景区",
+          "publisher": "百度百科",
+          "url": "https://baike.baidu.com/item/%E6%AF%95%E8%8A%82%E5%B8%82%E8%B5%AB%E7%AB%A0%E9%98%BF%E8%A5%BF%E9%87%8C%E8%A5%BF%C2%B7%E9%9F%AD%E8%8F%9C%E5%9D%AA%E6%99%AF%E5%8C%BA/64884558",
+          "type": "encyclopedia"
+        },
+        {
+          "title": "大韭菜坪（OSM 山峰与景区）",
+          "publisher": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/way/863491566",
+          "type": "osm"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        },
+        {
+          "title": "赫章——藏着十万亩紫色花海世界级奇观！",
+          "publisher": "赫章县人民政府网",
+          "url": "https://www.gzhezhang.gov.cn/xzjd/xfx/gzdt_5773201/202510/t20251017_88704600.html",
+          "type": "government"
+        },
+        {
+          "title": "天眼影像｜赫章县韭菜坪：云端花海迎客来",
+          "publisher": "贵州省人民政府",
+          "url": "https://www.guizhou.gov.cn/ztzl/lgzscs/tj/202608/t20260825_90776882.html",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/dajiucaiping.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Jiucaiping.jpg/1920px-Jiucaiping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "Nihongarden",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Jiucaiping.jpg",
+        "sha256": "1b08611b8d73a20814357256ca567a6ba34591bb254a1c67ea38427b1cd19f1a",
+        "naturalWidth": 1920,
+        "naturalHeight": 1275,
+        "bytes": 340068,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "俯瞰高山草甸与起伏群山的广角全景。画面中可见绿草如茵的山脊与谷地，斜坡上散落着喀斯特石芽与裸露岩石，山谷间有一条蜿蜒延伸的简易公路；远景是层层叠叠、在轻雾中延展的乌蒙山系山峦，上方为蓝天与白云，呈现夏秋季节典型的高原草甸地貌。"
+      }
+    },
+    {
+      "id": "weining-caohai",
+      "order": 19,
+      "name": "威宁草海",
+      "city": "毕节市",
+      "county": "威宁彝族回族苗族自治县",
+      "objectKind": "lake_wetland",
+      "objectKindLabel": "湖泊湿地/自然保护区",
+      "objectSubtype": "高原淡水湖泊与黑颈鹤越冬地",
+      "coordinates": {
+        "lat": 26.852092,
+        "lon": 104.236621
+      },
+      "coordinateRole": "lake_representative_point",
+      "nonExactEntrance": true,
+      "coordinateAccuracy": "草海湖面/保护区范围代表点（OSM lake 多边形点），非入口或具体观鸟点；保护区范围大，约数百米至公里级",
+      "coordinateSource": {
+        "name": "OpenStreetMap way 424868580 草海（Nominatim 检索）",
+        "url": "https://www.openstreetmap.org/way/424868580",
+        "crossChecks": [
+          "data/osm/layers/place.json（草海镇 104.2045,26.8821）"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "贵州最大的天然高原淡水湖泊之一，海拔约2170米，湿地生态完整，是中国特有的黑颈鹤等珍稀鸟类的重要越冬地，素有“高原明珠”“百鸟之都”之称。",
+      "highlights": [
+        {
+          "title": "黑颈鹤越冬",
+          "detail": "每年11月至次年3月黑颈鹤到草海越冬，清晨和傍晚在浅滩觅食。"
+        },
+        {
+          "title": "高原湿地与芦苇荡",
+          "detail": "湖面、沼泽与芦苇交错，清晨薄雾和日落时分光影柔和。"
+        },
+        {
+          "title": "观鸟生态体验",
+          "detail": "在开放观鸟点用望远镜观察雁鸭、鹭鸟等水鸟，保持距离不投喂。"
+        },
+        {
+          "title": "威宁彝族苗族风情",
+          "detail": "湖畔村寨与县城保留彝族、苗族节庆和服饰文化，可结合人文体验。"
+        },
+        {
+          "title": "威宁风味",
+          "detail": "威宁火腿、荞酥、小粑粑、苦荞饭等高原食材风味独特。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "遵守保护区管控",
+          "detail": "不进入核心保护区、不惊飞和投喂鸟类，只在开放观鸟点活动。"
+        },
+        {
+          "title": "冬装与望远镜",
+          "detail": "冬季湖边风大寒冷，穿羽绒服；观鸟带双筒望远镜或长焦镜头。"
+        },
+        {
+          "title": "不购买野鸟制品",
+          "detail": "拒绝任何野生鸟类及其制品，发现捕鸟网具可向管理机构反映。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：草海保护区与周边观鸟点开放、收费状态不一，部分公共区域免费，游船或观鸟项目另收费；以官方当日公告为准。",
+        "booking": "参考：保护区、观鸟点和游船是否需预约随管控调整，行前向管理机构或官方渠道确认；以官方当日公告为准。",
+        "hours": "参考：湖边公共区域全天可达，保护区与观鸟点通常白天开放（约08:00-18:00）；以官方当日公告为准。",
+        "transport": "毕节/六盘水高铁转威宁县城大巴约1.5-2小时，县城打车至草海边约15分钟；自驾毕节约2.5小时。",
+        "bestSeason": "11月-次年3月观黑颈鹤；6-9月夏季避暑看草海绿意。",
+        "duration": "半天（观鸟/湖边）；深度1天。"
+      },
+      "sources": [
+        {
+          "title": "威宁草海",
+          "publisher": "毕节市人民政府门户网站",
+          "url": "https://www.bijie.gov.cn/lykshdt/zylyjq/wnch/202503/t20250318_87192715.html",
+          "type": "government"
+        },
+        {
+          "title": "威宁草海：漫游威宁草海，邂逅黑颈鹤的冬日家园",
+          "publisher": "贵州省旅游官方平台 guizhoutravel.com",
+          "url": "https://cn.guizhoutravel.com/exploreDetail?id=2013812865788096513&style=1&type=2",
+          "type": "official"
+        },
+        {
+          "title": "草海（OSM lake）",
+          "publisher": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/way/424868580",
+          "type": "osm"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/weining-caohai.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Caohai_lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "author": "Nihongarden",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Caohai_lake.jpg",
+        "sha256": "90ae8da4009e714d2ef84a42a95c036f71ffb89ebe0ce74174430698cec52133",
+        "naturalWidth": 1280,
+        "naturalHeight": 960,
+        "bytes": 379762,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "高原浅水湿地与草甸景观，前景与中景的浅水中生长着水草与成片的黄色小花，数头黄牛和黑牛在湿地浅滩中放牧觅食；中景可见一人在水草丛中涉水；背景为水面、芦苇荡以及远方雾气缭绕的连绵山丘。"
+      }
+    },
+    {
+      "id": "wumeng-grassland",
+      "order": 20,
+      "name": "乌蒙大草原",
+      "city": "六盘水市",
+      "county": "盘州市坪地彝族乡/乌蒙镇",
+      "objectKind": "large_scenic_area",
+      "objectKindLabel": "大范围景区/高山草原",
+      "objectSubtype": "高原草甸、风车与云海",
+      "level": "4A",
+      "coordinates": {
+        "lat": 26.139705,
+        "lon": 104.61397
+      },
+      "coordinateRole": "scenic_area_representative_point",
+      "nonExactEntrance": true,
+      "coordinateAccuracy": "草原景区代表点（Wikidata Q109346979，位于本地 OSM 乌蒙大草原多边形范围内；距多边形代表点约2.3km、游客中心约2.8km），非精确入口，约公里级",
+      "coordinateSource": {
+        "name": "Wikidata Q109346979 乌蒙大草原",
+        "url": "https://www.wikidata.org/wiki/Q109346979",
+        "crossChecks": [
+          "data/osm/layers/park.json（乌蒙大草原多边形代表点104.60954,26.15968）",
+          "OSM 游客中心 104.60307,26.11561"
+        ],
+        "accessedAt": "2026-12-24"
+      },
+      "summary": "贵州高海拔山地草原，平均海拔约2500米，草甸、风车、云海、杜鹃林与彝族村寨交织，夏季清凉如春，是避暑、看日出云海和露营的热门目的地。",
+      "highlights": [
+        {
+          "title": "高原草甸与风车群",
+          "detail": "连绵草坡上风力发电机组缓缓转动，蓝天白云下极具“高原牧场”氛围。"
+        },
+        {
+          "title": "云海日出与晚霞",
+          "detail": "清晨或雨后初晴，云海在草甸和山脊间流动，日出与晚霞层次丰富。"
+        },
+        {
+          "title": "高山杜鹃林",
+          "detail": "春季杜鹃在山坡次第开放，与绿色草甸相映。"
+        },
+        {
+          "title": "骑马、滑草与露营",
+          "detail": "草原体验项目多样，露营、骑马、滑草等以景区当日实际运营为准。"
+        },
+        {
+          "title": "彝族火把节风情",
+          "detail": "节庆期间可见彝族歌舞、篝火与民俗活动，感受乌蒙山地文化。"
+        }
+      ],
+      "tips": [
+        {
+          "title": "带四季衣服",
+          "detail": "海拔高、昼夜温差大、天气多变，夏季也需带冲锋衣，注意防晒。"
+        },
+        {
+          "title": "实名预约一人一证",
+          "detail": "所有游客含免票人群均需实名预约购票，凭身份证与订单入园。"
+        },
+        {
+          "title": "盘山路谨慎驾驶",
+          "detail": "自驾上山注意大雾、弯道和牛羊，恶劣天气景区会临时闭园。"
+        }
+      ],
+      "practical": {
+        "ticket": "参考：门票约30元/人，景区摆渡车约25元/人（2025年政府价格清单及盘州市政府口径）；以官方当日公告为准。",
+        "booking": "参考：实名制预约购票，同一身份证同一游玩日限购1张，所有入园游客均需预约；以官方当日公告为准。",
+        "hours": "参考：07:00-20:00（20:00停止入园），恶劣天气临时闭园；以官方当日公告为准。",
+        "transport": "盘州站/红果汽车站转班车或包车至坪地/乌蒙镇；自驾六盘水市区约2小时、盘州高铁站约1.5小时。",
+        "bestSeason": "6-9月避暑看绿草风车；4-5月高山杜鹃；冬季偶有雾凇。",
+        "duration": "1天；住景区看日出云海更佳。"
+      },
+      "sources": [
+        {
+          "title": "【盘州文旅】乌蒙大草原景区门票预订须知（建议收藏）",
+          "publisher": "盘州市人民政府官网",
+          "url": "https://www.panzhou.gov.cn/jcpz/pzly/lygk/202610/t20261026_91028088.html",
+          "type": "government"
+        },
+        {
+          "title": "乌蒙大草原（Wikidata Q109346979）",
+          "publisher": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109346979",
+          "type": "wikidata"
+        },
+        {
+          "title": "贵州省政府定价景区门票及景区内交通运输服务价格清单（2025年版）",
+          "publisher": "毕节市人民政府门户网站（转载省价格清单）",
+          "url": "https://www.bijie.gov.cn/bm/bjsfzggw/zwgk/jghsf/zfdj/202502/P020250217539272668912.xlsx",
+          "type": "government"
+        }
+      ],
+      "photo": {
+        "file": "photos/final/wumeng-grassland.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Wumeng_Prairie_Scenic_Area%2C_Panzhou%2C_Guizhou%2C_China45.jpg/1920px-Wumeng_Prairie_Scenic_Area%2C_Panzhou%2C_Guizhou%2C_China45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "Huangdan2060",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Wumeng_Prairie_Scenic_Area,_Panzhou,_Guizhou,_China45.jpg",
+        "sha256": "3e94da5d352e1bb62f24bdef7da974bcd952e6581030d7a7b07cf4facbb7dad8",
+        "naturalWidth": 1920,
+        "naturalHeight": 1440,
+        "bytes": 359608,
+        "usageConfirmed": true,
+        "licenseWarning": null,
+        "checked": true,
+        "checkedScope": "画面、地点与Commons来源/许可元数据核验；不等于分发授权",
+        "caption": "大雾与白雪笼罩下的山脊步道，步道左侧设有木质防护栏，两名游客正沿着被积雪覆盖的石阶向坡顶攀行。山顶上隐约伫立着一座中式飞檐观景凉亭，周围群山与天空均被浓重的白雾遮蔽，呈现冬日高山雪景。"
+      }
+    }
+  ]
+}

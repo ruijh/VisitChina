@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "zhagana",
+    "name": "扎尕那",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\zhagana\\202609_Zhagana_Scenic_Area_95.jpg",
+    "source_title": "File:202609 Zhagana Scenic Area 95.jpg",
+    "source_desc": "Zhagana Scenic Area",
+    "page": "https://commons.wikimedia.org/wiki/File:202609_Zhagana_Scenic_Area_95.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\zhagana\\\\202609_Zhagana_Scenic_Area_95.jpg\",\n  \"filename\": \"202609_Zhagana_Scenic_Area_95.jpg\",\n  \"bytes\": 544793,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/46648ef1-b26b-4f47-a9ab-928685968ef1.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:15952) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于该图像的实际可见内容，描述与地点评估如下：\\n\\n### 一、 可见主体与环境细节\\n\\n1. **地形与自然景观**\\n   * **背景山峰**：画面后方耸立着典型的喀斯特/石灰岩质高山，山体陡峭，裸露的灰褐色岩壁与茂密的深绿色针叶林（云杉/冷杉）交错分布；远方隐现连绵的灰色山脉。\\n   * **植被与水系**：中景和前景覆盖着丰茂的温带/亚高山灌木与针叶林草甸；右侧谷底有一条浅色碎石河道（溪流）。\\n   * **天气**：多云至阴天，天空布满厚重的灰白云层。\\n\\n2. **人工设施与建筑**\\n   * **观光栈道**：前景中央有一条由木板铺设、配有红褐色木护栏的景区步行栈道，沿坡向前方谷底延伸。\\n   * **立杆设施**：栈道旁立有一根黑色杆体，上方安装有白色设备箱及监控/传感装置。\\n   * **宗教建筑**：右侧中景的谷底平坦草地上矗立着一座藏式白塔（佛塔），塔尖为金色。\\n   * **道路与车辆**：右下方可见沥青硬化路面，停放着一辆深蓝色SUV轿车；旁边站有一名撑伞的人员；路边设有分类垃圾箱/设备柜及木质护栏。\\n\\n3. **文字信息**\\n   * 画面中无清晰可辨认的文字标识（车牌、标志牌及设备表面文字因距离和分辨率原因均无法准确识读）。\\n\\n---\\n\\n### 二、 与“扎尕那”地点相符的证据评估\\n\\n1. **画面直接可见的佐证特征**\\n   * **地貌与植被特征**：高耸陡峭的巨型石峰、石壁包裹着高山针叶林，与甘肃省甘南藏族自治州迭部县扎尕那区域典型的“石城”峡谷地貌高度一致。\\n   * **文化标识**：谷底显著位置建有藏传佛教风格的白塔，符合甘南藏区村落与景区的文化特征。\\n   * **旅游开发风貌**：统一规格的仿木/木质观光栈道、硬化车道及监控设施，符合扎尕那近年来作为国家4A级旅游景区建设的步道基础设施风貌。\\n\\n2. **必须依赖文件页语境确认的信息**\\n   * 仅通过图像本身，这类“针叶林石灰岩山峰 + 藏式白塔 + 景区木栈道”的组合在甘南（如郎木寺周边）乃至川西、青海部分藏区峡谷中亦存在类似场景。\\n   * **具体将该地点精确定位为“甘南扎尕那景区”**，必须依赖源文件名（`File:202609 Zhagana Scenic Area 95.jpg`）及页面描述提供的上下文元数据。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:29740) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

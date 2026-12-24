@@ -1,0 +1,22 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import esbuild from 'esbuild';
+const R=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+const aliases={three:path.join(R,'node_modules/three/build/three.module.js')};
+for(const n of ['Line2','LineSegments2','LineSegmentsGeometry','LineMaterial','LineGeometry'])aliases['three/addons/lines/'+n+'.js']=path.join(R,'node_modules/three/examples/jsm/lines',n+'.js');const addons={name:'three-addons-modules',setup(b){b.onResolve({filter:/^three\/addons\//},a=>({path:path.join(R,'node_modules/three/examples/jsm',a.path.slice('three/addons/'.length))}));}};
+const bundled=await esbuild.build({entryPoints:[path.join(R,'src/main.js')],bundle:true,write:false,format:'iife',legalComments:'eof',minify:true,alias:aliases,plugins:[addons]});
+if(bundled.errors.length)throw Error(JSON.stringify(bundled.errors));
+const compiled=bundled.outputFiles[0].text.replaceAll('</script','<\\/script');
+const read=n=>JSON.parse(fs.readFileSync(path.join(R,n),'utf8'));
+const base=read('data/attractions.json'),coords=read('data/coords.json').items,facts=read('data/facts.json').items,ev=read('data/runtime-evidence.json'),grid=read('data/derived/base64-heights.json'),osm=read('data/osm-wgs84.json'),display=read('data/display-osm.json');
+const rivers=osm.rivers.map(r=>({name:r.name,lines:r.lines,tier:['黄河','额尔古纳河','嫩江','克鲁伦河'].includes(r.name)?1:2}));
+const riverLabels=rivers.map(r=>({text:['黄河','额尔古纳河','嫩江','克鲁伦河'].includes(r.name)?1:2,name:r.name,lng:r.lines[0][Math.floor(r.lines[0].length/2)][0],lat:r.lines[0][Math.floor(r.lines[0].length/2)][1],tier:r.tier}));
+const shortLakes=[],seen=new Set();for(const l of display.lakes){const name=l.name.split(' ')[0];if(seen.has(name))continue;seen.add(name);shortLakes.push({...l,name});}
+const attractions=base.attractions.map(a=>{const c=coords.find(c=>c.id===a.id);return {...a,...c,...facts.find(f=>f.id===a.id),photo:ev.photos[a.id],coordSource:c.source,coordNotes:c.notes};});
+const data={...base,...ev,attractions,grid,bbox:{lng0:grid.lng0,lat0:grid.lat0,lng1:grid.lng0+(grid.nx-1)*grid.step,lat1:grid.lat0+(grid.ny-1)*grid.step},relief:10.5,cities:display.cities,peaks:display.peaks,lakes:shortLakes,rivers,riverLabels,credits:{boundary:'DataV GCJ-02原件/本地迭代转WGS84',dem:'Mapzen Terrarium z9 RGB解码',water:'OpenFreeMap / OpenStreetMap contributors，逐块XYZ转WGS84',photo:'作者、原始文件页与许可证见站卡；未确认授权不删除警示'}};
+if(attractions.length!==20||Object.keys(ev.photos).length!==20||new Set(attractions.map(a=>a.id)).size!==20||attractions.some(a=>!a.photo||!a.photo.artist||!a.photo.page||!a.photo.license||a.highlights.length<5||a.tips.length<3||!a.practical.booking)||!rivers.length||data.prefectures.length!==12||data.province.some(r=>r.length<4))throw Error('data integrity gate');
+const template=fs.readFileSync(path.join(R,'src/index.template.html'),'utf8');const replacements={'/*__CSS__*/':fs.readFileSync(path.join(R,'src/style.css'),'utf8'),'/*__DATA__*/':JSON.stringify(data).replaceAll('</script','<\\/script'),'/*__APP__*/':compiled};const html=template.replace(/\/\*__(CSS|DATA|APP)__\*\//g,m=>replacements[m]);
+fs.mkdirSync(path.join(R,'dist'),{recursive:true});const file=path.join(R,'dist/neimenggu-3d-travel-map.html');fs.writeFileSync(file,html);
+const crypto=await import('node:crypto');const out={file,bytes:Buffer.byteLength(html),sha256:crypto.createHash('sha256').update(html).digest('hex'),stations:attractions.length,photos:Object.keys(ev.photos).length,rivers:rivers.length,prefectures:data.prefectures.length,cities:display.cities.length,lakes:shortLakes.length};
+fs.writeFileSync(path.join(R,'dist/build-report.json'),JSON.stringify(out,null,2));console.log(JSON.stringify(out));

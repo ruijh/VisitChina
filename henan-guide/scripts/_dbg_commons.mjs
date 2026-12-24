@@ -1,0 +1,9 @@
+const UA='henan-guide-research/1.0 (photo audit)';
+async function q(params){ const u='https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({format:'json',formatversion:'2',...params}); const r=await fetch(u,{headers:{'User-Agent':UA}}); const t=await r.text(); let j=null; try{j=JSON.parse(t)}catch(e){} return {status:r.status,len:t.length,j,head:t.slice(0,300)}; }
+let r = await q({action:'query',generator:'search',gsrsearch:'Longmen Grottoes filetype:bitmap',gsrnamespace:'6',gsrlimit:'10',prop:'imageinfo',iiprop:'url|size|mime|extmetadata',iiurlwidth:'1600'});
+console.log('A', r.status, r.len, r.j && Object.keys(r.j), r.j && r.j.error && JSON.stringify(r.j.error), r.j && r.j.query && r.j.query.pages && r.j.query.pages.length);
+if (r.j && r.j.query && r.j.query.pages) console.log(r.j.query.pages.slice(0,3).map(p=>p.title+' '+(p.imageinfo&&p.imageinfo[0].mime)+' '+JSON.stringify(p.imageinfo&&p.imageinfo[0].width)));
+r = await q({action:'query',generator:'search',gsrsearch:'龙门石窟',gsrnamespace:'6',gsrlimit:'10',prop:'imageinfo',iiprop:'url|size|mime',iiurlwidth:'1600'});
+console.log('B', r.status, r.len, r.j && r.j.error && JSON.stringify(r.j.error), r.j && r.j.query && r.j.query.pages && r.j.query.pages.length, r.j && r.j.query && r.j.query.pages ? r.j.query.pages.slice(0,6).map(p=>p.title+' '+p.imageinfo[0].mime+' '+p.imageinfo[0].width+'x'+p.imageinfo[0].height).join(' || ') : r.head);
+r = await q({action:'query',generator:'categorymembers',gcmtitle:'Category:Longmen Grottoes',gcmtype:'file',gcmlimit:'12',prop:'imageinfo',iiprop:'url|size|mime',iiurlwidth:'1600'});
+console.log('C', r.status, r.len, r.j && r.j.error && JSON.stringify(r.j.error), r.j && r.j.query && r.j.query.pages && r.j.query.pages.length, r.j && r.j.query && r.j.query.pages ? r.j.query.pages.slice(0,8).map(p=>p.title+' '+p.imageinfo[0].mime+' '+p.imageinfo[0].width+'x'+p.imageinfo[0].height).join(' || ') : r.head);

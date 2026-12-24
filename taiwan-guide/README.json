@@ -1,0 +1,13 @@
+{
+  "name": "台湾20站中文交互式3D旅行地图",
+  "projectRoot": "E:\\3D地图\\taiwan-guide",
+  "currentPhase": 1,
+  "phase1Status": "complete",
+  "phase2Status": "pending",
+  "sourceIsolation": "本项目只读取台湾目录数据；通用构建与验收结构可参考，不跨省复用任何省域数据。",
+  "entry": "dist/taiwan-3d-travel-map.html",
+  "htmlReady": false,
+  "finalBrowserVerified": false,
+  "nextCommand": "阶段2：检索20站真实坐标与景点资料，写research证据和data/attractions.json。",
+  "regenerateAndAudit": "python scripts/prepare_geo.py; python scripts/audit_geo.py"
+}

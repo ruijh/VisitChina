@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "kongtong",
+    "name": "崆峒山",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\kongtong\\_.jpg",
+    "source_title": "File:崆峒山.jpg",
+    "source_desc": "​从崆峒山上看崆峒水库",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%B4%86%E5%B3%92%E5%B1%B1.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\kongtong\\\\_.jpg\",\n  \"filename\": \"_.jpg\",\n  \"bytes\": 1091115,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/ae8e7135-e503-4de6-93e5-69f0d1dab3ee.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:43780) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于对该图片的客观观察，进行如下主体描述与地点匹配评估：\\n\\n### 1. 可见主体与地形景观描述\\n* **前景与构图框架**：画面前景由浓密的温带林木枝叶环绕形成自然画框，上方横展着落叶阔叶树的大枝与叶片，左下及两侧分布有松树等针叶与阔叶植被。\\n* **中景与背景地形**：\\n  * 透过林木缝隙俯瞰，展现为一条深切的峡谷与连绵起伏的山峦。\\n  * 谷底可见呈弯曲状延伸的水体（水库/河道），水质略显浑浊呈黄褐色，边缘露出浅色泥沙质库岸或滩涂。\\n  * 远景山势层叠，植被覆盖率极高，受空气透视与阴云天气影响，远山呈现淡蓝青色雾霭，天际线灰白平坦。\\n* **建筑与文字**：画面中**未见任何人工建筑、标志性人文设施、路标或文字标识**。\\n\\n---\\n\\n### 2. 与地点（崆峒山 / 崆峒水库）的相符性评估与证据区分\\n\\n* **与地点相符的视觉特征（内部证据）**：\\n  * **地貌与水体格局**：俯瞰峡谷深处的蓄水水体与陡峭苍翠的山脊，与甘肃平凉崆峒山景区俯瞰山下崆峒水库（前峡水系）的地貌形态高度吻合。\\n  * **植被生态特征**：针阔混交林（油松、辽东栎等）符合陇东六盘山支脉/崆峒山区域典型的森林植被类型。\\n\\n* **必须依赖文件页语境的信息（无法单独由画面证明的部分）**：\\n  * **具体山体与水库名称**：画面中缺少崆峒山标志性的道观古建筑群、丹霞/奇峰悬崖特写以及任何铭刻石碑；仅凭纯自然山水视角，难以将其与中国北方/西北其他温带山地水库（如六盘山其他区域、秦岭北麓或太行山脉的水库峡谷）做出绝对排他性区分。\\n  * **结论**：确认该地点为“崆峒山及俯瞰的崆峒水库”，必须依赖文件页提供的元数据与拍摄语境说明。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:12936) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

@@ -1,0 +1,16 @@
+{
+  "card": {
+    "id": "labrang",
+    "name": "夏河拉卜楞寺",
+    "path": "E:\\3D地图\\gansu-guide\\photos\\candidates\\labrang\\Labrang01.jpg",
+    "source_title": "File:Labrang01.jpg",
+    "source_desc": "Labrang Monastery, Xiahe, Gansu, China Photo by Christopher M. Cline",
+    "page": "https://commons.wikimedia.org/wiki/File:Labrang01.jpg"
+  },
+  "uploadExit": 0,
+  "upload": "{\n  \"file\": \"E:\\\\3D地图\\\\gansu-guide\\\\photos\\\\candidates\\\\labrang\\\\Labrang01.jpg\",\n  \"filename\": \"Labrang01.jpg\",\n  \"bytes\": 378049,\n  \"mime_type\": \"image/jpeg\",\n  \"temp_url\": \"https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-21/6107d98e-614f-455e-a4c9-337c0b9c76b4.jpg\",\n  \"expires_in_seconds\": 86400\n}\n",
+  "uploadErr": "(node:5972) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n",
+  "visionExit": 0,
+  "results": "{\"code\":0,\"message\":\"ok\",\"results\":[{\"success\":true,\"description\":\"基于对此实景照片的直接观察，详细特征与地点证据评估如下：\\n\\n### 1. 可见主体与构图\\n* **前景**：位于山坡高处，视线向下俯瞰。坡地上有稀疏植被、泥石小径以及三座并排分布的小型亭阁式建筑。在右下方亭阁附近隐约可见走动的人物身形。\\n* **中景**：整片开阔平坦的河谷盆地被密集庞大的建筑群覆盖，形成类似城镇般的整齐街巷与院落格局，建筑多为平顶、土木或石木结构的僧舍；建筑群边缘和深处坐落着若干体量更大、外墙呈红色或深色的殿堂。\\n* **远景与地形**：两面环山，山势连绵且坡度较陡，山体主要覆盖草甸与少量低矮植被，呈现出典型的高原高山深谷地貌；上方为略有泛白的天空。\\n\\n### 2. 建筑、地形与文字细节\\n* **建筑风格**：\\n  * 前景的三座亭式建筑具有重檐形式，下层为灰瓦斜坡顶与木立柱，上层为类似藏式边麻墙或带装饰护墙的立方体台座，顶部中央立有布幔包裹的宝顶（类似胜利幢/香布装饰）。\\n  * 中景大面积建筑群呈现典型的藏传佛教寺院僧院（扎仓与僧舍院落）特征，院墙规整，平顶相连。\\n* **地形特征**：平坦宽阔的山间冲积阶地/谷底，两侧山脉对峙，符合甘南高原边缘典型的大夏河河谷景观。\\n* **文字**：画面中未见任何可辨识的文字标识、匾额或题字。\\n\\n### 3. 与“夏河拉卜楞寺”相符的证据评估\\n* **图像内部可见的支持证据**：\\n  1. **建筑形制与规模**：庞大的藏传佛教格鲁派寺院聚落形态，集中的僧舍平房与红墙殿堂布局，符合拉卜楞寺作为安多地区规模最大寺院之一的体量与建筑风格。\\n  2. **地理环境与地形**：狭长开阔的谷地夹于两山之间，山体呈典型甘南高寒草甸山貌，与夏河拉卜楞寺所在的大夏河谷地理特征一致。\\n  3. **俯瞰视角**：视角取自寺院周围的山坡（通常为晒佛台或对向南山方向），是拍摄拉卜楞寺全貌的经典角度。\\n* **只能依靠文件页语境确认的信息**：\\n  1. **具体名称与行政区划**：仅凭画面无法百分之百排除其他安多地区大型格鲁派寺院（如塔尔寺某些角度或其他同类河谷寺院），确认其确切为“甘肃省甘南州夏河县拉卜楞寺”必须依赖源文件标题与描述。\\n  2. **拍摄者与元数据**：摄影师为 Christopher M. Cline 等版权和来源信息完全来源于页面元数据，在图像中无任何印记。\",\"error\":\"\"}]}\n",
+  "visionErr": "(node:16512) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `MiniMax Code --trace-warnings ...` to show where the warning was created)\n"
+}

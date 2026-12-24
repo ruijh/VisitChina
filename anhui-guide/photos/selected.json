@@ -1,0 +1,426 @@
+{
+ "version": 2,
+ "generatedAt": "2026-12-23T13:38:57Z",
+ "items": [
+  {
+   "id": "huangshan",
+   "file": "huangshan.jpg",
+   "title": "File:20230903 Huangshan.jpg",
+   "artist": "Yumeto",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20230903_Huangshan.jpg",
+   "desc": "Huang Mountains, Huangshan",
+   "note": "2023-09 摄于黄山，奇峰云海与松林；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "奇峰 + 云海 + 松林全景，典型黄山花岗岩峰林地貌，与黄山主景区一致",
+   "sha256": "43642c26d6bdc2f8cf2ecb99ff84e37feb811ec2b8139360cea9f307991dcd13",
+   "decodedSize": [
+    1280,
+    960
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/20230903_Huangshan.jpg/1280px-20230903_Huangshan.jpg",
+   "downloadedAt": "2026-12-23T13:28:47Z"
+  },
+  {
+   "id": "hongcun",
+   "file": "hongcun.jpg",
+   "title": "File:500px photo (188684781).jpeg",
+   "artist": "Chi King",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:500px_photo_(188684781).jpeg",
+   "desc": "宏村村落街巷（Category:Hongcun，500px 归档）",
+   "note": "2006 年 500px 归档照片（Category:Hongcun），徽派村巷；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "徽派村巷横幅（白墙黛瓦、石板路、门联），来源 Category:Hongcun，判定为宏村村落街巷",
+   "sha256": "c64859ae9f4dd00cd23db63cac59d0f7d1d6cfe449127a0bc754c65b9fa510b0",
+   "decodedSize": [
+    1280,
+    853
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/500px_photo_%28188684781%29.jpeg/1280px-500px_photo_%28188684781%29.jpeg",
+   "downloadedAt": "2026-12-23T13:28:48Z"
+  },
+  {
+   "id": "xidi",
+   "file": "xidi.jpg",
+   "title": "File:Xidi - 05.JPG",
+   "artist": "Anna Frodesiak",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Xidi_-_05.JPG",
+   "desc": "Xidi village in southern Anhui province (Yixian County) in China.",
+   "note": "2009 年摄，西递村巷与徽派民居；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "西递村巷与徽派民居、远处山峦，横幅构图，与西递古村一致",
+   "sha256": "c5105d4a2cdaa36a76d0fcf1fe2433200408e9f8411a09eb283c5d669a37ed8e",
+   "decodedSize": [
+    1280,
+    960
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Xidi_-_05.JPG/1280px-Xidi_-_05.JPG",
+   "downloadedAt": "2026-12-23T13:28:49Z"
+  },
+  {
+   "id": "taipinghu",
+   "file": "taipinghu.jpg",
+   "title": "File:安徽太平湖.jpg",
+   "artist": "钉钉",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E5%A4%AA%E5%B9%B3%E6%B9%96.jpg",
+   "desc": "安徽太平湖",
+   "note": "2019-06-09 摄，安徽太平湖湖面与岛屿；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "太平湖湖面、岛屿与远山，蓝天碧水，与太平湖（陈村水库）一致",
+   "sha256": "49a7385dc580f3cb2bc09e2b279697132c938d42cc282a36875e15533e2b9371",
+   "decodedSize": [
+    1280,
+    720
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%E5%AE%89%E5%BE%BD%E5%A4%AA%E5%B9%B3%E6%B9%96.jpg/1280px-%E5%AE%89%E5%BE%BD%E5%A4%AA%E5%B9%B3%E6%B9%96.jpg",
+   "downloadedAt": "2026-12-23T13:28:49Z"
+  },
+  {
+   "id": "huizhou",
+   "file": "huizhou.jpg",
+   "title": "File:Xuguoshifang 5225.jpg",
+   "artist": "Doctoroftcm",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Xuguoshifang_5225.jpg",
+   "desc": "Xuguoshifang 5225（许国石坊）",
+   "note": "许国石坊（徽州古城地标）；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "许国石坊（八脚牌坊）正面，徽州古城标志性建筑，与徽州古城一致",
+   "sha256": "cec14f5c1f123fc240279eb7c03f69d57a1269afdf337664b574ed17d467938f",
+   "decodedSize": [
+    1280,
+    853
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Xuguoshifang_5225.jpg/1280px-Xuguoshifang_5225.jpg",
+   "downloadedAt": "2026-12-23T13:28:50Z"
+  },
+  {
+   "id": "longchuan",
+   "file": "longchuan.jpg",
+   "title": "File:龙川水街3.JPG",
+   "artist": "三猎",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%BE%99%E5%B7%9D%E6%B0%B4%E8%A1%973.JPG",
+   "desc": "龙川水街",
+   "note": "龙川水街实景（水圳、石桥与古民居）；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "龙川水街：溪流、石桥、牌坊与徽派民居，远山背景，与绩溪龙川村一致",
+   "sha256": "1ba5e89a9a92182de4c419ebff2c403f5a38e40fd44a7624a7ecadcb5d9bc3ea",
+   "decodedSize": [
+    1280,
+    720
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/%E9%BE%99%E5%B7%9D%E6%B0%B4%E8%A1%973.JPG/1280px-%E9%BE%99%E5%B7%9D%E6%B0%B4%E8%A1%973.JPG",
+   "downloadedAt": "2026-12-23T13:29:57Z"
+  },
+  {
+   "id": "chaji",
+   "file": "chaji.jpg",
+   "title": "File:查济的小院 - panoramio.jpg",
+   "artist": "zh2006",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%9F%A5%E6%B5%8E%E7%9A%84%E5%B0%8F%E9%99%A2_-_panoramio.jpg",
+   "desc": "查济的小院 - panoramio",
+   "note": "2012 年摄，查济村内小院；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "查济村内小院门楼与远山（标题与描述均为『查济的小院』），与查济古村一致；画质一般但真实",
+   "sha256": "531111964fa9bdcd10eae4b8156e5d33d6b8d1193bd60393431a27a171a0cfba",
+   "decodedSize": [
+    1280,
+    960
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/%E6%9F%A5%E6%B5%8E%E7%9A%84%E5%B0%8F%E9%99%A2_-_panoramio.jpg/1280px-%E6%9F%A5%E6%B5%8E%E7%9A%84%E5%B0%8F%E9%99%A2_-_panoramio.jpg",
+   "downloadedAt": "2026-12-23T13:30:12Z"
+  },
+  {
+   "id": "taijidong",
+   "file": "taijidong.jpg",
+   "title": "File:安徽省宣城市广德太极洞-洞口 - panoramio.jpg",
+   "artist": "luchangjiang~鲁昌江",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E7%9C%81%E5%AE%A3%E5%9F%8E%E5%B8%82%E5%B9%BF%E5%BE%B7%E5%A4%AA%E6%9E%81%E6%B4%9E-%E6%B4%9E%E5%8F%A3_-_panoramio.jpg",
+   "desc": "安徽省宣城市广德太极洞-洞口",
+   "note": "太极洞洞口与摩崖题刻；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "太极洞洞口近景，洞口石壁可见『天下四绝』等题刻，与广德太极洞一致",
+   "sha256": "389df4b571fef4bac1cc62feecb4a10686f057cea85089db07f294c943cf9d27",
+   "decodedSize": [
+    1280,
+    854
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%E5%AE%89%E5%BE%BD%E7%9C%81%E5%AE%A3%E5%9F%8E%E5%B8%82%E5%B9%BF%E5%BE%B7%E5%A4%AA%E6%9E%81%E6%B4%9E-%E6%B4%9E%E5%8F%A3_-_panoramio.jpg/1280px-%E5%AE%89%E5%BE%BD%E7%9C%81%E5%AE%A3%E5%9F%8E%E5%B8%82%E5%B9%BF%E5%BE%B7%E5%A4%AA%E6%9E%81%E6%B4%9E-%E6%B4%9E%E5%8F%A3_-_panoramio.jpg",
+   "downloadedAt": "2026-12-23T13:30:30Z"
+  },
+  {
+   "id": "jiuhuashan",
+   "file": "jiuhuashan.jpg",
+   "title": "File:九华山半山腰的古拜经台 - panoramio.jpg",
+   "artist": "江上清风1961",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E5%8D%8E%E5%B1%B1%E5%8D%8A%E5%B1%B1%E8%85%B0%E7%9A%84%E5%8F%A4%E6%8B%9C%E7%BB%8F%E5%8F%B0_-_panoramio.jpg",
+   "desc": "九华山半山腰的古拜经台",
+   "note": "2011 年摄，九华山半山腰古拜经台；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "九华山半山腰古拜经台建筑与山峰，与九华山一致",
+   "sha256": "0928d2ccd0fbd41085491676d78cee41beedebbc0c0eddd3fe46e86f8cd835db",
+   "decodedSize": [
+    1280,
+    960
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/%E4%B9%9D%E5%8D%8E%E5%B1%B1%E5%8D%8A%E5%B1%B1%E8%85%B0%E7%9A%84%E5%8F%A4%E6%8B%9C%E7%BB%8F%E5%8F%B0_-_panoramio.jpg/1280px-%E4%B9%9D%E5%8D%8E%E5%B1%B1%E5%8D%8A%E5%B1%B1%E8%85%B0%E7%9A%84%E5%8F%A4%E6%8B%9C%E7%BB%8F%E5%8F%B0_-_panoramio.jpg",
+   "downloadedAt": "2026-12-23T13:31:00Z"
+  },
+  {
+   "id": "tianzhushan",
+   "file": "tianzhushan.jpg",
+   "title": "File:天柱山 - panoramio.jpg",
+   "artist": "JtWang",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%9F%B1%E5%B1%B1_-_panoramio.jpg",
+   "desc": "天柱山 - panoramio",
+   "note": "天柱山奇峰与松林；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "天柱山花岗岩峰体与松树，晴朗蓝天，与天柱山主峰景区一致",
+   "sha256": "7659482886dc6b37c461a7ef0fc15e62a67f40d3751d76289bee634625f91184",
+   "decodedSize": [
+    1280,
+    960
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%E5%A4%A9%E6%9F%B1%E5%B1%B1_-_panoramio.jpg/1280px-%E5%A4%A9%E6%9F%B1%E5%B1%B1_-_panoramio.jpg",
+   "downloadedAt": "2026-12-23T13:31:27Z"
+  },
+  {
+   "id": "yingjiangsi",
+   "file": "yingjiangsi.jpg",
+   "title": "File:迎江寺.jpg",
+   "artist": "Zhou Guanhuai",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E8%BF%8E%E6%B1%9F%E5%AF%BA.jpg",
+   "desc": "Yingjiang Temple, Anqing City, Anhui Province, China.",
+   "note": "2016-06-03 摄，迎江寺山门与振风塔；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "迎江寺山门与寺后振风塔（七层砖塔）同框，与安庆迎江寺·振风塔一致",
+   "sha256": "bbccfc7460351ce28ce5af23fe5538ba25387dcf782d22f5f05fa2f6e84582b6",
+   "decodedSize": [
+    1280,
+    960
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/%E8%BF%8E%E6%B1%9F%E5%AF%BA.jpg/1280px-%E8%BF%8E%E6%B1%9F%E5%AF%BA.jpg",
+   "downloadedAt": "2026-12-23T13:31:46Z"
+  },
+  {
+   "id": "tianjinghu",
+   "file": "tianjinghu.jpg",
+   "title": "File:Tongguan mountain viewed from Tianjinghu scenery park.jpg",
+   "artist": "Rui NI",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tongguan_mountain_viewed_from_Tianjinghu_scenery_park.jpg",
+   "desc": "Tongguan mountain viewed from Tianjinghu scenery park",
+   "note": "天井湖（铜陵）湖面与铜官山远眺；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "天井湖公园内湖面、柳岸与远山（标题：从铜陵天井湖景区望铜官山），与天井湖一致",
+   "sha256": "6f28290adb9efc5d7ef8bc08892ef19779b997dec2140209e208bf5645ee7d8a",
+   "decodedSize": [
+    1280,
+    720
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tongguan_mountain_viewed_from_Tianjinghu_scenery_park.jpg/1280px-Tongguan_mountain_viewed_from_Tianjinghu_scenery_park.jpg",
+   "downloadedAt": "2026-12-23T13:33:34Z"
+  },
+  {
+   "id": "caishiji",
+   "file": "caishiji.jpg",
+   "title": "File:马鞍山采石矶, 2026-10-30 08.jpg",
+   "artist": "Siyuwj",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%A9%AC%E9%9E%8D%E5%B1%B1%E9%87%87%E7%9F%B3%E7%9F%B6,_2026-10-30_08.jpg",
+   "desc": "马鞍山采石矶 - 三台阁",
+   "note": "2026-10-30 摄，采石矶三台阁；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "采石矶三台阁（多层楼阁式古建）与松树，标题/描述注明『马鞍山采石矶 - 三台阁』",
+   "sha256": "4c7453d1d9e01863e3d5042d43db1b018ad7309f300c35a8a63e9ccdd83fea35",
+   "decodedSize": [
+    1280,
+    854
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/%E9%A9%AC%E9%9E%8D%E5%B1%B1%E9%87%87%E7%9F%B3%E7%9F%B6%2C_2026-10-30_08.jpg/1280px-%E9%A9%AC%E9%9E%8D%E5%B1%B1%E9%87%87%E7%9F%B3%E7%9F%B6%2C_2026-10-30_08.jpg",
+   "downloadedAt": "2026-12-23T13:36:13Z"
+  },
+  {
+   "id": "langyashan",
+   "file": "langyashan.jpg",
+   "title": "File:琅琊山牌坊1.jpg",
+   "artist": "三猎",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E7%90%85%E7%90%8A%E5%B1%B1%E7%89%8C%E5%9D%8A1.jpg",
+   "desc": "安徽滁州琅琊山去往南天门处牌坊。",
+   "note": "2017 摄，琅琊山牌坊；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "琅琊山牌坊（去往南天门处），描述明确为安徽滁州琅琊山，与琅琊山一致",
+   "sha256": "2c2ce27f970e31db5d416ac4ff3a9f2b093c76da723709c64168bc0c6619bf8a",
+   "decodedSize": [
+    1280,
+    852
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%E7%90%85%E7%90%8A%E5%B1%B1%E7%89%8C%E5%9D%8A1.jpg/1280px-%E7%90%85%E7%90%8A%E5%B1%B1%E7%89%8C%E5%9D%8A1.jpg",
+   "downloadedAt": "2026-12-23T13:36:27Z"
+  },
+  {
+   "id": "baogongyuan",
+   "file": "baogongyuan.jpg",
+   "title": "File:Baogong Park, He Fei.jpg",
+   "artist": "钉钉",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Baogong_Park,_He_Fei.jpg",
+   "desc": "Baogong Park, He Fei",
+   "note": "包公园湖景与亭榭（钉钉）；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "包公园湖面、荷花与亭台楼榭，远处城市天际线；标题/描述为合肥包公园",
+   "sha256": "d71572f39db9f0da14be5c97f23110481505370a33269ad2f2d2c908e755c18c",
+   "decodedSize": [
+    1280,
+    960
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Baogong_Park%2C_He_Fei.jpg/1280px-Baogong_Park%2C_He_Fei.jpg",
+   "downloadedAt": "2026-12-23T13:36:41Z"
+  },
+  {
+   "id": "anhuimuseum",
+   "file": "anhuimuseum.jpg",
+   "title": "File:安徽博物院正面.jpg",
+   "artist": "白色瑰宝",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E5%8D%9A%E7%89%A9%E9%99%A2%E6%AD%A3%E9%9D%A2.jpg",
+   "desc": "安徽博物院正面",
+   "note": "2017 摄，安徽博物院新馆正面；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "安徽博物院新馆正面（石质立面与玻璃中庭），描述『安徽博物院正面』，与安徽博物院新馆一致",
+   "sha256": "d8bfbf4d06bd6b888d62f8703100f9a1334b498203e67715605d105fc1f1ae3d",
+   "decodedSize": [
+    1280,
+    751
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/%E5%AE%89%E5%BE%BD%E5%8D%9A%E7%89%A9%E9%99%A2%E6%AD%A3%E9%9D%A2.jpg/1280px-%E5%AE%89%E5%BE%BD%E5%8D%9A%E7%89%A9%E9%99%A2%E6%AD%A3%E9%9D%A2.jpg",
+   "downloadedAt": "2026-12-23T13:38:13Z"
+  },
+  {
+   "id": "sanhe",
+   "file": "sanhe.jpg",
+   "title": "File:三河古镇朝阳楼 - panoramio.jpg",
+   "artist": "JtWang",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E6%B2%B3%E5%8F%A4%E9%95%87%E6%9C%9D%E9%98%B3%E6%A5%BC_-_panoramio.jpg",
+   "desc": "The old town of Sanhe, Feixi County, Anhui province",
+   "note": "2012 年摄，三河古镇朝阳楼；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "三河古镇朝阳楼（城门楼）与古镇河道，描述 The old town of Sanhe, Feixi County, Anhui",
+   "sha256": "61564badbd7119e67eba2107ce54ce629ddad00031d53582fb81d548b409a7b1",
+   "decodedSize": [
+    1280,
+    979
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/%E4%B8%89%E6%B2%B3%E5%8F%A4%E9%95%87%E6%9C%9D%E9%98%B3%E6%A5%BC_-_panoramio.jpg/1280px-%E4%B8%89%E6%B2%B3%E5%8F%A4%E9%95%87%E6%9C%9D%E9%98%B3%E6%A5%BC_-_panoramio.jpg",
+   "downloadedAt": "2026-12-23T13:38:33Z"
+  },
+  {
+   "id": "tiantangzhai",
+   "file": "tiantangzhai.jpg",
+   "title": "File:Mount Zherenfeng in Tiantangzhai Forest Park 1.JPG",
+   "artist": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mount_Zherenfeng_in_Tiantangzhai_Forest_Park_1.JPG",
+   "desc": "view from the top of the mountains",
+   "note": "2012-08-06 摄于天堂寨主峰山顶（皖鄂界山）；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "天堂寨主峰山顶远眺（群峰与谷地村落），标题『天堂寨山顶』、描述 view from the top；位于皖鄂交界的同一山体主峰（Commons 分类含 Luotian County，为鄂侧登山线所见，已在此注明）",
+   "sha256": "e50ef067fd52389eecd83def2fa0961432469ae478fc598fba69a5e83a7a8da6",
+   "decodedSize": [
+    500,
+    667
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mount_Zherenfeng_in_Tiantangzhai_Forest_Park_1.JPG/500px-Mount_Zherenfeng_in_Tiantangzhai_Forest_Park_1.JPG",
+   "downloadedAt": "2026-12-23T13:38:44Z"
+  },
+  {
+   "id": "shouxian",
+   "file": "shouxian.jpg",
+   "title": "File:Tongfei Gate, Shouzhou Ancient City.jpg",
+   "artist": "Berryburgh",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tongfei_Gate,_Shouzhou_Ancient_City.jpg",
+   "desc": "寿州古城通淝门（南门）外观",
+   "note": "2026-07-18 摄，寿州古城通淝门（南门）；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "寿州古城通淝门（南门）城楼与广场，描述『寿州古城通淝门（南门）外观』",
+   "sha256": "bbe31f92333267cdc1b3c7721e81df14585732298642868a8f125ba4154385a0",
+   "decodedSize": [
+    1280,
+    853
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Tongfei_Gate%2C_Shouzhou_Ancient_City.jpg/1280px-Tongfei_Gate%2C_Shouzhou_Ancient_City.jpg",
+   "downloadedAt": "2026-12-23T13:38:49Z"
+  },
+  {
+   "id": "huaxilou",
+   "file": "huaxilou.jpg",
+   "title": "File:20260210 Huaxilou 01.jpg",
+   "artist": "Windmemories",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20260210_Huaxilou_01.jpg",
+   "desc": "Huaxilou (Bozhou)",
+   "note": "2026-02-10 摄，亳州花戏楼立面与铁旗杆；画面/地点/元数据已核验",
+   "checked": true,
+   "licenseUnconfirmed": false,
+   "visualReview": "亳州花戏楼（山陕会馆）正面戏楼立面与铁旗杆，标题序列 20260210 Huaxilou，与花宝楼一致",
+   "sha256": "9bd849d08b322779e2e7cf36b894911a9762002d70d2a5f1c540ebcd05453aa6",
+   "decodedSize": [
+    1280,
+    853
+   ],
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/20260210_Huaxilou_01.jpg/1280px-20260210_Huaxilou_01.jpg",
+   "downloadedAt": "2026-12-23T13:38:56Z"
+  }
+ ]
+}

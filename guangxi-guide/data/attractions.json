@@ -1,0 +1,1227 @@
+{
+  "generatedAt": "2026-12-24T02:01:17+0800",
+  "province": "广西壮族自治区",
+  "order": [
+    "guilin_lijiang",
+    "xiangbishan",
+    "jingjiang",
+    "yulong_river",
+    "xingping",
+    "longji",
+    "huangyao",
+    "wuzhou_qilou",
+    "zhenwuge",
+    "longtan",
+    "chengyang",
+    "beihai_silver",
+    "weizhou",
+    "youyiguan",
+    "huashan",
+    "detian",
+    "tongling",
+    "dashiwei",
+    "bama_panyang",
+    "qingxiushan"
+  ],
+  "tiers": {
+    "S": {
+      "label": "世界级/必游",
+      "desc": "世界级山水与地貌奇观",
+      "color": "#ffc24b"
+    },
+    "A": {
+      "label": "核心精华",
+      "desc": "广西代表性核心景区",
+      "color": "#ff7a59"
+    },
+    "B": {
+      "label": "特色人文",
+      "desc": "古城古建与特色体验",
+      "color": "#4dd6c1"
+    }
+  },
+  "attractions": [
+    {
+      "id": "guilin_lijiang",
+      "name": "桂林漓江",
+      "tier": "S",
+      "city": "桂林市",
+      "county": "灵川县—阳朔县（跨区域）",
+      "level": "国家5A级旅游景区·中国南方喀斯特世界自然遗产组成部分",
+      "lat": 25.055,
+      "lng": 110.435,
+      "objectKind": "河流/风景河段（大范围线性景区代表点，非景区大门或码头）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E6%BC%93%E6%B1%9F&format=jsonv2",
+      "coordNotes": "代表点取漓江草坪—杨堤风景河段（约25.055°N,110.435°E），用于全省总览定位；实际游览码头（磨盘山、竹江、杨堤、阳朔等）请以官方导航为准，不宣称精确入口。",
+      "coordAccuracy": "约±2–5 km（河段尺度代表点）",
+      "summary": "漓江发源于兴安猫儿山，桂林至阳朔约83公里水程，以喀斯特峰林、碧水与田园构成“百里画廊”，是桂林山水的核心。",
+      "highlights": [
+        "桂林市区伏波山—象鼻山段：城市与漓江、喀斯特孤峰同框",
+        "草坪—杨堤段：峰林夹岸、江面开阔，是漓江精华水程之一",
+        "九马画山：临江崖壁天然壁画，乘船远观并听向导讲解",
+        "黄布倒影：20元人民币背景取景地，水面倒影在清晨更清晰",
+        "兴坪—阳朔段：江湾、竹林、田园与渔村风光"
+      ],
+      "tips": [
+        "游船与竹筏是两种体验：全程游船约4小时，竹筏多为短段，按时间与预算选择并提前实名购票",
+        "4—6月丰水期水量充足但可能遇强降雨停航；9—11月秋高气爽、能见度高",
+        "船上防晒防风，备薄外套与防滑鞋；不要购买非官方兜售的“低价船票”"
+      ],
+      "practical": {
+        "ticket": "参考：全程游船票价约215–360元/人（舱位与码头不同），竹筏按段计价；以官方当日公告为准。",
+        "booking": "参考：需实名预约购票，可通过漓江风景名胜区官方渠道或正规平台预约，以官方当日公告为准。",
+        "hours": "参考：游船多集中在08:30–10:30发船，竹筏约08:00–17:00运营；以官方当日公告为准。",
+        "transport": "参考：桂林市区乘公交/打车至磨盘山、竹江或杨堤码头，阳朔可乘景区专线；以官方当日公告为准。",
+        "bestSeason": "4—10月（9—11月秋景最佳；雨季关注水位与停航通知）；具体以官方当日公告为准。",
+        "duration": "全程游船约4—5小时；短段竹筏1—2小时；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%BC%93%E6%B1%9F",
+        "https://wlt.gxzf.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/guilin_lijiang.jpg",
+        "w": 1920,
+        "h": 1285,
+        "title": "File:徒步漓江 - panoramio.jpg",
+        "artist": "Joseph Yu",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%BE%92%E6%AD%A5%E6%BC%93%E6%B1%9F_-_panoramio.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/%E5%BE%92%E6%AD%A5%E6%BC%93%E6%B1%9F_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；漓江江面、游船与喀斯特峰丛典型，视觉相符。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "。相符。",
+        "visualDescription": "画面主体为漓江及标志性喀斯特峰丛，江面散布游船，岸边有徒步游客。无违和标牌或异地混淆元素，真实呈现了桂林漓江山水典型风貌。相符。",
+        "finalSha256": "02ea0443fb15df4f9ca4e09eb9c903fbede0f298bce29af26a8a1b4dce9f2d25"
+      }
+    },
+    {
+      "id": "xiangbishan",
+      "name": "象鼻山",
+      "tier": "A",
+      "city": "桂林市",
+      "county": "象山区",
+      "level": "国家5A级旅游景区（两江四湖·象山景区）",
+      "lat": 25.26972,
+      "lng": 110.29139,
+      "objectKind": "喀斯特孤峰/城市地标（象鼻山景区核心景观）",
+      "coordSource": "https://zh.wikipedia.org/wiki/%E8%B1%A1%E9%BC%BB%E5%B1%B1",
+      "coordNotes": "代表点取中文维基百科条目坐标（25.26972°N,110.29139°E），位于桂林市区漓江与桃花江交汇处的象鼻山公园；公园入口与门票站以景区导航为准。",
+      "coordAccuracy": "约±80–200 m（山体地标坐标）",
+      "summary": "象鼻山位于桂林市区漓江与桃花江交汇处，山体形似巨象伸鼻饮江，鼻与身之间形成水月洞，是桂林最经典的城市山水地标。",
+      "highlights": [
+        "象鼻与水月洞：正面看巨象饮水，水月洞与漓江倒影同框",
+        "普贤塔：山顶明代喇嘛式砖塔，是象鼻山轮廓的点睛之笔",
+        "爱情岛与滨江观景台：从对岸远观象鼻山全景的最佳位置",
+        "漓江竹筏/游船：在指定水域近看象鼻与崖壁（按景区运营）",
+        "象鼻山夜景：灯光勾勒山体与江水，适合傍晚后拍摄"
+      ],
+      "tips": [
+        "象鼻山为热门地标，建议线上实名预约门票并避开节假日10:00–15:00高峰",
+        "上午至中午顺光适合拍山体，傍晚可等夜景灯光；水月洞内湿滑不要攀爬",
+        "景区不大，可与两江四湖、东西巷、靖江王城步行或打车串联"
+      ],
+      "practical": {
+        "ticket": "参考：景区门票约50–55元/人（两江四湖套票另计）；以官方当日公告为准。",
+        "booking": "参考：需实名预约购票，可通过景区官方公众号或正规平台；以官方当日公告为准。",
+        "hours": "参考：约07:00–21:30（夜场与季节调整）；以官方当日公告为准。",
+        "transport": "参考：桂林市区乘公交/打车至象山景区，或从东西巷步行约15分钟；以官方当日公告为准。",
+        "bestSeason": "全年；春秋舒适，雨后漓江水量更足；具体以官方当日公告为准。",
+        "duration": "1—2小时；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%B1%A1%E9%BC%BB%E5%B1%B1",
+        "https://wlt.gxzf.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/xiangbishan.jpg",
+        "w": 1920,
+        "h": 1440,
+        "title": "File:2018.08.27 广西桂林 象鼻山.jpg",
+        "artist": "Aokisang",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:2018.08.27_%E5%B9%BF%E8%A5%BF%E6%A1%82%E6%9E%97_%E8%B1%A1%E9%BC%BB%E5%B1%B1.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/2018.08.27_%E5%B9%BF%E8%A5%BF%E6%A1%82%E6%9E%97_%E8%B1%A1%E9%BC%BB%E5%B1%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "commons-web-fetch",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "险。相符",
+        "visualDescription": "画面主体为漓江边的喀斯特山体，可见典型的“象鼻”与“水月洞”穿洞结构，山顶立有明代普贤塔，游船穿梭，真实完整展现桂林象鼻山地标，无不符风险。相符",
+        "finalSha256": "338a6889bb265ad7a16c9364c324c213739656895612b550ff727f4bb005452d"
+      }
+    },
+    {
+      "id": "jingjiang",
+      "name": "靖江王城",
+      "tier": "B",
+      "city": "桂林市",
+      "county": "秀峰区",
+      "level": "国家5A级旅游景区（独秀峰·王城景区）·全国重点文物保护单位",
+      "lat": 25.28389,
+      "lng": 110.29444,
+      "objectKind": "明代藩王府遗址/城垣建筑（王城景区代表点）",
+      "coordSource": "https://zh.wikipedia.org/wiki/%E9%9D%96%E6%B1%9F%E7%8E%8B%E5%BA%9C",
+      "coordNotes": "代表点取中文维基百科条目坐标（25.28389°N,110.29444°E），位于桂林市中心独秀峰下靖江王府；王城正门、贡院与广西师范大学校区相邻，以景区导览为准。",
+      "coordAccuracy": "约±80–200 m（王城核心区坐标）",
+      "summary": "靖江王城是明代靖江藩王府邸，始建于洪武年间，城垣环绕独秀峰，是现存较完整的明代藩王府遗址之一；后为广西师范大学校区，历史与校园气息交融。",
+      "highlights": [
+        "承运殿与王府中轴：复原明代藩王宫殿格局，了解靖江藩王历史",
+        "独秀峰摩崖石刻：山崖上“桂林山水甲天下”等历代题刻密集",
+        "明代城墙与城门：青石城垣保存较好，登城墙看桂林老城",
+        "广西贡院遗址：清代广西乡试考场，可体验科举文化展陈",
+        "月牙池与太平岩：独秀峰下园林与岩洞，清幽雅致"
+      ],
+      "tips": [
+        "独秀峰台阶陡且窄，登山注意礼让，雨石湿滑时慢行",
+        "王城内部分区域为广西师范大学教学区，按游览标识参观，保持安静",
+        "景区与独秀峰联票，建议跟讲解或租讲解器，否则容易只看建筑不懂历史"
+      ],
+      "practical": {
+        "ticket": "参考：独秀峰·王城景区门票约100元/人（含讲解/登峰以票种为准）；以官方当日公告为准。",
+        "booking": "参考：可通过景区官方渠道或正规平台预约，节假日建议提前购票；以官方当日公告为准。",
+        "hours": "参考：约08:00–18:00（停止入园提前）；以官方当日公告为准。",
+        "transport": "参考：桂林市区乘公交至解放桥/十字街，步行约10分钟到王城正门；以官方当日公告为准。",
+        "bestSeason": "全年；春秋气候舒适，雨天石阶湿滑；具体以官方当日公告为准。",
+        "duration": "2—3小时；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9D%96%E6%B1%9F%E7%8E%8B%E5%BA%9C",
+        "https://wlt.gxzf.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/jingjiang.jpg",
+        "w": 1920,
+        "h": 1331,
+        "title": "File:Jingjiang Princes City 89785-Guilin (49040802591).jpg",
+        "artist": "xiquinhosilva",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Jingjiang_Princes_City_89785-Guilin_(49040802591).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Jingjiang_Princes_City_89785-Guilin_%2849040802591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "commons-web-fetch",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；靖江王府正门、独秀峰·王城景区标识清晰。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "险。相符",
+        "visualDescription": "画面为黄色拱形门楼建筑，悬挂“靖江王府”牌匾与“广西师范大学”校牌，台阶前立有“独秀峰·王城景区”5A标志碑，真实呈现桂林靖江王城正门景观，无不符风险。相符",
+        "finalSha256": "2b4605aa7d8ecfc53b7befa71f0364b8e48bf2066b206b1bd5f1f6e0bbe189f2"
+      }
+    },
+    {
+      "id": "yulong_river",
+      "name": "阳朔遇龙河",
+      "tier": "A",
+      "city": "桂林市",
+      "county": "阳朔县",
+      "level": "阳朔喀斯特田园河流景观代表·国家级旅游度假区核心区域",
+      "lat": 24.78367,
+      "lng": 110.42259,
+      "objectKind": "河流/田园景区（大范围景区代表点，非竹筏码头）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E9%81%87%E9%BE%99%E6%B2%B3&format=jsonv2",
+      "coordNotes": "代表点取 OSM 遇龙河河道点（阳朔县，24.78367°N,110.42259°E），位于阳朔县城西侧河谷；不代表金龙桥、朝阳等具体码头。",
+      "coordAccuracy": "约±1–3 km（河谷尺度代表点）",
+      "summary": "遇龙河是阳朔境内漓江支流，河道平缓清澈，两岸峰林、稻田与古桥相间，以人工竹筏慢漂和骑行田园闻名。",
+      "highlights": [
+        "金龙桥—栖凤段：遇龙河竹筏经典河段，过堤坝小落差更有趣味",
+        "遇龙桥：明代石拱桥横跨河面，桥上看峰林倒影很出片",
+        "富里桥：单孔石拱桥与古树、田野相映，游客较少",
+        "工农桥—十里画廊：骑行绿道串联稻田、花田与喀斯特峰丛",
+        "河畔村落与民宿：清晨薄雾和傍晚炊烟是慢游亮点"
+      ],
+      "tips": [
+        "竹筏通常按双人筏计费并分时段预约，旺季提前1–2天锁定，现场只走官方售票点",
+        "雨季涨水或雷电时竹筏会停运，行程留出弹性；竹筏上手机挂绳防落水",
+        "推荐清晨或17:00后骑行，避开正午暴晒与人流高峰"
+      ],
+      "practical": {
+        "ticket": "参考：遇龙河竹筏分段约160–280元/筏（可乘2人），景区与骑行绿道多免费开放；以官方当日公告为准。",
+        "booking": "参考：竹筏需实名预约并按时段取票，可通过官方公众号或正规平台；以官方当日公告为准。",
+        "hours": "参考：竹筏约08:00–17:30（旺季延长，水位影响停运）；以官方当日公告为准。",
+        "transport": "参考：阳朔县城骑行或打车至金龙桥、朝阳码头、工农桥约15–30分钟；以官方当日公告为准。",
+        "bestSeason": "4—10月；3—4月油菜花、9—10月稻黄时田园色彩最佳；具体以官方当日公告为准。",
+        "duration": "竹筏漂流约1.5—2.5小时；骑行半日—1日；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%81%87%E9%BE%99%E6%B2%B3",
+        "https://wlt.gxzf.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/yulong_river.jpg",
+        "w": 1920,
+        "h": 1440,
+        "title": "File:Yulong.JPG",
+        "artist": "Qeqertaq",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Yulong.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Yulong.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "enwiki-lead",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "。相符。",
+        "visualDescription": "画面展现喀斯特峰林夕照、平静河面及特色人工竹筏与筏工，无明显文字标牌。该景象高度契合阳朔遇龙河竹筏漂流的典型田园山水特征，无异地风险。相符。",
+        "finalSha256": "b014492030d01edfce37c91bc760f21bc961e58e2f0a02a421abc91d82b53535"
+      }
+    },
+    {
+      "id": "xingping",
+      "name": "兴坪古镇",
+      "tier": "A",
+      "city": "桂林市",
+      "county": "阳朔县",
+      "level": "漓江边历史古镇·20元人民币背景取景地",
+      "lat": 24.91909,
+      "lng": 110.52155,
+      "objectKind": "古镇聚落/古码头（镇区滨江代表点，非单一入口）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E5%85%B4%E5%9D%AA&format=jsonv2",
+      "coordNotes": "代表点取 OSM 兴坪渡口/码头附近（24.91909°N,110.52155°E），位于古镇滨江地带；老街入口与各码头位置相近但不等同。",
+      "coordAccuracy": "约±300–800 m（镇区/码头代表点）",
+      "summary": "兴坪古镇位于漓江畔，有千年圩镇历史，青石板老街、明清民居与漓江峰林相伴，是漓江精华段水陆换乘与慢游重镇。",
+      "highlights": [
+        "兴坪老街：青石板路与清代商铺民居，生活气息浓于商业街",
+        "20元人民币背景观景台：远眺元宝山与漓江湾，日出与傍晚更佳",
+        "老寨山：登顶俯瞰漓江大拐弯与兴坪镇全景，台阶陡但视野震撼",
+        "兴坪古戏台与关帝庙：了解圩镇历史与民间信仰",
+        "大河背—渔村田园：沿江步道看竹林、菜地与渔舟"
+      ],
+      "tips": [
+        "古镇老街适合步行，穿防滑鞋；节假日老街拥挤，建议早晨8点前到",
+        "老寨山为野趣登山道，雨后湿滑、体力一般者量力而行",
+        "在正规码头购买漓江竹筏或游船票，核对航段与返程交通"
+      ],
+      "practical": {
+        "ticket": "参考：古镇街区免费；漓江兴坪段竹筏/游船按航段约120–260元/人；老寨山参照当地公告；以官方当日公告为准。",
+        "booking": "参考：古镇无需预约，漓江游览与部分停车位建议提前在官方渠道预约；以官方当日公告为准。",
+        "hours": "参考：古镇全天开放，码头约08:00–17:30，观景台按季节调整；以官方当日公告为准。",
+        "transport": "参考：阳朔站/阳朔县城乘公交或打车约20–40分钟可达兴坪；以官方当日公告为准。",
+        "bestSeason": "全年；3—5月烟雨漓江、9—11月秋高气爽；具体以官方当日公告为准。",
+        "duration": "古镇2—3小时；含老寨山或漓江游览半日—1日；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%85%B4%E5%9D%AA%E9%95%87",
+        "https://wlt.gxzf.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/xingping.jpg",
+        "w": 1920,
+        "h": 1280,
+        "title": "File:桂林阳朔兴坪漓江风光 01.jpg",
+        "artist": "Liuxingy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:%E6%A1%82%E6%9E%97%E9%98%B3%E6%9C%94%E5%85%B4%E5%9D%AA%E6%BC%93%E6%B1%9F%E9%A3%8E%E5%85%89_01.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/%E6%A1%82%E6%9E%97%E9%98%B3%E6%9C%94%E5%85%B4%E5%9D%AA%E6%BC%93%E6%B1%9F%E9%A3%8E%E5%85%89_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；兴坪段漓江峰丛与江面游船，视觉相符。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "。相符。",
+        "visualDescription": "画面主体为典型的漓江喀斯特峰丛地貌，江面行有游船与竹筏，岸边分布竹林与砾石滩，展现兴坪段漓江山水特征。无明显异地或标牌干扰，景观真实典型。相符。",
+        "finalSha256": "fc177c9ee5d77e5fe880f96e306029c9adeb454d6cbdc4ec778ea9b92d944f90"
+      }
+    },
+    {
+      "id": "longji",
+      "name": "龙脊梯田",
+      "tier": "S",
+      "city": "桂林市",
+      "county": "龙胜各族自治县",
+      "level": "国家4A级旅游景区·全球重要农业文化遗产（龙胜龙脊梯田系统）",
+      "lat": 25.78445,
+      "lng": 110.15348,
+      "objectKind": "梯田文化景观（大范围景区代表点，非售票口）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E9%BE%99%E8%84%8A%E6%A2%AF%E7%94%B0&format=jsonv2",
+      "coordNotes": "代表点取 OSM 龙胜龙脊梯田国家湿地公园范围点（25.78445°N,110.15348°E），为景区尺度代表点；平安寨、金坑大寨、古壮寨各有入口与观景台。",
+      "coordAccuracy": "约±2–4 km（景区尺度代表点）",
+      "summary": "龙脊梯田分布于龙胜县龙脊山一带，壮族、瑶族先民依山开垦出层层梯田与木楼村寨，规模宏大，四季景观各异。",
+      "highlights": [
+        "平安寨“七星伴月”“九龙五虎”：梯田与壮族村寨经典构图",
+        "金坑大寨“西山韶乐”“千层天梯”：规模更大的瑶族梯田群",
+        "龙脊古壮寨：保存较完整的壮族干栏式木楼与石板路",
+        "黄洛瑶寨：红瑶长发文化与民俗表演，可结合梯田游览",
+        "四季风光：春季灌水镜面、夏季绿浪、秋季金梯、冬季偶有雾凇雪景"
+      ],
+      "tips": [
+        "景区山路弯多，晕车者备药；自驾旺季需早到，停车换乘景区交通",
+        "平安寨与金坑大寨相隔较远，1天只选其一会更从容",
+        "观景台步行台阶多，带防滑鞋和雨具，寨内民宿提前确认行李搬运"
+      ],
+      "practical": {
+        "ticket": "参考：景区门票约80–100元/人，索道与寨间交通另计；以官方当日公告为准。",
+        "booking": "参考：建议通过官方公众号或正规平台预约门票与索道，节假日尽早预订；以官方当日公告为准。",
+        "hours": "参考：景区约07:30–18:00，观景台随季节调整；以官方当日公告为准。",
+        "transport": "参考：桂林琴潭汽车站或龙胜县城乘班车至龙脊，再换乘景区专线；以官方当日公告为准。",
+        "bestSeason": "5—6月灌水期、9月下旬—10月稻黄期；冬季可遇雪景；具体以官方当日公告为准。",
+        "duration": "1日（平安寨+金坑）或2日1晚（深度摄影）；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%BE%99%E8%84%8A%E6%A2%AF%E7%94%B0",
+        "https://wlt.gxzf.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/longji.jpg",
+        "w": 1920,
+        "h": 1440,
+        "title": "File:20160627龙脊梯田.jpg",
+        "artist": "西安兵马俑",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:20160627%E9%BE%99%E8%84%8A%E6%A2%AF%E7%94%B0.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/20160627%E9%BE%99%E8%84%8A%E6%A2%AF%E7%94%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "commons-search",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；梯田、木楼村寨与远山层次完整。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "。相符。",
+        "visualDescription": "画面前景为农田，中景为依山而建的少数民族传统木楼村寨及层峦梯田，背景为远山，无明显文字地标。该景符合龙脊梯田典型村落风貌，存在与贵州、云南梯田混淆的风险。相符。",
+        "finalSha256": "431fddcc585745e63c0b10f5b3ee9bb5df2311d258323e6b6f767143a5e5dc0a"
+      }
+    },
+    {
+      "id": "huangyao",
+      "name": "黄姚古镇",
+      "tier": "A",
+      "city": "贺州市",
+      "county": "昭平县",
+      "level": "国家5A级旅游景区·中国历史文化名镇",
+      "lat": 24.25097,
+      "lng": 111.2009,
+      "objectKind": "古镇聚落（镇区核心代表点，非游客中心）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E9%BB%84%E5%A7%9A%E5%8F%A4%E9%95%87&format=jsonv2",
+      "coordNotes": "代表点取 OSM 黄姚古镇范围点（24.25097°N,111.20090°E），位于古镇核心区；各入口、停车场与游客中心以景区导航为准。",
+      "coordAccuracy": "约±200–500 m（镇区代表点）",
+      "summary": "黄姚古镇位于昭平县，发祥于宋代，明清时期因商旅而兴，三百余座青砖黛瓦民居、石板街、古桥与喀斯特峰林相融，素有“梦境家园”之称。",
+      "highlights": [
+        "带龙桥：古镇标志性石拱桥，桥下流水与古榕、民居同框",
+        "鲤鱼街与石板街：随地势蜿蜒的老街，青石板被岁月磨得发亮",
+        "仙人古井与古榕：井泉分池使用，展现古镇公共生活智慧",
+        "郭家大院、司马第：明清商宅与官宅，可见木雕、砖雕细节",
+        "姚江夜游与清晨薄雾：灯火倒影和无人老街各有韵味"
+      ],
+      "tips": [
+        "住镇内客栈可体验清晨与夜晚的安静老街，行李多时先联系客栈接送",
+        "石板路雨后湿滑，穿防滑鞋；巷窄人多时不要扎堆拍照",
+        "黄姚豆豉、豆豉辣椒是当地特产，古镇内购物先问清价格与保质期"
+      ],
+      "practical": {
+        "ticket": "参考：古镇景区门票约88元/人（含核心景点，夜间与住宿政策以景区为准）；以官方当日公告为准。",
+        "booking": "参考：可通过景区官方公众号或平台购票，节假日住宿与门票建议提前预订；以官方当日公告为准。",
+        "hours": "参考：景区约07:30–18:00，夜游与住宿客人入园政策另定；以官方当日公告为准。",
+        "transport": "参考：贺州站/昭平县城乘旅游专线或打车约40–70分钟；以官方当日公告为准。",
+        "bestSeason": "3—5月春雨、9—11月秋爽；雨天石板街更有水墨感；具体以官方当日公告为准。",
+        "duration": "古镇慢游3—5小时；住1晚体验更佳；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%BB%84%E5%A7%9A%E5%8F%A4%E9%95%87",
+        "http://www.gxhz.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/huangyao.jpg",
+        "w": 1920,
+        "h": 1280,
+        "title": "File:View of Huangyao ancient town.jpg",
+        "artist": "Diego Robayo",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:View_of_Huangyao_ancient_town.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/View_of_Huangyao_ancient_town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "wiki-rest-summary",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "论：相符",
+        "visualDescription": "图中山塘立有重檐中式凉亭与石桥，左后为岭南青砖民居，背景为典型喀斯特峰林，符合黄姚古镇的水乡与喀斯特地貌风貌。无歧义标识，与主题相符。  结论：相符",
+        "finalSha256": "86fa3cd8dd9094b509aa81ba7732325d899b6112b31837743fe0e66256bab6d5"
+      }
+    },
+    {
+      "id": "wuzhou_qilou",
+      "name": "梧州骑楼城",
+      "tier": "B",
+      "city": "梧州市",
+      "county": "万秀区",
+      "level": "岭南骑楼文化代表街区·国家4A级旅游景区",
+      "lat": 23.47443,
+      "lng": 111.31224,
+      "objectKind": "历史文化街区（街区代表点，非单一建筑）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E9%AA%91%E6%A5%BC%E5%9F%8E&format=jsonv2",
+      "coordNotes": "代表点取 OSM 骑楼城街区点（23.47443°N,111.31224°E），位于万秀区大南路—小南路一带；街区范围较大，不代表某一商铺或入口。",
+      "coordAccuracy": "约±150–400 m（街区代表点）",
+      "summary": "梧州骑楼城位于西江、桂江交汇处，二十余条骑楼街道保存了成片南洋风格骑楼，底层连廊适应多雨气候，是岭南近代商埠文化的活标本。",
+      "highlights": [
+        "骑楼连廊：底层退廊、上层居住，雨天可几乎不打伞逛完整片街区",
+        "南洋风格立面：中西合璧的拱窗、山花与灰塑，适合建筑摄影",
+        "大南路—小南路老字号：龟苓膏、凉茶、纸包鸡等梧州味道集中",
+        "骑楼城牌坊与夜景灯光：入夜后骑楼轮廓与街灯别有风情",
+        "西江—桂江交汇河滨：从街区步行可到江边看货运与日落"
+      ],
+      "tips": [
+        "傍晚至夜间灯光亮起后最出片，白天可重点看建筑立面与灰塑细节",
+        "梧州多雨，骑楼连廊本身就是天然雨棚，但石板路湿滑需慢行",
+        "街区仍有居民生活，拍照避免堵门、喧哗；停车可停周边公共停车场"
+      ],
+      "practical": {
+        "ticket": "参考：骑楼城街区免费开放，部分展馆与体验项目单独收费；以官方当日公告为准。",
+        "booking": "参考：街区无需预约，团队讲解或特定展馆可提前咨询官方渠道；以官方当日公告为准。",
+        "hours": "参考：街区全天开放，商铺与展馆约09:00–22:00；以官方当日公告为准。",
+        "transport": "参考：梧州站/梧州南站乘公交或打车至万秀区骑楼城约20–40分钟；以官方当日公告为准。",
+        "bestSeason": "全年；春秋气候舒适，雨天可体验连廊；具体以官方当日公告为准。",
+        "duration": "2—3小时；含周边美食半日；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%A2%A7%E5%B7%9E%E9%A8%8E%E6%A8%93%E5%9F%8E",
+        "http://www.wuzhou.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/wuzhou_qilou.jpg",
+        "w": 1920,
+        "h": 1282,
+        "title": "File:Wuzhou Veranda 20181102-1.jpg",
+        "artist": "DragonSamYU",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Wuzhou_Veranda_20181102-1.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Wuzhou_Veranda_20181102-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "。相符。",
+        "visualDescription": "画面主体为中西合璧的传统骑楼老街，底层设连廊商铺，右侧车辆挂梧州“桂D”车牌，招牌含“诊所”等，真实呈现梧州骑楼城典型街景与历史风貌，无异地风险。相符。",
+        "finalSha256": "1b49f628ea4069311d5505bbee6b646c28efd95ef88a85e0f1d9238024fece97"
+      }
+    },
+    {
+      "id": "zhenwuge",
+      "name": "容县真武阁",
+      "tier": "B",
+      "city": "玉林市",
+      "county": "容县",
+      "level": "全国重点文物保护单位·“天南杰构”明代木构楼阁",
+      "lat": 22.85834,
+      "lng": 110.55625,
+      "objectKind": "明代木构楼阁/古建筑（真武阁本体代表点）",
+      "coordSource": "https://zh.wikipedia.org/wiki/%E7%BB%8F%E7%95%A5%E5%8F%B0%E7%9C%9F%E6%AD%A6%E9%98%81",
+      "coordNotes": "代表点取中文维基百科条目坐标（22.85834°N,110.55625°E），位于容县县城绣江北岸经略台；景区入口与停车以现场导览为准。",
+      "coordAccuracy": "约±80–200 m（古建筑本体坐标）",
+      "summary": "容县真武阁建于明代万历年间，坐落于唐代经略台之上，三层纯木榫卯结构，二层四根内柱悬空不落地，以杠杆式结构闻名，被誉为“天南杰构”。",
+      "highlights": [
+        "二层悬空柱：四根内柱底部离楼板数厘米，利用杠杆与榫卯保持平衡",
+        "三层重檐歇山顶：黑木绿瓦、飞檐翘角，阁内“天南奇观”匾额",
+        "纯木榫卯与斗拱：不用一钉一铁，层层咬合，是明代木构技艺标本",
+        "经略台与绣江：登台看绣江与容州古城，古台与名楼相互成就",
+        "容州古城联动：真武阁、开元寺、绣江夜景可串成半日游"
+      ],
+      "tips": [
+        "真武阁为全国重点文保，阁内禁止烟火、触摸梁柱与攀爬栏杆",
+        "建议听讲解或看展板，重点观察二层悬空柱与斗拱结构，否则容易走马观花",
+        "容县夏季炎热多雨，备遮阳与雨具；可与都峤山组成1日游"
+      ],
+      "practical": {
+        "ticket": "参考：真武阁景区门票约20–40元/人（联票以现场为准）；以官方当日公告为准。",
+        "booking": "参考：一般无需预约，团队讲解与节假日活动以景区公告为准；具体以官方当日公告为准。",
+        "hours": "参考：约08:30–17:30（季节调整）；以官方当日公告为准。",
+        "transport": "参考：玉林站/容县站乘公交或打车至容州古城真武阁约15–25分钟；以官方当日公告为准。",
+        "bestSeason": "全年；秋冬晴朗凉爽，适合古建摄影；具体以官方当日公告为准。",
+        "duration": "1—1.5小时；含古城半日；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%BB%8F%E7%95%A5%E5%8F%B0%E7%9C%9F%E6%AD%A6%E9%98%81",
+        "http://www.yulin.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/zhenwuge.jpg",
+        "w": 1600,
+        "h": 1103,
+        "title": "File:容县真武阁.jpg",
+        "artist": "汀海岸上",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%B9%E5%8E%BF%E7%9C%9F%E6%AD%A6%E9%98%81.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/%E5%AE%B9%E5%8E%BF%E7%9C%9F%E6%AD%A6%E9%98%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "commons-thumb-via-weserv-proxy",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；容县真武阁三层木阁与‘真武閣’匾额清晰。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "实。相符",
+        "visualDescription": "画面为主体为三层飞檐黑木绿瓦阁楼，正中悬挂“真武閣”红底金字匾，内部可见“天南奇观”匾额，为广西容县经略台真武阁特征建筑，无同名异地混淆，画面真实。相符",
+        "finalSha256": "91d0e6d9a668d207751d19ff7f257c3711f22b0162913db847295c7dd21231bd"
+      }
+    },
+    {
+      "id": "longtan",
+      "name": "柳州龙潭公园",
+      "tier": "B",
+      "city": "柳州市",
+      "county": "鱼峰区",
+      "level": "国家4A级旅游景区·城市喀斯特山水公园",
+      "lat": 24.28035,
+      "lng": 109.40652,
+      "objectKind": "城市喀斯特公园（公园代表点）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E9%BE%99%E6%BD%AD%E5%85%AC%E5%9B%AD%20%E6%9F%B3%E5%B7%9E&format=jsonv2",
+      "coordNotes": "代表点取 OSM 龙潭公园范围点（24.28035°N,109.40652°E），位于鱼峰区龙潭路；各门与停车场以公园导航为准。",
+      "coordAccuracy": "约±150–400 m（公园代表点）",
+      "summary": "龙潭公园位于柳州市区南部，喀斯特峰林环抱大龙潭、小龙潭与镜湖，湖光山色与侗族风雨桥、鼓楼相映，是市民休闲与游客看“城市山水”的好去处。",
+      "highlights": [
+        "大龙潭与镜湖：碧水倒映喀斯特孤峰，环湖步道串联主要景点",
+        "龙潭风雨桥：侗族风格廊桥横跨湖面，是公园标志性打卡点",
+        "湖中龙柱与龙潭牌坊：龙文化主题雕塑点睛",
+        "喀斯特山峰与溶洞：登高看柳州城景，雷雨天气注意避雨",
+        "侗、苗、瑶等民族建筑群：一站感受广西多元民居风格"
+      ],
+      "tips": [
+        "公园面积大，建议从北门或西门进入按环湖线步行，2—3小时较从容",
+        "清晨与傍晚本地锻炼人多，拍摄风雨桥倒影选无风时段",
+        "公园免费开放但部分时段活动可能限流，具体以公园公告为准"
+      ],
+      "practical": {
+        "ticket": "参考：公园免费开放，园内交通与体验项目另计；以官方当日公告为准。",
+        "booking": "参考：一般无需预约，大型活动或团队讲解以公园官方公告为准。",
+        "hours": "参考：约06:00–22:00（季节性调整）；以官方当日公告为准。",
+        "transport": "参考：柳州市区乘公交至龙潭公园站，或打车约15–25分钟；以官方当日公告为准。",
+        "bestSeason": "全年；春季花开与秋季晴天倒影最佳；具体以官方当日公告为准。",
+        "duration": "2—3小时；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%BE%99%E6%BD%AD%E5%85%AC%E5%9B%AD_(%E6%9F%B3%E5%B7%9E)",
+        "http://www.liuzhou.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/longtan.jpg",
+        "w": 1920,
+        "h": 1272,
+        "title": "File:龙潭公园，柳州 LiuZhou, GuangXi 01-09-13 - panoramio.jpg",
+        "artist": "jaysonh",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:%E9%BE%99%E6%BD%AD%E5%85%AC%E5%9B%AD%EF%BC%8C%E6%9F%B3%E5%B7%9E_LiuZhou,_GuangXi_01-09-13_-_panoramio.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E9%BE%99%E6%BD%AD%E5%85%AC%E5%9B%AD%EF%BC%8C%E6%9F%B3%E5%B7%9E_LiuZhou%2C_GuangXi_01-09-13_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；俯瞰龙潭湖、风雨桥与喀斯特峰林，地标清晰。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "。相符。",
+        "visualDescription": "画面俯瞰喀斯特峰林环抱的龙潭湖，湖面可见游船，中景横跨标志性的侗族风格风雨桥，真实呈现柳州龙潭公园典型景观，无异地混淆风险。相符。",
+        "finalSha256": "2be412fb2f776bb9f9c67caf3366ea8e4ef7ed497251da2bd719933d2a820d02"
+      }
+    },
+    {
+      "id": "chengyang",
+      "name": "程阳八寨",
+      "tier": "A",
+      "city": "柳州市",
+      "county": "三江侗族自治县",
+      "level": "国家5A级旅游景区·中国侗族文化核心景区",
+      "lat": 25.9004,
+      "lng": 109.63807,
+      "objectKind": "侗寨/风雨桥（大范围景区代表点，程阳永济桥）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E7%A8%8B%E9%98%B3%E6%B0%B8%E6%B5%8E%E6%A1%A5&format=jsonv2",
+      "coordNotes": "代表点取 OSM 程阳永济桥（25.90040°N,109.63807°E），为程阳八寨核心地标；八个侗寨沿林溪河分布，景区入口与各寨以官方导览为准。",
+      "coordAccuracy": "约±100–300 m（地标桥代表点，非景区大门）",
+      "summary": "程阳八寨由马安、平寨、岩寨等八个侗族村寨组成，林溪河穿寨而过，程阳永济桥以石墩木梁、五亭廊桥闻名，是侗族木构建筑营造技艺的杰作。",
+      "highlights": [
+        "程阳永济桥：五座桥亭与石墩木梁结构，横跨林溪河，是侗族风雨桥代表作",
+        "马安寨与岩寨鼓楼：侗寨公共生活中心，可观察鼓楼与戏台格局",
+        "侗族大歌与芦笙表演：按景区场次安排，歌声无指挥无伴奏多声部",
+        "侗族百家宴：长桌宴体验酸鱼、酸肉、油茶与糯米酒（以当日安排为准）",
+        "林溪河畔稻田与木楼：清晨炊烟、水车与稻田构成田园侗乡画卷"
+      ],
+      "tips": [
+        "进入鼓楼、民居和风雨桥请尊重当地习俗，不随意攀爬、触碰祭祀器物",
+        "百家宴与表演有固定场次，入园先看公告或咨询游客中心，避免错过",
+        "寨内木楼密集，注意防火禁烟；石板路与田埂湿滑，穿防滑鞋"
+      ],
+      "practical": {
+        "ticket": "参考：景区门票约60–90元/人（含部分表演/体验项目以套票为准）；以官方当日公告为准。",
+        "booking": "参考：可通过景区官方公众号或正规平台购票，节假日百家宴需提前预订；以官方当日公告为准。",
+        "hours": "参考：景区约08:00–18:00，表演与百家宴按场次；以官方当日公告为准。",
+        "transport": "参考：三江县城乘公交/打车至程阳八寨约20–30分钟，三江南站可转车；以官方当日公告为准。",
+        "bestSeason": "3—5月春耕、9—11月稻黄；侗族节庆期间民俗最盛；具体以官方当日公告为准。",
+        "duration": "半日—1日；看表演+百家宴建议住1晚；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%A8%8B%E9%99%BD%E6%B0%B8%E6%BF%9F%E6%A9%8B",
+        "http://www.liuzhou.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/chengyang.jpg",
+        "w": 1920,
+        "h": 1337,
+        "title": "File:三江程阳风雨桥 - panoramio.jpg",
+        "artist": "涔水影人",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E6%B1%9F%E7%A8%8B%E9%98%B3%E9%A3%8E%E9%9B%A8%E6%A1%A5_-_panoramio.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%E4%B8%89%E6%B1%9F%E7%A8%8B%E9%98%B3%E9%A3%8E%E9%9B%A8%E6%A1%A5_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "险。相符",
+        "visualDescription": "画面主体为三江程阳八寨核心地标程阳永济桥（程阳风雨桥），展现石墩木梁结构与特色楼亭，周边环绕稻田、青山及侗寨木楼，真实呈现该景区典型风貌，无不符风险。相符",
+        "finalSha256": "f34eba3e7e5f13e79396c99624e4b2e73eb4f1de32a9914cdf294c5314264a94"
+      }
+    },
+    {
+      "id": "beihai_silver",
+      "name": "北海银滩",
+      "tier": "B",
+      "city": "北海市",
+      "county": "银海区",
+      "level": "国家4A级旅游景区·国家级旅游度假区核心沙滩",
+      "lat": 21.40797,
+      "lng": 109.14265,
+      "objectKind": "海滨沙滩（岸线代表点，非单一入口）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E5%8C%97%E6%B5%B7%E9%93%B6%E6%BB%A9&format=jsonv2",
+      "coordNotes": "代表点取 OSM 北海银滩沙滩要素（21.40797°N,109.14265°E），为岸线尺度代表点；银滩东西绵延较长，各入口、浴场与停车场以官方导航为准。",
+      "coordAccuracy": "约±0.5–1 km（岸线代表点）",
+      "summary": "北海银滩位于北海市南端，沙滩宽长、沙质细白，退潮后滩面平缓开阔，是广西最具代表性的滨海度假沙滩之一。",
+      "highlights": [
+        "细白石英砂沙滩：沙粒细匀，退潮后滩面宽阔，适合漫步与看日落",
+        "“潮”雕塑广场：银滩标志性城市雕塑与喷泉广场，夜景灯光漂亮",
+        "银滩公园与海滩公园：绿地、椰林与海滨步道串联，适合骑行散步",
+        "日出日落与赶海：清晨看日出、傍晚赶海拾贝，查好潮汐表更安全",
+        "侨港风情街联动：打车约10分钟可到侨港吃越南卷粉、糖水与海鲜"
+      ],
+      "tips": [
+        "海边紫外线强，备防晒霜、遮阳帽与补水；下水只在开放浴场和安全浮标内",
+        "关注潮汐与风浪预警，退潮赶海不要走太远，留意涨潮时间",
+        "海鲜消费先确认计价单位与重量，选择明码标价商家"
+      ],
+      "practical": {
+        "ticket": "参考：银滩主沙滩免费开放，部分景区项目、冲淋与储物另收费；以官方当日公告为准。",
+        "booking": "参考：沙滩一般无需预约，旺季住宿与热门项目建议提前预订；以官方当日公告为准。",
+        "hours": "参考：沙滩全天开放，浴场与项目约07:00–19:00（季节性调整）；以官方当日公告为准。",
+        "transport": "参考：北海站乘公交或打车至银滩约15–25分钟，市区多条公交可达；以官方当日公告为准。",
+        "bestSeason": "4—11月适宜海滨活动；夏季注意台风与强对流；具体以官方当日公告为准。",
+        "duration": "半日—1日；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%93%B6%E6%BB%A9",
+        "https://www.beihai.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/beihai_silver.jpg",
+        "w": 1540,
+        "h": 1024,
+        "title": "zh:北海银滩",
+        "artist": "（元数据待补）",
+        "license": "待核验",
+        "licenseUrl": "",
+        "licenseStatus": "unconfirmed",
+        "usageConfirmed": false,
+        "licenseWarning": "未确认开放许可，本地研究保留，公开再利用须获得权利人许可（或取得另行商业授权）",
+        "page": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%93%B6%E6%BB%A9",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/BeiHaiYanTan.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "via": "wiki-rest-summary",
+        "checked": false,
+        "checkedScope": "授权未确认，未标 checked:true；仅作本地研究保留，公开再利用须获得权利人许可（或另行商业授权）",
+        "visualVerdict": "。相符。",
+        "visualDescription": "画面主体为北海银滩标志性“潮”雕塑广场及喷泉池，背景为度假酒店。虽未直接展现沙滩海面，但确属广西北海银滩核心地标，无异地风险。相符。",
+        "finalSha256": "f01d9028840a98b712c7e85f847a42689610ce5933540933f5fa37b8ff85e984"
+      }
+    },
+    {
+      "id": "weizhou",
+      "name": "涠洲岛",
+      "tier": "S",
+      "city": "北海市",
+      "county": "海城区涠洲镇",
+      "level": "国家5A级旅游景区·火山国家地质公园",
+      "lat": 21.04026,
+      "lng": 109.11042,
+      "objectKind": "火山岛（岛屿代表点，大范围景区）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E6%B6%A0%E6%B4%B2%E5%B2%9B&format=jsonv2",
+      "coordNotes": "代表点取 OSM 涠洲岛火山国家地质公园范围点（21.04026°N,109.11042°E），为全岛尺度代表点；鳄鱼山、五彩滩、滴水丹屏、天主教堂等景点分散，不宣称精确入口。",
+      "coordAccuracy": "约±1–3 km（岛屿尺度代表点）",
+      "summary": "涠洲岛位于北部湾，是中国地质年龄最年轻的火山岛之一，火山口、海蚀崖、珊瑚礁海岸与香蕉林、渔村并存，适合环岛慢游与海岛度假。",
+      "highlights": [
+        "鳄鱼山火山地质公园：火山口遗迹、海蚀洞与栈道，看火山岩层理最直观",
+        "滴水丹屏：海蚀崖壁与日落沙滩，傍晚光线柔和",
+        "五彩滩：退潮时火山岩平台与潮池纹理丰富，适合日出",
+        "涠洲岛天主教堂：百年法式哥特教堂，用火山岩与珊瑚石砌筑",
+        "南湾街与石螺口：海鲜市场、糖水店与海湾日落，体验渔岛生活"
+      ],
+      "tips": [
+        "上岛需实名船票与门票，旺季提前订票；风浪大或台风会停航，预留返程缓冲",
+        "岛内租电动车环岛最方便，戴头盔、靠右慢行，不要夜间走无灯小路",
+        "火山岩海岸湿滑锋利，穿防滑包脚鞋，不攀越护栏、不带走珊瑚贝壳"
+      ],
+      "practical": {
+        "ticket": "参考：上岛门票约98元/人，北海—涠洲岛船票约150–300元/人（舱位不同）；以官方当日公告为准。",
+        "booking": "参考：船票与门票需实名预约，可通过官方售票渠道或正规平台提前购买；以官方当日公告为准。",
+        "hours": "参考：客船约08:00–17:30班次，景点约08:00–18:00；以官方当日公告为准。",
+        "transport": "参考：北海国际客运港乘船约70–100分钟登岛，岛内租电动车/观光车；以官方当日公告为准。",
+        "bestSeason": "4—6月、9—11月；7—8月暑热与台风季需关注停航；具体以官方当日公告为准。",
+        "duration": "2天1晚—3天2晚；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B6%A0%E6%B4%B2%E5%B2%9B",
+        "https://www.beihai.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/weizhou.jpg",
+        "w": 1920,
+        "h": 2880,
+        "title": "File:涠洲岛鳄鱼山涠洲灯塔.jpg",
+        "artist": "Liuxingy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:%E6%B6%A0%E6%B4%B2%E5%B2%9B%E9%B3%84%E9%B1%BC%E5%B1%B1%E6%B6%A0%E6%B4%B2%E7%81%AF%E5%A1%94.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/%E6%B6%A0%E6%B4%B2%E5%B2%9B%E9%B3%84%E9%B1%BC%E5%B1%B1%E6%B6%A0%E6%B4%B2%E7%81%AF%E5%A1%94.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；鳄鱼山涠洲岛灯塔，地标明确，避免不确定/普通游客照。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "。相符。",
+        "visualDescription": "画面主体为北海涠洲岛鳄鱼山景区的涠洲岛灯塔，具白色八角观测室与红色灯顶特征，周边配有三角梅等植被，真实呈现该地标志性景观，无异地混淆风险。相符。",
+        "finalSha256": "85f1ac3a42636fc011d6d12f8f750281ea0ab40b72b4f1e566f36a68b6f3d37d"
+      }
+    },
+    {
+      "id": "youyiguan",
+      "name": "友谊关",
+      "tier": "B",
+      "city": "崇左市",
+      "county": "凭祥市",
+      "level": "全国重点文物保护单位·中国九大名关之一",
+      "lat": 21.97635,
+      "lng": 106.71212,
+      "objectKind": "关隘/历史建筑（关楼代表点）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E5%8F%8B%E8%B0%8A%E5%85%B3&format=jsonv2",
+      "coordNotes": "代表点取 OSM 友谊关景点要素（21.97635°N,106.71212°E），位于凭祥市友谊关口岸，代表关楼核心区而非口岸联检大厅。",
+      "coordAccuracy": "约±80–200 m（关楼代表点）",
+      "summary": "友谊关古称镇南关，位于凭祥市西南中越边境，关楼、法式楼与左右炮台依山而建，是中国九大名关之一，也是近代边关历史的重要见证。",
+      "highlights": [
+        "友谊关关楼：石砌拱门与“友谊关”匾额，关楼后可见法式建筑",
+        "法式楼：近代中越边境历史建筑，黄色外墙与拱廊很有辨识度",
+        "左弼山与右辅山炮台：登山俯瞰关楼、口岸与越南方向山峦（按开放范围）",
+        "零公里与322国道终点：打卡中国公路口岸地标",
+        "友谊关历史陈列：了解镇南关大捷、镇南关起义等边关历史"
+      ],
+      "tips": [
+        "关楼周边属口岸管理区，携带身份证，按指定参观路线活动，不在口岸禁区拍照",
+        "登炮台台阶较多，穿轻便防滑鞋，夏季注意遮阳补水",
+        "凭祥市区到友谊关约30分钟车程，可与浦寨边贸点、红木市场串联"
+      ],
+      "practical": {
+        "ticket": "参考：景区门票约30–42元/人（政策调整以景区为准）；以官方当日公告为准。",
+        "booking": "参考：一般现场购票或官方渠道购票即可，节假日团队与讲解提前咨询；以官方当日公告为准。",
+        "hours": "参考：约08:00–17:30（口岸区域按管理要求）；以官方当日公告为准。",
+        "transport": "参考：凭祥站/凭祥市区乘公交或打车至友谊关约25–35分钟；以官方当日公告为准。",
+        "bestSeason": "全年；秋冬晴朗凉爽，夏季注意高温；具体以官方当日公告为准。",
+        "duration": "1.5—2.5小时；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8F%8B%E8%B0%8A%E9%97%9C",
+        "https://www.chongzuo.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/youyiguan.jpg",
+        "w": 1920,
+        "h": 1276,
+        "title": "File:友谊关 (7179032705).jpg",
+        "artist": "Costi",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%8B%E8%B0%8A%E5%85%B3_(7179032705).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/%E5%8F%8B%E8%B0%8A%E5%85%B3_%287179032705%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "commons-web-fetch",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "。相符。",
+        "visualDescription": "画面为主体关楼建筑，石砌拱门上方嵌有“友誼關”匾额，门洞内可见法式楼房及热带植被。该图真实呈现广西崇左友谊关的核心标志性景观，无异地风险。相符。",
+        "finalSha256": "d5c9d813424013fe7bf405f63db10c32858f5b746e7bf1e4b9d4745a13378688"
+      }
+    },
+    {
+      "id": "huashan",
+      "name": "花山岩画",
+      "tier": "A",
+      "city": "崇左市",
+      "county": "宁明县",
+      "level": "世界文化遗产·全国重点文物保护单位",
+      "lat": 22.2462,
+      "lng": 107.03513,
+      "objectKind": "岩画遗址（崖壁核心区代表点，非游客中心）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E8%8A%B1%E5%B1%B1%E5%B2%A9%E7%94%BB&format=jsonv2",
+      "coordNotes": "代表点取 OSM 花山岩画岩壁要素（22.2462°N,107.03513°E），位于宁明县明江右岸临江崖壁；游客中心、码头与观景船班以景区导航为准。",
+      "coordAccuracy": "约±100–300 m（岩画崖壁代表点）",
+      "summary": "左江花山岩画文化景观分布于左江及其支流明江两岸，2016年列入世界遗产名录；宁明花山岩画以赭红色蹲式人形、铜鼓与动物图像著称，是骆越先民留下的巨大崖壁画卷。",
+      "highlights": [
+        "花山岩画本体：临江灰岩崖壁上赭红色“蛙形人”与铜鼓、刀剑、动物图像密集",
+        "乘船观画：沿明江乘观光船远观崖壁全景，是了解岩画与江景的主要方式",
+        "明江喀斯特风光：江水碧绿、峰丛夹岸，与赭红岩画形成强烈色彩对比",
+        "岩画文化与骆越先民：通过游客中心展陈理解图像、颜料与祭祀猜想",
+        "周边壮族村落与田园：结合宁明乡村体验壮乡生活"
+      ],
+      "tips": [
+        "岩画不可触摸、不可攀爬，观画时听从船务与讲解安排，长焦镜头比无人机更合适",
+        "明江船班受水位与天气影响，提前确认开船时间并预留返程",
+        "临江紫外线强、船上风大，备防晒与薄外套，不向江中丢弃垃圾"
+      ],
+      "practical": {
+        "ticket": "参考：花山岩画景区门票+游船约90–130元/人（套餐不同）；以官方当日公告为准。",
+        "booking": "参考：游船班次有限，建议通过景区官方渠道或正规平台提前预约；以官方当日公告为准。",
+        "hours": "参考：游船约09:00–16:30（水位与季节调整）；以官方当日公告为准。",
+        "transport": "参考：南宁/崇左/宁明县城乘车至花山游客中心，再换乘游船；以官方当日公告为准。",
+        "bestSeason": "10月至次年4月（少雨、江水清澈）；夏季关注汛期停航；具体以官方当日公告为准。",
+        "duration": "3—4小时（含游船）；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B7%A6%E6%B1%9F%E8%8A%B1%E5%B1%B1%E5%B2%A9%E7%94%BB",
+        "https://www.chongzuo.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/huashan.jpg",
+        "w": 1920,
+        "h": 1280,
+        "title": "File:Rock painting hua mountain 1.jpg",
+        "artist": "Rolfmueller",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Rock_painting_hua_mountain_1.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Rock_painting_hua_mountain_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "commons-web-fetch",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；左江花山岩画赭红蹲式人形岩画本体，避免石碑/简介牌。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "。 相符",
+        "visualDescription": "画面主体为红褐色赭石颜料绘制于石灰岩崖壁上的原始岩画，呈现典型的“蹲式人形”（蛙形人像）、铜鼓、佩刀及动物等图案，正是左江花山岩画的代表性核心特征，无不符风险。 相符",
+        "finalSha256": "f6838c9bfe9dafbf5c94b0b8fb335b61c0a937f66bba606b2eb697f64939aec2"
+      }
+    },
+    {
+      "id": "detian",
+      "name": "德天瀑布",
+      "tier": "S",
+      "city": "崇左市",
+      "county": "大新县",
+      "level": "国家5A级旅游景区·中越边境跨国瀑布",
+      "lat": 22.85588,
+      "lng": 106.72316,
+      "objectKind": "瀑布（瀑布核心景观代表点）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E5%BE%B7%E5%A4%A9%E7%80%91%E5%B8%83&format=jsonv2",
+      "coordNotes": "代表点取 OSM 德天瀑布要素（22.85588°N,106.72316°E），位于大新县硕龙镇归春河上，紧邻中越边境；游客中心与停车场以景区导航为准。",
+      "coordAccuracy": "约±100–300 m（瀑布核心景观代表点）",
+      "summary": "德天瀑布位于中越边境归春河上，与越南板约瀑布相连，三级跌落、水势层层铺开，是亚洲重要跨国瀑布之一，也是崇左喀斯特边境风光的代表。",
+      "highlights": [
+        "三级跌落主瀑：枯水期线条清秀、丰水期水幕宽阔，水量差异极大",
+        "中越53号界碑与边民互市点：感受边境贸易与界河风情（按开放区域活动）",
+        "竹筏近瀑：在指定码头乘竹筏靠近水雾区，听瀑布轰鸣",
+        "登高观景台与沿河栈道：从高处看瀑布全景与归春河田园",
+        "板约瀑布邻景：中越两条瀑布同框，是德天标志性画面"
+      ],
+      "tips": [
+        "丰水期（5—10月）水量大、水雾重，备雨衣与手机防水袋；枯水期可关注上游放水时段公告",
+        "景区属边境地区，随身带身份证，按标识活动，不进入未开放区域、不越界",
+        "旺季建议上午早到，游客中心停车场到核心瀑布需换乘景区观光车"
+      ],
+      "practical": {
+        "ticket": "参考：景区门票约80–115元/人（含观光车与套票不同），竹筏另计；以官方当日公告为准。",
+        "booking": "参考：建议通过景区官方渠道或正规平台实名预约，节假日提前购票；以官方当日公告为准。",
+        "hours": "参考：景区约08:00–17:30（停止入园时间提前），以官方当日公告为准。",
+        "transport": "参考：南宁/崇左乘班车至大新县，再转硕龙镇方向班车或包车；以官方当日公告为准。",
+        "bestSeason": "5—10月丰水期最壮观；11—4月水量较小但游人少；具体以官方当日公告为准。",
+        "duration": "3—5小时；含明仕田园可1日；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%A4%A9%E7%80%91%E5%B8%83",
+        "https://www.chongzuo.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/detian.jpg",
+        "w": 1920,
+        "h": 1280,
+        "title": "File:2011 广西 崇左 德天瀑布 - panoramio (6).jpg",
+        "artist": "张元柏",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:2011_%E5%B9%BF%E8%A5%BF_%E5%B4%87%E5%B7%A6_%E5%BE%B7%E5%A4%A9%E7%80%91%E5%B8%83_-_panoramio_(6).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/2011_%E5%B9%BF%E8%A5%BF_%E5%B4%87%E5%B7%A6_%E5%BE%B7%E5%A4%A9%E7%80%91%E5%B8%83_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "commons-web-fetch",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "。相符。",
+        "visualDescription": "画面呈现喀斯特峰林环抱下的多级跌水瀑布群及水面游船，具有典型的德天瀑布核心地貌特征；虽与越南板约瀑布连为一体，但确属该景区标志性景观，无冲突元素。相符。",
+        "finalSha256": "d23e9cb2e550889ba7b90aaf9201ab90f4fe4320945ecf4af6601177917f4c3a"
+      }
+    },
+    {
+      "id": "tongling",
+      "name": "通灵大峡谷",
+      "tier": "A",
+      "city": "百色市",
+      "county": "靖西市",
+      "level": "国家4A级旅游景区·喀斯特峡谷瀑布",
+      "lat": 23.023,
+      "lng": 106.64977,
+      "objectKind": "峡谷/瀑布（峡谷景区代表点）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E9%80%9A%E7%81%B5%E5%A4%A7%E5%B3%A1%E8%B0%B7&format=jsonv2",
+      "coordNotes": "代表点取 OSM 通灵大峡谷景点要素（23.02300°N,106.64977°E），位于靖西市湖润镇峡谷景区核心；售票口与停车场在景区入口，位置略有偏移。",
+      "coordAccuracy": "约±150–400 m（峡谷景区代表点）",
+      "summary": "通灵大峡谷位于靖西市，峡谷深约300米，通灵大瀑布落差约188.6米，瀑布后方有水帘洞与地下河，峡谷内原始植被与桫椤等珍稀植物繁茂。",
+      "highlights": [
+        "通灵大瀑布：单级落差约188.6米，雨季水帘从崖顶倾泻，气势逼人",
+        "水帘洞与地下河：沿栈道穿过瀑布水雾，探看溶洞与地下暗河",
+        "峡谷原始植被：桫椤、棕榈与藤蔓密布，宛如亚热带雨林",
+        "念八峡与溶洞景观：峡谷—天坑—溶洞组合，展现喀斯特发育多样性",
+        "壮族绣球与边关风情：靖西壮族文化浓厚，可与旧州古镇联动"
+      ],
+      "tips": [
+        "峡谷内台阶多且湿滑，穿防滑鞋；瀑布附近水雾大，雨衣比雨伞实用",
+        "地下河与洞内光线暗、温度低，带薄外套并注意脚下",
+        "雨季水量大可能临时关闭部分栈道，出发前看景区公告"
+      ],
+      "practical": {
+        "ticket": "参考：景区门票约99–115元/人（含讲解/接驳以票种为准）；以官方当日公告为准。",
+        "booking": "参考：可通过景区官方渠道或正规平台购票，节假日建议提前预约；以官方当日公告为准。",
+        "hours": "参考：约08:00–17:30（停止入园时间提前）；以官方当日公告为准。",
+        "transport": "参考：靖西市区乘班车或打车至湖润镇通灵大峡谷约40–60分钟；以官方当日公告为准。",
+        "bestSeason": "5—10月瀑布水量大；秋冬水量小但步道更清爽；具体以官方当日公告为准。",
+        "duration": "2.5—4小时；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%80%9A%E7%81%B5%E5%A4%A7%E5%B3%A1%E8%B0%B7",
+        "https://www.baise.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/tongling.jpg",
+        "w": 1400,
+        "h": 2106,
+        "title": "File:通靈大峽谷.jpg",
+        "artist": "Emit Chan",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:%E9%80%9A%E9%9D%88%E5%A4%A7%E5%B3%BD%E8%B0%B7.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/%E9%80%9A%E9%9D%88%E5%A4%A7%E5%B3%BD%E8%B0%B7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "commons-original-via-weserv-proxy",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "。相符。",
+        "visualDescription": "图示幽深峡谷中的高悬瀑布、茂密蕨类植被及观景小桥，符合通灵大峡谷核心景观特征。画面无地标文字，桥上有游人摆拍，国内喀斯特峡谷多有相似风貌。相符。",
+        "finalSha256": "d7c5a88c45a2cb6eb25a83fa29ffd60bfb0748742f863107906fd9ed17b5f786"
+      }
+    },
+    {
+      "id": "dashiwei",
+      "name": "乐业天坑群",
+      "tier": "S",
+      "city": "百色市",
+      "county": "乐业县",
+      "level": "国家4A级旅游景区·乐业—凤山世界地质公园核心",
+      "lat": 24.80831,
+      "lng": 106.44429,
+      "objectKind": "天坑群（大范围景区代表点，大石围天坑）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E7%9F%B3%E5%9B%B4%E5%A4%A9%E5%9D%91&format=jsonv2",
+      "coordNotes": "代表点取 OSM 大石围天坑（sinkhole，24.80831°N,106.44429°E），作为乐业天坑群代表；乐业天坑群包含大石围、穿洞、白洞等数十个天坑，分布范围大，不宣称精确入口。终图展示同群穿洞天坑（见摄影说明）。",
+      "coordAccuracy": "约±200–500 m（大石围天坑口代表点）",
+      "summary": "乐业天坑群分布在百色乐业县喀斯特山区，是世界上最密集的天坑群之一；大石围天坑垂直深度约613米，坑底保存大面积原始森林，被誉为“世界天坑博物馆”。",
+      "highlights": [
+        "大石围天坑：垂直深度约613米，绝壁环绕、坑底原始森林面积约9.6万平方米",
+        "云海天舟观景台：悬挑观景平台俯瞰天坑与云海，是景区标志视角",
+        "穿洞天坑：可穿洞进入坑底，阳光从天窗射入形成“天使之吻”光柱",
+        "高空体验与彩虹步道：玻璃观景、悬崖步道等项目按开放情况体验",
+        "天坑博物馆与罗妹莲花洞：了解天坑成因与喀斯特洞穴奇观"
+      ],
+      "tips": [
+        "天坑观景台风大且恐高者慎入，雾天能见度低时不要翻越护栏",
+        "坑区昼夜温差大、山路弯多，备外套与晕车药，穿防滑徒步鞋",
+        "穿洞天坑光柱需晴天且特定时段出现，出发前咨询景区当日光线与开放情况"
+      ],
+      "practical": {
+        "ticket": "参考：大石围天坑景区门票约90–120元/人，穿洞天坑等分景点与体验项目另计；以官方当日公告为准。",
+        "booking": "参考：建议通过景区官方渠道或正规平台预约，洞内探险与高空项目需另约；以官方当日公告为准。",
+        "hours": "参考：约08:30–17:30（体验项目按场次）；以官方当日公告为准。",
+        "transport": "参考：百色/凌云乘车至乐业县城，再转景区专线或包车约30–50分钟；以官方当日公告为准。",
+        "bestSeason": "4—6月、9—11月；雨后初晴常见云海；具体以官方当日公告为准。",
+        "duration": "大石围+穿洞1日；天坑群深度游2日；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%9F%B3%E5%9B%B4%E5%A4%A9%E5%9D%91",
+        "https://www.baise.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/dashiwei.jpg",
+        "w": 1400,
+        "h": 931,
+        "title": "File:乐业穿洞天坑20141003 - panoramio (31).jpg",
+        "artist": "Qiu Mao",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:%E4%B9%90%E4%B8%9A%E7%A9%BF%E6%B4%9E%E5%A4%A9%E5%9D%9120141003_-_panoramio_(31).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/%E4%B9%90%E4%B8%9A%E7%A9%BF%E6%B4%9E%E5%A4%A9%E5%9D%9120141003_-_panoramio_%2831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "commons-thumb-via-weserv-proxy",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；Commons 题为乐业穿洞天坑（属乐业天坑群），画面为喀斯特天坑绝壁；无唯一地标。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。 无唯一地标，不宣称独立精确定位。",
+        "visualVerdict": "不确定。",
+        "visualDescription": "画面主体为植被环绕的喀斯特高耸石壁，无地标与文字。虽符合天坑绝壁特征，但缺乏乐业天坑群独有的结构标志，易与其它喀斯特崖壁混淆。不确定。",
+        "finalSha256": "9f29464a2f8792a0d8057110940fb42ee76de14fd0364552df7f5e3c6d99c951",
+        "visualNote": "乐业穿洞天坑（属乐业天坑群；大石围为天坑群代表点）"
+      }
+    },
+    {
+      "id": "bama_panyang",
+      "name": "巴马盘阳河",
+      "tier": "B",
+      "city": "河池市",
+      "county": "巴马瑶族自治县",
+      "level": "巴马长寿养生国际旅游区核心河流景观",
+      "lat": 24.18483,
+      "lng": 107.18625,
+      "objectKind": "河流/长寿文化区（河段代表点，非单一景区门）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E7%9B%98%E9%98%B3%E6%B2%B3&format=jsonv2",
+      "coordNotes": "代表点取 OSM 盘阳河河道点（巴马瑶族自治县，24.18483°N,107.18625°E），为河段尺度代表点；百魔洞、百鸟岩、赐福湖等分景点各有入口。终图为盘阳河下游赐福湖水域，不宣称精确河段定位。",
+      "coordAccuracy": "约±1–3 km（河段代表点）",
+      "summary": "盘阳河穿行于巴马喀斯特峰丛与田园之间，沿岸村落密集、百岁老人比例高，被称为“长寿河”；河流、溶洞天窗与赐福湖共同构成巴马长寿养生旅游带。",
+      "highlights": [
+        "盘阳河沿岸峰丛田园：河水清澈、稻田与壮瑶村落相间，适合慢行",
+        "百魔洞：高大溶洞与天坑相连，洞内负氧离子高，是巴马代表性溶洞",
+        "百鸟岩（水波天窗）：乘船穿暗河，看天窗光束与岩燕飞舞",
+        "赐福湖：盘阳河下游开阔湖面，峰丛倒影与湖畔度假区相映",
+        "长寿村与命河观景：了解巴马长寿文化、饮食与生活方式"
+      ],
+      "tips": [
+        "百魔洞、百鸟岩、赐福湖为不同景点，分别购票并预留交通时间，不要按一个景区安排",
+        "地下河与天窗游船受水位影响，雨季关注停航与防滑；不要轻信“包治百病”式养生推销",
+        "巴马县城至各景点较分散，自驾/包车更灵活；尊重当地老人生活，不围堵拍摄"
+      ],
+      "practical": {
+        "ticket": "参考：百魔洞约70–90元/人、百鸟岩约70–90元/人、赐福湖游船另计，盘阳河沿岸公共河段免费；以官方当日公告为准。",
+        "booking": "参考：溶洞与游船建议通过官方渠道或正规平台提前购票，节假日预约；以官方当日公告为准。",
+        "hours": "参考：主要溶洞约08:30–17:30，游船按班次；以官方当日公告为准。",
+        "transport": "参考：南宁/河池乘班车至巴马县城，再转景区公交或包车约20–40分钟；以官方当日公告为准。",
+        "bestSeason": "全年；春秋气候宜人，夏季溶洞清凉但多雨；具体以官方当日公告为准。",
+        "duration": "1日（百魔洞+百鸟岩）；含赐福湖2日；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%9B%98%E9%98%B3%E6%B2%B3",
+        "https://www.hechi.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/bama_panyang.jpg",
+        "w": 1024,
+        "h": 662,
+        "title": "File:河池市巴马县赐福湖.jpg",
+        "artist": "Hereisluwu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:%E6%B2%B3%E6%B1%A0%E5%B8%82%E5%B7%B4%E9%A9%AC%E5%8E%BF%E8%B5%90%E7%A6%8F%E6%B9%96.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/%E6%B2%B3%E6%B1%A0%E5%B8%82%E5%B7%B4%E9%A9%AC%E5%8E%BF%E8%B5%90%E7%A6%8F%E6%B9%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "commons-web-fetch",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；Commons 题为河池巴马赐福湖（盘阳河下游河段），画面为喀斯特峰丛湖泊；无唯一地标。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。 无唯一地标，不宣称独立精确定位。",
+        "visualVerdict": "。不确定",
+        "visualDescription": "画面含喀斯特峰丛、宽阔水域、沿岸民居及长多孔石拱桥，无文字。景观虽似盘阳河下游赐福湖库区，但石桥等缺乏独特性地标，存在与滇黔桂其他喀斯特库区混淆的风险。不确定",
+        "finalSha256": "c1155620667204e362087f4c35563901e9bb4a9b647062e5df4477a3c7a57039",
+        "visualNote": "赐福湖（盘阳河下游河段）"
+      }
+    },
+    {
+      "id": "qingxiushan",
+      "name": "南宁青秀山",
+      "tier": "A",
+      "city": "南宁市",
+      "county": "青秀区",
+      "level": "国家5A级旅游景区·城市山地公园",
+      "lat": 22.79535,
+      "lng": 108.3645,
+      "objectKind": "城市山地公园（公园代表点，西门/地铁站附近，非单一入口）",
+      "coordSource": "https://nominatim.openstreetmap.org/search?q=%E9%9D%92%E7%A7%80%E5%B1%B1%C2%A0%E5%8D%97%E5%AE%81&format=jsonv2",
+      "coordNotes": "代表点取 OSM 青秀山地铁站/凤岭南路附近（22.79535°N,108.36450°E），靠近公园西门；青秀山景区范围较大，东门、北门与各景点以官方导览为准。",
+      "coordAccuracy": "约±200–500 m（公园西门代表点）",
+      "summary": "青秀山位于南宁市区东南邕江畔，是典型的城市山地公园，山上林木葱郁、佛塔寺庙与专类植物园错落，可俯瞰南宁城市天际线，是南宁的“绿肺”与地标。",
+      "highlights": [
+        "龙象塔：青秀山标志性塔楼，登塔或远眺可看邕江与南宁城景",
+        "观音禅寺：仿唐宋风格寺院建筑群，香火与山林相映",
+        "苏铁园与兰园：珍稀苏铁、兰花等专类植物，适合亲子科普",
+        "环山秀坪与棕榈园：大草坪、棕榈与四季花境，休闲拍照",
+        "青秀山看南宁夜景：日落至华灯初上，东盟商务区天际线很出片"
+      ],
+      "tips": [
+        "景区面积大且坡多，购买观光车票按站点上下更省力，纯步行需预留半天",
+        "西门可乘地铁3号线青秀山站到达，周末与节假日早到避堵",
+        "登龙象塔与观音禅寺台阶多，夏季备防晒驱蚊；夜间看夜景注意末班观光车"
+      ],
+      "practical": {
+        "ticket": "参考：景区门票约20元/人，观光车约5–10元/站或套票；以官方当日公告为准。",
+        "booking": "参考：可通过景区官方公众号或平台预约购票，节假日建议提前；以官方当日公告为准。",
+        "hours": "参考：约06:00–22:00（各景点与观光车时间不同）；以官方当日公告为准。",
+        "transport": "参考：南宁地铁3号线青秀山站或公交至西门，自驾有多处停车场；以官方当日公告为准。",
+        "bestSeason": "全年；春季花展、秋冬晴朗时看夜景最佳；具体以官方当日公告为准。",
+        "duration": "3—5小时；具体以官方当日公告为准。"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9D%92%E7%A7%80%E5%B1%B1",
+        "https://www.nanning.gov.cn/"
+      ],
+      "photo": {
+        "file": "photos/final/qingxiushan.jpg",
+        "w": 1920,
+        "h": 1105,
+        "title": "File:青秀山看南宁.jpg",
+        "artist": "EditQ",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "licenseStatus": "confirmed-open",
+        "usageConfirmed": true,
+        "licenseWarning": "",
+        "page": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E7%A7%80%E5%B1%B1%E7%9C%8B%E5%8D%97%E5%AE%81.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/%E9%9D%92%E7%A7%80%E5%B1%B1%E7%9C%8B%E5%8D%97%E5%AE%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "via": "commons-web-fetch",
+        "checked": true,
+        "checkedScope": "画面/地点/元数据核验：矩阵识图实看候选 JPEG 并结合 Commons 标题、地理描述与许可元数据确认；青秀山俯瞰南宁天际线，典型视角；避免节庆花雕与入口牌坊。checked 仅代表画面/地点/元数据核验，不等于分发授权，再利用须遵守许可条款。",
+        "visualVerdict": "险。相符",
+        "visualDescription": "画面前景为青秀山葱郁植被，远景清晰展现南宁东盟商务区天际线，可见南宁华润大厦A座等地标建筑，是从青秀山观景平台眺望市区的典型视角，无异地风险。相符",
+        "finalSha256": "5da4c9f5ad00384781ced5c06db28b6b4e7baa7c0cd4aedc83a00d151ffa1d86"
+      }
+    }
+  ]
+}

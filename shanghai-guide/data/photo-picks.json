@@ -1,0 +1,74 @@
+{
+ "bund": {
+  "index": 4
+ },
+ "oriental_pearl": {
+  "index": 0
+ },
+ "shanghai_tower": {
+  "index": 3
+ },
+ "yu_garden": {
+  "index": 0
+ },
+ "disneyland": {
+  "index": 1
+ },
+ "nanjing_road": {
+  "index": 0
+ },
+ "jingan_temple": {
+  "index": 0
+ },
+ "shanghai_museum": {
+  "index": 4
+ },
+ "xintiandi": {
+  "index": 0
+ },
+ "tianzifang": {
+  "index": 1
+ },
+ "wukang_mansion": {
+  "index": 0
+ },
+ "science_museum": {
+  "index": 0
+ },
+ "china_art_museum": {
+  "index": 0
+ },
+ "natural_history_museum": {
+  "index": 0
+ },
+ "ocean_aquarium": {
+  "index": 1
+ },
+ "xujiahui_cathedral": {
+  "index": 3
+ },
+ "swfc": {
+  "index": 4
+ },
+ "waibaidu_bridge": {
+  "index": 0
+ },
+ "s1933": {
+  "index": 3
+ },
+ "m50": {
+  "index": 4
+ },
+ "zhujiajiao": {
+  "index": 0
+ },
+ "sheshan": {
+  "index": 1
+ },
+ "qibao": {
+  "index": 2
+ },
+ "wild_animal_park": {
+  "index": 0
+ }
+}

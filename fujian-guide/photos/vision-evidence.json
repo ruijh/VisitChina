@@ -1,0 +1,253 @@
+{
+ "tool": "mcode-tools connector call connector__matrix__describe_images",
+ "modelNote": "Vision Q&A on uploaded contact sheet (2 cols x 4 rows, labeled by candidate index)",
+ "entries": [
+  {
+   "id": "wuyi",
+   "sheet": "photos/candidates/sheets/wuyi.jpg",
+   "selectedIndex": 1,
+   "selectedTitle": "File:Jiuqu Brook in Wuyi Mountains.jpg",
+   "verdict": "实景为武夷山九曲溪竹筏与丹霞峰林；8张全部为武夷山实景，无异地混入",
+   "description": "前景九曲溪竹筏载游客，两岸峭壁竹林，背景云雾丹霞峰峦——武夷山最标志性的“九曲溪竹筏漂流/碧水丹山”景观",
+   "alternatives": [
+    "[3] 天壶峰俯瞰丹霞全景"
+   ]
+  },
+  {
+   "id": "yongding_tulou",
+   "sheet": "photos/candidates/sheets/yongding_tulou.jpg",
+   "selectedIndex": 8,
+   "selectedTitle": "File:Yongding Hongkeng 2013.10.04 08-02-57.jpg",
+   "verdict": "实景为永定洪坑土楼村落；[3][4][5]偏离主体，[8]为临水方形土楼倒影，[6]为福裕楼五凤楼全景",
+   "description": "水面倒映对岸方形夯土楼，蓝天下土黄墙体黑瓦，构图标明客家方楼",
+   "alternatives": [
+    "[6] 福裕楼（五凤楼）及洪坑村落全景"
+   ]
+  },
+  {
+   "id": "nanjing_tianluokeng",
+   "sheet": "photos/candidates/sheets/nanjing_tianluokeng.jpg",
+   "selectedIndex": 6,
+   "selectedTitle": "File:Tianluokeng Tulou cluster DSC5262 (16013367958).jpg",
+   "verdict": "[6][7]为田螺坑“四菜一汤”全景实景；[4]食物特写完全无关，[0][1][2]为琐碎民俗细节",
+   "description": "依山而建的田螺坑土楼群全貌，三圆一方一椭圆“四菜一汤”格局清晰，黄墙黑瓦梯田植被",
+   "alternatives": [
+    "[7] 田螺坑同角度略偏右",
+    "[5] 圆形土楼天井仰拍"
+   ]
+  },
+  {
+   "id": "gulangyu",
+   "sheet": "photos/candidates/sheets/gulangyu.jpg",
+   "selectedIndex": 7,
+   "selectedTitle": "File:Gulangyu 15.jpg",
+   "verdict": "全部8张均为厦门鼓浪屿实景（日光岩、万国老别墅、海滨步道），无无关图片",
+   "description": "晴空碧海环抱防波堤，沿岸欧式红顶老别墅群与棕榈绿树——“海上花园/万国建筑”封面感",
+   "alternatives": [
+    "[3] 日光岩巨石与海岛俯瞰"
+   ]
+  },
+  {
+   "id": "sanfang_qixiang",
+   "sheet": "photos/candidates/sheets/sanfang_qixiang.jpg",
+   "selectedIndex": 3,
+   "selectedTitle": "File:Tree of Heart, Sanfang Qixiang 20230825.jpg",
+   "verdict": "8张均为三坊七巷及周边实景，无完全无关图片；[3]为南后街“爱心树”全景，[2]为传统古厝门头",
+   "description": "南后街标志性爱心形大榕树与两侧木质古建商铺、青石板街人流，展现历史文化街区活力",
+   "alternatives": [
+    "[2] 南后街叶氏民居古厝门头灰塑"
+   ]
+  },
+  {
+   "id": "qingyuanshan",
+   "sheet": "photos/candidates/sheets/qingyuanshan.jpg",
+   "selectedIndex": 0,
+   "selectedTitle": "File:清源山老君岩造像2026.10.jpg",
+   "verdict": "全部8张拍摄于泉州清源山风景名胜区，无无关图片；[0]老君岩老子造像近景正景最完整",
+   "description": "宋代老君岩老子石雕造像端坐于苍翠山林前，清源山最高辨识度地标",
+   "alternatives": [
+    "[1] 老君岩全景与花岗岩广场",
+    "[2] 米芾“第一山”摩崖石刻"
+   ]
+  },
+  {
+   "id": "meizhoudao",
+   "sheet": "photos/candidates/sheets/meizhoudao.jpg",
+   "selectedIndex": 1,
+   "selectedTitle": "File:妈祖文化展览馆 - panoramio.jpg",
+   "verdict": "全部8张为湄洲岛实景；[0]为公交车与楼盘广告无代表性，[2][4][5]阴雨灰暗，[1][7]文化地标清晰",
+   "description": "湄洲岛妈祖文化展览馆闽南红砖飞檐殿宇与石板广场，背景山林环绕",
+   "alternatives": [
+    "[7] 天下第一印章（妈祖祖庙印玺石雕）"
+   ]
+  },
+  {
+   "id": "taimushan",
+   "sheet": "photos/candidates/sheets/taimushan.jpg",
+   "selectedIndex": 6,
+   "selectedTitle": "File:太姥山石景 - Rock Formations in Taimu Mountain - 2011.07 - panoramio.jpg",
+   "verdict": "[0]山顶发射塔、[4]苔藓林石不具代表性；[6]晶洞花岗岩峰林全景最典型，[5]观海栈道、[2]一片瓦铜殿亦为实景",
+   "description": "蓝天白云下拔地而起的晶洞花岗岩峰林峰丛，太姥山“海上仙都”标准名片",
+   "alternatives": [
+    "[5] 悬崖观海栈道与云雾",
+    "[2] 一片瓦铜殿嵌于巨石"
+   ]
+  },
+  {
+   "id": "baishuiyang",
+   "sheet": "photos/candidates/sheets/baishuiyang.jpg",
+   "selectedIndex": 3,
+   "selectedTitle": "File:白水洋水上广场 - Baishuiyang Water Square - 2014.07 - panoramio.jpg",
+   "verdict": "[4]城镇集市、[7]体育馆、[8]办公楼无关；[3]浅水广场为核心实景，[2]漂流、[6]鸳鸯溪碧潭为实景",
+   "description": "白水洋整块平坦花岗岩河床构成的“万米浅水广场”，清浅水流漫过石板，远山环抱",
+   "alternatives": [
+    "[2] 白水洋漂流橡皮艇",
+    "[6] 鸳鸯溪峡谷碧潭"
+   ]
+  },
+  {
+   "id": "dajinhu",
+   "round": "batch3 + pick",
+   "selectedIndex": 45,
+   "selectedTitle": "File:大金湖风光 - panoramio.jpg",
+   "verdict": "首轮8张全部为泰宁县城街景（无关，已淘汰）；补充候选后 [43] 甘露岩寺、[45] 大金湖风光（游船+丹霞）、[48] 游船峡谷为实景；[41] 停车场与楼房无关",
+   "description": "宽阔金湖水面、游船码头与仿古游船、两岸丹霞赤壁与瀑布——大金湖“水上丹霞”经典实景",
+   "alternatives": [
+    "[43] 甘露岩寺嵌于丹霞岩穴",
+    "[48] 游船峡谷与丹霞石峰"
+   ]
+  },
+  {
+   "id": "guanzhaishan",
+   "round": "batch3 + pick",
+   "selectedIndex": 22,
+   "selectedTitle": "File:生命之根 - Phallic Rock - 2010.07 - panoramio.jpg",
+   "verdict": "首轮8张实为连城培田古村（非冠豸山，已改作培田古村候选）；补充后 6 张均为冠豸山实景，[22] 生命之根最典型",
+   "description": "俯瞰郁郁葱葱的丹霞峡谷，谷底一根天然圆柱形巨石拔地而起，即冠豸山标志景观“生命之根”",
+   "alternatives": [
+    "[23] 石门湖题刻与湖面丹霞",
+    "[20] 冠豸山俯瞰连城县城"
+   ]
+  },
+  {
+   "id": "jiulihu",
+   "round": "batch4 + pick",
+   "selectedIndex": null,
+   "selectedTitle": "File:九鲤湖 - Nine Carps Lake - 2011.07 - panoramio.jpg",
+   "verdict": "REJECTED：首轮8张均为仙游县城/村落/服务区无关照片；Commons 唯一标注“九鲤湖”的文件经多模态看图实为太姥山/九鲤溪（花岗岩峰林+石拱桥），属张冠李戴；食物特写[4]等一并淘汰。故九鲤湖无可用真实实景照片，站点已替换为培田古村。",
+   "description": "被误标的“九鲤湖”实为太姥山晶洞花岗岩峰林景观，不是九鲤湖的九漈飞瀑"
+  },
+  {
+   "id": "gutian",
+   "round": "batch3",
+   "selectedIndex": 5,
+   "selectedTitle": "File:Shanghang Gutian Huiyi Huizhi 2013.10.07 16-13-10.jpg",
+   "verdict": "[5] 为古田会议会址（廖氏宗祠）正面全景与后山红色标语；[4][6] 现代院落/城镇广场无关",
+   "description": "白墙黑瓦客家宗祠，背倚青山，后山矗立“古田会议永放光芒”红色大字",
+   "alternatives": [
+    "[3] 古田隧道与“星星之火 可以燎原”标语"
+   ]
+  },
+  {
+   "id": "yunshuiyao",
+   "round": "batch3",
+   "selectedIndex": 0,
+   "selectedTitle": "File:云水谣晨光 - Morning Light in Yunshuiyao Village - 2013.11 - panoramio.jpg",
+   "verdict": "[0] 晨光汀步溪流、[1] 古榕古道晨溪、[4] 和贵楼、[5] 怀远楼、[6] 夕照水车为实景；[3] 岩庙不典型，[7] 普通商铺",
+   "description": "清晨阳光穿雾形成光束，洒在云水谣标志性溪流汀步与清澈水面",
+   "alternatives": [
+    "[4] 和贵楼与溪滩",
+    "[5] 怀远楼仰拍",
+    "[6] 晚霞水车古榕"
+   ]
+  },
+  {
+   "id": "chongwu",
+   "round": "batch3",
+   "selectedIndex": 1,
+   "selectedTitle": "File:Chongwu Ancient City 20170727.jpg",
+   "verdict": "[1] 石砌城墙与“崇武古城”题刻为实景；[0] 油炸小吃、[3][4] 纸业厂区、[5] 石材厂无关；[6][7] 石厝零散",
+   "description": "花岗岩条石砌筑的崇武古城墙与城楼，“崇武古城”金色题刻醒目",
+   "alternatives": [
+    "[2] 古城周边街景远眺"
+   ]
+  },
+  {
+   "id": "dongshandao",
+   "round": "batch3",
+   "selectedIndex": 1,
+   "selectedTitle": "File:福建东山风动石1.jpg",
+   "verdict": "[1] 风动石实景、[0] 南屿灯塔、[3] 苏峰山环岛路为实景；[4][5] 普通庙宇，[6][7] 街景不具代表性",
+   "description": "临海巨石上倾斜伫立的东山岛风动石，下临悬崖石栏与碧海",
+   "alternatives": [
+    "[0] 南屿双面海灯塔",
+    "[3] 苏峰山环岛路蓝桥"
+   ]
+  },
+  {
+   "id": "pingtan",
+   "round": "batch4",
+   "selectedIndex": 3,
+   "selectedTitle": "File:Longfengtou Beach.jpg",
+   "verdict": "[3] 龙凤头海滨沙滩霞光、[1] 小庠岛石头厝为实景；[0] 普通城区、[2] 公园雕塑、[7] 收费站无关；因[1]为卫星岛改选本岛龙凤头海滩",
+   "description": "平缓开阔的龙凤头海滨潮间带，霞光映照海面与湿滩，远处礁岛剪影",
+   "alternatives": [
+    "[1] 小庠岛石头厝聚落（卫星岛）"
+   ]
+  },
+  {
+   "id": "kaiyuan_temple",
+   "round": "batch4",
+   "selectedIndex": 8,
+   "selectedTitle": "File:泉州開元寺大雄寶殿伎樂飛天.jpg",
+   "verdict": "[8] 大雄宝殿内二十四尊飞天乐伎斗拱为实景；[0]-[6] 均为大雄宝殿后廊印度教石柱局部特写，属实景但辨识度不足；无无关图片",
+   "description": "大雄宝殿宏阔木构空间，梁枋斗拱上飞天乐伎（迦陵频伽）木雕清晰可见",
+   "alternatives": [
+    "[5] 毗湿奴乘大鹏金翅鸟印度教石刻"
+   ]
+  },
+  {
+   "id": "luoyangqiao",
+   "round": "batch4",
+   "selectedIndex": 5,
+   "selectedTitle": "File:Quanzhou Luoyang Bridge 20170727.jpg",
+   "verdict": "[5] 中洲俯瞰石塔、石亭与船形桥墩石梁；[7] 中洲对称双石塔；全部为洛阳桥实景，[1] 大雾模糊不采用",
+   "description": "中洲高位斜俯拍，宋代石塔与石亭为前景，船形桥墩与石梁向远方延展",
+   "alternatives": [
+    "[7] 中洲对称石塔视角",
+    "[0] 桥头船形桥墩近景"
+   ]
+  },
+  {
+   "id": "changting",
+   "round": "batch4",
+   "selectedIndex": 4,
+   "selectedTitle": "File:长汀街道 (12673887705).jpg",
+   "verdict": "[4] 店头街木构骑楼与红灯笼为实景、[0] 古城墙城门、[1] 城墙夜景、[2][3] 三元阁为实景；[5][6] 旋转楼梯无关",
+   "description": "店头街两侧客家木构骑楼、红灯笼与“客家米酒”布幡，石板街行人往来",
+   "alternatives": [
+    "[0] 汀州古城墙与拱形城门",
+    "[2] 三元阁城楼"
+   ]
+  },
+  {
+   "id": "peitian",
+   "round": "batch3 (原冠豸山首轮候选) + 替换",
+   "selectedIndex": 2,
+   "selectedTitle": "File:2012 福建 龙岩 连城县 培田古村 - panoramio (10).jpg",
+   "verdict": "首轮冠豸山拼图8张经看图确认全部为连城培田古村：恩荣牌坊、荷塘、俯瞰民居全景、九厅十八井天井；[2] 俯瞰村落全景最具代表性",
+   "description": "从高处俯瞰培田古村连片青瓦土墙客家民居与远山，村落格局完整",
+   "alternatives": [
+    "[0] 恩荣石牌坊",
+    "[6] 水榭倒影"
+   ]
+  }
+ ],
+ "batches": [
+  "batch1: wuyi,yongding_tulou,nanjing_tianluokeng,gulangyu",
+  "batch2: sanfang_qixiang,qingyuanshan,meizhoudao,taimushan,baishuiyang",
+  "batch3: dajinhu,guanzhaishan,gutian,yunshuiyao,chongwu,dongshandao",
+  "batch4: pingtan,kaiyuan_temple,luoyangqiao,jiulihu,changting",
+  "batch5: dajinhu_pick,guanzhaishan_pick,jiulihu_pick"
+ ]
+}
