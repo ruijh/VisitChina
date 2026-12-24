@@ -48,10 +48,14 @@ for(const id of published){
   let tour={available:false};
   const next=guide.locator('#btn-next');
   if(await next.count()){
-   const info=await guide.evaluate(()=>window.__guide?.info?window.__guide.info():{});
-   await next.first().click();await guide.waitForTimeout(1800);
-   const after=await guide.evaluate(()=>window.__guide?.info?window.__guide.info():{});
-   tour={available:true,before:info,after};
+   const readTour=()=>guide.evaluate(()=>({info:window.__guide?.info?window.__guide.info():{}, stopName:document.querySelector('#stop-name')?.textContent||''}));
+   const info=await readTour();
+   // Moving to the next attraction is not a page navigation.
+   await next.first().click({noWaitAfter:true,timeout:20000});
+   await guide.waitForTimeout(1800);
+   const after=await readTour();
+   tour={available:true,before:info,after,changed:JSON.stringify(info)!==JSON.stringify(after)};
+   if(id==='shandong-guide'&&!tour.changed)throw Error('Next attraction did not change the visible stop name');
   }
   const state=await guide.evaluate(()=>({title:document.title,id:document.querySelector('meta[name="visit-china-id"]')?.content,loadingVisible:[...document.querySelectorAll('#loading,.loading')].some(el=>{let s=getComputedStyle(el);return s.display!=='none'&&Number(s.opacity)>0;}),canvas:[...document.querySelectorAll('canvas')].map(c=>({width:c.width,height:c.height,cssWidth:c.getBoundingClientRect().width,cssHeight:c.getBoundingClientRect().height})),navHome:!!document.querySelector('.visit-china-homebar'),guideAPI:!!window.__guide}));
   await screenshot(guide,id);
@@ -62,6 +66,6 @@ for(const id of published){
 }
 await browser.close();
 if(process.env.VISIT_REPORT)await fs.writeFile(path.resolve(process.env.VISIT_REPORT),JSON.stringify(results,null,2));
-const failures=Object.values(results.guides).filter(r=>r.testError||!r.canvas?.length||r.canvas.some(c=>!c.width||!c.height)||r.errors.length||r.failedRequests.length);
+const failures=Object.entries(results.guides).filter(([id,r])=>r.testError||!r.canvas?.length||r.canvas.some(c=>!c.width||!c.height)||r.loadingVisible===undefined||r.loadingVisible||!r.navHome||r.errors.length||r.failedRequests.length||r.tour?.changed===false);
 if(errors.length||badRequests.length||failures.length){console.error(JSON.stringify({home:results.home},null,2));process.exit(1);}
 console.log(JSON.stringify({ok:true, home:results.home, guides:published.length}));

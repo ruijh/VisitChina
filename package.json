@@ -7,7 +7,7 @@
   },
   "scripts": {
     "site:assemble": "node tools/publish-site.mjs",
-    "site:check": "node tools/audit-public.mjs",
+    "site:check": "node tools/check-inline-scripts.mjs && node tools/audit-public.mjs",
     "site:check:browser": "node tools/check-pages.mjs",
     "site:serve": "python tools/serve-pages.py"
   },

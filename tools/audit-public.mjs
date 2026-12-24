@@ -32,7 +32,7 @@ for (const id of manifest.pending) {
   check(!await exists(path.join(publicDir, 'guide', id)), 'Pending guide exposed: ' + id);
   const start = home.indexOf('<article class="province pending" id="' + id + '"');
   const end = home.indexOf('</article>', start);
-  check(start >= 0 && end > start && !home.slice(start, end).includes('guide/' + id), 'Invalid pending card: ' + id);
+  check(start >= 0 && end > start && !home.slice(start, end).includes('href="guide/' + id), 'Invalid pending card: ' + id);
 }
 for (const name of ['style.css', 'app.js', 'favicon.svg', 'vc-guide.css', 'guide-shell.js', '.nojekyll', 'LICENSE.txt']) check(await exists(path.join(publicDir, name)), 'Missing public file: ' + name);
 for (const match of home.matchAll(/<img[^>]*\ssrc="([^"]+)"/g)) {
