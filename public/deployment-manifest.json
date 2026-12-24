@@ -1,0 +1,32 @@
+{
+  "published": [
+    "anhui-guide",
+    "fujian-guide",
+    "gansu-guide",
+    "guangdong-guide",
+    "guangxi-guide",
+    "hebei-guide",
+    "hubei-guide",
+    "hunan-guide",
+    "jiangsu-guide",
+    "jiangxi-guide",
+    "neimenggu-guide",
+    "shandong-guide",
+    "shanxi-guide",
+    "sichuan-guide",
+    "tianjin-guide",
+    "zhejiang-guide"
+  ],
+  "pending": [
+    "beijing-guide",
+    "chongqing-guide",
+    "henan-guide",
+    "shanghai-guide",
+    "guizhou-guide",
+    "hainan-guide",
+    "shaanxi-guide",
+    "taiwan-guide",
+    "yunnan-guide"
+  ],
+  "criteria": "Original complete HTML builds; see browser verification."
+}

@@ -35,6 +35,37 @@ node scripts/build-template.mjs --target=../example-guide --uid=example --name=�
 
 运行前请根据目标省份替换参数，并使用尚未存在的目标目录。
 
+## 在线站点与 GitHub Pages
+
+中文目的地首页：[https://ruijh.github.io/VisitChina/](https://ruijh.github.io/VisitChina/)。当前提供 16 个真实省级三维导览，另外 9 个待完善省份不会显示虚假入口。
+
+`.github/workflows/pages.yml` 使用 GitHub 官方 Actions 和 OIDC，将已验收的 `public/` 静态目录发布到项目 Pages 子路径 `/VisitChina/`。工作流不包含 PAT，也不需要把个人令牌保存到仓库 Secrets。首次启用 Pages 时，在仓库 Settings → Pages 中选择 **GitHub Actions** 作为来源。启用后，推送 `public/**` 或工作流变更会触发部署，也可在 Actions 手动运行。
+
+线上发布的是已构建的静态文件；不是实时导航或旅游票务服务。
+
+### 本地组装与检查
+
+各省导览的地理与照片处理流程及依赖并不完全相同。先按照各模块自己的说明准备输入数据并构建 `*-guide/dist/*.html`，以及发布脚本读取的已有照片和署名资料，再执行：
+
+```powershell
+npm ci
+npm run site:assemble
+npm run site:check
+npm run site:serve
+```
+
+发布脚本 `tools/publish-site.mjs` 只把这些真实单文件导览复制到 `public/guide/`，添加统一返回导航；不会修改原地图业务逻辑，也不把科研缓存、原始 OSM 数据、开发截图或凭据放入站点。照片生成需要 Sharp。被本仓库忽略的 `*-guide/build/` 是历史图片元数据等输入，重新克隆后需要按各模块流程重新准备，不能把线上 Actions 误认为原始地理数据的重建流程。
+
+另开终端，按 GitHub Pages 的 `/VisitChina/` 路径进行浏览器冒烟检查：
+
+```powershell
+npx playwright install chromium
+npm run site:check:browser
+# 验收时关闭本地服务；VISIT_BASE 与 GUIDES 环境变量可用于线上抽查
+```
+
+浏览器检查默认覆盖首页筛选及 16 个导览的启动、Canvas、加载状态和返回导航，并对带 `#btn-next` 的页面点击下一步；它不代表所有交互或浏览器兼容性已经穷尽验证。截图仅在设置 `VISIT_SCREENSHOT_DIR` 时写入，目录不要提交。
+
 ## 数据与发布说明
 
 - 项目包含 OpenStreetMap 等地理来源、公开网络来源及整理后的景点与图像数据。使用、修改和再分发时，请同时遵循各数据的原始许可和署名要求。

@@ -1,0 +1,18 @@
+{
+  "name": "visit-china-pages",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "site:assemble": "node tools/publish-site.mjs",
+    "site:check": "node tools/audit-public.mjs",
+    "site:check:browser": "node tools/check-pages.mjs",
+    "site:serve": "python tools/serve-pages.py"
+  },
+  "devDependencies": {
+    "playwright": "^1.58.2",
+    "sharp": "^0.35.6"
+  }
+}

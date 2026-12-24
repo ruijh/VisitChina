@@ -41,6 +41,14 @@ hb-osm-work/
 databasejiangxi-guide/
 national-map-batch/
 
+# Pages 本地验证输出（发布目录 public/ 应提交）
+.pages-deploy/
+browser-*.png
+home-desktop.png
+home-mobile.png
+tools/*-report.json
+dependency-check.json
+
 # 临时文件与系统文件
 .tmp/
 tmp-*.marker
