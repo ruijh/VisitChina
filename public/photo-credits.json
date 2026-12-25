@@ -151,5 +151,158 @@
     "page": "https://commons.wikimedia.org/wiki/File:杭州_西湖_苏堤（背景：雷峰塔）_-_panoramio.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "province": "浙江"
+  },
+  {
+    "cover": "/images/liaoning-guide.webp",
+    "title": "沈阳故宫",
+    "artist": "Techyan",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mukden_Palace_drone_view_5_(cropped_%26_rotated).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "province": "辽宁"
+  },
+  {
+    "cover": "/images/jilin-guide.webp",
+    "title": "伪满皇宫博物院.jpg",
+    "artist": "PlayerEric1",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%E4%BC%AA%E6%BB%A1%E7%9A%87%E5%AE%AB%E5%8D%9A%E7%89%A9%E9%99%A2.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "province": "吉林"
+  },
+  {
+    "cover": "/images/heilongjiang-guide.webp",
+    "title": "Cathedral of Holy Wisdom, Harbin 16.jpg",
+    "artist": "EditQ",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Holy_Wisdom,_Harbin_16.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "province": "黑龙江"
+  },
+  {
+    "cover": "/images/shanghai-guide.webp",
+    "title": "The Bund, Shanghai at night.jpg",
+    "artist": "Lloyd Tudor",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Bund,_Shanghai_at_night.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "province": "上海"
+  },
+  {
+    "cover": "/images/henan-guide.webp",
+    "title": "File:Longmen Grottoes 20240810 039.jpg",
+    "artist": "沈澄心",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Longmen_Grottoes_20240810_039.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "province": "河南"
+  },
+  {
+    "cover": "/images/hainan-guide.webp",
+    "title": "File:Hainan 3.JPG",
+    "artist": "Henning_48",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hainan_3.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "province": "海南"
+  },
+  {
+    "cover": "/images/chongqing-guide.webp",
+    "title": "夜晚灯火通明的洪崖洞吊脚楼群依山错落，下方滨江道路车流不息。",
+    "artist": "Jonashtand",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:202308_Hongya_Cave_at_night_from_Qiansimen_Bridge.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "province": "重庆"
+  },
+  {
+    "cover": "/images/guizhou-guide.webp",
+    "title": "青岩古镇",
+    "artist": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Qingyan_Ancient_Town,_Guiyang.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "province": "贵州"
+  },
+  {
+    "cover": "/images/yunnan-guide.webp",
+    "title": "石林风景区",
+    "artist": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shilin_Yunnan_China_Shilin-Stone-Forest-02.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "province": "云南"
+  },
+  {
+    "cover": "/images/xizang-guide.webp",
+    "title": "File:075A4542.jpg",
+    "artist": "曾宇峤",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:075A4542.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "province": "西藏"
+  },
+  {
+    "cover": "/images/shaanxi-guide.webp",
+    "title": "File:2010 CHINE (4567514632).jpg",
+    "artist": "thierrytutin",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2010_CHINE_(4567514632).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "province": "陕西"
+  },
+  {
+    "cover": "/images/qinghai-guide.webp",
+    "title": "File:TaErSi.jpg",
+    "artist": "Farm",
+    "license": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:TaErSi.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "province": "青海"
+  },
+  {
+    "cover": "/images/ningxia-guide.webp",
+    "title": "沙坡头黄河河湾与跨河桥梁",
+    "artist": "Windmemories",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20260809_Shapotou_Yellow_River_Glass_Bridge.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "province": "宁夏"
+  },
+  {
+    "cover": "/images/xinjiang-guide.webp",
+    "title": "File:Tianchi Lake.jpg",
+    "artist": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tianchi_Lake.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "province": "新疆"
+  },
+  {
+    "cover": "/images/taiwan-guide.webp",
+    "title": "File:NationalPalace MuseumFrontView.jpg",
+    "artist": "Peellden",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NationalPalace_MuseumFrontView.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "province": "台湾"
+  },
+  {
+    "cover": "/images/hongkong-guide.webp",
+    "title": "2013-08 hk zvd 07.JPG",
+    "artist": "Ziko van Dijk",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2013-08_hk_zvd_07.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "province": "香港"
+  },
+  {
+    "cover": "/images/macau-guide.webp",
+    "title": "A-Ma Temple 16-09-2023(1).jpg",
+    "artist": "LN9267",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A-Ma_Temple_16-09-2023(1).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "province": "澳门"
   }
 ]

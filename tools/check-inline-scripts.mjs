@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 const dir=new URL('../public/',import.meta.url);
-const files=['index.html',...fs.readdirSync(new URL('guide/',dir)).map(id=>'guide/'+id+'/index.html')];
+const files=['index.html',...fs.readdirSync(new URL('guide/',dir)).flatMap(id=>['guide/'+id+'/index.html','guide/'+id+'/map.html'])];
 let count=0;
 for(const id of files){
  const html=fs.readFileSync(new URL(id,dir),'utf8');

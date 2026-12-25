@@ -2,9 +2,11 @@
 
 以省份为单元的交互式 3D 中国旅行导览项目。各地图将真实地形、景点信息、实景照片与自动导览整合为可独立运行的 HTML 页面，支持旋转、缩放、图层切换、景点选择和逐站导览。
 
+[浏览 34 张三维地图](https://ruijh.github.io/VisitChina/#destinations)
+
 ## 项目结构
 
-- `*-guide/`：各省级行政区的独立导览模块，包含页面模板、地图交互、数据处理脚本和整理后的素材。
+- `*-guide/`：已有的独立导览模块，包含页面模板、地图交互、数据处理脚本和整理后的素材。
 - `*-map/`：部分省份的独立或早期地图实现，保留供参考。
 - `src/`、`scripts/`：共享模板与省份模块生成工具。
 - `assets/`：项目中使用的共享素材。
@@ -37,46 +39,41 @@ node scripts/build-template.mjs --target=../example-guide --uid=example --name=�
 
 ## 在线站点与 GitHub Pages
 
-中文目的地首页：[https://ruijh.github.io/VisitChina/](https://ruijh.github.io/VisitChina/)。当前提供 16 个真实省级三维导览，另外 9 个待完善省份不会显示虚假入口。
+[打开 VisitChina](https://ruijh.github.io/VisitChina/#destinations) 即可浏览 34 个省级地区的 683 个景点。其中 668 个景点展示影像，另 15 个保留文字和来源。首页支持按地区筛选，也可搜索地名或卡片上的景点。进入地图后，可在顶部切换地区，或在地图中选择日间、夜间、高对比大字和原版界面。
 
-`.github/workflows/pages.yml` 使用 GitHub 官方 Actions 和 OIDC，将已验收的 `public/` 静态目录发布到项目 Pages 子路径 `/VisitChina/`。工作流不包含 PAT，也不需要把个人令牌保存到仓库 Secrets。首次启用 Pages 时，在仓库 Settings → Pages 中选择 **GitHub Actions** 作为来源。启用后，推送 `public/**` 或工作流变更会触发部署，也可在 Actions 手动运行。
+GitHub Pages 使用现成的 `public/` 目录。向 `main` 推送该目录的变更时，`.github/workflows/pages.yml` 会自动部署。每个地区保留 `guide/<地区标识>-guide/` 入口，`index.html` 负责导航，`map.html` 载入正式地图。台湾地图需同时保留同目录的两个 `terrain-*.js` 文件。单独复制其余地区的 `map.html` 即可离线查看。
 
-线上发布的是已构建的静态文件；不是实时导航或旅游票务服务。
+### 预览已发布的地图
 
-### 本地组装与检查
-
-各省导览的地理与照片处理流程及依赖并不完全相同。先按照各模块自己的说明准备输入数据并构建 `*-guide/dist/*.html`，以及发布脚本读取的已有照片和署名资料，再执行：
+在仓库根目录执行以下命令，打开 [本地首页](http://127.0.0.1:8088/VisitChina/)。
 
 ```powershell
 npm ci
-npm run site:assemble
 npm run site:check
 npm run site:serve
 ```
 
-发布脚本 `tools/publish-site.mjs` 只把这些真实单文件导览复制到 `public/guide/`，添加统一返回导航；不会修改原地图业务逻辑，也不把科研缓存、原始 OSM 数据、开发截图或凭据放入站点。照片生成需要 Sharp。被本仓库忽略的 `*-guide/build/` 是历史图片元数据等输入，重新克隆后需要按各模块流程重新准备，不能把线上 Actions 误认为原始地理数据的重建流程。
-
-另开终端，按 GitHub Pages 的 `/VisitChina/` 路径进行浏览器冒烟检查：
+另开终端运行浏览器检查。通过 `GUIDES` 可指定以逗号分隔的地区目录名，通过 `VISIT_BASE` 可指定站点地址。
 
 ```powershell
 npx playwright install chromium
 npm run site:check:browser
-# 验收时关闭本地服务；VISIT_BASE 与 GUIDES 环境变量可用于线上抽查
 ```
 
-浏览器检查默认覆盖首页筛选及 16 个导览的启动、Canvas、加载状态和返回导航，并对带 `#btn-next` 的页面点击下一步；它不代表所有交互或浏览器兼容性已经穷尽验证。截图仅在设置 `VISIT_SCREENSHOT_DIR` 时写入，目录不要提交。
+静态检查会核对入口、封面署名和正式文件的 SHA-256 摘要，并在内存中拼回台湾地图的原始文件。浏览器检查涵盖首页筛选、地图加载、站点数、景点切换、夜间界面和窄屏布局。
 
-### 同步原仓库中已生成的导览
+### 更新地图
 
-`npm run site:sync:dist` 会从当前项目的父目录取十省已经生成的 `dist/*-3d-travel-map.html`，而不是重新生成不完整源码或研究数据。此命令主要用于此次已验收更新；目录结构变化时应先调整同步工具。
-
-通过 `SYNC_GUIDES` 指定同步与新版专项验收的省份（英文逗号分隔）。浙江等未列入默认范围的省份不被改写。先启动本地服务，然后运行 `npm run site:check:updated`；该工具覆盖对应模块的新增搜索、来源折叠、移动端工具与无页面溢出的专项检查。
+- `site/regions.json` 记录每张地图的成品路径、景点数、影像数和 SHA-256。仓库内的各地源码和历史构建输入完整度不同。已发布的地图可直接浏览，无需重新处理原始数据。
+- 更新首页或导航时，修改 `site/` 下的模板后运行 `npm run site:assemble`。该步骤沿用已核验的地图、`public/images/` 封面和 `public/photo-credits.json` 署名。
+- 更新地图时，先核对成品、素材许可和来源，更新清单中的摘要和站点统计。将 `VISIT_DIST_ROOT` 指向包含各个 `*-guide/dist/` 目录的文件夹，默认使用仓库的父目录。运行 `npm run site:sync:dist` 进行同步和组装。可通过 `SYNC_GUIDES` 指定部分地区，如 `beijing-guide,shanghai-guide`。同步会在写入前校验全部选中地图的摘要。
+- 在本地服务运行时可通过 `npm run site:check:updated` 复核带搜索框、来源说明和移动工具栏的地图。默认覆盖原先更新的十份导览。
 
 ## 数据与发布说明
 
 - 项目包含 OpenStreetMap 等地理来源、公开网络来源及整理后的景点与图像数据。使用、修改和再分发时，请同时遵循各数据的原始许可和署名要求。
 - 构建脚本从 `data/` 与 `build/` 读取数据；不同模块的完整输入处理流程可能依赖外部地理数据源。
-- 体积较大的 OSM 原始文件、研究缓存、验证截图、Python/Node.js 依赖以及构建输出已通过 `.gitignore` 排除，请使用相应处理脚本或数据源重新获取、生成。
+- 体积较大的 OSM 原始文件、研究缓存、验证截图、Python/Node.js 依赖以及各模块的临时构建输出已通过 `.gitignore` 排除，请使用相应处理脚本或数据源重新获取、生成。
 - 请不要将 PAT、API Key 或其他凭据提交到仓库。
 
 ## 开源许可

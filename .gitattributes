@@ -1,0 +1,3 @@
+# Map releases include inline binary assets. Keep the exact bytes checked by site:check.
+public/guide/*/map.html -text -diff
+public/guide/taiwan-guide/terrain-*.js -text -diff
