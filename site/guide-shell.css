@@ -13,3 +13,13 @@ select { color: inherit; background: transparent; cursor: pointer; font: inherit
   .visit-china-homebar { padding: 0 10px; font-size: 12px }
   a:first-child { font-size: 16px }
 }
+@media (orientation:landscape) and (max-height:540px) {
+  body {
+    padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    background:#e9ece2;
+  }
+  .visit-china-homebar { height:36px; padding:0 12px; font-size:12px }
+  .visit-china-homebar a { display:flex; align-items:center; min-height:34px }
+  a:first-child { font-size:16px }
+  select { max-width:42vw; min-width:0 }
+}

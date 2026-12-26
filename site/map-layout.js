@@ -5,12 +5,12 @@
   const label = pin + ',.place,.place-label,.dlabel,.lbl';
   const selected = '.active,.is-active,.is-on,.selected,.current,:focus-visible';
   const protectedAreas = [
-    '#brand','#hero','#legend','#topbar','#tourbar','#tourcard','#map-options','#map-sources',
+    '#brand','#hero','#legend','#topbar','#tourbar','#tourcard','#map-options','#map-sources','#sources',
     '#atlas-theme-open','#tools > button','#tools .chips','#layers','#page-notice','#btn-expand',
     '#directory','#panel','#sidebar','#drawer','#details','#detail:not(#drawer #detail)',
     '#sb-toggle','#plaque','#station-list','#reopen','#hint','#toast','.zoom','.tour','.map-control','.credit',
     '.topbar','.toolbar','.tools','.legend','.left','.side','.bottom-command','.map-tools',
-    '.map-label','.mode-switch','.detail-panel','.left-panel','body > header','body > footer'
+    '.map-label','.mode-switch','.detail-panel','.left-panel','#layerPop','#credits','body > header','body > footer'
   ].join(',');
   const overlap = (a,b) => a.left < b.right+4 && a.right > b.left-4 &&
     a.top < b.bottom+4 && a.bottom > b.top-4;

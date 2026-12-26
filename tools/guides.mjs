@@ -33,10 +33,35 @@ export function packageMap(id, source) {
   };
 }
 
-// Keep the page fix inline for file:// use. Only the known wrapper is removable.
+// Some releases infer a bottom drawer from the viewport width alone. Use the
+// same media query as the side panels for their camera offsets, without
+// changing the mobile navigation logic. Only these exact edits are reversible.
+const landscapeCSS = await readFile(path.join(root,'site/map-landscape.css'),'utf8');
+const query = landscapeCSS.match(/^@media (.+) \{$/m)[1];
+const landscape = 'matchMedia(' + JSON.stringify(query) + ').matches';
+function cameraRule(id) {
+  if (['yunnan-guide','xinjiang-guide','xizang-guide'].includes(id)) {
+    const before = 'w<=700,';
+    return [before, 'w<=700&&!'+landscape+','];
+  }
+  if (['macau-guide','liaoning-guide','jilin-guide','heilongjiang-guide'].includes(id)) {
+    const before = '.setViewOffset(innerWidth,innerHeight,(t-i)/2,e/2,innerWidth,innerHeight)';
+    const offset = '(document.getElementById("panel").offsetWidth-document.getElementById("directory").offsetWidth)/2';
+    return [before, before.replace('(t-i)/2,e/2',landscape+'?'+offset+':(t-i)/2,'+landscape+'?0:e/2')];
+  }
+  if (id === 'hongkong-guide') {
+    const before = 't?0:((se.panelOpen?365:0)-(n?320:0))/2,t?((se.panelOpen?.45:n?.33:0)*innerHeight+50)/2:0';
+    const offset = '(se.panelOpen?document.getElementById("panel").offsetWidth:n?-document.getElementById("directory").offsetWidth:0)/2';
+    const [x,y] = before.split(',');
+    return [before, landscape+'?'+offset+':'+x+','+landscape+'?0:'+y];
+  }
+}
+
+// Keep the page fix inline for file:// use.
 const start = '<!--VisitChina:layout-start-->', end = '<!--VisitChina:layout-end-->';
 const layout = start + '\n<style id="vc-map-layout">\n' +
   await readFile(path.join(root,'site/map-layout.css'),'utf8') +
+  landscapeCSS +
   '</style>\n<script id="vc-map-placement">\n' +
   await readFile(path.join(root,'site/map-layout.js'),'utf8') +
   '</script>\n' + end;
@@ -51,7 +76,17 @@ export async function verifyGuide(r, {assemble = false} = {}) {
   if (close < 0 || (hasLayout && !page.endsWith(end,close))) throw Error('Invalid layout wrapper: ' + r.id);
   const split = hasLayout ? layoutStart : close;
   const current = page.slice(split,close) === layout;
-  const clean = page.slice(0,split) + page.slice(close);
+  let clean = page.slice(0,split) + page.slice(close);
+  const rule = cameraRule(r.id);
+  if (rule) {
+    const [before,after] = rule;
+    const applied = clean.includes(after);
+    if (!applied && !assemble) throw Error('Missing landscape camera: '+r.id);
+    if (applied) clean = clean.replace(after, () => before);
+    if (!clean.includes(before) || clean.indexOf(before) !== clean.lastIndexOf(before)) {
+      throw Error('Unexpected camera code: '+r.id);
+    }
+  }
   let data = Buffer.from(clean);
   if (r.id === 'taiwan-guide') {
     const terrain = [];
@@ -64,9 +99,11 @@ export async function verifyGuide(r, {assemble = false} = {}) {
       () => marker + terrain.join('') + '</template>'));
   }
   if (digest(data) !== r.sha256) throw Error('Unverified release: ' + r.id);
-  if (!current) {
+  const original = rule ? clean.replace(rule[0], () => rule[1]) : clean;
+  if (!current || (rule && !page.includes(rule[1]))) {
     if (!assemble) throw Error('Missing or outdated map layout: ' + r.id);
-    await writeFile(file, page.slice(0,split) + layout + page.slice(close));
+    const bodyEnd = original.lastIndexOf('</body>');
+    await writeFile(file, original.slice(0,bodyEnd) + layout + original.slice(bodyEnd));
   }
   return data.length;
 }

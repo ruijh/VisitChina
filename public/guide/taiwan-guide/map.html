@@ -4532,6 +4532,203 @@ html[data-maps-region=shaanxi] #station-list.list-closed .station-list-head { ma
     visibility:hidden;
   }
 }
+/* The iframe height excludes the host navigation bar and display cutouts. */
+@media (orientation:landscape) and (min-width:460px) and (max-height:505px) and (max-width:1110px) {
+  html[data-maps-region] #atlas-theme-menu {
+    max-height:calc(100dvh - 18px); overflow:auto; overscroll-behavior:contain;
+  }
+
+  /* Keep the station tabs and player on a single row above the scrolling details. */
+  html:is([data-maps-family=standard],[data-maps-family=steppe]) #app.map-reviewed {
+    & #brand { inset:10px auto auto 12px; width:auto; max-width:calc(100% - 185px) }
+    & #brand :is(.eyebrow,p) { display:none }
+    & #brand h1 { margin:0; font-size:17px; line-height:32px; white-space:nowrap }
+    & #brand h1 span { display:inline; font-size:20px; margin-right:8px }
+    & #map-options { display:block; position:absolute; top:8px; right:10px; z-index:12;
+      height:34px; padding:5px 10px; font-size:12px }
+    &:not(.options-open) :is(#tools,#layers,#map-sources) { display:none }
+    &.options-open :is(#tools,#layers,#map-sources) {
+      display:flex; position:absolute; flex-direction:row; gap:4px;
+      inset:48px 10px auto auto; transform:none; z-index:14; margin:0; padding:0;
+    }
+    &.options-open #tools { width:max-content; max-width:none; overflow:visible }
+    &.options-open #layers { top:89px }
+    &.options-open #map-sources { right:180px }
+    &.options-open #map-sources #credits {
+      position:absolute; inset:40px 0 auto auto; width:min(335px,calc(100vw - 195px));
+      max-height:calc(100dvh - 100px); overflow:auto;
+    }
+    & #tools button, & #layers button { height:34px; min-width:34px }
+    & #panel > header { padding:3px 8px; min-height:42px }
+    & #panel > header button { font-size:13px; padding:5px 9px }
+    & #panel > #tourbar {
+      position:absolute; inset:3px 52px auto auto; transform:none; margin:0;
+      width:min(48%,320px); height:36px; padding:0; gap:4px; border:0;
+    }
+    & #panel > #tourbar button { min-width:32px; height:32px; padding:4px 8px }
+    & #panel > #tourbar :is(#t-st,.st) { white-space:nowrap; text-overflow:ellipsis; overflow:hidden }
+    & #panel > .body { min-height:0; overflow:auto }
+    & #panel .tabs { gap:5px }
+    & #panel .map-license { max-height:29px; overflow:auto }
+  }
+  html:is([data-maps-family=standard],[data-maps-family=steppe]) body #atlas-theme-open {
+    top:8px; right:90px; left:auto; transform:none; height:34px;
+  }
+  @media (max-width:860px) {
+    html:is([data-maps-family=standard],[data-maps-family=steppe]) #app.map-reviewed #panel:not(.closed) {
+      inset:auto 0 0; width:100%; height:47dvh; max-height:47dvh;
+    }
+  }
+  @media (min-width:861px) {
+    html:is([data-maps-family=standard],[data-maps-family=steppe]) #app.map-reviewed {
+      & #map-options { right:calc(var(--map-drawer) + 28px) }
+      & #brand #legend { margin:5px 0; font-size:11px; padding:6px; width:fit-content }
+      &.options-open #brand #legend { visibility:hidden }
+      &.options-open :is(#tools,#layers) { right:calc(var(--map-drawer) + 28px) }
+      &.options-open #map-sources { right:calc(var(--map-drawer) + 202px) }
+      &.options-open #map-sources #credits { left:0; right:auto; width:300px }
+      & > #tourbar { left:calc((100% - var(--map-drawer)) / 2); transform:translateX(-50%); bottom:10px }
+    }
+    html:is([data-maps-family=standard],[data-maps-family=steppe]) body #atlas-theme-open {
+      right:auto; left:calc(50% - 140px);
+    }
+  }
+
+  /* The atlas directory and detail occupy opposite edges. Zoom stays on the free side. */
+  html[data-maps-family=atlas] {
+    & body > header { padding:7px 10px; height:50px }
+    & header h1 { font-size:20px }
+    & header h1 span { font-size:13px }
+    & body #atlas-theme-open { left:50%; right:auto; top:7px; transform:translateX(-50%) }
+    & body #directory, & body #panel {
+      inset:54px auto 63px 10px; width:clamp(212px,33vw,284px); height:auto;
+      max-height:none; padding:8px;
+    }
+    & body #panel { left:auto; right:10px }
+    & #directory .row { min-height:32px }
+    & #directory h2 { font-size:16px; margin:0 }
+    & #directory input { min-height:30px; margin:5px 0; padding:5px 8px }
+    & #directory #stops { min-height:0; overflow:auto }
+    & body .zoom, & body:has(#panel:not([hidden])) .zoom {
+      inset:56px 10px auto auto; gap:4px; grid-template-columns:repeat(2,minmax(38px,auto));
+    }
+    & body:has(#panel:not([hidden])) .zoom { right:auto; left:10px }
+    & body:has(#panel:not([hidden])):has(#directory:not([hidden])) .zoom {
+      left:calc(clamp(212px,33vw,284px) + 18px);
+    }
+    & .zoom button { height:34px; font-size:14px }
+    & body .tour { bottom:7px; padding:5px 8px; gap:5px }
+    & body footer, & body.panel-hidden footer { bottom:16px; left:10px }
+    & footer #stats { display:none }
+    & footer details p { max-height:calc(100dvh - 110px); overflow:auto }
+  }
+
+  /* Keep Shanghai's WebGL viewport and its station sidebar side by side. */
+  html[data-maps-family=shanghai] {
+    --rail:clamp(218px,35vw,310px);
+    & #app { flex-direction:row }
+    & #app #map-wrap { height:100%; min-width:0; width:auto; flex:1 }
+    & #app #sidebar, & #app .sb-inner { height:100%; width:var(--rail); max-height:100% }
+    & #app.sb-closed #sidebar { width:0 }
+    & #app #sb-toggle { inset:50% calc(var(--rail) - 17px) auto auto; margin:-17px 0 0; transform:none }
+    & #app.sb-closed #sb-toggle { right:0 }
+    & #app #brand { inset:8px auto auto 8px; gap:6px; padding:5px 8px }
+    & #app #brand h1 { font-size:14px }
+    & #app .brand-mark { width:28px; height:28px; font-size:16px }
+    & #app :is(.brand-sub,#legend,#hint) { display:none }
+    & body #atlas-theme-open { top:8px; left:auto; right:calc(var(--rail) + 10px); transform:none }
+    & body:has(.sb-closed) #atlas-theme-open { right:10px }
+    & #app #tools { inset:54px 9px auto auto; transform:none; display:grid; grid-template-columns:repeat(4,32px); gap:4px }
+    & #tools .tbtn { width:32px; height:32px }
+    & #app #tools .chips { display:flex; flex-direction:row; grid-column:1/-1; justify-self:end;
+      margin:0; gap:2px; padding:2px; white-space:nowrap }
+    & #app #tools .chip { padding:5px 7px; font-size:11px }
+    & #app #tourbar { bottom:8px; width:calc(100% - 22px); max-width:400px; gap:4px; padding:5px 7px }
+    & #app #tourbar button { padding:0 8px; white-space:nowrap }
+    & #app #tour-name { display:none }
+    & #app #tourcard { bottom:60px; left:8px; max-height:calc(100% - 122px); overflow:auto; z-index:7 }
+    & #app .tiers { flex-wrap:wrap; gap:4px }
+    & #app .tier-chip { padding:4px 7px }
+    & #app .sb-head { padding:10px }
+    & #app .card .c-top { flex-wrap:wrap; gap:3px }
+    & #app .card .c-name { white-space:normal; overflow-wrap:anywhere }
+    & #app .card img { width:52px; height:52px }
+  }
+}
+
+  /* Keep western region controls on the map side when the drawer opens. */
+  html[data-maps-family=west] {
+    --rail:clamp(220px,39vw,355px);
+    & body #app #drawer { inset:8px 8px 8px auto; width:var(--rail); height:auto; max-height:none }
+    & #app #drawer header { padding:6px 8px; gap:4px }
+    & #app #drawer header button { padding:5px 6px; white-space:nowrap; font-size:12px }
+    & body #hero { inset:8px auto auto 12px; width:auto }
+    & body #hero h1 { margin:0; font-size:21px }
+    & body #hero h1 span { display:inline; font-size:14px; margin:0 0 0 8px }
+    & #hero :is(p,.eyebrow) { display:none }
+    & body #atlas-theme-open { inset:8px calc(var(--rail) + 20px) auto auto; transform:none }
+    & body.panel-closed #atlas-theme-open { right:10px }
+    & body #tools, & body.panel-closed #tools { inset:auto auto 57px 10px; gap:4px }
+    & body footer { inset:auto auto 7px 10px; padding:3px; height:44px; gap:6px; width:auto; font-size:11px }
+    & body footer button { padding:6px 8px; min-height:32px }
+    & body #sources { right:auto; left:12px; top:44px; bottom:auto; max-width:calc(100% - var(--rail) - 40px);
+      font-size:10px; text-align:left; line-height:1.4 }
+  }
+  html[data-maps-region=henan] {
+    & body #atlas-theme-open, & body:has(#sidebar:not(.collapsed)) #atlas-theme-open {
+      inset:10px auto auto 212px; transform:none;
+    }
+    & #topbar .brand-text p { display:none }
+    & #layerPop { max-height:calc(100dvh - 70px); overflow:auto }
+    & #sidebar { max-width:40vw }
+    & #detail { max-width:48vw }
+    & body:has(#detail:not([hidden]):not(.welcome)) #legend { display:none }
+    & #stationList { min-height:0; overflow:auto }
+    & #sidebar .side-foot { max-height:44px; overflow:auto }
+    @media (max-width:640px) {
+      & body #atlas-theme-open, & body:has(#sidebar:not(.collapsed)) #atlas-theme-open { left:186px }
+      & #atlas-theme-open b { display:none }
+      & #topbar .controls button { padding:5px 7px }
+    }
+  }
+  html[data-maps-region=hongkong] {
+    & body #atlas-theme-open { left:50%; right:auto; transform:translateX(-50%); top:9px }
+    & body header { height:54px; padding:7px 10px }
+    & header .logo, & header .brand small { display:none }
+    & header .brand p { margin:0; font-size:18px }
+    & #directory, & body #panel.detail { inset:56px auto 73px 10px; width:clamp(226px,36vw,340px);
+      height:auto; max-height:none; padding:9px; min-height:0 }
+    & body #panel.detail { left:auto; right:10px }
+    & #directory .map-legend { display:none }
+    & #directory #stops { min-height:0; overflow:auto }
+    & body .bottom-command { inset:auto auto 8px 50%; min-width:0; width:auto; white-space:nowrap;
+      transform:translateX(-50%); flex-wrap:nowrap; padding:7px 10px; gap:8px }
+    & body .map-control { inset:62px 10px auto auto; gap:5px }
+    & body footer { display:none }
+    & body #coord-readout { display:none }
+  }
+  html[data-maps-region=taiwan] {
+    & #app .masthead { padding:6px 12px; height:54px; gap:8px }
+    & .masthead .brand { gap:6px }
+    & .masthead .seal { height:34px; width:34px; font-size:20px }
+    & .masthead .brand h1 { font-size:18px }
+    & .masthead .brand :is(p,h1 span) { display:none }
+    & #app .workspace { height:auto; min-height:0; grid-template-columns:1fr 1fr;
+      grid-template-rows:max(220px,calc(100dvh - 54px)) auto }
+    & .workspace .stage { grid-area:1/1/2/3; height:100%; min-height:0 }
+    & .workspace .left-panel { grid-area:2/1; min-width:0; padding:14px }
+    & .workspace .detail-panel { grid-area:2/2; display:block; min-width:0; padding:14px }
+    & .workspace .detail-panel h2 { margin-top:12px }
+    & #app .map-tools { top:56px; right:10px; display:grid; grid-template-columns:repeat(2,40px); gap:4px }
+    & #app .map-tools button { width:40px; min-height:38px; font-size:14px }
+    & #app .stage .legend { bottom:8px; left:8px }
+    & body #atlas-theme-open { top:9px; left:50%; right:auto; transform:translateX(-50%) }
+  }
+  html[data-maps-family=coast] {
+    & .hud .legend { max-height:calc(100dvh - 225px); overflow:auto; pointer-events:auto }
+    & .hud #page-notice { max-width:clamp(166px,29vw,290px); max-height:calc(100dvh - 148px); overflow:auto; pointer-events:auto }
+  }
+}
 </style>
 <script id="vc-map-placement">
 // Keep the map engines in charge of projection. Only resolve screen-space conflicts.
@@ -4541,12 +4738,12 @@ html[data-maps-region=shaanxi] #station-list.list-closed .station-list-head { ma
   const label = pin + ',.place,.place-label,.dlabel,.lbl';
   const selected = '.active,.is-active,.is-on,.selected,.current,:focus-visible';
   const protectedAreas = [
-    '#brand','#hero','#legend','#topbar','#tourbar','#tourcard','#map-options','#map-sources',
+    '#brand','#hero','#legend','#topbar','#tourbar','#tourcard','#map-options','#map-sources','#sources',
     '#atlas-theme-open','#tools > button','#tools .chips','#layers','#page-notice','#btn-expand',
     '#directory','#panel','#sidebar','#drawer','#details','#detail:not(#drawer #detail)',
     '#sb-toggle','#plaque','#station-list','#reopen','#hint','#toast','.zoom','.tour','.map-control','.credit',
     '.topbar','.toolbar','.tools','.legend','.left','.side','.bottom-command','.map-tools',
-    '.map-label','.mode-switch','.detail-panel','.left-panel','body > header','body > footer'
+    '.map-label','.mode-switch','.detail-panel','.left-panel','#layerPop','#credits','body > header','body > footer'
   ].join(',');
   const overlap = (a,b) => a.left < b.right+4 && a.right > b.left-4 &&
     a.top < b.bottom+4 && a.bottom > b.top-4;

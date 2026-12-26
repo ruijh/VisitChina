@@ -60,13 +60,13 @@ npx playwright install chromium
 npm run site:check:browser
 ```
 
-静态检查会核对入口、封面署名和各地原始成品的 SHA-256 摘要，并在内存中拼回台湾地图的原始文件。浏览器检查涵盖首页筛选、地图加载、站点数、景点切换和夜间界面，还会在 320、390、1366 像素宽度检查可见的地名、景点标注和主要控件是否重叠。
+静态检查会核对入口、封面署名和各地原始成品的 SHA-256 摘要，并在内存中拼回台湾地图的原始文件。浏览器检查涵盖首页筛选、地图加载、站点数、景点切换和夜间界面，还会在 320、390、1366 像素宽度检查可见的地名、景点标注和主要控件是否重叠。横屏检查使用 568×320、667×375、844×390 和 932×430 四种视口，检查主要按钮的中心是否被其他元素遮挡，并在提供“地图工具”的页面展开工具栏复测。
 
 ### 更新地图
 
 - `site/regions.json` 记录每张地图的成品路径、景点数、影像数和 SHA-256。仓库内的各地源码和历史构建输入完整度不同。已发布的地图可直接浏览，无需重新处理原始数据。
 - 更新首页或导航时，修改 `site/` 下的模板后运行 `npm run site:assemble`。该步骤沿用已核验的地图、`public/images/` 封面和 `public/photo-credits.json` 署名。
-- 地图页面的公共布局和标注避让规则在 `site/map-layout.css` 与 `site/map-layout.js` 中维护。运行 `npm run site:assemble` 会将它们内嵌至各地的 `map.html`，保留离线使用能力。静态检查分别核对内嵌代码和原始成品。
+- 地图页面的公共布局和标注避让规则在 `site/map-layout.css` 与 `site/map-layout.js` 中维护。横屏样式在 `site/map-landscape.css` 中维护。运行 `npm run site:assemble` 会将它们内嵌至各地的 `map.html`，保留离线使用能力。部分地图按屏宽计算镜头偏移，`tools/guides.mjs` 会在组装时让这些镜头适应横屏侧栏。静态检查会核对内嵌代码、还原镜头计算并校验原始成品。
 - 更新地图时，先核对成品、素材许可和来源，更新清单中的摘要和站点统计。将 `VISIT_DIST_ROOT` 指向包含各个 `*-guide/dist/` 目录的文件夹，默认使用仓库的父目录。运行 `npm run site:sync:dist` 进行同步和组装。可通过 `SYNC_GUIDES` 指定部分地区，如 `beijing-guide,shanghai-guide`。同步会在写入前校验全部选中地图的摘要。
 - 在本地服务运行时可通过 `npm run site:check:updated` 复核带搜索框、来源说明和移动工具栏的地图。默认覆盖原先更新的十份导览。
 
@@ -76,7 +76,7 @@ npm run site:check:browser
 
 地图使用 [DataV 全国省级数据](https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json) 和 [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) 绘制。采用阿尔伯斯等积投影，南海诸岛另附缩略图。地形数据来源见 [Mapzen 署名说明](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)。此图用于旅行导览，界线仅供示意。
 
-常规组装直接使用 `site/atlas-geometry.json` 与 `site/atlas-relief.webp`。地名锚点和引线在 `tools/atlas.mjs` 中维护。启动本地服务后，运行 `npm run site:check:atlas` 可检查五种屏宽的标注、34 个触屏入口、缩放、拖动及三种进入方式。
+常规组装直接使用 `site/atlas-geometry.json` 与 `site/atlas-relief.webp`。地名锚点和引线在 `tools/atlas.mjs` 中维护。启动本地服务后，运行 `npm run site:check:atlas` 可检查五种屏宽的标注、横竖屏下的 34 个触屏入口、缩放、拖动及三种进入方式。
 
 如需重新计算投影和地形，请将上述 GeoJSON 保存为 `.tmp/china.geojson`。将 Mapzen Terrarium 第 5 级瓦片（`https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/{x}/{y}.png`）保存为 `.tmp/terrain/{x}-{y}.png`，范围为 x=22–27、y=10–13，另含 x=24–27、y=14 和 x=28、y=11。运行 `node tools/prepare-atlas.mjs`，然后执行 `npm run site:assemble`。
 

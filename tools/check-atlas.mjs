@@ -59,6 +59,27 @@ try {
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth + 1));
     console.log(width+'px: 34 distinct region labels and position checks passed');
   }
+  // In landscape the map is taller than the screen. Scroll the target into
+  // view before tapping it so off-screen names aren't mistaken for occlusions.
+  for (const [width,height] of [[568,320],[667,375],[844,390],[932,430]]) {
+    await page.setViewportSize({width,height});
+    const clear = await atlas.evaluate(el => {
+      const map = el.querySelector('.atlas-viewport').getBoundingClientRect();
+      return [...el.querySelectorAll('.atlas-tools button,.atlas-key')].every(control => {
+        const box = control.getBoundingClientRect();
+        return box.right <= map.left || box.bottom <= map.top || box.top >= map.bottom;
+      });
+    });
+    assert.ok(clear, 'Map controls cover the overview at '+width);
+    for (const id of expected.keys()) {
+      const name = area(id).locator('.map-label text');
+      await name.evaluate(el => el.scrollIntoView({block:'center',behavior:'instant'}));
+      const box = await name.boundingBox();
+      await page.touchscreen.tap(box.x+box.width/2,box.y+box.height/2);
+      assert.equal(await page.evaluate(()=>window.visits.pop()),'guide/'+id+'/');
+    }
+    console.log(width+'px landscape: all 34 map labels accept taps');
+  }
   await page.setViewportSize({width:390,height:844});
   await page.locator('.filter[data-region="东北"]').click();
   assert.equal(await svg.locator('.atlas-region:not(.muted)').count(),3);

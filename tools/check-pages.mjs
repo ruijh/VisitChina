@@ -43,9 +43,14 @@ async function checkMapLayout(page, frame, width, height) {
     const selectors = [
       '#labels .plabel','#labels .pin-label','#labels .place','#labels .place-label',
       '#labels .dlabel','#labels .lbl','#names .pin-label','.map-station-button','.map-tag',
-      '#atlas-theme-open','#map-options > summary','#brand h1','#tools > button','#tools .chips',
+      '#atlas-theme-open','#brand h1','#tools > button','#tools .chips',
       '.zoom button','#tourbar button','#station-list-toggle','.side .help','.credit','#stateText'
     ];
+    const landscape = innerWidth > innerHeight && innerHeight <= 505;
+    if (landscape) selectors.push('#map-options',
+      '.map-control button','.map-tools button','.mode-switch button','.tour button',
+      '#close-detail','#close-list','#sb-toggle','#panel-toggle','#btn-close','#layers button'
+    );
     const seen = [], errors = [];
     for (const el of document.querySelectorAll(selectors.join(','))) {
       const box = el.getBoundingClientRect();
@@ -53,6 +58,11 @@ async function checkMapLayout(page, frame, width, height) {
           box.bottom <= 0 || box.top >= innerHeight || el.closest('[hidden]')) continue;
       if (!el.checkVisibility({opacityProperty:true,visibilityProperty:true})) continue;
       const name = el.id || el.textContent.trim().slice(0,24);
+      if (landscape && el.matches('button:not(:disabled)') && !el.closest('[inert]') &&
+          getComputedStyle(el).pointerEvents !== 'none') {
+        const target = document.elementFromPoint(box.x+box.width/2,box.y+box.height/2);
+        if (!target || !el.contains(target)) errors.push([name,'blocked by '+(target?.id || target?.localName)]);
+      }
       for (const other of seen) {
         if (other.el.contains(el)) continue;
         if (Math.min(box.right,other.box.right) - Math.max(box.left,other.box.left) > 1 &&
@@ -148,6 +158,16 @@ try {
       await checkMapLayout(guide,frame,1366,820);
       await screenshot(guide,r.id);
       await checkMapLayout(guide,frame,320,640);
+      await checkMapLayout(guide,frame,568,320);
+      const options = frame.locator('#map-options');
+      if (await options.isVisible()) {
+        await options.click();
+        await checkMapLayout(guide,frame,568,320);
+        await options.click();
+      }
+      await checkMapLayout(guide,frame,667,375);
+      await checkMapLayout(guide,frame,844,390);
+      await checkMapLayout(guide,frame,932,430);
       await checkMapLayout(guide,frame,390,844);
       assert.ok(await guide.locator('nav a').first().isVisible());
       assert.equal(await guide.locator('nav a').first().evaluate(a=>a.href),base);
