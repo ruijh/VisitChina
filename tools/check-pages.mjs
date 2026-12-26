@@ -48,8 +48,31 @@ try {
   await page.locator('[data-region="全部"].filter').click();
   assert.equal(await count(), 34);
   await page.evaluate(() => Promise.all([...document.images].map(img => {img.loading='eager';return img.decode();})));
-  for (const width of [1440,390,320]) {
+  for (const width of [1440,1024,821,820,741,740,601,600,390,320]) {
     await page.setViewportSize({width, height:900});
+    const issues = await page.evaluate(() => {
+      const problems = [];
+      const box = el => el.getBoundingClientRect();
+      const photo = box(document.querySelector('.hero-picture'));
+      const caption = box(document.querySelector('.hero-picture figcaption'));
+      if (caption.top < photo.top - 1 || caption.bottom > photo.bottom + 1 ||
+          caption.left < photo.left - 1 || caption.right > photo.right + 1) problems.push('cover credit');
+      for (const mark of document.querySelectorAll('.feature-mark')) {
+        const frame = box(mark), content = box(mark.firstElementChild);
+        const gap = box(mark.nextElementSibling).left - frame.right;
+        // Check the corners of the text or symbol against the circular border.
+        const dx = Math.max(content.right - frame.left, frame.right - content.left) - frame.width / 2;
+        const dy = Math.max(content.bottom - frame.top, frame.bottom - content.top) - frame.height / 2;
+        if (gap < 8 || Math.hypot(dx,dy) >= frame.width / 2 - 1) problems.push(mark.parentElement.innerText);
+      }
+      for (const card of document.querySelectorAll('.province')) {
+        const name = card.querySelector('h3'), intro = card.querySelector('p');
+        if (box(name).height > parseFloat(getComputedStyle(name).lineHeight) + 1 ||
+            intro.scrollHeight > intro.clientHeight + 1) problems.push(card.id);
+      }
+      return problems;
+    });
+    assert.deepEqual(issues, [], 'Homepage collision at '+width+'px: '+issues.join(', '));
     await page.locator('#destinations').scrollIntoViewIfNeeded();
     await screenshot(page, 'home-'+width);
     assert.ok(await page.evaluate(fits), 'Homepage overflow: '+width);

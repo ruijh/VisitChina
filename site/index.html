@@ -1,8 +1,25 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#194a3c"><meta name="description" content="VisitChina 开源中国旅行导览：在真实三维地形里探索省级目的地。"><title>VisitChina · 行见中国，山水之间</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css?v=atlas1"><script src="app.js?v=atlas1" defer></script></head><body>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#194a3c"><meta name="description" content="VisitChina 开源中国旅行导览：在真实三维地形里探索省级目的地。"><title>VisitChina · 行见中国，山水之间</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css?v=layout2"><script src="app.js?v=atlas1" defer></script></head><body>
 <div class="mast"><header class="topline"><a class="wordmark" href="./">Visit<span>China</span><small>在山水之间，发现中国</small></a><nav><a href="#destinations">全国目的地</a><a href="#about">关于项目</a><a class="repo" href="https://github.com/ruijh/VisitChina" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav></header></div>
 <main><div class="mast"><section class="hero"><div class="hero-heading"><p class="eyebrow">YOUR NEXT CHINA / OPEN TRAVEL ATLAS</p><h1>山河有画，<br>行远有方<span>。</span></h1><p class="hero-intro">不止于地图上的目的地。<br>走进真实地形，遇见每一方水土的故事与风景。</p><a class="start" href="#destinations">开始你的旅程 ↗</a></div><figure class="hero-picture"><img src=".{{HERO_IMAGE}}" alt="安徽黄山，群峰与云海" width="1100" height="1170"><figcaption><a href="{{HERO_PAGE}}" target="_blank" rel="noopener noreferrer">{{HERO_TITLE}}</a><small>摄影：{{HERO_ARTIST}} · {{HERO_LICENSE}} · 裁剪 / WebP</small></figcaption></figure><blockquote class="hero-note">“把远方变成脚下的路，<br>把中国装进你的旅程。”</blockquote></section>
-<section class="features"><div class="feature"><b>立体山河</b><div><h2>看见真实地形</h2><p>山川、河流与道路，构筑可探索的三维风景。</p></div></div><div class="feature"><b>旅行灵感</b><div><h2>沿着兴趣去漫游</h2><p>原项目的实拍、景点资料与互动导览。</p></div></div><div class="feature"><b>♢</b><div><h2>自由开放可复现</h2><p>以开源地理与可视化项目，一起探索中国。</p></div></div></section></div>
+<section class="features">
+  <div class="feature">
+    <b class="feature-mark"><span>立体<br>山河</span></b>
+    <div><h2>看见真实地形</h2><p>山川、河流与道路，构筑可探索的三维风景。</p></div>
+  </div>
+  <div class="feature">
+    <b class="feature-mark"><span>旅行<br>灵感</span></b>
+    <div><h2>沿着兴趣去漫游</h2><p>原项目的实拍、景点资料与互动导览。</p></div>
+  </div>
+  <div class="feature">
+    <span class="feature-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">
+        <path d="M2 9 7 3h10l5 6-10 12Z M2 9h20 M7 3l5 18 5-18 M7 9l5-6 5 6"/>
+      </svg>
+    </span>
+    <div><h2>自由开放可复现</h2><p>以开源地理与可视化项目，一起探索中国。</p></div>
+  </div>
+</section></div>
 <section class="destinations" id="destinations"><div class="mast"><p class="section-kicker">THE JOURNEY BEGINS / 从这里出发</p><div class="index-head"><h2>选一个目的地，<br>走进一方天地。</h2><p><strong>{{PUBLISHED_COUNT}}</strong> 个可探索导览<span>共 {{STATIONS}} 个景点</span></p></div><div class="search-area"><label class="search"><span aria-hidden="true">⌕</span><input id="province-search" type="search" autocomplete="off" placeholder="搜索地区或景点" aria-label="搜索目的地"></label><div class="filters" role="group" aria-label="地区筛选"><button class="filter" data-region="全部" aria-pressed="true">全部</button><button class="filter" data-region="华北" aria-pressed="false">华北</button><button class="filter" data-region="东北" aria-pressed="false">东北</button><button class="filter" data-region="华东" aria-pressed="false">华东</button><button class="filter" data-region="华南" aria-pressed="false">华南</button><button class="filter" data-region="华中" aria-pressed="false">华中</button><button class="filter" data-region="西南" aria-pressed="false">西南</button><button class="filter" data-region="西北" aria-pressed="false">西北</button></div><output class="total">{{TOTAL_COUNT}} 个目的地</output></div>
 <!--ATLAS-->
 <div class="provinces"><!--REGIONS--></div><p class="no-results" id="no-results" hidden>还没有匹配的目的地，试试其他关键词或地区。</p><div class="sights"><span>中国那么大，值得慢慢走。</span><span>下一站，你想去哪里？</span></div></div></section>
