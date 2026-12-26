@@ -17,9 +17,14 @@ assert.deepEqual((await readdir(path.join(out,'guide'))).sort(), [...ids].sort()
 assert.equal(credits.length, ids.length);
 assert.equal(home.match(/<article class="province is-published"/g)?.length, ids.length);
 assert.ok(!home.includes('{{'), 'Unrendered homepage placeholder');
+assert.equal(home.match(/<a class="atlas-region\b/g)?.length, ids.length);
+assert.equal(home.match(/<path class="land" d="M/g)?.length, ids.length);
+assert.ok(home.includes('href="images/atlas-relief.webp"'));
+await access(path.join(out,'images/atlas-relief.webp'));
 
 for (const r of regions) {
   const link = 'href="guide/' + r.id + '/"';
+  assert.ok(home.includes(link + ' data-guide="' + r.id + '" aria-label="' + r.name + '三维旅行地图"'), 'Incorrect region link: ' + r.id);
   assert.equal(home.split(link).length - 1, 2, 'Missing card or atlas link: ' + r.id);
   const shell = await readFile(path.join(dir(r.id),'index.html'), 'utf8');
   assert.ok(shell.includes('<meta name="visit-china-id" content="' + r.id + '">'));

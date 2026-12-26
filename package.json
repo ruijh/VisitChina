@@ -10,6 +10,7 @@
     "site:sync:dist": "node tools/sync-map-dist.mjs && node tools/publish-site.mjs",
     "site:check:updated": "node tools/check-updated-guides.mjs",
     "site:check": "node tools/check-inline-scripts.mjs && node tools/audit-public.mjs",
+    "site:check:atlas": "node tools/check-atlas.mjs",
     "site:check:browser": "node tools/check-pages.mjs",
     "site:serve": "python tools/serve-pages.py"
   },

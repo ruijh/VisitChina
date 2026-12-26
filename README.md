@@ -69,6 +69,16 @@ npm run site:check:browser
 - 更新地图时，先核对成品、素材许可和来源，更新清单中的摘要和站点统计。将 `VISIT_DIST_ROOT` 指向包含各个 `*-guide/dist/` 目录的文件夹，默认使用仓库的父目录。运行 `npm run site:sync:dist` 进行同步和组装。可通过 `SYNC_GUIDES` 指定部分地区，如 `beijing-guide,shanghai-guide`。同步会在写入前校验全部选中地图的摘要。
 - 在本地服务运行时可通过 `npm run site:check:updated` 复核带搜索框、来源说明和移动工具栏的地图。默认覆盖原先更新的十份导览。
 
+### 首页中国地图
+
+[顺山河而行](https://ruijh.github.io/VisitChina/#atlas) 提供 34 个省级地区的直接入口。点击轮廓或地名，或用 Tab 选中后按回车，即可打开当地的三维导览。放大后可拖动地图。搜索和地区筛选会淡化未匹配的区域，所有入口仍可使用。
+
+地图使用 [DataV 全国省级数据](https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json) 和 [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) 绘制。采用阿尔伯斯等积投影，南海诸岛另附缩略图。地形数据来源见 [Mapzen 署名说明](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)。此图用于旅行导览，界线仅供示意。
+
+常规组装直接使用 `site/atlas-geometry.json` 与 `site/atlas-relief.webp`。地名锚点和引线在 `tools/atlas.mjs` 中维护。启动本地服务后，运行 `npm run site:check:atlas` 可检查五种屏宽的标注、34 个触屏入口、缩放、拖动及三种进入方式。
+
+如需重新计算投影和地形，请将上述 GeoJSON 保存为 `.tmp/china.geojson`。将 Mapzen Terrarium 第 5 级瓦片（`https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/{x}/{y}.png`）保存为 `.tmp/terrain/{x}-{y}.png`，范围为 x=22–27、y=10–13，另含 x=24–27、y=14 和 x=28、y=11。运行 `node tools/prepare-atlas.mjs`，然后执行 `npm run site:assemble`。
+
 ## 数据与发布说明
 
 - 项目包含 OpenStreetMap 等地理来源、公开网络来源及整理后的景点与图像数据。使用、修改和再分发时，请同时遵循各数据的原始许可和署名要求。

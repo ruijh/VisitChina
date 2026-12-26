@@ -1,3 +1,4 @@
+import { atlas } from './atlas.mjs';
 import { readFile, writeFile, copyFile } from 'node:fs/promises';
 import path from 'node:path';
 import { root, out, regions, dir, verifyGuide } from './guides.mjs';
@@ -27,25 +28,13 @@ function card(r) {
 <p>${esc(r.description)}</p><div class="province-foot">${esc(r.picks)}</div><span class="enter">探索导览 ↗</span></div></a></article>`;
 }
 
-// Schematic grid keeps adjacent municipalities and coastal regions individually clickable.
-const layout = [
-  '..........黑', '.新....蒙..吉.', '...甘宁.晋京.辽.', '..青..陕.冀津..',
-  '.藏.川..豫.鲁..', '....渝.鄂皖苏沪.', '..滇.黔湘赣.浙..', '....桂粤.闽.台.', '....琼澳港....'
-];
-function point(r) {
-  const row = layout.findIndex(line => line.includes(r.short));
-  if (row < 0) throw Error('Missing map point: ' + r.name);
-  const col = layout[row].indexOf(r.short);
-  return `<a class="atlas-dot" href="guide/${r.id}/" aria-label="${r.name}" title="${r.name}" style="grid-area:${row+1}/${col+1}">${r.short}<span>${r.name}</span></a>`;
-}
-
 function credit(c) {
   const terms = c.licenseUrl ? ` · <a href="${esc(c.licenseUrl)}" target="_blank" rel="noopener noreferrer">许可</a>` : '';
   return `<div class="photo-credit"><strong>${c.province}</strong><a href="${esc(c.page)}" target="_blank" rel="noopener noreferrer">${esc(c.title || '原始照片')}</a><br>摄影：${esc(c.artist)} · ${esc(c.license)}${terms}<br><small>首页外观调整：裁剪 / WebP 压缩。</small></div>`;
 }
 
 const index = template.replace('<!--REGIONS-->', regions.map(card).join('\n'))
-  .replace('<!--MAP_POINTS-->', regions.map(point).join('\n'))
+  .replace('<!--ATLAS-->', () => atlas())
   .replace('<!--CREDITS-->', credits.map(credit).join('\n'))
   .replaceAll('{{PUBLISHED_COUNT}}', String(regions.length))
   .replaceAll('{{TOTAL_COUNT}}', String(regions.length))
@@ -66,6 +55,7 @@ for (const r of regions) {
 for (const file of ['style.css','app.js','favicon.svg','guide-shell.js','guide-shell.css']) {
   await copyFile(path.join(site, file), path.join(out, file === 'guide-shell.css' ? 'vc-guide.css' : file));
 }
+await copyFile(path.join(site, 'atlas-relief.webp'), path.join(out, 'images/atlas-relief.webp'));
 await copyFile(path.join(root, 'LICENSE'), path.join(out, 'LICENSE.txt'));
 await writeFile(path.join(out, 'index.html'), index);
 await writeFile(path.join(out, '.nojekyll'), '');
