@@ -6118,6 +6118,14 @@ html[data-maps-region] body #labels :is(.plabel,.place,.dlabel,.pin-label,.lbl) 
 }
 
 /* Avoid letting long place names run below badges or neighboring controls. */
+@media (max-width:850px) {
+  html[data-maps-region=hongkong] body #panel.detail {
+    width:auto;
+    max-width:calc(100% - 28px);
+    inset-inline:14px;
+    transition:none;
+  }
+}
 html[data-maps-region=henan] .st-item .meta { white-space:normal; line-height:1.45; overflow-wrap:anywhere }
 html[data-maps-region=henan] .lbl-waterway:not(.show) { visibility:hidden }
 @media(max-width:425px) {
