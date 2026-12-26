@@ -20,12 +20,13 @@ for (const r of regions) {
 }
 
 function card(r) {
+  const picks = r.picks.split(' · ').map(name => '<span>' + esc(name) + '</span>').join('&nbsp;· ');
   return `<article class="province is-published" id="${r.id}" data-region="${r.region}" data-name="${r.name}">
 <a class="province-body" href="guide/${r.id}/"><span class="province-rank">${r.short}</span>
 <div class="province-content"><div class="province-picture"><img src=".${byName.get(r.name).cover}" alt="${r.name}目的地实景" width="1100" height="611" loading="lazy"><span class="province-pin">◉</span></div>
 <div class="province-meta">${r.region} / ${r.stations} 个景点</div>
 <div class="province-id"><h3>${r.name}</h3><span class="province-latin">${r.latin}</span><span class="condition">VIEW →</span></div>
-<p>${esc(r.description)}</p><div class="province-foot">${esc(r.picks)}</div><span class="enter">探索导览 ↗</span></div></a></article>`;
+<p>${esc(r.description)}</p><div class="province-foot">${picks}</div><span class="enter">探索导览 ↗</span></div></a></article>`;
 }
 
 function credit(c) {

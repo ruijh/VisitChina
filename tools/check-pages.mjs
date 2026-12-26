@@ -93,18 +93,42 @@ try {
   await page.locator('[data-region="全部"].filter').click();
   assert.equal(await count(), 34);
   await page.evaluate(() => Promise.all([...document.images].map(img => {img.loading='eager';return img.decode();})));
-  for (const width of [1440,1024,821,820,741,740,601,600,390,320]) {
-    await page.setViewportSize({width, height:900});
+  for (const [width,height] of [
+    [1440,900],[1111,900],[1110,900],[1024,900],[861,900],[860,900],[821,900],[820,900],
+    [741,900],[740,900],[601,900],[600,900],[390,844],[375,812],[360,740],[320,640],
+    [568,320],[667,375],[844,390],[932,430]
+  ]) {
+    await page.setViewportSize({width,height});
     const issues = await page.evaluate(() => {
       const problems = [];
       const box = el => el.getBoundingClientRect();
+      const range = new Range();
+      const singleLine = (node,stop) => {
+        range.selectNodeContents(node);
+        if (stop) range.setEndBefore(stop);
+        const rects = [...range.getClientRects()].filter(r => r.width && r.height);
+        // Text with mixed sizes can have multiple rectangles on the same baseline.
+        if (rects.length && Math.min(...rects.map(r=>r.bottom)) <= Math.max(...rects.map(r=>r.top))) {
+          problems.push('wrapped '+node.textContent);
+        }
+      };
+      singleLine(document.querySelector('.wordmark'),document.querySelector('.wordmark small'));
+      for (const el of document.querySelectorAll([
+        '.wordmark small','.topline nav a','.hero h1','.hero-intro span','.hero-note','.start',
+        '.feature-mark span','.feature h2','.feature p','.section-kicker','.index-head h2','.index-head p',
+        '.atlas-intro h3','.atlas-intro p','.sights span','.info h2','.province-foot span','footer > *'
+      ].join(','))) {
+        singleLine(el);
+        if (el.clientWidth && el.scrollWidth > el.clientWidth+1) problems.push('overflow '+el.textContent);
+      }
       const photo = box(document.querySelector('.hero-picture'));
       const caption = box(document.querySelector('.hero-picture figcaption'));
       if (caption.top < photo.top - 1 || caption.bottom > photo.bottom + 1 ||
           caption.left < photo.left - 1 || caption.right > photo.right + 1) problems.push('cover credit');
       for (const mark of document.querySelectorAll('.feature-mark')) {
         const frame = box(mark), content = box(mark.firstElementChild);
-        const gap = box(mark.nextElementSibling).left - frame.right;
+        const copy = box(mark.nextElementSibling);
+        const gap = Math.max(copy.left-frame.right,copy.top-frame.bottom);
         // Check the corners of the text or symbol against the circular border.
         const dx = Math.max(content.right - frame.left, frame.right - content.left) - frame.width / 2;
         const dy = Math.max(content.bottom - frame.top, frame.bottom - content.top) - frame.height / 2;
