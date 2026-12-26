@@ -1,4 +1,4 @@
-import { readFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
@@ -33,9 +33,26 @@ export function packageMap(id, source) {
   };
 }
 
-export async function verifyGuide(r) {
+// Keep the page fix inline for file:// use. Only the known wrapper is removable.
+const start = '<!--VisitChina:layout-start-->', end = '<!--VisitChina:layout-end-->';
+const layout = start + '\n<style id="vc-map-layout">\n' +
+  await readFile(path.join(root,'site/map-layout.css'),'utf8') +
+  '</style>\n<script id="vc-map-placement">\n' +
+  await readFile(path.join(root,'site/map-layout.js'),'utf8') +
+  '</script>\n' + end;
+
+export async function verifyGuide(r, {assemble = false} = {}) {
   const folder = dir(r.id);
-  let data = await readFile(path.join(folder, 'map.html'));
+  const file = path.join(folder, 'map.html');
+  const page = await readFile(file,'utf8');
+  const close = page.lastIndexOf('</body>');
+  const layoutStart = page.lastIndexOf(start,close);
+  const hasLayout = layoutStart >= 0;
+  if (close < 0 || (hasLayout && !page.endsWith(end,close))) throw Error('Invalid layout wrapper: ' + r.id);
+  const split = hasLayout ? layoutStart : close;
+  const current = page.slice(split,close) === layout;
+  const clean = page.slice(0,split) + page.slice(close);
+  let data = Buffer.from(clean);
   if (r.id === 'taiwan-guide') {
     const terrain = [];
     for (const file of chunks) {
@@ -47,5 +64,9 @@ export async function verifyGuide(r) {
       () => marker + terrain.join('') + '</template>'));
   }
   if (digest(data) !== r.sha256) throw Error('Unverified release: ' + r.id);
+  if (!current) {
+    if (!assemble) throw Error('Missing or outdated map layout: ' + r.id);
+    await writeFile(file, page.slice(0,split) + layout + page.slice(close));
+  }
   return data.length;
 }

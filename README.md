@@ -60,12 +60,13 @@ npx playwright install chromium
 npm run site:check:browser
 ```
 
-静态检查会核对入口、封面署名和正式文件的 SHA-256 摘要，并在内存中拼回台湾地图的原始文件。浏览器检查涵盖首页筛选、地图加载、站点数、景点切换、夜间界面和窄屏布局。
+静态检查会核对入口、封面署名和各地原始成品的 SHA-256 摘要，并在内存中拼回台湾地图的原始文件。浏览器检查涵盖首页筛选、地图加载、站点数、景点切换和夜间界面，还会在 320、390、1366 像素宽度检查可见的地名、景点标注和主要控件是否重叠。
 
 ### 更新地图
 
 - `site/regions.json` 记录每张地图的成品路径、景点数、影像数和 SHA-256。仓库内的各地源码和历史构建输入完整度不同。已发布的地图可直接浏览，无需重新处理原始数据。
 - 更新首页或导航时，修改 `site/` 下的模板后运行 `npm run site:assemble`。该步骤沿用已核验的地图、`public/images/` 封面和 `public/photo-credits.json` 署名。
+- 地图页面的公共布局和标注避让规则在 `site/map-layout.css` 与 `site/map-layout.js` 中维护。运行 `npm run site:assemble` 会将它们内嵌至各地的 `map.html`，保留离线使用能力。静态检查分别核对内嵌代码和原始成品。
 - 更新地图时，先核对成品、素材许可和来源，更新清单中的摘要和站点统计。将 `VISIT_DIST_ROOT` 指向包含各个 `*-guide/dist/` 目录的文件夹，默认使用仓库的父目录。运行 `npm run site:sync:dist` 进行同步和组装。可通过 `SYNC_GUIDES` 指定部分地区，如 `beijing-guide,shanghai-guide`。同步会在写入前校验全部选中地图的摘要。
 - 在本地服务运行时可通过 `npm run site:check:updated` 复核带搜索框、来源说明和移动工具栏的地图。默认覆盖原先更新的十份导览。
 

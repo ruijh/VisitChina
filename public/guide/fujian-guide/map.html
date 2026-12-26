@@ -6043,5 +6043,300 @@ void main() {
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })();
 </script>
-</body>
+<!--VisitChina:layout-start-->
+<style id="vc-map-layout">
+/* Suppress only the projected text, never the corresponding map point or list entry. */
+html[data-maps-region] body [data-vc-covered] {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+/* Projected coordinates must track the camera without a second CSS animation. */
+html[data-maps-region] body #labels :is(.plabel,.place,.dlabel,.pin-label,.lbl) {
+  transition: none !important;
+}
+
+/* Leave space for the upper-right buttons even when the legend needs two lines. */
+@media (max-width: 860px) {
+  html[data-maps-family=standard] #app.map-reviewed #brand h1 {
+    max-width: calc(100vw - 186px);
+    line-height: 1.25;
+    min-height: 32px;
+    margin: 0 0 5px;
+    display: flex;
+    align-items: center;
+    gap: .28em;
+    font-size: clamp(15px,4.5vw,18px);
+    letter-spacing: 0;
+  }
+  html[data-maps-family=standard] #app.map-reviewed #brand h1 em { flex-shrink: 0 }
+  html[data-maps-family=standard] #app.map-reviewed #legend { row-gap: 4px }
+  html[data-maps-family=steppe] #app #brand h1 { max-width:calc(100vw - 180px); line-height:1.15 }
+  html[data-maps-family=steppe] #labels .plabel { max-width:min(225px, 42vw); white-space:normal }
+  html[data-maps-family=steppe] #labels .plabel span { min-width:0; overflow-wrap:anywhere }
+  html[data-maps-family=steppe] #labels .plabel b { flex-shrink:0 }
+}
+@media (max-width:365px) {
+  html[data-maps-family=standard] #app.map-reviewed #brand h1 { max-width:calc(100vw - 148px) }
+  html[data-maps-family=steppe] #app #brand h1 { max-width:calc(100vw - 144px) }
+}
+
+/* The atlas detail pane occupies the right side only at desktop widths. */
+@media (min-width:901px) {
+  html[data-maps-family=atlas] body:has(#panel:not([hidden])) .zoom {
+    right: calc(min(362px, 31vw) + 38px);
+    top: max(90px, 35%);
+  }
+}
+@media (max-width:900px) and (max-height:630px) {
+  html[data-maps-family=atlas] .zoom { top:60px; gap:4px }
+  html[data-maps-family=atlas] .zoom button { height:34px; font-size:14px }
+}
+
+/* Keep Shanghai's camera controls clear of the heading, layer switches and player. */
+@media (max-width:760px) {
+  html[data-maps-region=shanghai] #tools { align-items:flex-end; top:78px; right:10px; gap:5px }
+  html[data-maps-region=shanghai] #tourbar { bottom:24px; gap:5px; padding:7px 9px }
+  html[data-maps-region=shanghai] #app.sb-open #sb-toggle { bottom:calc(46vh - 17px) }
+  html[data-maps-region=shanghai] #brand { left:10px; padding:7px 10px; gap:7px }
+  html[data-maps-region=shanghai] #brand h1 { font-size:15px }
+  html[data-maps-region=shanghai] #tools .tbtn { width:34px; height:34px }
+}
+@media (max-width:760px) and (max-height:740px) {
+  html[data-maps-region=shanghai] #tools {
+    display:grid;
+    grid-template-columns:repeat(2,34px);
+    justify-content:end;
+  }
+  html[data-maps-region=shanghai] #tools .chips { grid-column:1/-1; justify-self:end }
+}
+@media (max-width:760px) and (max-height:540px) {
+  html[data-maps-region=shanghai] #tools { top:72px; grid-template-columns:repeat(4,34px) }
+  html[data-maps-region=shanghai] #tools .chips { margin-top:0; padding:2px 4px }
+}
+
+/* Avoid letting long place names run below badges or neighboring controls. */
+html[data-maps-region=henan] .st-item .meta { white-space:normal; line-height:1.45; overflow-wrap:anywhere }
+html[data-maps-region=henan] .lbl-waterway:not(.show) { visibility:hidden }
+@media(max-width:425px) {
+  html[data-maps-region=henan] #topbar .brand-text h1 { font-size:clamp(12px,3.6vw,14px); letter-spacing:0 }
+  html[data-maps-region=henan] #topbar .brand { gap:5px }
+}
+@media (max-width:600px) {
+  html[data-maps-region=taiwan] .masthead { padding-inline:12px; gap:10px }
+  html[data-maps-region=taiwan] .masthead .brand h1 span { display:block; margin:3px 0 0; white-space:nowrap }
+  html[data-maps-region=taiwan] .masthead .brand { flex-shrink:0; gap:7px }
+  html[data-maps-region=taiwan] .masthead .status-line { min-width:0; gap:4px; line-height:1.5 }
+  html[data-maps-region=taiwan] #help-btn { flex-shrink:0 }
+}
+html[data-maps-region=taiwan] .detail-actions { position:static; margin-top:8px }
+/* Shaanxi combines a fixed introduction, station list and sliding detail drawer. */
+html[data-maps-region=shaanxi] body:has(#details.open) #atlas-theme-open {
+  top:16px; left:auto; right:77px; transform:none;
+}
+html[data-maps-region=shaanxi] .station-list-head { gap:8px; white-space:nowrap }
+html[data-maps-region=shaanxi] #station-list.list-closed .station-list-head { margin:0; height:100% }
+@media (min-width:701px) {
+  html[data-maps-region=shaanxi] body #station-list {
+    top:350px !important;
+    max-height:calc(100dvh - 550px) !important;
+    min-height:36px;
+  }
+  html[data-maps-region=shaanxi] body #station-list.list-closed { width:210px }
+  html[data-maps-region=shaanxi] body .left h1 { font-size:clamp(32px,3.1vw,42px) }
+  html[data-maps-region=shaanxi] body:has(#details.open) .topbar { right:480px }
+  html[data-maps-region=shaanxi] body:has(#details.open) #plaque { visibility:hidden }
+  html[data-maps-region=shaanxi] .side,
+  html[data-maps-region=shaanxi] .credit {
+    left:20px; background:#07181ce6; border-radius:8px; padding:7px 10px;
+    width:268px; max-width:calc(100vw - 40px);
+  }
+  html[data-maps-region=shaanxi] .side { bottom:80px }
+  html[data-maps-region=shaanxi] .credit { bottom:14px }
+  html[data-maps-region=shaanxi] .help, html[data-maps-region=shaanxi] .credit { color:#bdd5ce }
+  html[data-maps-region=shaanxi] .side .legend { margin-bottom:8px }
+}
+@media (min-width:701px) and (max-height:680px) {
+  html[data-maps-region=shaanxi] body .left :is(p,.status,.eyebrow) { display:none }
+  html[data-maps-region=shaanxi] body .left h1 { font-size:27px }
+  html[data-maps-region=shaanxi] body #station-list {
+    top:205px !important; max-height:calc(100dvh - 400px) !important;
+  }
+}
+@media (min-width:701px) and (max-width:1120px) {
+  html[data-maps-region=shaanxi] .topbar { padding-inline:14px }
+  html[data-maps-region=shaanxi] .tools { gap:5px }
+  html[data-maps-region=shaanxi] .tools .btn { padding-inline:7px }
+  html[data-maps-region=shaanxi] #atlas-theme-open { top:14px; left:210px; right:auto; transform:none }
+  html[data-maps-region=shaanxi] body:has(#details.open) .topbar .brand { display:none }
+  html[data-maps-region=shaanxi] body:has(#details.open) .tools { flex-wrap:wrap }
+  html[data-maps-region=shaanxi] body #plaque { right:18px; left:auto; transform:none; max-width:calc(100vw - 358px) }
+}
+@media (min-width:701px) and (max-height:500px) {
+  html[data-maps-region=shaanxi] .side { display:none }
+  html[data-maps-region=shaanxi] body .left { display:none }
+  html[data-maps-region=shaanxi] body #station-list { top:94px !important; max-height:calc(100dvh - 185px) !important }
+}
+@media (max-width:900px) {
+  html[data-maps-region=shaanxi] body:has(#details.open) :is(.topbar,.left,.side,.credit,#station-list,#plaque) {
+    visibility:hidden;
+  }
+}
+</style>
+<script id="vc-map-placement">
+// Keep the map engines in charge of projection. Only resolve screen-space conflicts.
+(() => {
+  const layerSelector = '#labels:not(button),#names,.map-overlay,.geo-points';
+  const pin = '.plabel,.pin-label,.lbl-station,.map-station-button,.map-tag';
+  const label = pin + ',.place,.place-label,.dlabel,.lbl';
+  const selected = '.active,.is-active,.is-on,.selected,.current,:focus-visible';
+  const protectedAreas = [
+    '#brand','#hero','#legend','#topbar','#tourbar','#tourcard','#map-options','#map-sources',
+    '#atlas-theme-open','#tools > button','#tools .chips','#layers','#page-notice','#btn-expand',
+    '#directory','#panel','#sidebar','#drawer','#details','#detail:not(#drawer #detail)',
+    '#sb-toggle','#plaque','#station-list','#reopen','#hint','#toast','.zoom','.tour','.map-control','.credit',
+    '.topbar','.toolbar','.tools','.legend','.left','.side','.bottom-command','.map-tools',
+    '.map-label','.mode-switch','.detail-panel','.left-panel','body > header','body > footer'
+  ].join(',');
+  const overlap = (a,b) => a.left < b.right+4 && a.right > b.left-4 &&
+    a.top < b.bottom+4 && a.bottom > b.top-4;
+  const rank = el => el.matches(selected) ? 0 : el.matches(pin) ? 1 :
+    el.matches('.city,.prefect,.dlabel') ? 2 : 3;
+  const layers = new Set();
+  function obstacles() {
+    const occupied = [];
+    for (const el of document.querySelectorAll(protectedAreas)) {
+      if (el.closest('[hidden],details:not([open]) > :not(summary)')) continue;
+      const box = el.getBoundingClientRect();
+      if (!box.width || !box.height || box.right <= 0 || box.bottom <= 0 ||
+          box.left >= innerWidth || box.top >= innerHeight) continue;
+      const style = getComputedStyle(el);
+      if (style.visibility === 'hidden' || Number(style.opacity) < .1) continue;
+      occupied.push(box);
+    }
+    return occupied;
+  }
+  let dirty = false;
+  function place() {
+    dirty = false;
+    const occupied = obstacles();
+    const candidates = [];
+    const suppress = new Set();
+    const restore = new Set();
+    const visiblePins = new Set();
+    for (const layer of layers) {
+      const bounds = layer.getBoundingClientRect();
+      if (!bounds.width || !bounds.height) continue;
+      for (const el of layer.querySelectorAll(label)) {
+        const covered = el.hasAttribute('data-vc-covered');
+        if (covered) restore.add(el);
+        if (el.hidden || el.matches('.hide,.crowded-label,.map-label-occluded')) continue;
+        const box = el.getBoundingClientRect();
+        if (!box.width || !box.height) continue;
+        const style = getComputedStyle(el);
+        if ((!covered && style.visibility === 'hidden') || Number(style.opacity) < .01) continue;
+        const clip = box.left < Math.max(2,bounds.left) || box.top < Math.max(2,bounds.top) ||
+          box.right > Math.min(innerWidth-2,bounds.right) || box.bottom > Math.min(innerHeight-2,bounds.bottom);
+        if (clip) suppress.add(el);
+        else candidates.push({el,box,priority:rank(el)});
+      }
+    }
+    for (const {el,box} of candidates.sort((a,b) => a.priority-b.priority)) {
+      if (occupied.some(r => overlap(box,r))) suppress.add(el);
+      else {
+        occupied.push(box);
+        if (el.matches('.plabel')) visiblePins.add(el);
+      }
+    }
+    // Visibility preserves the measured width and the original positions for the next pass.
+    for (const el of restore) if (!suppress.has(el)) el.removeAttribute('data-vc-covered');
+    for (const el of suppress) if (!restore.has(el)) el.setAttribute('data-vc-covered','');
+    // The SVG paths and their endpoint circles follow the station buttons in data order.
+    const pins = document.querySelectorAll('#labels .plabel');
+    if (pins.length) {
+      for (const selector of ['.leaders .leader','.leaders .leader-dot']) {
+        const lines = document.querySelectorAll(selector);
+        if (lines.length === pins.length) {
+          lines.forEach((line,i) => line.toggleAttribute('data-vc-covered', !visiblePins.has(pins[i])));
+        }
+      }
+    }
+  }
+  function schedule() {
+    if (dirty || document.hidden) return;
+    dirty = true;
+    requestAnimationFrame(place);
+  }
+  function settled() {
+    schedule();
+    clearTimeout(settled.timer);
+    settled.timer = setTimeout(schedule,350);
+  }
+  // Apply the new projection before paint, in the same frame as the camera update.
+  const changes = new MutationObserver(records => {
+    if (!document.hidden && records.some(m => m.type === 'childList' ||
+        m.oldValue !== m.target.getAttribute(m.attributeName))) place();
+  });
+  const sizes = new ResizeObserver(place);
+  function connect() {
+    for (const layer of document.querySelectorAll(layerSelector)) {
+      if (layers.has(layer)) continue;
+      layers.add(layer);
+      changes.observe(layer,{subtree:true,childList:true,attributes:true,attributeOldValue:true,
+        attributeFilter:['style','class','hidden']});
+      sizes.observe(layer);
+    }
+    document.querySelectorAll(protectedAreas).forEach(el => sizes.observe(el));
+    settled();
+  }
+  // Shaanxi also draws city and summit labels as camera-facing Three.js sprites.
+  // Project the full sprite dimensions, including perspective, before each render.
+  function installSpriteLayout() {
+    const scene = window.__shaanxiMap?.scene;
+    if (!scene) return;
+    const render = scene.onBeforeRender;
+    const labels = [];
+    scene.traverse(node => {
+      if (node.isSprite && node.renderOrder === 8) labels.push(node);
+    });
+    scene.onBeforeRender = function(renderer,world,camera,...args) {
+      render.call(this,renderer,world,camera,...args);
+      if (!labels.some(el => el.parent.visible)) return;
+      const used = obstacles();
+      document.querySelectorAll('.geo-points .map-tag:not([hidden])').forEach(el => {
+        if (getComputedStyle(el).visibility === 'visible') used.push(el.getBoundingClientRect());
+      });
+      const projection = camera.projectionMatrix.elements;
+      for (const el of labels) {
+        if (!el.parent.visible) continue;
+        const pos = el.position.clone().setFromMatrixPosition(el.matrixWorld).applyMatrix4(camera.matrixWorldInverse);
+        const depth = -pos.z;
+        const w = el.scale.x * projection[0] * innerWidth / (4*depth);
+        const h = el.scale.y * projection[5] * innerHeight / (4*depth);
+        pos.applyMatrix4(camera.projectionMatrix);
+        const x = (1+pos.x)*innerWidth/2, y = (1-pos.y)*innerHeight/2;
+        const box = {left:x-w, right:x+w, top:y-h, bottom:y+h};
+        el.visible = depth > 0 && box.left >= 4 && box.top >= 4 &&
+          box.right < innerWidth-4 && box.bottom < innerHeight-4 &&
+          !used.some(other => overlap(box,other));
+        if (el.visible) used.push(box);
+      }
+    };
+  }
+  if (document.documentElement.dataset.mapsRegion === 'shaanxi') {
+    Promise.resolve(window.__travelBootPromise).then(() => {
+      installSpriteLayout();
+      connect();
+    });
+  }
+  connect();
+  window.addEventListener('load',connect,{once:true});
+  window.addEventListener('resize',settled);
+  window.addEventListener('atlas-style',settled);
+  document.addEventListener('click',settled,true);
+  document.addEventListener('transitionend',schedule,true);
+  document.addEventListener('visibilitychange',schedule);
+  document.fonts.ready.then(settled);
+})();
+</script>
+<!--VisitChina:layout-end--></body>
 </html>

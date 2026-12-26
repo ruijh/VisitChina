@@ -31,6 +31,41 @@ async function open(url, report) {
   return page;
 }
 const fits = () => document.documentElement.scrollWidth <= innerWidth + 1;
+// Check the actual projected DOM after resize, including the guide shell's header.
+async function checkMapLayout(page, frame, width, height) {
+  await page.setViewportSize({width,height});
+  await frame.evaluate(async () => {
+    await document.fonts.ready;
+    for (let i = 0; i < 3; i++) await new Promise(requestAnimationFrame);
+  });
+  assert.ok(await page.evaluate(fits) && await frame.evaluate(fits), 'Map overflow at '+width);
+  const conflicts = await frame.evaluate(() => {
+    const selectors = [
+      '#labels .plabel','#labels .pin-label','#labels .place','#labels .place-label',
+      '#labels .dlabel','#labels .lbl','#names .pin-label','.map-station-button','.map-tag',
+      '#atlas-theme-open','#map-options > summary','#brand h1','#tools > button','#tools .chips',
+      '.zoom button','#tourbar button','#station-list-toggle','.side .help','.credit','#stateText'
+    ];
+    const seen = [], errors = [];
+    for (const el of document.querySelectorAll(selectors.join(','))) {
+      const box = el.getBoundingClientRect();
+      if (!box.width || !box.height || box.right <= 0 || box.left >= innerWidth ||
+          box.bottom <= 0 || box.top >= innerHeight || el.closest('[hidden]')) continue;
+      if (!el.checkVisibility({opacityProperty:true,visibilityProperty:true})) continue;
+      const name = el.id || el.textContent.trim().slice(0,24);
+      for (const other of seen) {
+        if (other.el.contains(el)) continue;
+        if (Math.min(box.right,other.box.right) - Math.max(box.left,other.box.left) > 1 &&
+            Math.min(box.bottom,other.box.bottom) - Math.max(box.top,other.box.top) > 1) {
+          errors.push([other.name,name]);
+        }
+      }
+      seen.push({el,box,name});
+    }
+    return errors;
+  });
+  assert.deepEqual(conflicts, [], 'Map collision at '+width+'px '+JSON.stringify(conflicts.slice(0,4)));
+}
 try {
   const page = await open(base, results.home);
   const count = () => page.locator('.province:not([hidden])').count();
@@ -110,10 +145,10 @@ try {
       assert.equal(state.count,r.stations);
       assert.ok(state.canvas && !state.loading, 'Map not ready');
       assert.ok(state.after && state.after !== state.before, 'Station did not change');
+      await checkMapLayout(guide,frame,1366,820);
       await screenshot(guide,r.id);
-      await guide.setViewportSize({width:390,height:844});
-      await guide.waitForTimeout(250);
-      assert.ok(await guide.evaluate(fits) && await frame.evaluate(fits), 'Mobile overflow');
+      await checkMapLayout(guide,frame,320,640);
+      await checkMapLayout(guide,frame,390,844);
       assert.ok(await guide.locator('nav a').first().isVisible());
       assert.equal(await guide.locator('nav a').first().evaluate(a=>a.href),base);
       await frame.locator('#atlas-theme-open').click();

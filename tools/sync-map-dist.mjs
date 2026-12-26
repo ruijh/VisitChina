@@ -22,5 +22,5 @@ for (const r of selected) {
     if (Buffer.byteLength(data) >= 50 * 1024 * 1024) throw Error('Oversize file: ' + r.id + '/' + name);
     await writeFile(path.join(dir(r.id), name), data);
   }
-  console.log('Verified', r.id, await verifyGuide(r));
+  console.log('Verified', r.id, await verifyGuide(r, {assemble:true}));
 }

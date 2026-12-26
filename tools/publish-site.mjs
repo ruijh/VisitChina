@@ -15,7 +15,7 @@ const hero = byName.get('安徽');
 const published = regions.map(r => r.id);
 if (new Set(published).size !== 34 || published.length !== 34) throw Error('Expected 34 guides');
 for (const r of regions) {
-  await verifyGuide(r);
+  await verifyGuide(r, {assemble:true});
   if (byName.get(r.name)?.cover !== '/images/' + r.id + '.webp') throw Error('Missing cover: ' + r.id);
 }
 
